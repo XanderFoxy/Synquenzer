@@ -1,7 +1,7 @@
 // Atem 0.2.3 – „Klang & Vagus“ (#klang): bildhafte Erklärung mit Evidenz-Ampel, Klang-Atem (Klangteppich, der mit dem Atem geht,
 // optional binaurale Beats / isochrone Pulse), Wege zu den passenden Übungen, Summ-Atmung mit Mikrofon (#klang/summen, summ-mikro.js)
 // und Selbsthypnose/Körperreise mit Systemstimme (#klang/hypnose/<id>, hypnose.js). Lädt erst beim Öffnen. Nichts wird gesendet.
-import { RHYTHMEN, BEATS, TRAEGER, TIEF, HOCH, erzeugeKlang } from './klang-motor.js';
+import { RHYTHMEN, BEATS, TRAEGER, TIEF, HOCH, erzeugeKlang, vorbereiten } from './klang-motor.js';
 
 // ---------- Quellen dieser Seite (eigene Kurzfassung; „suche“ = Link führt zur Titelsuche in der Literaturdatenbank) ----------
 const PM = (t) => 'https://pubmed.ncbi.nlm.nih.gov/?term=' + encodeURIComponent(t);
@@ -153,6 +153,7 @@ const mmss = (s) => { s = Math.max(0, Math.ceil(s)); return Math.floor(s / 60) +
 // ---------- Einstieg ----------
 export function zeige(c, teil, unter) {
   stil();
+  if (teil !== 'summen') (window.requestIdleCallback || ((f) => setTimeout(f, 600)))(() => vorbereiten(), { timeout: 2500 });   // 0.2.4: Meeresrauschen in einer Ruhepause vorrechnen (Start-Tipp ohne Rechenlast)
   if (teil === 'summen') { c.seite('Summ-Atmung', '<p class="leise">Lädt …</p>', 'mehr', 3); return import('./summ-mikro.js').then((m) => m.zeige(c), c.keinNetz); }
   if (teil === 'hypnose') { c.seite('Selbsthypnose', '<p class="leise">Lädt …</p>', 'mehr', 3); return import('./hypnose.js').then((m) => m.zeige(c, unter, { erzeugeKlang, RHYTHMEN, KQ, stil }), c.keinNetz); }
   return seite(c);

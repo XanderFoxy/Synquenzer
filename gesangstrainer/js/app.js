@@ -251,7 +251,7 @@ const instrumente = new WeakMap();
 function audio() {
   const C = window.AudioContext || window.webkitAudioContext;
   if (!ctxA || ctxA.state === 'closed') ctxA = new C();
-  if (ctxA.state === 'suspended') ctxA.resume().catch(() => {});
+  if (ctxA.state !== 'running') { try { ctxA.resume().catch(() => {}); } catch (e) { /* egal */ } } // auch „interrupted“ (iPhone)
   return ctxA;
 }
 function ersatzKlang(ctx) {
@@ -1066,6 +1066,9 @@ async function seiteZeile(id, zid, bauZiel = false) {
     micKnopf.classList.remove('an'); micKnopf.setAttribute('aria-pressed', 'false');
   }
   aufraeumen.push(() => { spielt = false; clearTimeout(wiederTimer); cancelAnimationFrame(raf); if (micStop) micStop(); micStop = null; });
+  // Mitteilung/App-Wechsel: Vorspielen sauber anhalten (sonst läuft die Schleife ohne Ton weiter); das Mikrofon verbindet sich selbst neu
+  const weg = () => { if (document.visibilityState === 'hidden' && spielt) stopp(); };
+  document.addEventListener('visibilitychange', weg); aufraeumen.push(() => document.removeEventListener('visibilitychange', weg));
   const beiGroesse = () => zeichne();
   window.addEventListener('resize', beiGroesse); aufraeumen.push(() => window.removeEventListener('resize', beiGroesse));
 
@@ -1201,10 +1204,12 @@ async function seiteWarmup(id) {
     const zb = h('div', { class: 'zeit-balken' }, balken);
     const startKnopf = h('button', { class: 'knopf breit', onclick: () => {
       if (laeuft) { clearInterval(uhrTimer); laeuft = false; startKnopf.replaceChildren(ic('play'), 'Weiter laufen lassen'); return; }
+      if (rest === 0) { rest = ges; uhr.textContent = mmss(rest); balken.style.transform = 'scaleX(0)'; } // „Zeit um“ angetippt: noch einmal
       laeuft = true; startKnopf.replaceChildren(ic('pause'), 'Pause');
       uhrTimer = setInterval(() => {
+        if (document.visibilityState === 'hidden') return; // weg von der App: die Uhr wartet
         rest = Math.max(0, rest - 1); uhr.textContent = mmss(rest); balken.style.transform = `scaleX(${1 - rest / ges})`;
-        if (rest === 0) { clearInterval(uhrTimer); laeuft = false; startKnopf.replaceChildren(ic('haken'), 'Zeit um'); meldung(i < schritte.length - 1 ? 'Gut – weiter zum nächsten Schritt' : 'Warm-up geschafft'); }
+        if (rest === 0) { clearInterval(uhrTimer); laeuft = false; startKnopf.replaceChildren(ic('haken'), 'Zeit um – noch einmal'); meldung(i < schritte.length - 1 ? 'Gut – weiter zum nächsten Schritt' : 'Warm-up geschafft'); }
       }, 1000);
     } }, ic('uhr'), 'Zeit starten');
     const starts = s.ton && Array.isArray(s.ton.starts) && s.ton.starts.length > 1 ? s.ton.starts : null;
@@ -1434,6 +1439,7 @@ function seiteStimme() {
       ring.classList.add('aktiv');
       let r = s.sek; info.textContent = `Noch ${r} s …`;
       timer = setInterval(() => {
+        if (document.visibilityState === 'hidden') return; // unterbrochen: die Sekunden laufen erst weiter, wenn du zurück bist
         r--; info.textContent = r > 0 ? `Noch ${r} s …` : 'Danke!';
         if (r <= 0) { stoppeAlles(); ring.classList.remove('aktiv'); setTimeout(weiter, 500); }
       }, 1000);
@@ -1679,6 +1685,18 @@ async function seiteEinsingen(id) {
   const n = plaene.length;
   const erg = new Array(n).fill(undefined);
   let idx = 0, teil = 0, sp = null, gespeichert = false;
+  // Stand der Einheit merken (Schritt + Ergebnisse): lädt das iPhone die Seite nach einer Unterbrechung neu,
+  // geht es beim selben Schritt weiter statt bei 1. Gilt am selben Tag bis zu 3 Stunden.
+  const SCHLUESSEL = plaene.map((p) => p.key).join(',') + '|' + (lied0 ? lied0.id : '');
+  const kompakt = (e) => (e ? { gesamt: e.gesamt, gueltig: !!e.gueltig, teile: e.teile, tipp: e.tipp, atem: e.atem, bewegung: e.bewegung } : null);
+  const standMerken = () => speicher.merke('einheitStand', { s: SCHLUESSEL, idx, fertig: erg.map((x) => x !== undefined), werte: erg.map(kompakt), zeit: Date.now() });
+  const altStand = speicher.hole('einheitStand', null);
+  if (altStand && altStand.s === SCHLUESSEL && Date.now() - (altStand.zeit || 0) < 3 * 36e5 && tagSchluessel(altStand.zeit) === tagSchluessel(Date.now())
+    && ((altStand.fertig || []).some(Boolean) || altStand.idx > 0) && altStand.idx >= 0 && altStand.idx < n) {
+    idx = altStand.idx;
+    altStand.fertig.forEach((f, k) => { if (f && k < n) erg[k] = (altStand.werte || [])[k] || null; });
+    setTimeout(() => meldung(`Weiter bei Schritt ${idx + 1} von ${n} – deine Ergebnisse sind noch da`), 400);
+  }
   const ringEl = T.t.ring(0, { text: 'warm' });
   const kopf = h('section', { class: 'held eh-held' });
   const box = h('div');
@@ -1708,17 +1726,19 @@ async function seiteEinsingen(id) {
       weiterText: idx < n - 1 ? `Weiter zu ${idx + 2}/${n}` : 'Zum Abschluss', onWeiter: weiter,
       onDurchgang: (k, m) => { teil = (k / m) * 0.99; ringEl.setze(warm()); },
       onFertig: (e) => {
-        erg[idx] = e || null; teil = 0; kopfZeigen();
+        erg[idx] = e || null; teil = 0; kopfZeigen(); standMerken();
         merkeVerlauf({ art: 'uebung', inEinheit: true, uebung: p.uebung, titel: p.titel, liedId: lied0 && lied0.id, prozent: prozentVon(e), teile: teileKurz(e) });
       },
     });
     fuelle(fuss, idx > 0 ? h('button', { class: 'knopf', onclick: () => { idx--; zeigeSchritt(); } }, ic('zurueck'), 'Zurück') : h('span'),
       h('button', { class: 'knopf', onclick: weiter }, idx < n - 1 ? 'Überspringen' : 'Zum Abschluss', ic('weiter')));
+    if (fertigAnzahl() || idx > 0) standMerken();
     window.scrollTo(0, 0);
   }
   function weiter() { if (idx < n - 1) { idx++; zeigeSchritt(); } else ende(); }
   function ende() {
     if (sp) sp.stopp(); sp = null;
+    speicher.merke('einheitStand', null); // Einheit abgeschlossen: beim nächsten Öffnen beginnt sie neu
     const avg = schnitt(), gemacht = fertigAnzahl();
     const warmGesungen = avg != null && avg >= 70 && gemacht >= Math.ceil(n * 0.6);
     const ohneMikro = avg == null && gemacht > 0;
@@ -1747,7 +1767,7 @@ async function seiteEinsingen(id) {
         h('a', { class: 'knopf', href: '#verlauf' }, ic('verlauf'), 'Verlauf')),
       lied0 ? h('a', { class: 'knopf klein', href: `#warmup/${enc(lied0.id)}` }, ic('uhr'), 'Warm-up mit Uhr (ohne Mikrofon)') : null);
     fuelle(fuss, h('a', { class: 'knopf', href: '#start' }, ic('zurueck'), 'Zur Startseite'),
-      h('button', { class: 'knopf', onclick: () => { erg.fill(undefined); idx = 0; gespeichert = false; zeigeSchritt(); } }, ic('schleife'), 'Neu beginnen'));
+      h('button', { class: 'knopf', onclick: () => { erg.fill(undefined); idx = 0; gespeichert = false; speicher.merke('einheitStand', null); zeigeSchritt(); } }, ic('schleife'), 'Neu beginnen'));
     if (gemacht && !gespeichert) {
       gespeichert = true;
       merkeVerlauf({ art: 'einheit', titel: 'Heute einsingen', liedId: lied0 && lied0.id, prozent: avg, anzahl: gemacht, von: n, warm: warmGesungen,

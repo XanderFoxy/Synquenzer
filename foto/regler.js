@@ -277,6 +277,18 @@ function rendereEffekte(ctx, ein, w) {
   return ctx.pass(ctx.programm('regler-effekte', FS.effekte), { vig: w.vig, korn: w.korn, lage: [ox, oy, gesB, gesH], kornPx: Math.max(1, Math.min(gesB, gesH) * 0.0011) }, { ein });
 }
 
+/**
+ * 0.9 Masken: Werte eines lokalen Schritts → Regler-Parameter. params.menge (0–200 %) skaliert alle Werte zugleich;
+ * regler.temp (−100…+100, relativ) → Temperatur 6504 K · 2^(temp/100) (+ = wärmer); Schärfe < 0 = weicher (Rauschminderung Luminanz).
+ * Ältere lokale Schritte (temperatur in K, ohne menge) bleiben unverändert.
+ */
+export function lokalParams(s) {
+  const r = { ...(s.params?.regler || {}) }, k = (s.params?.menge ?? 100) / 100;
+  if (Math.abs(k - 1) > 1e-6) for (const key of Object.keys(r)) if (typeof r[key] === 'number' && key !== 'temperatur') r[key] *= k;
+  if (typeof r.temp === 'number') { if (nz(r.temp)) r.temperatur = 6504 * Math.pow(2, Math.max(-150, Math.min(150, r.temp)) / 100); delete r.temp; }
+  if (typeof r.schaerfe === 'number' && r.schaerfe < 0) { r.rauschL = Math.max(r.rauschL || 0, Math.min(100, -r.schaerfe)); r.schaerfe = 0; }
+  return { ...REGLER_STANDARD, ...r };
+}
 const modul = (name, stufe, arten, aktiv, rendere, rand) => ({ name, stufe, arten, aktiv, rendere, rand: rand || (() => 0), braucht: [] });
 const KETTE_LOKAL = [];   // wird unten gefüllt
 /** Shader-Stufen (StufenModul[]): 'wb','belichtung','ton','praesenz','kurve','hsl','lokal','details','effekte'. */
@@ -291,12 +303,12 @@ export const STUFEN = Object.freeze([
     (s, px) => { const p = P(s); return Math.ceil(px * Math.max(nz(p.klarheit) ? 0.06 : 0, nz(p.dunst) ? 0 : 0, nz(p.struktur) ? 0.01 : 0)); }),
   modul('kurve', STUFE.KURVE, [ART.REGLER, ART.KURVE], (s) => kurveAktiv(kurvenVon(s)), (ctx, ein, s, m) => maskiere(ctx, ein, rendereKurve(ctx, ein, kurvenVon(s), s.id || 'k'), m)),
   modul('hsl', STUFE.HSL, [ART.REGLER, ART.HSL], (s) => hslAktiv(hslVon(s)), (ctx, ein, s, m) => maskiere(ctx, ein, rendereHSL(ctx, ein, hslVon(s)), m)),
-  modul('lokal', STUFE.LOKAL, [ART.LOKAL], (s) => Object.values(s.params?.regler || {}).some((v) => nz(v) || (v && typeof v === 'object')), (ctx, ein, s, m) => {
-    const t = { ...s, art: ART.REGLER, params: { ...REGLER_STANDARD, ...(s.params?.regler || {}) } }; let tex = ein;
+  modul('lokal', STUFE.LOKAL, [ART.LOKAL], (s) => (s.params?.menge ?? 100) > 0 && Object.values(s.params?.regler || {}).some((v) => nz(v) || (v && typeof v === 'object')), (ctx, ein, s, m) => {
+    const t = { ...s, art: ART.REGLER, params: lokalParams(s) }; let tex = ein;
     for (const k of KETTE_LOKAL) if (k.aktiv(t, ctx)) tex = ZWISCHEN(ctx, tex, k.rendere(ctx, tex, t, null), ein);
     if (tex === ein) return ein;
     return maskiere(ctx, ein, tex, m);
-  }, (s, px) => Math.max(0, ...KETTE_LOKAL.map((k) => k.rand({ ...s, art: ART.REGLER, params: { ...REGLER_STANDARD, ...(s.params?.regler || {}) } }, px)))),
+  }, (s, px) => Math.max(0, ...KETTE_LOKAL.map((k) => k.rand({ ...s, art: ART.REGLER, params: lokalParams(s) }, px)))),
   modul('details', STUFE.DETAILS, [ART.REGLER, ART.RAUSCHEN], (s) => { const w = detailWerte(s); return w.nrL > 0 || w.nrF > 0 || w.sch > 0; }, (ctx, ein, s, m) => maskiere(ctx, ein, rendereDetails(ctx, ein, detailWerte(s)), m), (s, px) => Math.ceil(px * 0.06)),
   modul('effekte', STUFE.EFFEKTE, [ART.REGLER, ART.EFFEKTE], (s) => { const w = effektWerte(s); return nz(w.vig) || w.korn > 0; }, (ctx, ein, s, m) => maskiere(ctx, ein, rendereEffekte(ctx, ein, effektWerte(s)), m)),
 ]);

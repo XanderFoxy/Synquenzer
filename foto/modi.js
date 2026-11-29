@@ -22,11 +22,13 @@ const ICON = {
   person: S('<circle cx="12" cy="8" r="3.2"/><path d="M5.5 20c.4-3.6 3.1-6 6.5-6s6.1 2.4 6.5 6"/>', 20),
   pinsel: S('<path d="M14.5 4.5l5 5-7.5 7.5-5-5z"/><path d="M7 12c-2.5 0-3.5 2-3.5 4.5S2 20 2 20s5 .5 6.5-1.5S9 15 9 14"/>', 20),
   umkehren: S('<path d="M4 8h13l-3-3M20 16H7l3 3"/>', 20),
+  kunst: S('<rect x="3.5" y="5" width="17" height="14" rx="2.5"/><path d="M6.5 16.5l4-4.5 3 3.2 2-1.9 2.5 3.2"/><path d="M16 7.2l.6 1.5 1.5.6-1.5.6-.6 1.5-.6-1.5-1.5-.6 1.5-.6z"/>', 20),
+  lupe: S('<circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5"/><path d="M8.3 10.5h4.4M10.5 8.3v4.4"/>', 20),
 };
 const esc = (t) => String(t ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const klemme = (v, a, b) => Math.min(b, Math.max(a, v));
 /** Werte, die beim Wechsel zwischen den Modi erhalten bleiben (nur Bedienung, nicht im Dokument). */
-const MERK = { licht: { unter: 'auto', groesse: 44, deckkraft: 30, haerte: 30 }, schaerfe: { wirkung: true }, bereiche: { aktiv: null } };
+const MERK = { licht: { unter: 'auto', groesse: 44, deckkraft: 30, haerte: 30 }, schaerfe: { wirkung: true }, bereiche: { aktiv: null }, kunst: { stil: 'plastisch' } };
 
 // ================================================================ Bausteine
 function knopf(html, attr = '', klasse = 'chip') { return `<button type="button" class="${klasse}" ${attr}>${html}</button>`; }
@@ -186,6 +188,79 @@ async function frageModell(ctx, ids, hinweisText) {
   });
 }
 
+
+// ================================================================ 0) Kunstwerk (0.8) – ein Tipp, danach Stil, Stärke, Feinregler
+const KUNST_DEFS = [
+  { id: 'staerke', titel: 'Stärke', min: 0, max: 150, standard: 100, einheit: '%' },
+  { kopf: 'Feinregler (50 = wie der Stil)' },
+  { id: 'fein.licht', titel: 'Licht aufs Motiv', min: 0, max: 100, standard: 50 },
+  { id: 'fein.umgebung', titel: 'Umgebung', min: 0, max: 100, standard: 50, hinweis: 'Nachbelichten der Umgebung bzw. Low-/High-Key-Licht' },
+  { id: 'fein.form', titel: 'Plastizität', min: 0, max: 100, standard: 50 },
+  { id: 'fein.details', titel: 'Feine Details', min: 0, max: 100, standard: 50 },
+  { id: 'fein.farbe', titel: 'Farbtiefe', min: 0, max: 100, standard: 50 },
+];
+const kunstSchrittVon = (app) => app.zustand().doc?.schritte.filter((s) => s.art === ART.KUNST && !s.maske).pop() || null;
+/** Kunstwerk anwenden bzw. Stil wechseln (misst neu ein). → Schritt-ID oder null */
+let kunstNr = 0;
+async function kunstAnwenden(ctx, B, stil, nachVorlauf) {
+  const { app, L, ui } = ctx, alt = kunstSchrittVon(app), m = MERK.kunst; stil = stil || alt?.params?.stil || m.stil; m.stil = stil;
+  const titel = L.KUNST_STILE[stil]?.titel || stil, schl = `kunst-anwenden:${++kunstNr}`, opts = { stil, staerke: alt?.params?.staerke ?? 100, fein: alt?.params?.fein || {} };
+  const setze = (p, nach) => { let id = null; app.aendere((d) => { let s = d.schritte.find((x) => x.art === ART.KUNST && !x.maske); if (!s) { s = L.kunstSchritt({}); d.schritte.push(s); } s.params = { ...s.params, ...p }; id = s.id; return d; }, { name: `Kunstwerk ${titel}`, zusammenfassen: schl, ohneVerlauf: !!nach }); return id; };
+  ui.status('Kunstwerk', `${titel} …`);
+  try {
+    // 1) sofort sichtbar (Motiv-Karte + übliche Stärke), 2) danach eingemessen – beides EIN Rückgängig-Schritt
+    const id = setze(await L.kunstVorlaeufig(app, opts)); nachVorlauf?.();
+    ui.status('Kunstwerk', `${titel} – wird eingemessen …`);
+    const p = await L.kunstVorbereiten(app, opts);
+    if (kunstSchrittVon(app)?.id === id && kunstSchrittVon(app)?.params?.stil === stil) setze({ kal: p.kal, kalLicht: p.kalLicht, pruefung: p.pruefung }, true);
+    ui.status('Du bearbeitest', `Kunstwerk: ${titel} ${Math.round(kunstSchrittVon(app)?.params?.staerke ?? 100)} %`);
+    return id;
+  } catch (e) { ctx.fehler(e); ui.status('Kunstwerk', 'nicht möglich'); return null; }
+}
+/** 1:1-Ansicht auf den Punkt mit den feinsten Details (Auge bzw. Motiv-Mitte) – und wieder zurück. */
+function einsZuEinsKnopf(ctx, B) {
+  return { html: knopf(`${ICON.lupe}<span>1:1 prüfen</span>`, `data-k="eins" aria-pressed="${!!ctx.app.einsZuEinsAn?.()}"`),
+    klick(btn) { const an = ctx.app.zeigeEinsZuEins(ctx.app.einsZuEinsAn?.() ? null : ctx.L.detailPunkt(ctx.app)); btn?.setAttribute('aria-pressed', String(!!an));
+      if (an) ctx.meldung('1:1 – so sieht man die feinen Details. Gedrückt halten zeigt das Vorher.'); } };
+}
+/** Bedienfeld „Kunstwerk“ in el (Licht-Modus und Auto-Modus). opts.ohneAnwenden: nur zeigen, wenn es den Schritt schon gibt. */
+function kunstFeld(ctx, el, opts = {}) {
+  const B = basis(ctx), { app, L, ui } = { ...ctx, ...B }, m = MERK.kunst; let griffe = [], laeuft = false;
+  const box = el.ownerDocument.createElement('div'); box.className = 'mo-kunst'; el.prepend(box);
+  const lupe = einsZuEinsKnopf(ctx, B);
+  function status() { const s = kunstSchrittVon(app); if (s) ui.status('Du bearbeitest', `Kunstwerk: ${L.KUNST_STILE[s.params.stil]?.titel || 'Plastisch'} ${Math.round(s.params.staerke ?? 100)} %`); }
+  function baue() {
+    box.textContent = ''; griffe = []; const s = kunstSchrittVon(app);
+    if (!s && opts.ohneAnwenden) return;
+    knopfReihe(box, Object.entries(L.KUNST_STILE).map(([id, st]) => knopf(esc(st.titel), `data-kstil="${id}" aria-pressed="${(s?.params?.stil || '') === id}"`)).join(''));
+    if (!s) { hinweis(box, ICON.kunst, 'Kunstwerk auf einen Tipp', 'Stil antippen: Licht aufs Motiv, Umgebung zurück, Formen mit Volumen, feine Details – sofort sichtbar. Tonwerte bleiben durchgezeichnet, nichts brennt aus.'); return; }
+    griffe.push(regler(box, KUNST_DEFS, s.params, (d, w, phase) => {
+      B.setze(kunstSchrittVon(app)?.id, null, d.id, w, phase, 'Kunstwerk'); B.wertStatus('Kunstwerk', d, w, phase); if (phase === 'ende') status();
+    }));
+    knopfReihe(box, lupe.html + knopf(`${ICON.muell}<span>Entfernen</span>`, 'data-k="weg"', 'chip leise'));
+    const pr = s.params.pruefung; if (pr) { const t = el.ownerDocument.createElement('p'); t.className = 'mo-leise';
+      t.textContent = `Eingemessen: Kontrast im Motiv ×${String(pr.kontrastFaktor).replace('.', ',')} · neues Clipping ${String(pr.clipNeuProzent).replace('.', ',')} % · Farbton ±${String(pr.farbtonGrad).replace('.', ',')}°` + (s.params.mess?.person ? '' : ' · Motiv aus Gesichtern/Auffälligkeit geschätzt'); box.appendChild(t); }
+    status(); ui.maske((an) => L.zeigeKarte(app, kunstSchrittVon(app)?.id, an), 'Karte');
+  }
+  const klick = async (e) => {
+    const st = e.target.closest('[data-kstil]'), k = e.target.closest('[data-k]')?.dataset.k;
+    if (st && !laeuft) { laeuft = true; for (const b of box.querySelectorAll('[data-kstil]')) b.disabled = true; await kunstAnwenden(ctx, B, st.dataset.kstil, () => { baue(); for (const b of box.querySelectorAll('[data-kstil]')) b.disabled = true; }); laeuft = false; baue(); return; }
+    if (k === 'eins') lupe.klick(e.target.closest('[data-k]'));
+    if (k === 'weg') { const s = kunstSchrittVon(app); if (s) { B.entferne(s.id, 'Kunstwerk entfernen'); ui.maske(null); baue(); opts.onWeg?.(); } }
+  };
+  box.addEventListener('click', klick);
+  B.aus.push(app.on('zustand', () => { const s = kunstSchrittVon(app); if (s) for (const g of griffe) g.setze(s.params); }));
+  B.aus.push(() => { box.removeEventListener('click', klick); L.ansichtAus(app); box.remove(); });
+  baue();
+  return { ...B, baue, anwenden: async (stil) => { if (laeuft) return; laeuft = true; await kunstAnwenden(ctx, B, stil, () => { baue(); for (const b of box.querySelectorAll('[data-kstil]')) b.disabled = true; }); laeuft = false; baue(); } };
+}
+/** Für den Auto-Modus (app.js): Kunstwerk sofort anwenden und das Bedienfeld oben in el zeigen. */
+export function kunstAuto(ctx, el, sofort = false) {
+  const f = kunstFeld(ctx, el, { ohneAnwenden: !sofort });
+  if (sofort) f.anwenden();
+  return f;
+}
+
 // ================================================================ 1) Licht und Schatten (Abwedeln / Nachbelichten)
 const LICHT_AUTO = [
   { id: 'staerke', titel: 'Stärke', min: 0, max: 100, standard: 50, einheit: '%' },
@@ -208,10 +283,12 @@ function licht(ctx) {
   const neu = (start = {}) => () => L.plastikSchritt(start);
   let pin = null, griffe = [];
   const istPinsel = () => m.unter === 'abwedeln' || m.unter === 'nachbelichten';
+  let kf = null;   // 0.8 Kunstwerk-Feld
   const pinselName = () => (m.unter === 'nachbelichten' ? 'Nachbelichten' : 'Abwedeln');
   function status() {
     const s = schritt();
     if (istPinsel()) ui.status('Pinsel', `${pinselName()} ${m.deckkraft} %`);
+    else if (m.unter === 'kunst') { if (!kunstSchrittVon(app)) ui.status('Kunstwerk', 'Stil antippen – ein Tipp genügt'); }
     else if (!s) ui.status('Licht und Schatten', 'Stil wählen oder malen');
     else { const stil = L.PLASTIK_STILE[s.params.stil]?.titel || 'Plastisch'; ui.status('Du bearbeitest', `Licht: ${stil} ${Math.round(s.params.staerke ?? 50)} %`); }
   }
@@ -220,10 +297,12 @@ function licht(ctx) {
     ui.maske(s ? (an) => L.zeigeKarte(app, schritt()?.id, an) : null, 'Karte');
   }
   function baue() {
-    pin?.zerstoere(); pin = null; rg.textContent = ''; griffe = []; ui.wertAus(); const s = schritt();
-    wz.innerHTML = knopf(`${ICON.auto}<span>Automatisch</span>`, `data-u="auto" aria-pressed="${m.unter === 'auto'}"`)
+    pin?.zerstoere(); pin = null; kf?.zerstoere(); kf = null; rg.textContent = ''; griffe = []; ui.wertAus(); const s = schritt();
+    wz.innerHTML = knopf(`${ICON.kunst}<span>Kunstwerk</span>`, `data-u="kunst" aria-pressed="${m.unter === 'kunst'}"`)
+      + knopf(`${ICON.auto}<span>Automatisch</span>`, `data-u="auto" aria-pressed="${m.unter === 'auto'}"`)
       + knopf(`${ICON.hell}<span>Abwedeln</span>`, `data-u="abwedeln" aria-pressed="${m.unter === 'abwedeln'}"`)
       + knopf(`${ICON.dunkel}<span>Nachbelichten</span>`, `data-u="nachbelichten" aria-pressed="${m.unter === 'nachbelichten'}"`);
+    if (m.unter === 'kunst') { kf = kunstFeld(ctx, rg); status(); return; }
     if (!istPinsel()) {
       const stil = s?.params?.stil;
       knopfReihe(rg, Object.entries(L.PLASTIK_STILE).map(([id, st]) => knopf(esc(st.titel), `data-stil="${id}" aria-pressed="${stil === id}"`)).join(''));
@@ -260,14 +339,21 @@ function licht(ctx) {
     status(); maskeRegistrieren();
   }
   const klick = (e) => {
-    const u = e.target.closest('[data-u]'); if (u) { m.unter = u.dataset.u; baue(); return; }
+    const u = e.target.closest('[data-u]');
+    if (u) {
+      const war = m.unter; m.unter = u.dataset.u; baue();
+      // 0.8: ein Tipp genügt – „Kunstwerk“ bzw. „Automatisch“ legen den Schritt sofort an, wenn es ihn noch nicht gibt
+      if (m.unter === 'kunst' && !kunstSchrittVon(app) && kf) kf.anwenden();
+      if (m.unter === 'auto' && war !== undefined && !schritt()) { B.setzeViele(null, neu({ staerke: 60 }), { stil: 'plastisch' }, 'Licht und Schatten'); baue(); }
+      return;
+    }
     const st = e.target.closest('[data-stil]');
     if (st) { const id = B.setzeViele(schritt()?.id, neu({ staerke: 50 }), { stil: st.dataset.stil }, 'Stil'); if (id) baue(); return; }
     if (e.target.closest('[data-a="leeren"]')) { const s = schritt(); if (s) L.pinselLeeren(app, s.id); baue(); }
   };
   wz.addEventListener('click', klick); rg.addEventListener('click', klick);
   B.aus.push(app.on('zustand', () => { const x = schritt(); if (x) for (const g of griffe) g.setze(x.params); }));
-  B.aus.push(() => { wz.removeEventListener('click', klick); rg.removeEventListener('click', klick); pin?.zerstoere(); L.ansichtAus(app); });
+  B.aus.push(() => { wz.removeEventListener('click', klick); rg.removeEventListener('click', klick); pin?.zerstoere(); kf?.zerstoere(); L.ansichtAus(app); });
   baue();
   return B;
 }
@@ -285,7 +371,7 @@ function schaerfe(ctx) {
   const neu = () => L.mehrbandSchritt({});
   const defs = [{ kopf: 'Bänder (+ schärfen, − beruhigen)' }, ...L.BAENDER.map((b, k) => ({ id: b.id, titel: b.titel, min: -100, max: 100, standard: 0, band: k + 1, hinweis: b.beschreibung })), ...SCHUTZ];
   const status = (t) => ui.status(schritt() || t ? 'Du bearbeitest' : 'Schärfe in Stufen', t || (schritt() ? 'Schärfe in Stufen' : 'Auto oder Band ziehen'));
-  let h = null, sicht = null;
+  let h = null, sicht = null; const lupe = einsZuEinsKnopf(ctx, B);
   function sichtbarkeit() {
     if (!sicht) return;
     const d = B.doc(); if (!d) return; const a = app.ansicht(), z = d.geometrie.zuschnitt, ausB = d.quelle.b * z.b, ausH = d.quelle.h * z.h;
@@ -297,6 +383,7 @@ function schaerfe(ctx) {
   function baue() {
     rg.textContent = ''; ui.wertAus();
     wz.innerHTML = knopf(`${ICON.auto}<span>Auto-Schärfe</span>`, 'data-a="auto"')
+      + lupe.html.replace('data-k="eins"', 'data-a="eins"')
       + knopf(`${ICON.maske}<span>Wirkung zeigen</span>`, `data-a="wirkung" aria-pressed="${m.wirkung}"`)
       + knopf(`${ICON.zurueck}<span>Zurücksetzen</span>`, `data-a="null" ${schritt() ? '' : 'disabled'}`);
     h = regler(rg, defs, schritt()?.params || {}, (d, w, phase) => {
@@ -311,13 +398,17 @@ function schaerfe(ctx) {
     const a = e.target.closest('[data-a]')?.dataset.a; if (!a) return;
     if (a === 'wirkung') { m.wirkung = !m.wirkung; e.target.closest('[data-a]').setAttribute('aria-pressed', String(m.wirkung)); ctx.meldung(m.wirkung ? 'Beim Ziehen eines Bandes siehst du, wo es wirkt (gelb).' : 'Beim Ziehen siehst du das Ergebnis.'); }
     if (a === 'null') { const s = schritt(); if (s) { B.entferne(s.id, 'Schärfe zurücksetzen'); baue(); } }
+    if (a === 'eins') lupe.klick(e.target.closest('[data-a]'));
     if (a === 'auto') {
+      // 0.8: Schärfe auf einen Tipp – kräftig, aber halo-frei; Haut geschont, Augen/Haare/Texturen betont (L.schaerfeEinTipp)
       const k = e.target.closest('button'); k.disabled = true; status('Schärfe wird gemessen …');
       try {
-        const v = await L.autoSchaerfe(app);
-        const werte = {}; for (const id of ['fein', 'haare', 'textur', 'kanten', 'plastizitaet', 'rauschSchwelle', 'hautschutz']) if (typeof v[id] === 'number') werte[id] = Math.round(v[id]);
+        const v = await L.schaerfeEinTipp(app);
+        const werte = {}; for (const id of ['fein', 'haare', 'textur', 'kanten', 'plastizitaet', 'rauschSchwelle', 'halo', 'hautschutz']) if (typeof v[id] === 'number') werte[id] = Math.round(v[id]);
+        werte.hautAuto = true; werte.akzentRaster = v.akzentRaster || null;
         B.setzeViele(schritt()?.id, neu, werte, 'Auto-Schärfe'); baue();
-        if (v.grund) ctx.meldung(v.grund);
+        const weg = sicht?.textContent?.startsWith('In dieser Ansicht nur angedeutet');
+        ctx.meldung(weg ? 'Geschärft. Die feinsten Stufen siehst du mit „1:1 prüfen“.' : 'Geschärft – feine, mittlere und grobe Stufen zusammen.');
       } catch (err) { ctx.fehler(err); status(); } finally { k.disabled = false; }
     }
   };
@@ -580,3 +671,5 @@ export function modusUI(id, ctx) {
   if (id === 'haare' || id === 'hintergrund') return maskenModus(ctx, id);
   throw new Error('Unbekannter Modus ' + id);
 }
+/** 0.9 Masken (maskenui.js): derselbe Pinsel auf der Bildfläche (ein Finger malt, zwei Finger zoomen). */
+export { pinsel as pinselFlaeche };

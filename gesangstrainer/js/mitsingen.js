@@ -241,7 +241,7 @@ export async function zeige(el, lied, { stimme } = {}) {
       gInst = ctx.createGain(); gInst.gain.value = basisIstMix ? 0.8 : 0.9; gInst.connect(ctx.destination);
       gVok = ctx.createGain(); gVok.gain.value = anteil(); gVok.connect(ctx.destination);
     }
-    if (ctx.state === 'suspended') await ctx.resume();
+    if (ctx.state !== 'running') { try { await Promise.race([ctx.resume(), new Promise((r) => setTimeout(r, 1500))]); } catch (e) { /* egal */ } } // auch „interrupted“ (iPhone nach Anruf/Mitteilung)
   }
   async function spiele() {   // nur aus dem Tipp heraus (iOS)
     if (!bufInst) return;
@@ -371,9 +371,13 @@ export async function zeige(el, lied, { stimme } = {}) {
   }
   const beiGroesse = () => { W = 0; };
   window.addEventListener('resize', beiGroesse);
+  // Mitteilung, Anruf, App-Wechsel: an der Stelle anhalten – ▶ spielt von genau dort weiter
+  const weg = () => { if (document.visibilityState === 'hidden' && spielt) { pause(); meld('Angehalten – tippe auf Abspielen, es geht an derselben Stelle weiter.'); } };
+  const seiteWeg = () => { if (spielt) pause(); };
+  document.addEventListener('visibilitychange', weg); window.addEventListener('pagehide', seiteWeg);
   function schliesse() {
     zu = true; cancelAnimationFrame(raf); stoppeQuellen(); spielt = false;
-    window.removeEventListener('resize', beiGroesse);
+    window.removeEventListener('resize', beiGroesse); document.removeEventListener('visibilitychange', weg); window.removeEventListener('pagehide', seiteWeg);
     if (spiegel) spiegel.stopp(); if (mikroStopp) mikroStopp();
     if (ctx) { try { ctx.close(); } catch (e) { /* nichts */ } }
   }

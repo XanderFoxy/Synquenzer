@@ -13,7 +13,7 @@
  * @typedef {{id:string,art:'entfernen'|'auffrischen',px:{x:number,y:number,b:number,h:number},rasterId:string,maskeId:string,verfahren:string,erstellt:number}} Flicken
  * @typedef {{zuschnitt:Rechteck,drehung:number,viertel:0|1|2|3,spiegelnH:boolean,spiegelnV:boolean}} Geometrie
  * @typedef {{quelle:string,modus:'plus'|'minus'|'schnitt',params:object,rasterId?:string}} MaskenTeil
- * @typedef {{id:string,teile:MaskenTeil[],weich:number,verfeinern:boolean,umkehren:boolean,rasterId?:string}} MaskenRef
+ * @typedef {{id:string,teile:MaskenTeil[],weich:number,verfeinern:boolean,umkehren:boolean,rasterId?:string,v?:2}} MaskenRef   v 2 = Masken-Liste (masken.js)
  * @typedef {{id:string,art:string,stufe:number,an:boolean,deckkraft:number,params:object,maske?:MaskenRef,flickenId?:string,name?:string}} Schritt
  * @typedef {{version:1,id:string,name:string,erstellt:number,geaendert:number,
  *   quelle:{b:number,h:number,farbraum:Farbraum,rasterId:string,mime:string,exif:object},
@@ -23,7 +23,7 @@
  * @typedef {{setze(params:object):void,zerstoere():void}} UIHandle
  */
 
-export const VERSION = '0.7.0';
+export const VERSION = '0.9.0';
 export const ARBEITS_KANTE = 2048;   // lange Seite Arbeitsbild (Vorschau, Masken)
 export const ANALYSE_KANTE = 1024;   // lange Seite Analysebild
 export const KACHEL = 1024;          // Export-Kachel ohne Rand
@@ -38,6 +38,8 @@ export const STUFE = Object.freeze({
   // 0.6 Labor (labor.js): Haarfarbe nach den Farbtönen, Licht & Schatten nach den Looks, Bereiche nach den lokalen Masken,
   // Hintergrund-Fokus vor Tiefenschärfe/Vignette/Korn. Mehrband-Schärfe läuft in DETAILS.
   HAARFARBE: 72, PLASTIK: 85, BEREICH: 92, FOKUS: 108,
+  // 0.8 Kunstwerk (labor.js): nach Licht & Schatten, vor den lokalen Masken
+  KUNST: 88,
 });
 
 /** Schritt-Arten. */
@@ -46,13 +48,14 @@ export const ART = Object.freeze({
   SCHAERFE: 'schaerfe', RAUSCHEN: 'rauschen', EFFEKTE: 'effekte', ENTFERNEN: 'entfernen', AUFFRISCHEN: 'auffrischen',
   // 0.6 Labor (labor.js)
   MEHRBAND: 'mehrband', PLASTIK: 'plastik', BEREICH: 'bereich', HAARFARBE: 'haarfarbe', FOKUS: 'fokus',
+  KUNST: 'kunst',   // 0.8
 });
 
 export const STUFE_VON_ART = Object.freeze({
   'auto-ton': STUFE.BELICHTUNG, regler: STUFE.TON, kurve: STUFE.KURVE, hsl: STUFE.HSL, look: STUFE.LOOK,
   lokal: STUFE.LOKAL, schaerfe: STUFE.DETAILS, rauschen: STUFE.DETAILS, effekte: STUFE.EFFEKTE,
   entfernen: STUFE.RETUSCHE, auffrischen: STUFE.RETUSCHE,
-  mehrband: STUFE.DETAILS, plastik: STUFE.PLASTIK, bereich: STUFE.BEREICH, haarfarbe: STUFE.HAARFARBE, fokus: STUFE.FOKUS,
+  mehrband: STUFE.DETAILS, plastik: STUFE.PLASTIK, bereich: STUFE.BEREICH, haarfarbe: STUFE.HAARFARBE, fokus: STUFE.FOKUS, kunst: STUFE.KUNST,
 });
 
 /** Klassen der Mehrklassen-Segmentierung. */
@@ -102,11 +105,12 @@ export const STANDARD = Object.freeze({
   effekte: { vignette: 0, korn: 0, tiefenschaerfe: null },
   entfernen: {}, auffrischen: { staerke: 0.6, augen: 1, haut: 0.5, haare: 0.8 },
   // 0.6 Labor – Bedeutung der Werte: labor.js (Kopf-Kommentar) und README „Labor-Schnittstelle“
-  mehrband: { fein: 0, haare: 0, textur: 0, kanten: 0, plastizitaet: 0, rauschSchwelle: 40, halo: 60, hautschutz: 60, hautRaster: null },
+  mehrband: { fein: 0, haare: 0, textur: 0, kanten: 0, plastizitaet: 0, rauschSchwelle: 40, halo: 60, hautschutz: 60, hautRaster: null, akzentRaster: null, hautAuto: false },
   plastik: { stil: 'plastisch', staerke: 50, auto: true, fein: {}, pinsel: { striche: [] }, pinselStaerke: 100 },
   bereich: { punkt: null, ziel: null, modus: 'zusammen', toleranz: 35, weich: 30, belichtung: 0, lichter: 0, leuchten: 0, waerme: 0, saettigung: 0 },
   haarfarbe: { farbe: '#8a4b2a', staerke: 80, helligkeit: 0, glanz: 60 },
   fokus: { unschaerfe: 50, abdunkeln: 15, entsaettigen: 15, kante: 40, lichter: 50 },
+  kunst: { stil: 'plastisch', staerke: 100, fein: {}, karte: null, mess: null, kal: 1, kalLicht: 1 },
 });
 
 let zaehler = 0;

@@ -85,12 +85,12 @@
    "id": "atem",
    "name": "Atem",
    "link": "https://atem-app.pages.dev/",
-   "version": "0.2.3",
+   "version": "0.2.4",
    "kurz": "Ruhige Atemübungen und Meditationen mit Ansage – alles bleibt auf deinem Gerät.",
    "ausprobieren": [
     "Mehr › Klang & Vagus: Klang-Atem mit Kopfhörern starten.",
-    "Summ-Atmung: 3–4 Züge summen – die App misst die Sekunden.",
-    "Selbsthypnose „Ruhe-Anker“ mit deutscher Stimme."
+    "Summ-Atmung: 3–4 Züge summen statt Luft anhalten – die App misst die Sekunden.",
+    "Übung unterbrechen: sie pausiert, „Weiter“ macht dort weiter."
    ],
    "in_arbeit": [],
    "brauche": [
@@ -101,12 +101,12 @@
    "id": "foto",
    "name": "Bildwerk",
    "link": "https://bildwerk-app.pages.dev/",
-   "version": "0.7.0",
+   "version": "0.9.0",
    "kurz": "Fotos bearbeiten auf dem Gerät – auch mehrere auf einmal.",
    "ausprobieren": [
-    "Porträt öffnen, Schärfe › Haare auf 40, auf 100 % zoomen.",
-    "Licht › plastisch auf 60: Gemälde-Plastik-Look.",
-    "Bereiche: ein Fenster antippen, Wärme und Leuchten hoch."
+    "Foto öffnen und „Kunstwerk“ tippen – ein Tipp, nichts brennt aus.",
+    "Masken › Neue Maske › Himmel: nur den Himmel bearbeiten.",
+    "Schärfe auf einen Tipp, dann mit 1:1 prüfen."
    ],
    "in_arbeit": [],
    "brauche": []
@@ -128,10 +128,11 @@
    "id": "gesang",
    "name": "Gesangstrainer",
    "link": "https://gesangstrainer.pages.dev/",
-   "version": "0.2.0",
+   "version": "0.2.1",
    "kurz": "Deine Lieder sauber singen: Vokal-Übungen, Lernweg je Songteil, Warm-up und Stimmlage.",
    "ausprobieren": [
     "„Einsingen starten“: 7 Übungen mit Klick, Vorsingen und Prozent.",
+    "Übung kurz unterbrechen – sie geht an derselben Stelle weiter.",
     "Lied üben › Refrain 1: deine eigene Stimme singt die Vokale vor."
    ],
    "in_arbeit": [],

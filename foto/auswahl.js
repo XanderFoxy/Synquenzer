@@ -119,6 +119,7 @@ export function morph(maske, r, art = 'dilat') {
  * sauber getrennt. Nur im unsicheren Band um die Kante wird ersetzt; sicher innen/außen bleibt unverändert.
  * opts: radius (Anteil kurze Seite, Std 0,006), eps (Std 1e-4; haar: 2e-5), haar (feines Band + Kontrast), band (Anteil)
  */
+const FUEHR_CACHE = new WeakMap();
 export function verfeinereKante(maske, fuehrung, opts = {}) {
   const { b, h } = maske, n = b * h, kurz = Math.min(b, h);
   const haar = !!opts.haar;
@@ -126,14 +127,20 @@ export function verfeinereKante(maske, fuehrung, opts = {}) {
   const eps = opts.eps ?? (haar ? 2e-5 : 1e-4);
   // Schneller geführter Filter (He 2015): Koeffizienten auf verkleinertem Gitter, Anwendung in voller Auflösung
   const s = Math.max(1, Math.min(4, Math.floor(r / 3))), sb = Math.max(1, Math.round(b / s)), sh = Math.max(1, Math.round(h / s)), sn = sb * sh, rs = Math.max(1, Math.round(r / s));
-  const I = fuehrungKanaele(fuehrung, b, h), [I0, I1, I2] = I;
-  const [j0, j1, j2] = s > 1 ? I.map((c) => skaliereF(c, b, h, sb, sh)) : I;
-  const p = new Float32Array(n); for (let i = 0; i < n; i++) p[i] = maske.daten[i] / 255;
-  const ps = s > 1 ? skaliereF(p, b, h, sb, sh) : p;
   const K = (src) => kasten(src, sb, sh, rs);
   const mul = (a, c) => { const o = new Float32Array(sn); for (let i = 0; i < sn; i++) o[i] = a[i] * c[i]; return o; };
-  const m0 = K(j0), m1 = K(j1), m2 = K(j2), mp = K(ps);
-  const c00 = K(mul(j0, j0)), c01 = K(mul(j0, j1)), c02 = K(mul(j0, j2)), c11 = K(mul(j1, j1)), c12 = K(mul(j1, j2)), c22 = K(mul(j2, j2));
+  // 0.9: Führungs-Statistik (unabhängig von der Maske) je Führungsbild/Größe/Radius merken – Masken-Teile verfeinern oft am selben Bild
+  let F = FUEHR_CACHE.get(fuehrung)?.get(`${b}x${h}:${r}`);
+  if (!F) {
+    const I = fuehrungKanaele(fuehrung, b, h), [j0, j1, j2] = s > 1 ? I.map((c) => skaliereF(c, b, h, sb, sh)) : I;
+    F = { I, j: [j0, j1, j2], m: [K(j0), K(j1), K(j2)], c: [K(mul(j0, j0)), K(mul(j0, j1)), K(mul(j0, j2)), K(mul(j1, j1)), K(mul(j1, j2)), K(mul(j2, j2))] };
+    if (!FUEHR_CACHE.has(fuehrung)) FUEHR_CACHE.set(fuehrung, new Map());
+    const mp0 = FUEHR_CACHE.get(fuehrung); mp0.set(`${b}x${h}:${r}`, F); while (mp0.size > 3) mp0.delete(mp0.keys().next().value);
+  }
+  const [I0, I1, I2] = F.I, [j0, j1, j2] = F.j, [m0, m1, m2] = F.m, [c00, c01, c02, c11, c12, c22] = F.c;
+  const p = new Float32Array(n); for (let i = 0; i < n; i++) p[i] = maske.daten[i] / 255;
+  const ps = s > 1 ? skaliereF(p, b, h, sb, sh) : p;
+  const mp = K(ps);
   const p0 = K(mul(j0, ps)), p1 = K(mul(j1, ps)), p2 = K(mul(j2, ps));
   const a0 = new Float32Array(sn), a1 = new Float32Array(sn), a2 = new Float32Array(sn), bb = new Float32Array(sn);
   for (let i = 0; i < sn; i++) {
@@ -366,6 +373,8 @@ const teilSchluessel = (t) => JSON.stringify([t.quelle, t.modus, t.params, t.ras
  *                   holeRaster?(id): Promise<MaskeU8>, tiefe?: KarteF32 }
  */
 export async function baueMaske(ref, ctx) {
+  // 0.9: Masken der neuen Masken-Liste (v2) rechnet masken.js – gleiches Ergebnis wie beim Bearbeiten
+  if (ref?.v === 2 && ctx.fuehrung) { const M = await import('./masken.js'); return M.baueAusRezept(ref, { b: ctx.b, h: ctx.h, fuehrung: ctx.fuehrung, gesichter: ctx.gesichter, teile: ctx.teile, klassen: ctx.klassen }); }
   const { b, h } = ctx, schluessel = JSON.stringify([b, h, ref.teile.map(teilSchluessel), ref.weich, ref.verfeinern, ref.umkehren]);
   if (CACHE.has(schluessel)) return CACHE.get(schluessel);
   let m = null;

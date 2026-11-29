@@ -11,10 +11,10 @@ const mmss = (s) => { s = Math.max(0, Math.ceil(s)); return Math.floor(s / 60) +
 const NAME = { de: 'Deutsch', en: 'English', ar: 'العربية', it: 'Italiano' };   // 020: + Italienisch
 // Bedienwörter, die nicht in ui.json stehen
 const W = {
-  de: { pause: 'Pause', pausiert: 'Pausiert', weiter: 'Weiter', beenden: 'Beenden', fertig: 'Fertig', noch: 'noch', laedt: 'Lädt …', system: 'Systemstimme', loeschen: 'Gespeicherte Stimmen löschen', gespeichert: 'Dateien gespeichert', fehler: 'Keine Verbindung. Bitte später nochmal versuchen.', min: 'min', quellen: 'Quellen', leer: 'Was heißt „leer“?' },
-  en: { pause: 'Pause', pausiert: 'Paused', weiter: 'Continue', beenden: 'End', fertig: 'Done', noch: 'left', laedt: 'Loading …', system: 'System voice', loeschen: 'Delete saved voices', gespeichert: 'files saved', fehler: 'No connection. Please try again later.', min: 'min', quellen: 'Sources', leer: 'What does “empty” mean?' },
-  ar: { pause: 'إيقاف مؤقت', pausiert: 'متوقّف مؤقتًا', weiter: 'متابعة', beenden: 'إنهاء', fertig: 'تمّ', noch: 'المتبقّي', laedt: 'جارٍ التحميل…', system: 'صوت النظام', loeschen: 'حذف الأصوات المحفوظة', gespeichert: 'ملفات محفوظة', fehler: 'لا يوجد اتصال. حاول لاحقًا.', min: 'د', quellen: 'المصادر', leer: 'ما معنى «فارغًا»؟' },
-  it: {"pause": "Pausa", "pausiert": "In pausa", "weiter": "Continua", "beenden": "Termina", "fertig": "Fatto", "noch": "mancano", "laedt": "Caricamento …", "system": "Voce di sistema", "loeschen": "Elimina le voci salvate", "gespeichert": "file salvati", "fehler": "Nessuna connessione. Riprova più tardi.", "min": "min", "quellen": "Fonti", "leer": "Che cosa significa «a vuoto»?"}   // 020: Italienisch
+  de: { pause: 'Pause', pausiert: 'Pausiert', weiter: 'Weiter', beenden: 'Beenden', fertig: 'Fertig', noch: 'noch', laedt: 'Lädt …', system: 'Systemstimme', loeschen: 'Gespeicherte Stimmen löschen', geloescht: 'Gelöscht – die Stimmen laden bei Bedarf neu.', gespeichert: 'Dateien gespeichert', fehler: 'Keine Verbindung. Bitte später nochmal versuchen.', min: 'min', quellen: 'Quellen', leer: 'Was heißt „leer“?' },
+  en: { pause: 'Pause', pausiert: 'Paused', weiter: 'Continue', beenden: 'End', fertig: 'Done', noch: 'left', laedt: 'Loading …', system: 'System voice', loeschen: 'Delete saved voices', geloescht: 'Deleted – voices will load again when needed.', gespeichert: 'files saved', fehler: 'No connection. Please try again later.', min: 'min', quellen: 'Sources', leer: 'What does “empty” mean?' },
+  ar: { pause: 'إيقاف مؤقت', pausiert: 'متوقّف مؤقتًا', weiter: 'متابعة', beenden: 'إنهاء', fertig: 'تمّ', noch: 'المتبقّي', laedt: 'جارٍ التحميل…', system: 'صوت النظام', loeschen: 'حذف الأصوات المحفوظة', geloescht: 'تم الحذف – تُحمَّل الأصوات من جديد عند الحاجة.', gespeichert: 'ملفات محفوظة', fehler: 'لا يوجد اتصال. حاول لاحقًا.', min: 'د', quellen: 'المصادر', leer: 'ما معنى «فارغًا»؟' },
+  it: {"pause": "Pausa", "pausiert": "In pausa", "weiter": "Continua", "beenden": "Termina", "fertig": "Fatto", "noch": "mancano", "laedt": "Caricamento …", "system": "Voce di sistema", "loeschen": "Elimina le voci salvate", "geloescht": "Eliminate – le voci si ricaricano quando servono.", "gespeichert": "file salvati", "fehler": "Nessuna connessione. Riprova più tardi.", "min": "min", "quellen": "Fonti", "leer": "Che cosa significa «a vuoto»?"}   // 020: Italienisch
 };
 const HSYM = { liegen: 'liegen', sitzen: 'sitzen', sitzen_angelehnt: 'sitzen', im_bett: 'einschlafen' };
 const STUFE_N = { gut: 3, mittel: 2, schwach: 1, unbelegt: 0 };
@@ -67,7 +67,7 @@ export async function zeigeListe(api) {
   i.onclick = async (ev) => {
     const b = ev.target.closest('button'); if (!b) return;
     if (b.dataset.sp) { speicher.setzeEinst({ stimme_sprache: b.dataset.sp }); if (api.taktGeaendert) api.taktGeaendert(); zeigeListe(api); }   // B3: Takt-Stimme gleich in der neuen Sprache vorbereiten
-    else if (b.id === 'md-loeschen') { await stimmenLoeschen(); const p = document.getElementById('md-belegt'); if (p) p.textContent = ''; }
+    else if (b.id === 'md-loeschen') { await stimmenLoeschen(); const p = document.getElementById('md-belegt'); if (p) p.textContent = w.geloescht || ''; }   // 0.2.4: Rückmeldung statt stillem Tipp
   };
   document.getElementById('md-takt').onchange = (ev) => { speicher.setzeEinst({ ansage: ev.target.checked ? 'stimme' : false }); if (api.taktGeaendert) api.taktGeaendert(ev.target.checked); };
 }

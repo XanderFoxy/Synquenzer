@@ -81,6 +81,7 @@ const CSS = `
 let stilDa = false;
 const stilH = () => { if (stilDa) return; stilDa = true; const s = document.createElement('style'); s.textContent = CSS; document.head.appendChild(s); };
 const SV = (d) => `<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">${d}</svg>`;
+const PAUSE = '<path d="M9 6v12M15 6v12"/>', PLAY = '<path d="M8 5l11 7-11 7z"/>';   // wie Klang-Atem
 const mmss = (s) => { s = Math.max(0, Math.round(s)); return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0'); };
 const deStimme = () => { try { const v = speechSynthesis.getVoices() || []; return v.find((x) => /^de(-|_|$)/i.test(x.lang || '') && x.localService) || v.find((x) => /^de(-|_|$)/i.test(x.lang || '')) || null; } catch { return null; } };
 
@@ -108,15 +109,15 @@ export function zeige(c, id, M) {
 
 function spiele(c, T, id, e, M) {
   const sp = c.speicher, S = window.speechSynthesis, stimme = S ? deStimme() : null, mitStimme = !!S && (!!stimme || !(S.getVoices() || []).length);   // Liste noch leer (iOS lädt spät): trotzdem versuchen, Sprache de-DE
-  const motor = e.meer ? M.erzeugeKlang({ rhythmus: M.RHYTHMEN.tief, klang: 'meer', laut: 0.32 }) : null;
+  const motor = e.meer ? M.erzeugeKlang({ rhythmus: M.RHYTHMEN.tief, klang: 'meer', laut: 0.32, beiStoerung: () => { if (zustand === 'laeuft') pause('stoerung'); } }) : null;   // 0.2.4: Meer vom Gerät angehalten (Anruf, Mitteilung) → anhalten statt still weiter
   const v = document.createElement('div'); v.className = 'kl-spieler hy-live'; v.setAttribute('role', 'dialog'); v.setAttribute('aria-label', T.titel);
   v.innerHTML = `<div class="kl-sp-kopf"><button class="knopf-ico" data-k="zu" aria-label="Beenden">${SV('<path d="M6 6l12 12M18 6L6 18"/>')}</button><div class="kl-sp-titel">${c.esc(T.titel)}</div><span class="kl-sp-rest" id="hy-rest"></span></div>
     <div class="kl-sp-mitte"><div class="hy-mond" aria-hidden="true"></div><p class="hy-satz" id="hy-satz" aria-live="polite"></p></div>
     <div class="hy-balken"><i id="hy-balken"></i></div>
-    <div class="kl-sp-unten"><span></span><button class="kl-sp-pause" data-k="pause" aria-label="Pause">${SV('<path d="M9 6v12M15 6v12"/>')}</button><span></span></div>
+    <div class="kl-sp-unten"><span></span><button class="kl-sp-pause" data-k="pause" aria-label="Pause">${SV(PAUSE)}</button><span></span></div>
     <div class="kl-sp-blatt" hidden></div>`;
   document.body.appendChild(v); document.body.classList.add('in-sitzung'); if (c.tippSperre) c.tippSperre();
-  const $ = (s) => v.querySelector(s), satz = $('#hy-satz'), balken = $('#hy-balken'), rest = $('#hy-rest'), blatt = $('.kl-sp-blatt'), gesamt = dauerS(T);
+  const $ = (s) => v.querySelector(s), satz = $('#hy-satz'), balken = $('#hy-balken'), rest = $('#hy-rest'), blatt = $('.kl-sp-blatt'), pk = $('[data-k="pause"]'), gesamt = dauerS(T);
   let i = 0, zustand = 'laeuft', timer = null, wd = null, nr = 0, wake = null, seit = performance.now(), vorher = 0;
   const zeit = () => vorher + (zustand === 'laeuft' ? (performance.now() - seit) / 1000 : 0);
   const bisher = (k) => T.saetze.slice(0, k).reduce((a, [t, p]) => a + woerter(t) / WPS + p, 0);
@@ -139,9 +140,10 @@ function spiele(c, T, id, e, M) {
   function zeigeBlatt(h) { blatt.innerHTML = '<div>' + h + '</div>'; blatt.hidden = false; }
   function pause(warum) {
     if (zustand !== 'laeuft') return; vorher = zeit(); zustand = 'pause'; clearTimeout(timer); clearTimeout(wd); nr++; try { if (S) S.cancel(); } catch {} if (motor) motor.stop(0.6); lasseWake();
-    zeigeBlatt(`<h2>${warum === 'hidden' ? 'Angehalten' : 'Pausiert'}</h2>${warum === 'hidden' ? '<p>Der Bildschirm war aus oder die App im Hintergrund.</p>' : ''}<button class="knopf haupt voll" data-k="weiter">Weiter</button><button class="knopf voll" data-k="ende">Beenden</button>`);
+    zeigeBlatt(`<h2>${warum ? 'Angehalten' : 'Pausiert'}</h2>${warum === 'hidden' ? '<p>Der Bildschirm war aus oder die App im Hintergrund.</p>' : warum === 'stoerung' ? '<p>Das Gerät hat den Ton angehalten (z. B. Anruf oder Mitteilung). „Weiter“ holt ihn zurück.</p>' : ''}<button class="knopf haupt voll" data-k="weiter">Weiter</button><button class="knopf voll" data-k="ende">Beenden</button>`);
+    pk.innerHTML = SV(PLAY); pk.setAttribute('aria-label', 'Weiter');
   }
-  function weiter() { blatt.hidden = true; zustand = 'laeuft'; seit = performance.now(); if (motor) motor.start(); holeWake(); sprich(i); }   // im Tipp: Satz von vorn
+  function weiter() { if (zustand !== 'pause') return; blatt.hidden = true; zustand = 'laeuft'; seit = performance.now(); if (motor) motor.start(); holeWake(); pk.innerHTML = SV(PAUSE); pk.setAttribute('aria-label', 'Pause'); sprich(i); }   // im Tipp: Satz von vorn
   function schluss(grund) {
     if (zustand === 'ende') return; const ist = Math.round(zeit()); zustand = 'ende'; clearTimeout(timer); clearTimeout(wd); nr++; try { if (S && grund !== 'fertig') S.cancel(); } catch {} if (motor) motor.stop(grund === 'fertig' ? 4 : 0.6); lasseWake();
     if (ist >= 30) try { sp.eintrag({ t: new Date().toISOString(), technik: 'hyp:' + id, ist_s: ist, plan_s: Math.round(gesamt), ende: grund === 'fertig' ? 'fertig' : 'gestoppt', quelle: 'klang', system: mitStimme }); } catch {}

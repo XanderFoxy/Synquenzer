@@ -9,7 +9,8 @@
 // export function sitzung() (nur aus einem Tipp heraus!), mikrofon() → Promise<bool>, beendeSitzung()
 
 import { einzelTon, klavier, vokalStimme, midiName } from './ton.js';
-import { neuerPlan } from './takt.js';
+import * as takt from './takt.js'; // als Ganzes: passt auch, wenn das Gerät kurz noch eine ältere takt.js im Speicher hat
+const neuerPlan = (ctx) => takt.neuerPlan(ctx);
 import { bewerte, bewerteAtem, gesamt } from './bewertung.js';
 import * as speicher from './speicher.js';
 
@@ -17,6 +18,7 @@ const VFARBE = { a: '#ff7f4e', e: '#ffc23e', i: '#33cdd0', o: '#b56cff', u: '#5a
 const VKL = { a: 'v-a', e: 'v-e', i: 'v-i', o: 'v-o', u: 'v-u', 'ä': 'v-ae', 'ö': 'v-oe', 'ü': 'v-ue' };
 const vNorm = (v) => { const c = String(v || 'a').trim().toLowerCase()[0] || 'a'; return VKL[c] ? c : c === 'y' ? 'i' : 'a'; };
 const klemme = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const DUNKEL = window.matchMedia ? matchMedia('(prefers-color-scheme: dark)') : { matches: false }; // einmal, nicht je Bild
 const nName = (m, ton = 'es-Moll') => midiName(Math.round(m), ton) || '–';
 
 function h(tag, attr, ...kinder) {
@@ -35,27 +37,54 @@ function h(tag, attr, ...kinder) {
 const ic = (name) => h('span', { html: `<svg class="ic" aria-hidden="true"><use href="#i-${name}"/></svg>`, style: { display: 'contents' } });
 
 // ================================================================ Sitzung: ein AudioContext + Mikrofon für alle Übungen
-const SZ = { ctx: null, strom: null, quelle: null, ana: null, still: null, raf: 0, uhr: 0, hoerer: null, roh: null, klein: null, vorher: 0, vorherT: -9, fehler: '', vf: null, formanten: false, letzte: 0 };
-/** Muss direkt im Tipp aufgerufen werden (iOS): AudioContext anlegen bzw. wecken. */
+const SZ = { ctx: null, strom: null, quelle: null, ana: null, still: null, raf: 0, uhr: 0, hoerer: null, roh: null, klein: null, vorher: 0, vorherT: -9, fehler: '', vf: null, formanten: false, letzte: 0,
+  stoerung: null, tot: false, stillSeit: 0 };
+// Unterbrechungen (iPhone: Mitteilung, Anruf, App-Wechsel, Sperrbildschirm) meldet die Sitzung an den laufenden Spieler.
+const stoere = (grund) => { try { if (SZ.stoerung) SZ.stoerung(grund); } catch (e) { console.warn(e); } };
+/** Muss direkt im Tipp aufgerufen werden (iOS): AudioContext anlegen bzw. wecken (auch aus „interrupted“). */
 export function sitzung() {
   const AC = window.AudioContext || window.webkitAudioContext;
-  if (!SZ.ctx || SZ.ctx.state === 'closed') SZ.ctx = new AC({ latencyHint: 'interactive' });
+  if (!SZ.ctx || SZ.ctx.state === 'closed') {
+    const c = SZ.ctx = new AC({ latencyHint: 'interactive' });
+    c.addEventListener('statechange', () => { if (c === SZ.ctx && (c.state === 'interrupted' || c.state === 'suspended')) stoere('ton'); });
+    if (typeof takt.klickVorbereiten === 'function') takt.klickVorbereiten(c);
+  }
   try { const p = SZ.ctx.resume(); if (p && p.catch) p.catch(() => {}); } catch (e) { /* egal */ }
   return SZ.ctx;
 }
 const ausgabeLatenz = () => (SZ.ctx ? (SZ.ctx.outputLatency || SZ.ctx.baseLatency || 0) : 0);
+/** Lebt das Mikrofon noch? Nach einer Unterbrechung kann die Spur beendet oder stumm sein – dann neu holen. */
+function mikroLebt() {
+  if (!SZ.strom || !SZ.quelle || SZ.tot || !SZ.ctx || SZ.quelle.context !== SZ.ctx) return false;
+  const spuren = SZ.strom.getAudioTracks();
+  return spuren.length > 0 && spuren.every((t) => t.readyState === 'live' && !t.muted && t.enabled);
+}
+function mikroAbbauen() {
+  cancelAnimationFrame(SZ.raf); clearInterval(SZ.uhr); SZ.raf = 0; SZ.uhr = 0;
+  try { SZ.quelle && SZ.quelle.disconnect(); SZ.ana && SZ.ana.disconnect(); SZ.still && SZ.still.disconnect(); } catch (e) { /* egal */ }
+  if (SZ.strom) for (const tr of SZ.strom.getTracks()) { try { tr.stop(); } catch (e) { /* egal */ } }
+  SZ.strom = SZ.quelle = SZ.ana = SZ.still = null; SZ.tot = false;
+}
 export async function mikrofon() {
-  if (SZ.strom) return true;
+  if (mikroLebt()) return true;
+  mikroAbbauen(); // toter oder stummer Strom (z. B. nach einer Mitteilung): sauber neu verbinden
   const md = navigator.mediaDevices;
   if (!md || !md.getUserMedia) { SZ.fehler = 'Mikrofon ist hier nicht verfügbar (die Seite braucht https und Mikrofon-Zugriff).'; return false; }
   try { if (navigator.audioSession) navigator.audioSession.type = 'play-and-record'; } catch (e) { /* egal */ }
+  let strom;
   try {
-    SZ.strom = await md.getUserMedia({ audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: false, channelCount: 1 } });
+    strom = await md.getUserMedia({ audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: false, channelCount: 1 } });
   } catch (e) {
     const n = e && e.name;
     SZ.fehler = n === 'NotAllowedError' || n === 'SecurityError' ? 'Mikrofon-Zugriff ist nicht erlaubt (iPhone: Einstellungen › Safari › Mikrofon).'
       : n === 'NotFoundError' ? 'Kein Mikrofon gefunden.' : n === 'NotReadableError' ? 'Das Mikrofon wird gerade von einer anderen App benutzt.' : 'Mikrofon ließ sich nicht starten.';
     SZ.strom = null; return false;
+  }
+  if (SZ.strom) { for (const tr of strom.getTracks()) tr.stop(); return mikroLebt(); } // zwei Anfragen gleichzeitig: die erste gewinnt
+  SZ.strom = strom; SZ.tot = false; SZ.stillSeit = 0;
+  for (const tr of strom.getAudioTracks()) {
+    tr.addEventListener('ended', () => { if (SZ.strom === strom) { SZ.tot = true; stoere('mikro'); } });
+    tr.addEventListener('mute', () => { if (SZ.strom === strom) stoere('mikro'); });
   }
   const ctx = SZ.ctx || sitzung();
   // iOS: nach der Mikrofon-Freigabe kann der Ton kurz „unterbrochen“ sein – wecken, aber nie ewig warten
@@ -76,9 +105,13 @@ function messen(ms) {
   const ctx = SZ.ctx, sr = ctx.sampleRate, roh = SZ.roh, N = roh.length;
   SZ.ana.getFloatTimeDomainData(roh);
   const t = ctx.currentTime - 1024 / sr - ausgabeLatenz() - 0.012;
-  let e = 0, z = 0;
-  for (let i = N - 1024; i < N; i++) { e += roh[i] * roh[i]; if ((roh[i] >= 0) !== (roh[i - 1] >= 0)) z++; }
+  let e = 0, z = 0, spitze = 0;
+  for (let i = N - 1024; i < N; i++) { e += roh[i] * roh[i]; if ((roh[i] >= 0) !== (roh[i - 1] >= 0)) z++; const a = roh[i] < 0 ? -roh[i] : roh[i]; if (a > spitze) spitze = a; }
   const p = 10 * Math.log10(e / 1024 + 1e-12);
+  // Ein echtes Mikrofon rauscht immer ein wenig. Reine Nullen über 1,5 s heißen: das System hat es stumm geschaltet.
+  if (spitze > 1e-6 || ctx.state !== 'running') SZ.stillSeit = 0;
+  else if (!SZ.stillSeit) SZ.stillSeit = ms;
+  else if (ms - SZ.stillSeit > 1500 && !SZ.tot) { SZ.tot = true; stoere('mikro'); return; }
   let m = null, F1 = 0, F2 = 0;
   if (p > -72) {
     let buf = roh, srd = sr;
@@ -92,11 +125,8 @@ function messen(ms) {
   try { SZ.hoerer({ t, m, p, z: z / 1024, F1, F2 }); } catch (err) { console.warn(err); }
 }
 export function beendeSitzung() {
-  SZ.hoerer = null;
-  cancelAnimationFrame(SZ.raf); clearInterval(SZ.uhr);
-  try { SZ.quelle && SZ.quelle.disconnect(); SZ.ana && SZ.ana.disconnect(); SZ.still && SZ.still.disconnect(); } catch (e) { /* egal */ }
-  if (SZ.strom) for (const tr of SZ.strom.getTracks()) tr.stop();
-  SZ.strom = SZ.quelle = SZ.ana = SZ.still = null;
+  SZ.hoerer = null; SZ.stoerung = null;
+  mikroAbbauen();
   if (SZ.ctx) { try { SZ.ctx.close(); } catch (e) { /* egal */ } }
   SZ.ctx = null;
   try { if (navigator.audioSession) navigator.audioSession.type = 'auto'; } catch (e) { /* egal */ }
@@ -110,6 +140,12 @@ async function dekodiere(ab, sr = 44100) {
   const off = new O(1, 1, sr);
   const b = await new Promise((ok, f) => { const p = off.decodeAudioData(ab, ok, f); if (p && p.then) p.then(ok, f); });
   if (b.numberOfChannels < 2) return b;
+  try { // auf Mono abmischen im Audio-Faden (kein Ruckeln beim Start) – Ersatz unten in JavaScript
+    const mix = new O(1, b.length, b.sampleRate), q = mix.createBufferSource();
+    q.buffer = b; q.connect(mix.destination); q.start(0);
+    const r = await mix.startRendering();
+    if (r && r.numberOfChannels === 1 && r.length === b.length) return r;
+  } catch (e) { /* weiter mit dem Ersatz */ }
   const m = off.createBuffer(1, b.length, b.sampleRate), d = m.getChannelData(0), k = b.numberOfChannels;
   for (let c = 0; c < k; c++) { const x = b.getChannelData(c); for (let i = 0; i < d.length; i++) d[i] += x[i] / k; }
   return m;
@@ -184,7 +220,7 @@ export function ergebnisKarte(e, { titel = '', onNochmal, onWeiter, weiterText =
   const rg = ring(e.gesamt / 100, { text: 'Prozent', klasse: FARBE_WERT(e.gesamt / 100) });
   return h('section', { class: 'karte tr-erg' },
     h('div', { class: 'tr-erg-kopf' }, rg, h('div', null, h('p', { class: 'leise klein' }, titel || 'Ergebnis'),
-      h('h3', null, !e.gueltig ? 'Kaum etwas gehört' : e.gesamt >= 85 ? 'Sehr sauber' : e.gesamt >= 70 ? 'Gut gesungen' : e.gesamt >= 50 ? 'Auf dem Weg' : 'Noch wackelig – kein Problem'),
+      h('h3', null, !e.gueltig ? (e.atemUebung ? 'Kein „sss“ gehört' : 'Kaum etwas gehört') : e.gesamt >= 85 ? 'Sehr sauber' : e.gesamt >= 70 ? 'Gut gesungen' : e.gesamt >= 50 ? 'Auf dem Weg' : 'Noch wackelig – kein Problem'),
       e.durchgaenge && e.durchgaenge.length > 1 ? h('p', { class: 'leise klein' }, `Durchgänge: ${e.durchgaenge.map((x) => x + ' %').join(' · ')}`) : null)),
     h('div', { class: 'tr-balken-liste' }, balken),
     e.atem && e.atem.text ? h('p', { class: 'tr-atem klein' }, ic('uhr'), h('span', null, e.atem.text)) : null,
@@ -232,8 +268,10 @@ export function spieler(wurzel, plan, opt = {}) {
   const rolle = h('div', { class: 'tr-rolle' }, cv, zahl, live, h('div', { class: 'tr-pegel', 'aria-hidden': 'true' }, pegelI));
   const chips = h('div', { class: 'tr-chips', 'aria-live': 'polite' });
   const startIc = h('span', { style: { display: 'contents' } }, ic('play'));
-  const startK = h('button', { class: 'rund-knopf tr-start', 'aria-label': 'Übung starten', onclick: () => (laeuft ? stopp(true) : start()) }, startIc);
+  // Stopp mitten in der Übung = Pause an dieser Stelle; der große Knopf setzt dort fort, „Von vorn“ beginnt neu.
+  const startK = h('button', { class: 'rund-knopf tr-start', 'aria-label': 'Übung starten', onclick: () => (laeuft ? unterbrechen('hand') : start(!!pause)) }, startIc);
   const startText = h('span', { class: 'tr-start-text' }, 'Start');
+  const vonVornK = h('button', { class: 'knopf klein tr-vonvorn', hidden: true, onclick: () => { pauseWeg(); start(false); } }, ic('schleife'), 'Von vorn');
   const bpmOut = h('output', { class: 'tr-bpm' }, '');
   const minus = h('button', { 'aria-label': 'Langsamer', onclick: () => setzeBpm(bpm - 4) }, '−');
   const plus = h('button', { 'aria-label': 'Schneller', onclick: () => setzeBpm(bpm + 4) }, '+');
@@ -258,7 +296,7 @@ export function spieler(wurzel, plan, opt = {}) {
   const karte = h('section', { class: `karte tr ${singt ? '' : 'tr-atem-art'}` },
     h('div', { class: 'tr-kopf' }, phasePill, durchText, micPunkt),
     jetzt, rolle, chips,
-    h('div', { class: 'tr-steuer' }, h('div', { class: 'tr-start-box' }, startK, startText), tempoBox),
+    h('div', { class: 'tr-steuer' }, h('div', { class: 'tr-start-box' }, startK, startText, vonVornK), tempoBox),
     optionen, hinweis);
   const box = h('div', { class: 'tr-wurzel' }, karte, ergBox);
   wurzel.append(box);
@@ -297,18 +335,53 @@ export function spieler(wurzel, plan, opt = {}) {
 
   // ---- Ablauf
   let laeuft = false, aktiv = null, timer = 0, raf = 0, ergebnisse = [], letzteZahl = 0, letztePhase = '', laufNr = 0;
-  let micOk = false, FORM = null;
+  let micOk = false, FORM = null, stelleK = 0, pause = null;
+  // Pause (Unterbrechung oder Stopp): Stelle und Wertungen bleiben – auch wenn das iPhone die Seite neu lädt (30 Min.).
+  const PAUSE_KEY = `${plan.key || plan.uebung}|${plan.durchgaenge.length}|${plan.durchgaenge[0] ? plan.durchgaenge[0].name : ''}`;
+  const kompakt = (e) => (e ? { gesamt: e.gesamt, gueltig: !!e.gueltig, teile: e.teile, tipp: e.tipp, atem: e.atem, atemUebung: e.atemUebung, bewegung: e.bewegung } : null);
+  function pauseMerken() { speicher.merke('trainerPause', pause ? { key: PAUSE_KEY, k: pause.k, erg: ergebnisse.map(kompakt), zeit: Date.now() } : null); }
+  function pauseWeg() {
+    pause = null; vonVornK.hidden = true;
+    const alt = speicher.hole('trainerPause', null); if (alt && alt.key === PAUSE_KEY) speicher.merke('trainerPause', null);
+  }
   function setzeStart(an) {
     startIc.replaceChildren(ic(an ? 'stop' : 'play'));
-    startK.setAttribute('aria-label', an ? 'Übung anhalten' : 'Übung starten');
+    startK.setAttribute('aria-label', an ? 'Übung anhalten' : pause ? `Übung fortsetzen bei Durchgang ${pause.k + 1}` : 'Übung starten');
     startK.classList.toggle('puls', an);
-    startText.textContent = an ? 'Stopp' : ergebnisse.length ? 'Nochmal' : 'Start';
+    startText.textContent = an ? 'Stopp' : pause ? 'Fortsetzen' : ergebnisse.length ? 'Nochmal' : 'Start';
   }
-  async function start() {
-    sitzung();                         // synchron im Tipp (iOS)
+  function zeigePause(grund) {
+    const n = plan.durchgaenge.length, wo = n > 1 ? `bei Durchgang ${pause.k + 1} von ${n}` : 'mit dieser Übung';
+    setzeStart(false); phase('Pausiert');
+    vonVornK.hidden = pause.k === 0 && !ergebnisse.some(Boolean); // bei Durchgang 1 ist „Fortsetzen“ schon „von vorn“
+    const D = plan.durchgaenge[pause.k];
+    jetztK.__n = undefined; jetztT.__k = null;
+    if (D) jetztT.replaceChildren(h('b', null, `Weiter: ${D.name}`), h('span', { class: 'leise klein' }, 'Tippe auf Fortsetzen.'));
+    male();
+    const warum = grund === 'hand' ? 'Angehalten.' : grund === 'zurueck' ? 'Du warst mitten in der Übung.'
+      : grund === 'mikro' ? 'Das Mikrofon wurde vom Gerät unterbrochen.' : 'Unterbrochen – zum Beispiel durch eine Mitteilung, einen Anruf oder einen App-Wechsel.';
+    hinweis.textContent = `${warum} Tippe auf Fortsetzen – es geht ${wo} weiter${plan.art !== 'bewegung' && grund !== 'hand' ? ', das Mikrofon verbinde ich dabei neu' : ''}.`;
+  }
+  /** Mitten in der Übung anhalten, ohne den Stand zu verlieren (Mitteilung, App-Wechsel, Anruf, Stopp-Knopf). */
+  function unterbrechen(grund) {
+    if (!laeuft) return;
+    pause = { k: Math.min(stelleK, plan.durchgaenge.length - 1) };
+    if (grund === 'hand' && pause.k === 0 && !ergebnisse.length && !aktiv) pause = null; // noch nichts begonnen: einfach anhalten
+    stopp(grund === 'hand');
+    if (pause) { zeigePause(grund); pauseMerken(); }
+  }
+  const stoerHandler = (grund) => { if (laeuft && aktiv) unterbrechen(grund); }; // nur während ein Durchgang wirklich läuft
+  async function start(weiter = false) {
+    sitzung();                         // synchron im Tipp (iOS) – weckt auch einen „unterbrochenen“ Ton
+    SZ.stoerung = stoerHandler;
     const nr = ++laufNr, weg = () => !laeuft || nr !== laufNr; // ein zweiter Start (oder Stopp) beendet einen noch wartenden Ablauf
-    laeuft = true; ergebnisse = []; chips.replaceChildren(); ergBox.hidden = true; ergBox.replaceChildren();
-    setzeStart(true); phase('Vorbereiten …');
+    const abK = weiter && pause ? pause.k : 0;
+    if (!abK) { ergebnisse = []; chips.replaceChildren(); } else ergebnisse = ergebnisse.slice(0, abK);
+    const warPause = !!pause;
+    pause = null; vonVornK.hidden = true;
+    laeuft = true; stelleK = abK; ergBox.hidden = true; ergBox.replaceChildren();
+    if (warPause) hinweis.textContent = plan.hinweis || '';
+    setzeStart(true); phase(abK ? `Weiter bei Durchgang ${abK + 1}` : 'Vorbereiten …');
     try { // quer/kleine Höhe: Tonbahn und Stopp-Knopf ins Bild holen (nicht unter Kopf oder untere Leiste)
       const r = rolle.getBoundingClientRect(), s = startK.getBoundingClientRect(), kopf = document.querySelector('.kopf'), lst = document.querySelector('.leiste');
       const oben = (kopf ? kopf.getBoundingClientRect().bottom : 0) + 8, unten = (lst && lst.getBoundingClientRect().height ? lst.getBoundingClientRect().top : innerHeight) - 8;
@@ -327,7 +400,10 @@ export function spieler(wurzel, plan, opt = {}) {
     if (SZ.ctx && SZ.ctx.state !== 'running') { try { await Promise.race([SZ.ctx.resume(), new Promise((r) => setTimeout(r, 1500))]); } catch (e) { /* egal */ } }
     if (weg()) return;
     if (SZ.ctx && SZ.ctx.state !== 'running') { // iOS hat den Ton noch gesperrt: ehrlich sagen statt stumm weiterlaufen
-      stopp(); hinweis.textContent = 'Der Ton ist auf diesem Gerät noch gesperrt – tippe bitte noch einmal auf Start. (Stummschalter und Lautstärke prüfen.)'; return;
+      const behalten = abK > 0 || ergebnisse.length > 0;
+      stopp();
+      if (behalten) { pause = { k: abK }; setzeStart(false); phase('Pausiert'); vonVornK.hidden = false; pauseMerken(); }
+      hinweis.textContent = `Der Ton ist auf diesem Gerät noch gesperrt – tippe bitte noch einmal auf ${behalten ? 'Fortsetzen' : 'Start'}. (Stummschalter und Lautstärke prüfen.)`; return;
     }
     if (plan.vokale && micOk) {
       try { const vf = await import('./vokalfilter.js'); SZ.vf = vf; FORM = vf.VOKAL_FORMANTEN; } catch (e) { FORM = null; }
@@ -346,16 +422,18 @@ export function spieler(wurzel, plan, opt = {}) {
       }
     }
     if (weg()) return;
-    for (let k = 0; k < plan.durchgaenge.length; k++) {
+    for (let k = abK; k < plan.durchgaenge.length; k++) {
       if (weg()) return;
+      stelleK = k;
       const e = await durchgang(k);
       if (weg()) return;
-      ergebnisse.push(e);
+      ergebnisse[k] = e; stelleK = k + 1;
       chip(k, e);
       try { opt.onDurchgang && opt.onDurchgang(k + 1, plan.durchgaenge.length, e); } catch (err) { console.warn(err); }
       if (k < plan.durchgaenge.length - 1) { phase(e && e.gesamt != null && e.gueltig ? `${e.gesamt} % – weiter` : 'Weiter …'); await new Promise((r) => { timer = setTimeout(r, 1300); }); }
     }
-    laeuft = false; setzeStart(false); SZ.hoerer = null;
+    if (weg()) return;
+    laeuft = false; pauseWeg(); setzeStart(false); SZ.hoerer = null;
     const g = plan.art === 'bewegung' ? { bewegung: true, gesamt: null, gueltig: false } : micOk ? gesamt(ergebnisse.filter(Boolean)) : null;
     phase(g && g.gueltig ? `Fertig · ${g.gesamt} %` : 'Fertig');
     zeigeErgebnis(g);
@@ -369,7 +447,7 @@ export function spieler(wurzel, plan, opt = {}) {
   function chip(k, e) {
     const D = plan.durchgaenge[k];
     const w = e && e.gueltig ? e.gesamt : null;
-    chips.append(h('span', { class: `tr-chip ${w == null ? '' : FARBE_WERT(w / 100)}` }, h('small', null, `${k + 1} · ${D.name.length > 18 ? D.name.slice(0, 17) + '…' : D.name}`), h('b', null, plan.art === 'bewegung' ? 'erledigt' : w == null ? (micOk ? 'kaum gehört' : 'ohne Mikro') : `${w} %`)));
+    chips.append(h('span', { class: `tr-chip ${w == null ? '' : FARBE_WERT(w / 100)}` }, h('small', null, `${k + 1} · ${D.name.length > 18 ? D.name.slice(0, 17) + '…' : D.name}`), h('b', null, plan.art === 'bewegung' ? 'erledigt' : w == null ? (!micOk ? 'ohne Mikro' : plan.art === 'atem' ? 'kein „sss“' : 'kaum gehört') : `${w} %`)));
   }
   function phase(t) { if (t !== letztePhase) { phasePill.textContent = t; letztePhase = t; } }
 
@@ -443,6 +521,7 @@ export function spieler(wurzel, plan, opt = {}) {
     laeuft = false; clearTimeout(timer); SZ.hoerer = null;
     if (aktiv) { try { aktiv.pl.stopp(); } catch (e) { /* egal */ } const f = aktiv.fertig; aktiv.fertig = null; aktiv = null; if (f) f(null); }
     cancelAnimationFrame(raf); setzeStart(false); phase(vonHand ? 'Angehalten' : 'Bereit'); zahl.className = 'tr-zahl'; zahl.textContent = '';
+    live.classList.remove('an'); letzterTon = null; pegelI.style.transform = 'scaleX(0)'; // keine alte Live-Anzeige stehen lassen
     male();
   }
 
@@ -499,80 +578,101 @@ export function spieler(wurzel, plan, opt = {}) {
       const key = ph ? ph.text : s.phase;
       if (jetztT.__k !== key) {
         jetztT.__k = key;
-        jetztT.replaceChildren(h('b', null, ph ? ph.text : s.phase === 'zaehlen' ? 'Gleich geht es los' : '…'), h('span', { class: 'leise klein' }, ph ? `${ph.d} Schläge` : 'zähl innerlich mit'));
+        // Das Mikrofon misst nur das „sss“ beim Ausatmen – beim Einatmen und Halten ist Stille richtig, das wird auch so gesagt.
+        const mikroText = !micOk || plan.art !== 'atem' || !ph ? '' : ph.art === 'aus' ? ' · das Mikrofon misst dein „sss“' : ph.art === 'halten' ? ' · Stille ist hier richtig' : ' · ruhig, ohne Ton';
+        jetztT.replaceChildren(h('b', null, ph ? ph.text : s.phase === 'zaehlen' ? 'Gleich geht es los' : '…'), h('span', { class: 'leise klein' }, ph ? `${ph.d} Schläge${mikroText}` : 'zähl innerlich mit'));
         atemKreis.className = `tr-atemkreis ${ph ? ph.art : ''}`;
         if (ph) atemKreis.style.setProperty('--dauer', `${ph.d * A.sb}s`);
       }
     }
     male(s);
   }
+  // Zeichnen: der ruhige Teil (Raster, Tonnamen, Zieltöne, Silben) liegt auf einer eigenen Ebene und wird nur neu gemalt,
+  // wenn sich etwas daran ändert (anderer Ton aktiv, Größe, Ergebnis). Je Bild kommen nur Cursor und Live-Linie dazu.
+  let cvW = 0, cvH = 0, schicht = null, schichtKey = '';
   function male(s0) {
     const s = s0 || stand();
-    const dpr = Math.min(2, window.devicePixelRatio || 1), w = cv.clientWidth || 320, hh = cv.clientHeight || 190;
-    if (cv.width !== Math.round(w * dpr) || cv.height !== Math.round(hh * dpr)) { cv.width = Math.round(w * dpr); cv.height = Math.round(hh * dpr); }
+    if (!cvW) { const cw = cv.clientWidth, ch = cv.clientHeight; if (cw && ch) { cvW = cw; cvH = ch; } }
+    const dpr = Math.min(2, window.devicePixelRatio || 1), w = cvW || 320, hh = cvH || 190;
+    if (cv.width !== Math.round(w * dpr) || cv.height !== Math.round(hh * dpr)) { cv.width = Math.round(w * dpr); cv.height = Math.round(hh * dpr); schichtKey = ''; }
     const g = cv.getContext('2d'); g.setTransform(dpr, 0, 0, dpr, 0, 0); g.clearRect(0, 0, w, hh);
-    const A = aktiv, D = A ? A.D : plan.durchgaenge[0];
+    const A = aktiv, D = A ? A.D : plan.durchgaenge[pause ? pause.k : 0] || plan.durchgaenge[0];
     if (!D) return;
-    const dunkel = matchMedia('(prefers-color-scheme: dark)').matches;
+    const dunkel = DUNKEL.matches;
     const L = D.laenge, links = singt ? 40 : 10, rechts = 10, oben = 16, unten = 12;
     const x = (b) => links + (b / L) * (w - links - rechts);
-    // Schlag- und Taktlinien
-    for (let b = 0; b <= L; b++) {
-      g.fillStyle = b % 4 === 0 ? (dunkel ? 'rgba(255,255,255,.16)' : 'rgba(80,40,30,.18)') : (dunkel ? 'rgba(255,255,255,.06)' : 'rgba(80,40,30,.07)');
-      g.fillRect(Math.round(x(b)), oben - 6, 1, hh - oben - unten + 8);
-      if (b % 4 === 0 && b < L) { g.fillStyle = dunkel ? 'rgba(255,255,255,.45)' : 'rgba(80,40,30,.45)'; g.font = '600 10px system-ui, sans-serif'; g.textAlign = 'left'; g.fillText(String(b / 4 + 1), x(b) + 3, 10); }
-    }
-    if (!singt) { maleAblauf(g, D, x, w, hh, s, dunkel); return; }
-    const ms = D.noten.flatMap((n) => [n.midi, n.bis]).filter(isFinite);
-    if (!ms.length) return;
+    const raster = (gg) => { // Schlag- und Taktlinien
+      for (let b = 0; b <= L; b++) {
+        gg.fillStyle = b % 4 === 0 ? (dunkel ? 'rgba(255,255,255,.16)' : 'rgba(80,40,30,.18)') : (dunkel ? 'rgba(255,255,255,.06)' : 'rgba(80,40,30,.07)');
+        gg.fillRect(Math.round(x(b)), oben - 6, 1, hh - oben - unten + 8);
+        if (b % 4 === 0 && b < L) { gg.fillStyle = dunkel ? 'rgba(255,255,255,.45)' : 'rgba(80,40,30,.45)'; gg.font = '600 10px system-ui, sans-serif'; gg.textAlign = 'left'; gg.fillText(String(b / 4 + 1), x(b) + 3, 10); }
+      }
+    };
+    if (!singt) { raster(g); maleAblauf(g, D, x, w, hh, s, dunkel); return; }
+    if (!D.__ms) D.__ms = D.noten.flatMap((n) => [n.midi, n.bis]).filter(isFinite);
+    const ms = D.__ms;
+    if (!ms.length) { raster(g); return; }
     let lo = Math.min(...ms) - 2, hi = Math.max(...ms) + 2;
     if (hi - lo < 9) { const mm = (hi + lo) / 2; lo = mm - 4.5; hi = mm + 4.5; }
     const y = (m) => oben + ((hi - m) / (hi - lo)) * (hh - oben - unten);
-    // Tonlinien + Namen der Zieltöne
-    g.font = '600 10px system-ui, sans-serif'; g.textAlign = 'right';
-    const namen = new Set(ms.map(Math.round));
-    for (let m = Math.ceil(lo); m <= hi; m++) {
-      g.fillStyle = dunkel ? 'rgba(255,255,255,.04)' : 'rgba(80,40,30,.045)';
-      if ([1, 3, 6, 8, 10].includes(((m % 12) + 12) % 12)) g.fillRect(links, y(m) - (hh - oben - unten) / (hi - lo) / 2, w - links - rechts, (hh - oben - unten) / (hi - lo));
-      if (namen.has(m)) { g.fillStyle = dunkel ? 'rgba(255,255,255,.55)' : 'rgba(60,30,30,.6)'; g.fillText(nName(m, ton), links - 5, y(m) + 3.5); }
-    }
-    // Ziel-Töne
     const pos = s.phase === 'hoeren' || s.phase === 'singen' ? s.pos : -1;
     const erg = A && A.e && A.e.je ? A.e.je : null;
-    D.noten.forEach((n, i) => {
-      const f = VFARBE[vNorm(n.vokal)] || '#ff7f4e';
-      const an = pos >= n.b && pos < n.b + n.d;
-      g.globalAlpha = an ? 1 : 0.62;
-      g.strokeStyle = f; g.fillStyle = f; g.lineCap = 'round';
-      if (n.bis != null && isFinite(n.bis)) { g.lineWidth = an ? 13 : 10; g.beginPath(); g.moveTo(x(n.b) + 5, y(n.midi)); g.lineTo(x(n.b + n.d) - 5, y(n.bis)); g.stroke(); }
-      else { const hgt = an ? 14 : 11, x1 = x(n.b), bw = Math.max(6, x(n.b + n.d) - x1 - 2); g.beginPath(); if (g.roundRect) g.roundRect(x1, y(n.midi) - hgt / 2, bw, hgt, hgt / 2); else g.rect(x1, y(n.midi) - hgt / 2, bw, hgt); g.fill(); }
-      g.globalAlpha = 1;
-      if (erg && erg[i] && erg[i].stimme > 0.05) { // Ergebnis-Rahmen je Ton
-        const q = erg[i].treff, fr = q >= 0.7 ? '#3fcf7a' : q >= 0.4 ? '#ffb347' : '#ff6b81';
-        g.strokeStyle = fr; g.lineWidth = 2.5;
-        if (n.bis == null) { const x1 = x(n.b) - 2, bw = Math.max(8, x(n.b + n.d) - x(n.b) + 2); g.beginPath(); if (g.roundRect) g.roundRect(x1, y(n.midi) - 9, bw, 18, 9); else g.rect(x1, y(n.midi) - 9, bw, 18); g.stroke(); }
+    const anIdx = pos >= 0 ? D.noten.findIndex((n) => pos >= n.b && pos < n.b + n.d) : -1;
+    const key = `${plan.durchgaenge.indexOf(D)}|${cv.width}|${cv.height}|${dunkel}|${anIdx}|${erg ? 1 : 0}`;
+    if (key !== schichtKey) {
+      if (!schicht) schicht = document.createElement('canvas');
+      schicht.width = cv.width; schicht.height = cv.height;
+      const sg = schicht.getContext('2d'); sg.setTransform(dpr, 0, 0, dpr, 0, 0); sg.clearRect(0, 0, w, hh);
+      raster(sg);
+      // Tonlinien + Namen der Zieltöne
+      sg.font = '600 10px system-ui, sans-serif'; sg.textAlign = 'right';
+      const namen = new Set(ms.map(Math.round));
+      for (let m = Math.ceil(lo); m <= hi; m++) {
+        sg.fillStyle = dunkel ? 'rgba(255,255,255,.04)' : 'rgba(80,40,30,.045)';
+        if ([1, 3, 6, 8, 10].includes(((m % 12) + 12) % 12)) sg.fillRect(links, y(m) - (hh - oben - unten) / (hi - lo) / 2, w - links - rechts, (hh - oben - unten) / (hi - lo));
+        if (namen.has(m)) { sg.fillStyle = dunkel ? 'rgba(255,255,255,.55)' : 'rgba(60,30,30,.6)'; sg.fillText(nName(m, ton), links - 5, y(m) + 3.5); }
       }
-      // Silbe über dem Ton (nur wenn sie wechselt und Platz ist – „brr brr brr“ wäre nur Lärm)
-      const vorS = i ? D.noten[i - 1].silbe : null;
-      if ((n.silbe !== vorS || an) && (x(n.b + n.d) - x(n.b) > 16 || D.noten.length <= 12)) {
-        g.fillStyle = dunkel ? 'rgba(255,255,255,.8)' : 'rgba(43,29,36,.8)'; g.font = `${an ? 800 : 650} 11px system-ui, sans-serif`; g.textAlign = 'left';
-        g.fillText(SILBE_ANZ(n.silbe).slice(0, 8), x(n.b) + 1, y(n.midi) - 10);
-      }
-    });
+      // Ziel-Töne
+      D.noten.forEach((n, i) => {
+        const f = VFARBE[vNorm(n.vokal)] || '#ff7f4e';
+        const an = i === anIdx;
+        sg.globalAlpha = an ? 1 : 0.62;
+        sg.strokeStyle = f; sg.fillStyle = f; sg.lineCap = 'round';
+        if (n.bis != null && isFinite(n.bis)) { sg.lineWidth = an ? 13 : 10; sg.beginPath(); sg.moveTo(x(n.b) + 5, y(n.midi)); sg.lineTo(x(n.b + n.d) - 5, y(n.bis)); sg.stroke(); }
+        else { const hgt = an ? 14 : 11, x1 = x(n.b), bw = Math.max(6, x(n.b + n.d) - x1 - 2); sg.beginPath(); if (sg.roundRect) sg.roundRect(x1, y(n.midi) - hgt / 2, bw, hgt, hgt / 2); else sg.rect(x1, y(n.midi) - hgt / 2, bw, hgt); sg.fill(); }
+        sg.globalAlpha = 1;
+        if (erg && erg[i] && erg[i].stimme > 0.05) { // Ergebnis-Rahmen je Ton
+          const q = erg[i].treff, fr = q >= 0.7 ? '#3fcf7a' : q >= 0.4 ? '#ffb347' : '#ff6b81';
+          sg.strokeStyle = fr; sg.lineWidth = 2.5;
+          if (n.bis == null) { const x1 = x(n.b) - 2, bw = Math.max(8, x(n.b + n.d) - x(n.b) + 2); sg.beginPath(); if (sg.roundRect) sg.roundRect(x1, y(n.midi) - 9, bw, 18, 9); else sg.rect(x1, y(n.midi) - 9, bw, 18); sg.stroke(); }
+        }
+        // Silbe über dem Ton (nur wenn sie wechselt und Platz ist – „brr brr brr“ wäre nur Lärm)
+        const vorS = i ? D.noten[i - 1].silbe : null;
+        if ((n.silbe !== vorS || an) && (x(n.b + n.d) - x(n.b) > 16 || D.noten.length <= 12)) {
+          sg.fillStyle = dunkel ? 'rgba(255,255,255,.8)' : 'rgba(43,29,36,.8)'; sg.font = `${an ? 800 : 650} 11px system-ui, sans-serif`; sg.textAlign = 'left';
+          sg.fillText(SILBE_ANZ(n.silbe).slice(0, 8), x(n.b) + 1, y(n.midi) - 10);
+        }
+      });
+      schichtKey = key;
+    }
+    g.setTransform(1, 0, 0, 1, 0, 0); g.drawImage(schicht, 0, 0); g.setTransform(dpr, 0, 0, dpr, 0, 0);
     // Live-Tonhöhe (nur Nachsingen), auf die Oktave der Zieltöne gefaltet
     if (A && A.frames.length && (s.phase === 'singen' || s.phase === 'ende' || A.e !== null)) {
       g.lineWidth = 3; g.lineJoin = 'round'; g.lineCap = 'round';
-      let vor = null;
+      const N = D.noten, gruen = '#3fcf7a', gelb = dunkel ? '#ffd27a' : '#c9831a';
+      let vor = null, j = 0;
       for (const f of A.frames) {
         if (f.t < A.tS || f.m == null) { vor = null; continue; }
         const b = (f.t - A.tS) / A.sb; if (b > L) break;
-        const n = D.noten.find((q) => b >= q.b && b < q.b + q.d) || D.noten.reduce((best, q) => (Math.abs(q.b - b) < Math.abs(best.b - b) ? q : best), D.noten[0]);
+        while (j < N.length - 1 && b >= N[j].b + N[j].d) j++; // Rahmen kommen zeitlich geordnet: Zeiger statt Suche
+        let n = N[j];
+        if (!(b >= n.b && b < n.b + n.d) && j > 0 && Math.abs(N[j - 1].b - b) <= Math.abs(n.b - b)) n = N[j - 1];
         const z = n.bis != null ? n.midi + (n.bis - n.midi) * klemme((b - n.b) / n.d) : n.midi;
         let d = f.m - z; d -= 12 * Math.round(d / 12);
         const m = z + d;
         const px = x(b), py = y(klemme(m, lo - 1, hi + 1));
         if (vor && b - vor.b < 0.35) {
-          g.strokeStyle = Math.abs(d) <= 0.5 ? '#3fcf7a' : (dunkel ? '#ffd27a' : '#c9831a');
+          g.strokeStyle = Math.abs(d) <= 0.5 ? gruen : gelb;
           g.beginPath(); g.moveTo(vor.px, vor.py); g.lineTo(px, py); g.stroke();
         }
         vor = { b, px, py };
@@ -598,12 +698,14 @@ export function spieler(wurzel, plan, opt = {}) {
       const kurz = p.art === 'ein' ? 'ein' : p.art === 'halten' ? 'halten' : p.art === 'aus' ? 'sss …' : '';
       if (kurz && bw > 30) g.fillText(kurz, x1 + bw / 2, hh / 2 + 4);
     }
-    // gemessenes Zischen (Pegel) als Linie
+    // gemessenes Zischen (Pegel) als Linie – nur in den Ausatem-Feldern, denn nur dort wird gemessen
     const A = aktiv;
+    const ausFeld = (b) => (D.phasen || []).some((p) => p.art === 'aus' && b >= p.b && b < p.b + p.d);
     if (A && A.frames.length) {
       g.strokeStyle = dunkel ? '#fff' : '#2b1d24'; g.lineWidth = 2; g.globalAlpha = 0.8; g.beginPath(); let offen = false;
       for (const f of A.frames) {
         if (f.t < A.tS) continue; const b = (f.t - A.tS) / A.sb; if (b > D.laenge) break;
+        if (!ausFeld(b)) { offen = false; continue; }
         const yy = hh - 30 - klemme((f.p + 70) / 50) * (hh - 60);
         offen ? g.lineTo(x(b), yy) : g.moveTo(x(b), yy); offen = true;
       }
@@ -612,14 +714,32 @@ export function spieler(wurzel, plan, opt = {}) {
     if (pos >= 0) { g.fillStyle = '#ff4f8b'; g.fillRect(x(pos) - 1.25, 8, 2.5, hh - 16); }
   }
 
-  const beiGroesse = () => male();
+  const beiGroesse = () => { cvW = 0; male(); };
   window.addEventListener('resize', beiGroesse);
-  const sichtbar = () => { if (document.hidden && laeuft) stopp(true); };
+  const ro = window.ResizeObserver ? new ResizeObserver(() => { cvW = 0; if (!aktiv) male(); }) : null;
+  if (ro) ro.observe(cv);
+  // Seite weg (Mitteilung aufgezogen, App-Wechsel, Sperrbildschirm): pausieren statt abbrechen – der Stand bleibt.
+  const sichtbar = () => { if (document.visibilityState === 'hidden') unterbrechen('weg'); };
+  const seiteWeg = () => unterbrechen('weg');
   document.addEventListener('visibilitychange', sichtbar);
+  window.addEventListener('pagehide', seiteWeg);
+  // Zurück nach einem Neuladen durch das iPhone: dieselbe Übung bietet „Fortsetzen“ an der gemerkten Stelle an
+  const alt = speicher.hole('trainerPause', null);
+  if (alt && alt.key === PAUSE_KEY && Date.now() - (alt.zeit || 0) < 30 * 60e3 && alt.k > 0 && alt.k < plan.durchgaenge.length) {
+    ergebnisse = (alt.erg || []).slice(0, alt.k); pause = { k: alt.k };
+    micOk = ergebnisse.some(Boolean);
+    ergebnisse.forEach((e, k) => chip(k, e));
+    zeigePause('zurueck');
+  }
   requestAnimationFrame(() => male());
   return {
     el: box,
-    stopp() { stopp(); window.removeEventListener('resize', beiGroesse); document.removeEventListener('visibilitychange', sichtbar); },
+    stopp() {
+      laeuft = false; stopp(); if (SZ.stoerung === stoerHandler) SZ.stoerung = null;
+      window.removeEventListener('resize', beiGroesse); document.removeEventListener('visibilitychange', sichtbar); window.removeEventListener('pagehide', seiteWeg);
+      if (ro) ro.disconnect();
+    },
     get laeuft() { return laeuft; },
+    get pausiert() { return !!pause; },
   };
 }

@@ -4,6 +4,7 @@ import { VERSION } from './typen.js';
 import * as analyse from './analyse.js';
 import * as zuschnitt from './zuschnitt.js';
 // INTEGRATION (Ladezeit): Auswahl/Entfernen/Hoch erst beim ersten Auftrag laden (Start ohne ~150 KB Modul-Code)
+const maskenM = () => import('./masken.js'), kontextFehlt = () => Object.assign(new Error('Masken-Kontext fehlt'), { code: 'kontext' });
 const auswahlM = () => import('./auswahl.js'), entfernenM = () => import('./entfernen.js'), hochM = () => import('./hoch.js'), laborM = () => import('./labor.js');
 
 bediene(self, {
@@ -35,4 +36,17 @@ bediene(self, {
     return L.bandEnergie(px, { sigmaL, kurzQuelle });
   },
   async 'labor-bereich'({ bild, params }) { return (await laborM()).bereichGate(bild, params); },
+  // 0.9 Masken (masken.js): Kontext je Bild einmal schicken (Führungsbild 1024), danach nur noch Rezepte
+  async 'masken-kontext'({ schl, fuehrung, gesichter }) { const M = await maskenM(); const c = M.kontext(schl, fuehrung, gesichter); return { b: c.b, h: c.h }; },
+  async 'masken-klassen'({ schl, liste }) { const M = await maskenM(); const c = M.holeKontext(schl); if (!c) throw kontextFehlt(); M.setzeKlassen(c, liste); return { personen: M.personen(c)?.anzahl || 0 }; },
+  async 'masken-bauen'({ schl, ref, b, h, teilRaster, gesichter, sichern }) {
+    const M = await maskenM(); const c = M.holeKontext(schl); if (!c) throw kontextFehlt();
+    if (gesichter) M.kontext(schl, null, gesichter);
+    return M.baueMaskeV2(ref, c, b, h, { teilRaster: teilRaster || {}, sichern: !!sichern });
+  },
+  async 'masken-verfeinern'({ schl, maske, opts }) {
+    const M = await maskenM(), A = await auswahlM(); const c = M.holeKontext(schl); if (!c) throw kontextFehlt();
+    return A.verfeinereKante(A.skaliereMaske(maske, c.b, c.h), c.fuehrung, opts || {});
+  },
+  async 'masken-referenz'({ schl, punkt }) { const M = await maskenM(); const c = M.holeKontext(schl); if (!c) throw kontextFehlt(); return M.referenz(c, punkt); },
 });
