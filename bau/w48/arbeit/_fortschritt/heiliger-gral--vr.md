@@ -1,8 +1,8 @@
 # Fortschritt: Heiliger Gral – VR/AR
 - [x] Start 29.11.2026, keine anderen Datendateien in arbeit/gral/daten vorhanden -> Format aus Auftrag
-- [ ] Recherche: vermutetes Geraet (Spiegel/Rand weg)
-- [ ] Recherche: Kategorien + Messwerte
-- [ ] vr-ar.json schreiben + python3 pruefen
+- [x] Recherche: vermutetes Geraet = Meta Boba 3 (vermutlich), alternativ Hypervision 220/240
+- [x] Recherche: Kategorien + Messwerte
+- [x] vr-ar.json schreiben + python3 pruefen
 ## Notizen (WebFetch gesperrt fuer roadtovr.com, vr.org -> nur WebSearch)
 - Vermutet: Meta Boba 3 (SIGGRAPH 2025, 180x120, 4Kx4K/Auge, 30 PPD Mitte, 660/840 g, Forschung, Pancake mit stark gekruemmten reflektierenden Polarisatoren = "Spiegel") ; Alternativ Hypervision 220/240 (Pancake, Prototyp Feb 2026); StarVR One 210
 - Steam Frame: 14.09.2026 Preis 1059 $ (256GB)/1299 $ (1TB), 2160x2160 LCD, Pancake, bis 110 Grad, 435-440 g, Eye-Tracking foveated streaming
@@ -22,4 +22,5 @@
 - [x] Recherche fast fertig -> naechster Schritt JSON
 - DE-Preise Meta seit 19.04.2026 (heise): Q3 620 EUR, Q3S 128 GB 360 EUR, 256 GB 470 EUR; PSVR2 ~395 EUR + PC-Adapter 59,99 EUR
 - Crystal Super Optiken laut Pimax: 57 PPD ~106-120 Grad, 50 PPD ~127-135, Ultrawide ~140; ~815 g mit Kopfband
-- [ ] JETZT: vr-ar.json schreiben (Kategorien festgelegt: gesamtpaket, sichtfeld, aufloesung, leicht, kabellos, apple, pc_sim, ar_video_3d, ohne_brille_3d, zukunft)
+- [x] vr-ar.json geschrieben (10 Kategorien, 63 Quellen), python3-Pruefung OK, keine Affiliate-Links
+- FERTIG 29.11.2026
