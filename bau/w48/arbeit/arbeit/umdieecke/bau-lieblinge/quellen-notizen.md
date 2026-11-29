@@ -25,3 +25,20 @@
 - Platzen: eingeschlossene Luft/Dampf; Sterntülle -> Dampf entweicht; Öl nicht zu heiß; hoher Topf https://www.distractify.com/p/why-do-churros-explode ; https://blog.thermoworks.com/how-to-make-churros/ ; https://mashed.com/1421124/key-homemade-churro-star-piping-tip
 ## Döner-Preis
 - YouGov 2025 Ø 7,11 € (2021: 4,85 €); doener.io Mai 2026 7,50 €; GastroRocket Juni 2026 8,50 €; Lieferando Index 2025 8,03 € https://ms-aktuell.de/welt/doenerpreise-deutschland-18-10-2026/ ; https://www.zdfheute.de/panorama/doener-fastfood-preisanstieg-100.html
+## Frappé (griechisch)
+- 1957 Messe Thessaloniki, Zufall (kein heißes Wasser) – Wikipedia https://en.wikipedia.org/wiki/Frapp%C3%A9_coffee ; sprühgetrockneter Instantkaffee fast ölfrei -> dicker stabiler Schaum; Schaum zerfällt in 2–10 min
+## Milchschaum French Press
+- Milch 60–65 °C, max 1/3 füllen, pumpen bis Volumen verdoppelt (~20–60 s), 30–60 s ruhen lassen https://www.americastestkitchen.com/how_tos/6454-frothing-extra-foamy-milk ; https://coffeeatthree.com/froth-milk-french-press/
+## Instantnudeln
+- test.de: Becher 1,8–4,6 g Salz https://www.test.de/Asia-Instant-Nudeln-Fett-Salz-und-Zusatzstoffe-im-Becher-6195836-0/ ; DGE Orientierungswert max 6 g Salz/Tag (aus_wissen, DGE)
+## Käsesoße
+- Käse+Speisestärke+Kondensmilch (ungezuckert) -> glatt; Stärke stabilisiert, Kondensmilch-Proteine (+ Phosphatzusatz) verhindern Gerinnen; Käse selbst reiben (Trennmittel) https://www.jessicagavin.com/nacho-cheese-sauce/ ; https://www.recipetineats.com/nachos-cheese-dip-sauce/
+## Mozzarella-Sticks
+- Einfrieren -> Kruste setzt sich vor Schmelzen; doppelt panieren; trockener Mozzarella (Pizzakäse-Block) https://www.americastestkitchen.com/recipes/9123-mozzarella-sticks ; https://www.thedailymeal.com/1609222/best-mozzarella-sticks-freezer-tip
+## Milchshake
+- ~3:1 Eis:Milch, Milch zuerst, Eis antauen, kein Eiswürfel, kurz mixen; Malzmilchpulver = Diner-Geschmack https://www.tastesoflizzyt.com/how-to-make-a-milkshake-with-ice-cream/ ; https://www.kitchenaid.com/countertop-appliances/pinch-of-help/how-to-make-milkshake-in-blender
+## Preise Geräte/Zutaten
+- Bubble-Waffeleisen: realistisch 20–30 € (Budget 19,99–26,59 €), Spanne bis 219 € (vergleich.org 03/2026); kein Stiftung-Warentest-Test bekannt https://www.vergleich.org/bubble-waffeleisen/ ; https://www.testberichte.de/kleine-haushaltsgeraete/3157/waffeleisen/bubble-waffeleisen.html
+- Tapiokaperlen: Asiamarkt 454 g ~3,20 € (Wolt Köln); 1 kg online ~12 €; klassische 15–40 min, Instant ~5 min
+## Fast-Food-Preise
+- Big Mac je Filiale 5,99–8,39 € (Umfrage 1367 Restaurants, ms-aktuell 02.11.2026) https://ms-aktuell.de/welt/big-mac-preise-02-11-2026/ ; Menüs an anderer Kette ~12–13 € (11/2025); Preise Systemgastro 2020–25 +43–44 % https://www.zdfheute.de/panorama/doener-burger-preiskrise-rindfleisch-100.html

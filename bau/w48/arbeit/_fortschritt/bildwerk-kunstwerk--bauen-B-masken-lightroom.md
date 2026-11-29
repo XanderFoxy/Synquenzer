@@ -28,6 +28,7 @@ Arbeitsordner: scratchpad/arbeit/foto/  · Tests: scratchpad/bw-test/masken/
 - [x] CSS index.html (.mk-*)
 - [x] UI-Test bw-test/masken/masken-ui-test.js (+testbild-png.mjs → masken-test.png, masken-test-daten.json): 428x926 ALLES OK
       (Haut per Tipp 0,83 s Software-GL, Treffer 0,981/Fehlgriff 0,0007; Himmel 0,998/0; Toleranz, Minus+Kreis, Schnitt, Umkehren, Undo-Neubau, Farbe, Pinsel)
-- [ ] Version 0.9.0, sw.js v12, README
-- [ ] Playwright 428x926 / 926x428 / 760x1000 (Modell-Attrappe für klassen)
-Nächster Schritt: Bilder ansehen (bw-test/masken/ui09), quer + 760x1000, alte Proben (oberflaeche-test, labor-test, kunst-ui-test), dann Version/sw/README
+- [x] Version 0.9.0, sw.js v12 (+masken.js, maskenui.js), README Abschnitt 0.9; app.tippHinweis (Verlauf/Kreis-Hinweis); Vorlage Himmel kräftiger
+- [x] Playwright masken-ui-test: 428x926 / 926x428 / 760x1000 ALLES OK (Fix: teure Teile beim Sichern auch aus dem Cache zurückgeben → opts.sichern)
+      Lange Aufgaben ~270 ms = Software-GL-Rendern (Grundlinie ohne Masken 70–130 ms je Bild), JS-Aufrufe < 40 ms
+Nächster Schritt: alte Proben laufen im Hintergrund (Logs bw-test/masken/ober09.log, labor09.log, kunst09.log) → auswerten, dann Bericht

@@ -27,7 +27,7 @@ for y in range(1960, 1980):
             f = dict((k.strip(), v.strip()) for k, v in re.findall(r'\|\s*(\w+)\s*=([^\n]*)', z))
             if 'Position' in f:
                 jahrliste.setdefault(y, []).append(dict(pos=int(f['Position']), titel=clean(f.get('Single', '')), titel_link=(links(f.get('Single', '')) or [None])[0],
-                                                        interpret=clean(f.get('InterpretS', '')), autor=clean(f.get('Autor', ''))))
+                                                        interpret=clean(f.get('InterpretS', '')), interpret_links=links(f.get('InterpretS', '')), autor=clean(f.get('Autor', ''))))
     if '{{Nummer-eins-Hits Zeile' not in w:
         # Aufzählungsformat 1960-1971
         a = w.find('Singles'); b = w.find('| width="50%" |', w.find('|width="50%"|') + 20 if '|width="50%"|' in w else a + 50)
@@ -70,7 +70,7 @@ for y in range(1960, 1980):
             if pos > 10: break
             mm = re.match(r"#\s*(?:''')?(.*?)(?:''')?\s*(?:–|:|-)\s*''(.*?)''\s*$", line.strip())
             if mm:
-                jahrliste.setdefault(y, []).append(dict(pos=pos, titel=clean(mm.group(2)), titel_link=(links(mm.group(2)) or [None])[0], interpret=clean(mm.group(1)), autor=''))
+                jahrliste.setdefault(y, []).append(dict(pos=pos, titel=clean(mm.group(2)), titel_link=(links(mm.group(2)) or [None])[0], interpret=clean(mm.group(1)), interpret_links=links(mm.group(1)), autor=''))
             else:
                 print('JH?', y, line)
 # zusammenfassen je Lied

@@ -20,3 +20,9 @@
 - 2 Finger hoch kochendes Wasser + Deckel, ähnlich schnell (Vattenfall-Test) https://www.vattenfall.de/infowelt-energie/energie-sparen/eier-energiesparend-kochen-diese-methode-ist-die-beste ; Zeiten Topf 5/7/10 min (M) https://www.lecker.de/eier-kochen-so-einfach-gehts-50565.html
 ## Geflügel
 - BfR: überall (auch Kern) mind. 2 min 70 °C; kein rosa Fleisch/Saft https://www.bfr.bund.de/cm/350/verbrauchertipps-schutz-vor-lebensmittelbedingten-infektionen-mit-campylobacter.pdf ; https://www.bfr.bund.de/presseinformation/mehr-salmonellen-infektionen-in-europa-hygieneregeln-helfen-gefluegel-sicher-zuzubereiten/
+## Paneer
+- 1 l Vollmilch aufkochen, vom Herd, ~3 EL Zitronensaft, flockt in 1–2 min, Tuch/Sieb, pressen; 1 Woche Kühlschrank https://www.kuechengoetter.de/rezepte/download/Paneer-selber-machen-97725.pdf ; Utopia 2 l + 6 EL Essig/Zitrone https://utopia.de/ratgeber/kaese-selber-machen-ein-rezept-fuer-labfreien-paneer_79791/ ; Ausbeute NICHT belegt -> nicht nennen
+## Labneh
+- 500 g Joghurt + 1/2 TL Salz, Tuch im Sieb, Kühlschrank 12–24 h; ~200 g Ergebnis, ~5 Tage https://www.srf.ch/radio-srf-1/kochen/rezepte/labneh ; https://www.cooksillustrated.com/how_tos/14185-how-to-turn-yogurt-into-labneh
+## Puderzucker
+- Kaffeemühle/Mixer/Pürierstab, Tuch abdecken; ~3 % Stärke für Vorrat https://www.lecker.de/wie-kann-man-puderzucker-selber-machen-72616.html ; https://utopia.de/ratgeber/puderzucker-selber-machen-einfache-anleitung-fuer-feinen-zucker/

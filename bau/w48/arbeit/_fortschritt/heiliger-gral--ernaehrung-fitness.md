@@ -32,3 +32,6 @@ Ziel: arbeit/gral/daten/ernaehrung-fitness.json (>= 8 Kategorien)
 - PowerBlock Pro EXP Stage 3 32->41 kg; Sport EXP Stage1 469 € (perform-better)
 - StiWa Rudergeräte 1/2025: Christopeit WP 5000 gut 2,2; WaterRower Eiche; Domyos 500B ~450 €
 Plan: 10 Kategorien (KN Pulver, KN Trink, Protein, Kreatin, Elektrolyte, Kurzhanteln, Rudergerät, Laufuhr, Ring/Band, Laufschuhe)
+## Stand 2: Recherche fertig, schreibe JSON (10 Kategorien). Entscheidungen:
+KN-Pulver: Huel Black / Plenny Shake / Plenny Pro; KN-Trink: Huel Black RTD / yfood / Saturo; Protein: ESN / Myprotein / Bulk; Kreatin: Creapure / No-Name Mono / Creapure-Aktion; Elektrolyte: PH 1500 / Eigenmischung / Elotrans; Hanteln: PowerBlock / Gusseisen / Nüobell 36; Ruder: Concept2 / Domyos 500B / C2 gebraucht; Uhr: FR970 / FR165 / Coros Pace 4; Ring: Oura 5 / RingConn Air / RingConn Gen 2; Schuh: Novablast 6 / NB5 / Velocity Nitro 4
+Weitere Fakten: Oura 5 429/529 €, Abo 5,99/69,99; Galaxy Ring 449, Ultrahuman Air 379; FR165 UVP 279,99, ~165-200, StiWa 06/2025 1,9; AW S11 ab 449 (Angebote 299-399), Bluthochdruck in DE; Nüobell 36 kg 829 €; Creapure 1 kg 35-65 €/kg, Bodylab-Deal 42,49; No-Name 11,84 €/kg ab 5 kg; C2 Logbook nur C2-Geräte
