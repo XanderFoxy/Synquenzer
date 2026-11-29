@@ -10,3 +10,5 @@ Nächster Schritt: Stand der Ordner ansehen, Server/Tests finden
   gegen.cjs 19/19 hoch/quer/falt. Sicherung vor Prüfer-Änderungen: .sicherung/klavier-vor-pruef/
   Hinweis: „Weiter ab Takt N“ ist nur aria-label; sichtbar sind Zeiger + Hinweis-Text. Bitte-prüfen entsprechend formulieren.
 Nächster Schritt: Klavier Rundgang/Export/Perf kurz gegenlaufen, dann Ticke (sw.js Prüfsummen nachrechnen)
+- 05:30 TICKE geprüft: Prüfsummen unabhängig nachgerechnet (ticke-test/pruefsummen-gegen.py): 0.3.1 alle 63 richtig; veröffentlichte 0.3.0 kern.js falsch (Befund bestätigt), 0.2.1 war richtig. Update-Weg 0.2.1→0.3.1 (ticke-test/update-test.cjs, Server 8877 umschaltbar): Hinweis „Neue Fassung bereit“ → Jetzt laden → 0.3.1 aktiv, alter Speicher weg, offline ok. sw-test + unterbrechung 10/10 ok. baum.js-Messspeicher: nur Systemschriften → kein Schriftlade-Risiko. Keine Änderung nötig.
+Nächster Schritt: Erfinder (diff zu push, Rundgang, Chips, Personen, sw)

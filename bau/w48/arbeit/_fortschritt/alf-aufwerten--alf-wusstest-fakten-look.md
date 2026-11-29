@@ -13,3 +13,5 @@ Nächster Schritt: adapter_alf.py (Titel, Links 'Bild ansehen', ersatz, motiv, S
 - [x] themen/zeichne_alf.py (Bühne TV-Rahmen+Melmac+Raumschiff+Garage+Katze, Icon, 3 Motive), zeichne.py delegiert ALF; themen/alf.json: symbole, ueber, extra_css (TV, Animationen)
 - [x] adapter_alf.py: Titel, PERSON-Links (Bild ansehen), ersatz, motiv-Blöcke, Symbole; adapter_bimbambino.py: KURIOSES_TITEL
 - nächster Schritt: bauen (python3 -I bau-werkzeug/baue.py . alf bimbambino), Wusstest-Ausgabe prüfen, dann alle 4, dann Playwright
+- [x] Bau alf+bimbambino ok (alf 1.0-bf37f1ba). Prüfskript arbeit/alf-pruef/foto.js, Server: python3 -m http.server 8817 im fanseiten-Ordner (8791 belegt von anderem Agent). Meldungen nur gesperrte Fremd-Hosts (wikimedia, *.pages.dev), keine pageerror.
+- Bilder angesehen: Start hoch gut (TV-Rahmen, Melmac, Garage), Wohnzimmer gut. Nächster: quer/falt/steckbrief/theorien ansehen, Schiff größer, dann alle 4 bauen
