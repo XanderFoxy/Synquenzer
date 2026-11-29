@@ -102,7 +102,7 @@ function sicherBox(s) {
 }
 function gefahrBox(g) {
   if (!g) return '';
-  if (g === 'klein') return `<div class="hinweis-box achtung">${icon('warn')}<div><b>Nur bei Kleinspannung</b>Dieser Schritt gilt nur für Geräte, die ihren Strom von außen über ein Steckernetzteil oder Batterien bekommen. Ein Gerät mit eingebautem Netzteil wird nicht offen betrieben – dann hilft die Fachwerkstatt. <a href="#/sicher">Sicherheitsregeln</a></div></div>`;
+  if (g === 'klein') return `<div class="hinweis-box achtung">${icon('warn')}<div><b>Nur bei Kleinspannung</b>Im laufenden Gerät gemessen wird nur, wenn es seinen Strom von außen über ein Steckernetzteil oder Batterien bekommt. Ein Gerät mit eingebautem Netzteil wird nicht offen betrieben – dann hilft die Fachwerkstatt. <a href="#/sicher">Sicherheitsregeln</a></div></div>`;
   const t = g === 'hochspannung' ? 'Hochspannung: Inverter, Röhre oder Leuchtfolie nicht anfassen, auch nicht im ausgeschalteten Gerät. Bei Zweifel: Fachwerkstatt.'
     : 'Netzspannung: Nur am ausgesteckten Gerät. Netzteil-Bereich nicht berühren, Elkos dort nicht selbst entladen. Messungen auf der Netzseite gehören in die Fachwerkstatt.';
   return `<div class="hinweis-box gefahr">${icon('warn')}<div><b>Finger weg – warum</b>${t} <a href="#/sicher">Sicherheitsregeln</a></div></div>`;
@@ -298,7 +298,7 @@ async function assistentKnoten(bid, kid) {
   if (kid === b.start) html += `<div class="hinweis-box achtung">${icon('warn')}<div><b>Vorab</b>${esc(b.vorab)}</div></div>`;
   if (n.art === 'pruefung') {
     const klein = n.gefahr === 'klein'; // Einschränkung zuerst zeigen, nicht erst unter der Messbox
-    html += `<div class="karte baum-k"><h2>${esc(n.titel)}</h2>${klein ? gefahrBox('klein') : ''}<p>${esc(n.pruefen)}</p>
+    html += `<div class="karte baum-k"><h2>${esc(n.titel)}</h2>${klein ? gefahrBox('klein') : ''}<p>${esc(klein ? n.pruefen.replace(/^Nur bei Geräten mit Steckernetzteil oder Batterien: /, '') : n.pruefen)}</p>
       ${n.messen ? `<dl class="messbox"><dt>Messgerät</dt><dd>${esc(n.messen.geraet)}</dd>${n.messen.wo ? `<dt>Wo</dt><dd>${esc(n.messen.wo)}</dd>` : ''}<dt>Soll${n.messen.richtwert ? ' (Richtwert)' : ''}</dt><dd>${esc(n.messen.soll)}</dd></dl>` : ''}
       ${klein ? '' : gefahrBox(n.gefahr)}
       <h3 style="margin-top:14px">${esc(n.frage)}</h3><div class="wahl">${n.antworten.map((a) => `<button data-w="${esc(a.weiter)}">${icon('weiter')}${esc(a.text)}</button>`).join('')}</div>

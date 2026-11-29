@@ -28,3 +28,9 @@ Start: 2026-11-29. Arbeitsordner: arbeit/elektronik/. App-Daten werden mit `pyth
 - Übungen gerechnet: Ohm-Aufgaben, Teiler, Leistung (AUF), LED, Regler, Draht (Materialwerte), MM-Simulator 7,3 mA – alles richtig.
 ## Nächster Schritt
 - app.js: gefahrBox 'klein' + FINGERWEG Inverter-Text + VERSION 1.0.1; ueb-labor.js Ohm-Regler: außerhalb Bereich zurücksetzen statt klemmen; dann node --check, sw-liste.mjs, Tests
+## Stand 4
+- app.js: gefahrBox('klein') (Box "Nur bei Kleinspannung", bei Prüfknoten oben), Präfix im Text ausgeblendet; FINGERWEG Inverter -> Fachwerkstatt; VERSION 1.0.1; sw.js neu (node bau/sw-liste.mjs).
+- ueb-labor.js Ohm-Regler: außerhalb Bereich -> Regler zurück auf letzten gültigen Wert (U=R×I stimmt immer), I=0 -> R unendlich -> zurück.
+- Tests: test-loeser 69/69 OK; test-ansichten: 3 Größen, 95 Knoten, 57 Ergebnisse, offline Cache ew-1.0.1 ok, keine Konsolenfehler; NEU bau/test-pruefung.cjs (Inhalte+Ohm) FEHLER keine.
+## Nächster Schritt
+- letzter Testlauf (ansichten + pruefung + update), Bericht
