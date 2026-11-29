@@ -135,3 +135,77 @@ Ansichts-Merker, Modell-Caches, gerenderter Film `vid5`.
 
 **Aufwand**: Projekte/Sounds: klein (Adressliste + Auth-URLs, ≈ 0,5 Tag). Takes-Audio in die Cloud: groß
 (≈ 2–3 Tage: Storage-Bucket + Regeln, stückweiser Upload, Nachladen, Platzanzeige, Tests). Kleinkram: ≈ 0,5 Tag.
+
+---
+
+## 3. Gesangstrainer (`push/gesangstrainer`, ES-Module, kein Service Worker)
+
+Alle Zugriffe laufen über **eine Datei: `js/speicher.js`** (mit Ersatz im Arbeitsspeicher, falls der Speicher fehlt).
+
+**Speicherorte**
+
+| Ort | Schlüssel / Store | Inhalt | Größe | Schreibrate |
+|---|---|---|---|---|
+| IndexedDB `gesangstrainer` v1 | `lieder` (keyPath `id`) | eigene Lieder: Titel, Sprache, Teile, Zeilen mit Silben und Zeiten, Umfang, BPM, `audioArt` (`getrennt`/`mix`) | 5–50 KB je Lied | beim Anlegen (app.js:1576), Löschen (app.js:624) |
+| | `audio` (Schlüssel `<liedId>` und `<liedId>#instrumental`) | **hochgeladene Audiodateien als Blob** (Gesangsspur, Instrumental oder Mix; MP3/WAV/AIFF …) | **3–60 MB je Datei** | beim Anlegen (app.js:1550, 1551, 1561) |
+| localStorage, Vorsilbe `gt.` (über `hole`/`merke`, speicher.js:97–111) | `gt.stimme` | gemessene Stimmlage | < 2 KB | nach Stimmtest |
+| | `gt.profil` | Stimmprofil (aus Liedern abgeleitet) | < 5 KB | nach Analyse (app.js:1352) |
+| | `gt.stimmAnalysen` | bis 12 kompakte Stimm-Analysen (app.js:354) | 10–100 KB | je Analyse |
+| | `gt.fortschritt` | {liedId: {teile, stufen}} – abgehakte Teile/Stufen | 1–20 KB | bei jedem Haken (speicher.js:131) |
+| | `gt.verlauf` | Übungsverlauf, bis 400 Einträge (app.js:419) mit Prozent/Teilen | 20–150 KB | nach jeder Übung/Zeile |
+| | `gt.einheitStand` | laufende Übungseinheit (Schritt) | < 2 KB | je Schritt (app.js:1692, 1741, 1770) |
+| | `gt.letztesLied`, `gt.liedHoehe`, `gt.lmTeil`, `gt.trans` | zuletzt geöffnet, Transposition, Teil | Bytes | bei Bedienung |
+| | `gt.einst`, `gt.trainerEin`, `gt.trainerPause`, `gt.warmEin`, `gt.uebFilter`, `gt.kopfhoererGesagt` | Einstellungen, Merker | Bytes | bei Bedienung |
+| Datei-Ausgabe | – | keine Export-Funktion gefunden | – | – |
+
+**Unverzichtbar**: `lieder`, `audio` (die eigenen Dateien – ohne sie keine Mitsing-Wiedergabe/Melodie), `stimme`,
+`profil`, `stimmAnalysen`, `fortschritt`, `verlauf`. Verzichtbar: die übrigen Merker (aber billig mitzunehmen).
+
+**Gefahren**
+- Audio-Blobs sind groß → nicht in die Tabelle, sondern Datei-Speicher (Storage); ohne Audio funktioniert ein Lied
+  noch (Text/Silben/Noten), aber nicht das Mitsingen mit Original → Hochladen ist Pflicht, sonst „verloren“.
+  Die Dateien sind oft fremde, geschützte Aufnahmen → nur privat ablegen, nie teilen/öffentlich verlinken.
+- `merke()` schreibt bei jeder Übung den ganzen `verlauf` (bis 150 KB) neu → für die Cloud entprellen (z. B. 3 s)
+  und nur geänderte Schlüssel senden.
+- Mehrere Tabs: `verlauf`/`fortschritt` werden als Ganzes überschrieben → beim Zusammenführen Einträge vereinen
+  (Verlauf: nach `datum` mischen; Fortschritt: Haken vereinigen), nicht „letzter gewinnt“.
+- Texte in der App: Kopfkommentar „Alles bleibt auf dem Gerät“ (speicher.js:1, app.js:3) und evtl. Hinweise in der
+  Oberfläche ehrlich anpassen.
+
+**Einhängepunkte** (alles in `js/speicher.js`)
+- Bei Änderung sichern: `merke()` (Z. 105), `speichereLied()` (Z. 63), `speichereAudio()` (Z. 82),
+  `loescheLied()` (Z. 72) → Cloud-Warteschlange.
+- Beim Start laden: `hole()` ist **synchron** (localStorage) → Cloud-Stand vor dem ersten `zeige()` holen
+  (app.js:1974 `hashchange` + Erstaufruf) und in localStorage/IndexedDB spiegeln; danach Seite neu zeichnen.
+  `lieder()`/`ladeAudio()` (Z. 47, 90): fehlt ein Lied/Audio lokal → aus der Cloud nachladen (Audio erst beim Öffnen).
+- Einmalige Übernahme: alle `gt.*`-Schlüssel + `lieder.getAll()` + alle `audio`-Schlüssel hochladen, Merker setzen.
+
+**Aufwand**: mittel (≈ 1 Tag) – kleine Werte sehr einfach (ein Engpass), Audio-Upload braucht den gemeinsamen
+Datei-Speicher (siehe Synquenzer-Takes, gleicher Baustein).
+
+---
+
+## 4. Klavier-Lernhilfe (`push/klavier`, ES-Module, kein Service Worker)
+
+**Speicherorte**
+
+| Ort | Schlüssel / Store | Inhalt | Größe | Schreibrate |
+|---|---|---|---|---|
+| IndexedDB `klavier-lernhilfe` v1 | `stuecke` (keyPath `id` = `eigen-<zeit>`) | eigene Stücke: `{id, titel, name, daten, datum, haende?, scan?}`; `daten` = Original-Datei als ArrayBuffer (MusicXML, MXL, MIDI) oder MusicXML-Text aus dem Noten-Scanner; `scan` = {gesamt, sicher, geprueft, markiert[]} | MusicXML 20–500 KB, MIDI 5–100 KB, Grenze 30 MB (`MAX_DATEI`, app.js:132) | beim Laden einer Datei (app.js:148), Hände-Wahl (app.js:187), Scan übernehmen (app.js:359), Löschen (app.js:333) |
+| localStorage / sessionStorage / Cache | – | **nichts** (Tempo, Übungsstand, Einstellungen werden gar nicht gemerkt) | – | – |
+| Noten-Scanner | – | Fotos/PDFs und gelesene Takte nur im Arbeitsspeicher, beim Neuladen weg | – | – |
+| Datei-Ausgabe | Download (app.js:244) | MusicXML/MIDI-Ausgabe | klein | auf Tipp |
+
+**Unverzichtbar**: der Store `stuecke`. Beispiele (`beispiele/*.musicxml`) kommen vom Server.
+
+**Gefahren**: binäre `daten` (MXL = ZIP, MIDI) müssen für eine JSON-Tabelle als Base64 (+33 %) oder als Datei in
+Storage abgelegt werden; MusicXML als Text geht direkt. Sehr seltenes Schreiben, keine Mehr-Tab-Probleme.
+Laufender Scan geht beim Neuladen verloren (heute schon so – wäre ein eigener Wunsch, nicht Teil des Umzugs).
+
+**Einhängepunkte** (app.js:85–92, alle in einem Block)
+- Sichern: `eigenesSpeichern()` (Z. 90), `eigenesLoeschen()` (Z. 92).
+- Laden: `eigeneListe()` (Z. 85) / `eigenesHolen()` (Z. 91) – beim Start Cloud-Liste holen und fehlende Stücke in
+  IndexedDB legen; Aufruf vor `route()` (letzte Zeile app.js).
+- Übernahme: `dbTun('readonly', s => s.getAll())` einmal hochladen.
+
+**Aufwand**: klein (≈ 0,5 Tag).

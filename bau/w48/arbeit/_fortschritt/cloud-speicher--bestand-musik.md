@@ -10,3 +10,6 @@ Ziel: arbeit/speicher/plan-musik.md
 Nächster Schritt: Synquenzer (push/index.html greppen)
 - [x] Synquenzer fertig -> Abschnitt 2 (Cloud existiert schon, nur auf github.io/Synquenzer aktiv; Takes-Audio fehlt)
 Nächster Schritt: Gesangstrainer (push/gesangstrainer/js/speicher.js)
+- [x] Gesangstrainer -> Abschnitt 3 (speicher.js ein Engpass; Audio-Blobs in IDB)
+- [x] Klavier -> Abschnitt 4 (nur IDB klavier-lernhilfe/stuecke)
+Nächster Schritt: The Wall (werkstatt2 SPEICHER, werkstatt3 verlauf.js/ui.js/senden.js), dann Schluss-Abschnitt
