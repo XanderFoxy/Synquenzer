@@ -12,3 +12,4 @@ Notizen: .../arbeit/gral/daten/besondere-instrumente-notizen.md
 - Entscheidung: 10 Kategorien (Handpan als eine: Neotone gral / Mood Pan P-L / Sela Harmony Tipp; Gitarre-mit-Effekten gestrichen). Keine Bilder (nicht prüfbar).
 - NÄCHSTER SCHRITT: JSON per Python-Skript _bau_besondere.py schreiben, prüfen.
 - Teil 1 (K1-K5) geschrieben: _bau_besondere_teil1.py. Nächster: Teil 2 (Taschen-Synth, Handpan, Theremin, Looper, Gesten)
+- FERTIG 29.11.: besondere-instrumente.json (10 Kategorien, 61 KB) per _bau_besondere.py gebaut und mit python3 geprüft (keine Fehler). 3 Kategorien aus_wissen (MIDI-Gitarre, Taschen-Synth, Gesten) -> bei nächster Gelegenheit mit Websuche nachprüfen.
