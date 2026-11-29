@@ -128,7 +128,7 @@ function personWeich(c, nr) {
 /** Motiv/Person: alle Personen oder die angetippte. */
 function teilPerson(c, p) {
   const I = personen(c); if (!I) throw klassenFehlen();
-  if (!I.anzahl) return { maske: leer(c.b, c.h), info: { leer: true, text: 'Keine Person erkannt.' } };
+  if (!I.anzahl) return { maske: leer(c.b, c.h), info: { leer: true, text: 'Keine Person erkannt – für andere Motive „Antippen“ nutzen.' } };
   const nr = p.punkt ? waehlePerson(c, p.punkt) : 0, w = personWeich(c, nr);
   const m = verfeinereKante(zuU8(w, c.b, c.h), c.fuehrung, { haar: true });
   return { maske: m, info: { personen: I.anzahl, nr, text: I.anzahl > 1 && !nr ? `${I.anzahl} Personen erkannt – auf eine tippen, um nur sie zu wählen.` : '' } };
@@ -173,7 +173,7 @@ function teilHaut(c, p) {
   if (sk) for (let i = 0; i < n; i++) if (sk[i] > 0.7 && (!inst || inst[i] > 0.5) && L[i] > 0.06) { saat[i] = 1; ns++; }
   if (ns < 40) {   // ohne Modell (oder Modell fand keine Haut): Gesichter bzw. Tipp
     const pkt = []; if (p.punkt) pkt.push([p.punkt.x, p.punkt.y, 0.012, 0.012]);
-    const gs = p.punkt ? (c.gesichter || []).filter((g) => imGesicht(g, p.punkt, 0.4)) : (c.gesichter || []);
+    const gs = c.gesichter || [];   // ohne Modell: Gesichter + Tipp (ein Tipp auf den Arm nimmt ihn dazu, das Gesicht bleibt)
     for (const g of gs) { const x = g.box; for (const [ux, uy] of [[0.3, 0.6], [0.7, 0.6], [0.5, 0.56]]) pkt.push([x.x + x.b * ux, x.y + x.h * uy, x.b * 0.07, x.h * 0.04]); }   // Wangen + Nase (Stirn nicht: Pony)
     for (const [px, py, rx, ry] of pkt) { const cx = px * b, cy = py * h, RX = Math.max(2, rx * b), RY = Math.max(2, ry * h);
       for (let y = Math.max(0, Math.floor(cy - RY)); y <= Math.min(h - 1, Math.ceil(cy + RY)); y++) for (let x = Math.max(0, Math.floor(cx - RX)); x <= Math.min(b - 1, Math.ceil(cx + RX)); x++) {

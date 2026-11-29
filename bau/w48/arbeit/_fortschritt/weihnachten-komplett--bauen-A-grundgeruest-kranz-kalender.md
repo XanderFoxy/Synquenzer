@@ -12,5 +12,7 @@ Arbeitsordner: scratchpad/arbeit/weihnachten-app/
 - [x] _bau/kalender-layout.js -> _bau/kalender-layout.json (4/6/12 Spalten, lückenlos)
 - [x] index.html (Ansichten, Tab-Leiste, SVG-Symbole)
 - [x] style.css (Look, Kranz-Animationen, Türchen-3D, quer/breit, reduced-motion)
+- [x] app.js (Datum Berlin, Kranz-SVG prozedural, Kalender 3D-Türen, Router, Gerüste Welt/Lieder/Rezepte/Gedichte, Spieluhr MusicXML, ?datum=JJJJ-MM-TT Vorschau)
+- [x] sw.js (VERSION wz-1), manifest.webmanifest, icon.svg; node --check ok
 ## Nächster Schritt
-- app.js (Datum Berlin, Kranz-SVG, Kalender, Router, Gerüste), dann sw.js, manifest, icons, Test
+- PNG-Icons (180/192/512) per Playwright, _bau/test.js schreiben + laufen lassen

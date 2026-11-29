@@ -45,3 +45,10 @@ erotik-ab18.json lesen
 - Wand-Aufsätze Mann: Doxy Masturbator Attachment (Superdrug, evtl. nicht mehr gelistet), Bodywand Stroker Attachment / Bodywand MensWand, "Hummingbird"-Aufsatz (Kopf 5–6 cm prüfen), Master Series Thunder Stroke
 - Satisfyer Men Vibration+: ca. 45–60 €, IPX7, App, Eichel; 15 J Garantie (id.nl) https://www.galaxus.de/en/s17/product/satisfyer-men-vibration-masturbators-23882465 ; https://www.shop-apotheke.at/arzneimittel/upmHT7MF9/satisfyer-men-vibration-mit-app.htm
 - Hot Octopuss: Solo Lux Galaxus https://www.galaxus.de/en/s17/product/hot-octopuss-pulse-solo-lux-masturbators-12412230 ; MediaMarkt CH 108,95 CHF; Saturn Essential https://www.saturn.de/de/product/_hot-octopuss-pulse-solo-essential-masturbator-masturbatoren-mit-vibration-131585990.html ; Pulse Duo Lux Galaxus https://galaxus.de/en/s17/product/hot-pulse-duo-lux-masturbators-13687612
+## Notizen (Zwischenstand 6) – Recherche abgeschlossen
+- E-Stim Systems 2B (Watford UK): 2 isolierte Kanäle, 17 Modi, 9V-Block, opt. Netzteil +30 %, PC-Link/Firmware, Lifetime Guarantee; ProPack eBay UK 427 £; US 351–418 USD
+- Mystim Cluster Buster: Steuereinheit + Funk-Empfänger, 8 Kanäle/Einstellungen, 12 Stim- + 5 Beckenbodenprog., 10 Stufen, weitere Empfänger zukaufbar, ca. 165 €
+- ElectraStim Prestige ElectraLoops: 2 unipolare Metallschlaufen, verstellbar (Alu), 65–138 USD. Flick EM60 = Einsteiger, 1 Kanal. https://www.erotictradeonly.com/in-the-loop-electrastim-unveils-prestige-electraloops/
+- Doxy Die Cast 3R: UVP 147,99 £, ~1 h auf höchster Stufe, Laden ca. 4 h (USB)
+## Plan JSON: 6 Kategorien: estim-steuergeraete, estim-elektroden-mann (inkl. Jack Socket), estim-leitgel, wand-extrem-stark, oszillation-penis, reizstrom-sicherheit (typ pflicht)
+## Nächster Schritt: JSON schreiben -> python3 prüfen

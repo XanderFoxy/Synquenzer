@@ -435,7 +435,7 @@
     }).catch(function () { return null; });
   }
   function zeigeTuerInhalt(n) {
-    var t = kalDaten.tuerchen[n - 1], art = ART[t.art] || ART.wissen, T = heute();
+    var t = kalDaten.tuerchen[n - 1], art = ART[t.art] || ART.wissen;
     var html = '<div class="blatt-kopf"><span class="kk-symbol">' + ico(art.ico) + '</span><div><span class="marke">' + n + '. Dezember · ' + art.name + '</span>' +
       '<h2 id="blatt-titel">' + esc(t.titel) + '</h2></div></div>' + '<p>' + esc(t.inhalt) + '</p>';
     if (t.loesung) html += '<button class="knopf leise" type="button" id="loesung-knopf">' + ico('i-frage') + 'Lösung zeigen</button><div class="loesung" id="loesung" hidden><ol>' + t.loesung.map(function (l) { return '<li>' + esc(l) + '</li>'; }).join('') + '</ol></div>';
@@ -460,7 +460,6 @@
       }).catch(function () {});
     });
     if (t.lied) liedFinden(t.lied).then(function (l) { var k = $('#lied-knopf'); if (k && l) k.href = '#lieder/' + encodeURIComponent(l.id); });
-    void T;
   }
 
   // ---------- Blatt ----------

@@ -42,3 +42,8 @@
 - Tapiokaperlen: Asiamarkt 454 g ~3,20 € (Wolt Köln); 1 kg online ~12 €; klassische 15–40 min, Instant ~5 min
 ## Fast-Food-Preise
 - Big Mac je Filiale 5,99–8,39 € (Umfrage 1367 Restaurants, ms-aktuell 02.11.2026) https://ms-aktuell.de/welt/big-mac-preise-02-11-2026/ ; Menüs an anderer Kette ~12–13 € (11/2025); Preise Systemgastro 2020–25 +43–44 % https://www.zdfheute.de/panorama/doener-burger-preiskrise-rindfleisch-100.html
+## Weitere
+- Dicke heiße Schokolade: Speisestärke als Binder, Dip-Konsistenz für Churros https://carolinescooking.com/spanish-hot-chocolate
+- Croffle: Herkunft umstritten (Irland/USA), in Seoul populär -> NICHT "aus Korea erfunden" behaupten https://en.wikipedia.org/wiki/Croffle ; https://www.mentalfloss.com/food/croffle-croissant-waffle-hybrid-food
+- Dosenteig-Donuts: Loch mit Flaschendeckel, Öl ~175 °C, 45–60 s/Seite nach Farbe, nicht überladen https://insanelygoodrecipes.com/canned-biscuit-donuts/
+- Preise: Brötchenteig Dose 1,69–2,29 € (Angebote 08/2026); Popcornmais 1 kg 2,38–6,58 € (500 g 1,89–1,99 €) https://www.monsterdealz.de/magazin/popcorn-selber-machen ; Pizzateig Kühlregal 400 g ~0,75–3,59 € (Bio 2,49–3,59); Tortillas 8 St. 1,19 € Discounter, Marke 6 St. ~4 €; Pizzateig-Test test.de https://www.test.de/Pizzateig-im-Test-Fertiger-Teig-ist-eine-gute-Alternative-5736128-0/

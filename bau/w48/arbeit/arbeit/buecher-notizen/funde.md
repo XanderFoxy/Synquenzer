@@ -12,3 +12,6 @@
 11. "Trickkiste: 1000 Langeweile-Killer-Tips", ISBN 9783473518197 (Ravensburger, Lizenz Loewe Bindlach), 251 S., Jahr offen.
 12. STARK: de.wikipedia Micky_Maus_(Zeitschrift), Abschnitt Beilagen/Sammelkarten: "Das schlaue Buch" 1. Serie MM 27/1994-24/1996 (Sammelkarten ca. 8,5x11,5 cm); "Das schlaue Buch - Survival" 2. Serie MM 24/1997-5/1998 mit eigenem Sammelordner als Beilage + redaktionelle Beitraege; "Detektive - Das Handbuch" 12-23/1998; "Das schlaue Buch 2000" 12-28/2000 (Ausschneideseiten, 4 Abschnitte je Heft); "Das neue schlaue Buch" 18/2001-31/2001 Karteikarten fuer Sammelordner. Ausserdem jaehrlich Survival-/Abenteuer-Set-Beilagen. URL https://de.wikipedia.org/wiki/Micky_Maus_(Zeitschrift)#Sammelkarten
 13. Humboldt-Taschenbuch: seit 1953, ab 1970er Langenscheidt, Ratgeber fuer Erwachsene (de.wikipedia Humboldt_Verlag). Kiosk nicht belegt.
+14. en.wikipedia Junior_Woodchucks: "Il Manuale delle Giovani Marmotte" Mondadori, 7 Baende 1969-1974, Tipps/Rat/Allgemeinbildung, in mehrere Sprachen uebersetzt. Dt. Ausgabe nicht belegt.
+15. Dangerous Book for Boys dt.: cbj 24.09.2007 "Das einzig wahre Handbuch fuer Vaeter und ihre Soehne" (penguin.de 9783570133613), TB cbj 2009 ISBN 978-3-570-22046-7, 296 S.
+16. Ankowitsch: "Dr. Ankowitschs Illustriertes Hausbuch" Eichborn 2006, 176 S. (eBay-Angebot); Kleines Universal-Handbuch unbelegt.

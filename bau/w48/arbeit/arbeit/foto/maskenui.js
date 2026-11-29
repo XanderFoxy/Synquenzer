@@ -309,7 +309,9 @@ export function maskenUI(ctx) {
       s.nr = nr;
       app.aendere((d) => { d.schritte.push(s); return d; }, { name: s.name });
       MERK.aktiv = s.id; MERK.teil = 0; werkzeug = WZ_ID[id].zug === 'pinsel' ? { id, modus: 'plus', ziel: s.id } : null;
-      MERK.sicht = WZ_ID[id].auto ? 'anpassen' : 'auswahl';
+      // Auswahl zeigen, wenn noch etwas anzutippen ist (nichts gefunden, mehrere Personen, Haut ohne Modell)
+      const inf = r.teile[0]?.info || {};
+      MERK.sicht = WZ_ID[id].auto && !inf.leer && !(inf.personen > 1) && !inf.ohneModell ? 'anpassen' : 'auswahl';
       meldeInfo(r); baue(); blitze();
       if (vor) ctx.meldung(`${WZ_ID[id].titel}: ${vor.titel} – mit „Anpassen“ fein einstellen`);
     } });
@@ -549,7 +551,7 @@ export function maskenUI(ctx) {
     const a = el('[data-a]')?.dataset.a; if (!a) return;
     const s = aktiv();
     if (a === 'neu') { MERK.aktiv = null; werkzeug = null; ui.maskeAus(); zeigen.an = false; baue(); }
-    else if (a === 'abbrechen') { werkzeug = null; baue(); }
+    else if (a === 'abbrechen') { const malte = werkzeug?.id === 'pinsel' && aktiv(); werkzeug = null; if (malte) MERK.sicht = 'anpassen'; baue(); }
     else if (a === 'weg' && s) { ui.maskeAus(); zeigen.an = false; const alt = s.maske.rasterId; app.aendere((d) => { d.schritte = d.schritte.filter((x) => x.id !== s.id); return d; }, { name: `${titelVon(s)} löschen` }); aufraeumenRaster(alt); MERK.aktiv = masken().slice(-1)[0]?.id || null; baue(); }
     else if ((a === 'verfeinern' || a === 'umkehren') && s && v2(s)) aendereMaske(s.id, (r) => { r[a] = !r[a]; }, { name: `${titelVon(s)}: ${a === 'verfeinern' ? 'Kante verfeinern' : 'Umkehren'}`, danach: () => baue() });
     else if (a === 'pkante' && s) { const i = MERK.teil; aendereMaske(s.id, (r) => { r.teile[i].params = { ...r.teile[i].params, kante: !r.teile[i].params?.kante }; }, { name: 'Kanten folgen', danach: () => baue() }); }

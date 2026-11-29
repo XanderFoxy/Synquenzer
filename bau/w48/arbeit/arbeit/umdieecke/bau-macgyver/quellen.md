@@ -32,3 +32,9 @@
 - Wässern/Stärke abspülen, gut trocknen, festkochend; Acrylamid: Ofen max 200 °C (Umluft 180), nicht zu braun, Kartoffeln nicht im Kühlschrank https://www.oekotest.de/essen-trinken/knusprige-pommes-selber-machen-vier-entscheidende-tipps_12991_1.html ; Spektrum Pommeskruste https://www.spektrum.de/kolumne/eine-prise-chemie-die-wahre-funktion-der-pommeskruste/2304955 ; Bosch Stärke bestäuben https://www.bosch-home.com/de/bosch-erleben/magazin/lecker-kochen/pommes-knusprig-machen
 ## Sodabrot
 - Natron als Trieb + Buttermilch (Säure), kompakte Krume https://en.wikipedia.org/wiki/Soda_bread ; Utopia https://utopia.de/ratgeber/sodabrot-irisches-rezept-ohne-hefe
+## Preise 2026
+- Butter Eigenmarke 250 g: März 2026 1,19 € (dpa via Lebensmittelpraxis) https://lebensmittelpraxis.de/handel-aktuell/47929-preise-steigen-butter-kostet-wieder-1-19-euro.html ; Okt 2026 Butter/Molkerei gesunken, Eier teurer https://lebensmittelpraxis.de/handel-aktuell/zentrale-management/50313-verbraucherpreise-inflation-sinkt-im-oktober-auf-2-8-prozent-energiepreise-bleiben-das-problem.html
+## Waffeln
+- Mineralwasser statt Teil Milch -> knuspriger (weniger Fett, Kohlensäure); Eiweiß steif unterheben; Eisen mit Öl einstreichen; auf Gitter abkühlen https://www.fuersie.de/kochen-backen/knusprige-waffeln-die-besten-tipps-13601.html ; https://www.lecker.de/waffelteig-so-geht-das-einfache-grundrezept-50352.html ; Bubble-Waffeln brauchen Spezialeisen https://www.rewe.de/rezepte/bubblewaffles/
+## Eischnee
+- Fett/Eigelbspuren verhindern Schnee; Säure+Salz stabilisieren; Schüssel fettfrei https://www.lecker.de/eischnee-schlagen-so-gehts-schritt-fuer-schritt-49558.html ; https://www.rewe.de/ernaehrung/eischnee ; Kupferschüssel nicht belegt
