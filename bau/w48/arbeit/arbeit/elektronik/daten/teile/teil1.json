@@ -1,0 +1,536 @@
+[
+  {
+    "id": "sicherheit-zuerst",
+    "modul": "A",
+    "titel": "Sicherheit zuerst",
+    "ziel": "Du weißt, welche Teile eines Geräts gefährlich sind und wie du sicher arbeitest.",
+    "erklaerung": "Elektronik selbst zu reparieren ist gut lernbar – wenn man weiß, wo die Gefahr sitzt. Am gefährlichsten ist die Netzspannung aus der Steckdose: 230 Volt Wechselspannung. Fließt Strom durch den Körper, kann schon ein kleiner Strom das Herz aus dem Takt bringen. Auch ein ausgestecktes Gerät ist nicht automatisch harmlos: Große Elektrolytkondensatoren (Elkos) im Netzteil können ihre Ladung noch lange halten. Und die Hintergrundbeleuchtung älterer Displays wird oft von einem kleinen Wandler (Inverter) mit mehreren hundert Volt versorgt. Darum gelten in diesem Kurs drei feste Regeln: Wir arbeiten nur an ausgesteckten Geräten. Den Netzteil-Bereich und den Inverter fassen wir nicht an und öffnen sie nicht. Spannung messen üben wir nur an Batterien und an Schaltungen mit Kleinspannung. Profis arbeiten nach festen Sicherheitsregeln (freischalten, gegen Wiedereinschalten sichern, Spannungsfreiheit feststellen und mehr) – dafür haben sie Ausbildung und passende Prüfgeräte. Alles, was die Netzseite betrifft, gehört deshalb in eine Fachwerkstatt.",
+    "merksatz": "Ausstecken ist Pflicht – Netzteil und Inverter bleiben tabu.",
+    "interaktiv": {
+      "typ": "fehler-finden",
+      "titel": "Gefahrenzonen-Karte",
+      "ablauf": "Eine gezeichnete Geräteplatine mit Zonen: Netzanschluss, Netzteil mit großem Elko, Inverter für das Hintergrundlicht, Logik-Teil, Tasten. Der Spieler tippt jede Zone an und entscheidet: sicher (grün) oder tabu (rot). Bei jeder Antwort erscheint kurz, warum. Ziel: alle roten Zonen finden, ohne eine grüne falsch einzustufen.",
+      "daten": {
+        "zonen": [
+          {"name": "Netzkabel und Netzbuchse", "tabu": true},
+          {"name": "Netzteil mit großem Elko", "tabu": true},
+          {"name": "Inverter fürs Hintergrundlicht", "tabu": true},
+          {"name": "Logik-Platine (Kleinspannung)", "tabu": false},
+          {"name": "Tastenplatine", "tabu": false},
+          {"name": "Batteriefach", "tabu": false}
+        ]
+      }
+    },
+    "quiz": [
+      {
+        "frage": "Du hast ein Gerät gerade ausgesteckt. Ist das Netzteil jetzt ungefährlich?",
+        "antworten": ["Ja, sofort", "Nein, große Elkos können noch geladen sein", "Ja, wenn der Schalter auf Aus steht", "Nur bei Geräten mit Akku"],
+        "richtig": 1,
+        "erklaerung": "Elkos speichern Ladung. Im Netzteil können sie nach dem Ausstecken noch gefährlich geladen sein – deshalb bleibt der Bereich tabu."
+      },
+      {
+        "frage": "Welche Bereiche fasst du in diesem Kurs nicht an?",
+        "antworten": ["Tasten und Batteriefach", "Netzteil und Inverter der Hintergrundbeleuchtung", "Schrauben am Gehäuse", "Die Logik-Platine"],
+        "richtig": 1,
+        "erklaerung": "Im Netzteil liegt Netzspannung an, im Inverter entstehen mehrere hundert Volt. Beides gehört in die Fachwerkstatt."
+      },
+      {
+        "frage": "Wo übst du das Messen von Spannung am besten?",
+        "antworten": ["An der Steckdose", "Im laufenden Netzteil", "An Batterien und Schaltungen mit Kleinspannung", "Am Inverter"],
+        "richtig": 2,
+        "erklaerung": "Batterien und kleine Batterie-Schaltungen sind ideal zum Üben: Man lernt alles Wichtige ohne Lebensgefahr."
+      }
+    ],
+    "sicherheit": {
+      "stufe": "gefahr",
+      "text": "Netzspannung (230 V) und Hochspannung können tödlich sein. Nie an eingesteckten Netzgeräten arbeiten. Elkos im Netzteil nicht selbst entladen oder kurzschließen, Netzteil und Inverter nicht öffnen. Bei Fehlern auf der Netzseite: Fachwerkstatt oder Elektrofachkraft."
+    },
+    "quellen": [
+      {"titel": "Wikipedia: Fünf Sicherheitsregeln", "url": "https://de.wikipedia.org/wiki/Fünf_Sicherheitsregeln"},
+      {"titel": "Wikipedia: Stromunfall", "url": "https://de.wikipedia.org/wiki/Stromunfall"},
+      {"titel": "Wikipedia: Netzspannung", "url": "https://de.wikipedia.org/wiki/Netzspannung"},
+      {"titel": "Wikipedia: Elektrofachkraft", "url": "https://de.wikipedia.org/wiki/Elektrofachkraft"}
+    ],
+    "dauer_min": 6,
+    "stufe": 1
+  },
+  {
+    "id": "stromkreis",
+    "modul": "A",
+    "titel": "Der Stromkreis",
+    "ziel": "Du verstehst, dass Strom nur in einem geschlossenen Kreis fließt.",
+    "erklaerung": "Strom braucht einen Rundweg. Er startet an der Quelle (zum Beispiel einer Batterie), läuft durch eine Leitung zum Verbraucher (zum Beispiel einer Lampe) und kehrt durch eine zweite Leitung zur Quelle zurück. Ist der Weg irgendwo unterbrochen, fließt nirgends Strom – genau das macht ein Schalter: Er öffnet oder schließt den Kreis. Ein guter Vergleich ist ein Wasserkreislauf mit Pumpe: Die Pumpe ist die Batterie, die Rohre sind die Leitungen, ein Wasserrad ist die Lampe. In Geräten heißt der gemeinsame Rückweg meist Masse (englisch GND). Viele Teile hängen daran, deshalb misst man oft gegen Masse. Übrigens: Auf Plänen zeigt der Strompfeil von Plus nach Minus (technische Stromrichtung). Die Elektronen selbst wandern andersherum – für das Reparieren spielt das kaum eine Rolle.",
+    "merksatz": "Kein geschlossener Kreis, kein Strom.",
+    "interaktiv": {
+      "typ": "schaltplan-puzzle",
+      "titel": "Kreis schließen",
+      "ablauf": "Batterie, Schalter, Lampe und zwei lose Drahtenden liegen auf dem Bildschirm. Der Spieler zieht die Drähte an die richtigen Anschlüsse. Ist der Kreis geschlossen und der Schalter an, leuchtet die Lampe und kleine Punkte wandern als Strom durch den Draht. Zweite Stufe: einen Draht absichtlich lösen und sehen, dass alles stoppt."
+    },
+    "quiz": [
+      {
+        "frage": "Was passiert, wenn der Stromkreis an einer Stelle unterbrochen ist?",
+        "antworten": ["Nur der Teil hinter der Lücke ist aus", "Es fließt überall kein Strom", "Der Strom wird stärker", "Die Batterie lädt sich auf"],
+        "richtig": 1,
+        "erklaerung": "In einem einfachen Kreis gibt es nur einen Weg. Ist er unterbrochen, steht der Strom überall still."
+      },
+      {
+        "frage": "Was ist mit Masse (GND) in einem Gerät gemeint?",
+        "antworten": ["Das Gewicht des Geräts", "Der gemeinsame Rückweg und Bezugspunkt der Schaltung", "Die Netzspannung", "Ein besonders dickes Kabel"],
+        "richtig": 1,
+        "erklaerung": "Masse ist der gemeinsame Bezugspunkt. Spannungen in einem Gerät gibt man meist gegen Masse an."
+      },
+      {
+        "frage": "Was macht ein Schalter im Stromkreis?",
+        "antworten": ["Er erzeugt Strom", "Er speichert Strom", "Er öffnet oder schließt den Kreis", "Er wandelt Gleich- in Wechselstrom"],
+        "richtig": 2,
+        "erklaerung": "Ein Schalter ist eine Lücke, die man öffnen und schließen kann."
+      }
+    ],
+    "sicherheit": null,
+    "quellen": [
+      {"titel": "Wikipedia: Stromkreis", "url": "https://de.wikipedia.org/wiki/Stromkreis"},
+      {"titel": "Wikipedia: Masse (Elektronik)", "url": "https://de.wikipedia.org/wiki/Masse_(Elektronik)"},
+      {"titel": "Wikipedia: Elektrische Stromrichtung", "url": "https://de.wikipedia.org/wiki/Elektrische_Stromrichtung"}
+    ],
+    "dauer_min": 4,
+    "stufe": 1
+  },
+  {
+    "id": "spannung",
+    "modul": "A",
+    "titel": "Spannung – der Druck",
+    "ziel": "Du weißt, was Spannung ist, in welcher Einheit man sie angibt und welche Werte typisch sind.",
+    "erklaerung": "Spannung ist der Antrieb für den Strom – im Wasserbild der Druck, den die Pumpe erzeugt. Sie wird in Volt (V) angegeben und herrscht immer zwischen zwei Punkten, zum Beispiel zwischen Plus und Minus einer Batterie. Darum misst man Spannung auch immer mit zwei Messspitzen an zwei Punkten. Typische Werte: Eine Mignon-Batterie hat etwa 1,5 V, ein Batterieblock 9 V, ein USB-Anschluss 5 V. In Geräten arbeiten digitale Chips oft mit 5 V oder 3,3 V, Verstärker auch mit höheren Werten. Die Steckdose liefert 230 V – das ist ein ganz anderer, lebensgefährlicher Bereich. Als Kleinspannung gelten bis 50 V Wechselspannung beziehungsweise 120 V Gleichspannung. Für unsere Übungen bleiben wir weit darunter, bei Batteriespannungen.",
+    "merksatz": "Spannung herrscht zwischen zwei Punkten – und wird in Volt gemessen.",
+    "interaktiv": {
+      "typ": "sortieren",
+      "titel": "Spannungs-Leiter",
+      "ablauf": "Karten mit Spannungsquellen (Mignon-Batterie, Knopfzelle, USB, 9-V-Block, Autobatterie, Steckdose) werden auf einer Leiter von klein nach groß sortiert. Danach färbt der Spieler jede Stufe: Übungsbereich, Vorsicht, tabu. Die Steckdose landet auf Rot – mit kurzer Erklärung.",
+      "daten": {
+        "karten": [
+          {"name": "Knopfzelle (Lithium)", "volt": 3},
+          {"name": "Mignon-Batterie", "volt": 1.5},
+          {"name": "USB-Anschluss", "volt": 5},
+          {"name": "Batterieblock", "volt": 9},
+          {"name": "Autobatterie", "volt": 12},
+          {"name": "Steckdose", "volt": 230}
+        ]
+      }
+    },
+    "quiz": [
+      {
+        "frage": "In welcher Einheit wird Spannung angegeben?",
+        "antworten": ["Ampere", "Ohm", "Volt", "Watt"],
+        "richtig": 2,
+        "erklaerung": "Spannung wird in Volt (V) angegeben, benannt nach Alessandro Volta."
+      },
+      {
+        "frage": "Warum braucht man zum Spannungsmessen zwei Messspitzen?",
+        "antworten": ["Damit es schneller geht", "Weil Spannung immer zwischen zwei Punkten herrscht", "Weil eine Spitze nur für Wechselspannung ist", "Man braucht nur eine"],
+        "richtig": 1,
+        "erklaerung": "Spannung ist ein Unterschied zwischen zwei Punkten – deshalb misst man immer an zwei Stellen."
+      },
+      {
+        "frage": "Welche Spannung liefert ein USB-Anschluss üblicherweise?",
+        "antworten": ["1,5 V", "5 V", "12 V", "230 V"],
+        "richtig": 1,
+        "erklaerung": "Standard-USB liefert 5 V. Schnellladegeräte können nach Absprache mit dem Gerät auch mehr liefern."
+      }
+    ],
+    "sicherheit": {
+      "stufe": "achtung",
+      "text": "Die Steckdose (230 V) ist kein Übungsobjekt. Spannung messen nur an Batterien und Kleinspannung."
+    },
+    "quellen": [
+      {"titel": "Wikipedia: Elektrische Spannung", "url": "https://de.wikipedia.org/wiki/Elektrische_Spannung"},
+      {"titel": "Wikipedia: Kleinspannung", "url": "https://de.wikipedia.org/wiki/Kleinspannung"},
+      {"titel": "Wikipedia: Batterie (Elektrotechnik)", "url": "https://de.wikipedia.org/wiki/Batterie_(Elektrotechnik)"}
+    ],
+    "dauer_min": 4,
+    "stufe": 1
+  },
+  {
+    "id": "strom",
+    "modul": "A",
+    "titel": "Strom – wie viel fließt",
+    "ziel": "Du weißt, was Stromstärke ist und warum schon kleine Ströme im Körper gefährlich sind.",
+    "erklaerung": "Strom ist die Menge an Ladung, die pro Sekunde durch eine Leitung fließt – im Wasserbild die Wassermenge pro Sekunde. Die Einheit ist Ampere (A), in der Elektronik oft Milliampere (mA): 1 A sind 1000 mA. Eine kleine Leuchtdiode braucht zum Beispiel etwa 5 bis 20 mA, ein Smartphone beim Laden um die 1 bis 2 A. Wichtig: In einem einfachen Kreis ist der Strom an jeder Stelle gleich groß – er wird nicht unterwegs verbraucht, sondern gibt nur Energie ab. Für Menschen entscheidet der Strom durch den Körper über die Gefahr. Schon wenige Dutzend Milliampere Wechselstrom können lebensgefährlich sein. Deshalb schalten Fehlerstrom-Schutzschalter im Haushalt meist schon bei 30 mA Fehlerstrom ab.",
+    "merksatz": "Spannung drückt, Strom fließt – gemessen in Ampere.",
+    "interaktiv": {
+      "typ": "regler",
+      "titel": "Strom sichtbar machen",
+      "ablauf": "Ein Kreis mit Batterie und Lampe. Ein Regler verändert die Spannung, die Lampe wird heller und die Strompunkte im Draht bewegen sich dichter. Eine Anzeige zeigt mA. Zweiter Teil: an drei Stellen im Kreis ein virtuelles Strommessgerät einsetzen – überall derselbe Wert."
+    },
+    "quiz": [
+      {
+        "frage": "Wie viele Milliampere sind 0,5 Ampere?",
+        "antworten": ["5 mA", "50 mA", "500 mA", "5000 mA"],
+        "richtig": 2,
+        "erklaerung": "1 A sind 1000 mA, also sind 0,5 A genau 500 mA."
+      },
+      {
+        "frage": "Ist der Strom in einem einfachen Kreis vor der Lampe größer als dahinter?",
+        "antworten": ["Ja, die Lampe verbraucht Strom", "Nein, er ist überall gleich groß", "Nur bei Wechselstrom", "Nur wenn die Lampe kaputt ist"],
+        "richtig": 1,
+        "erklaerung": "Der Strom wird nicht verbraucht. Die Lampe nimmt Energie auf, die Ladungsmenge pro Sekunde bleibt überall gleich."
+      },
+      {
+        "frage": "Bei welchem Fehlerstrom schalten Fehlerstrom-Schutzschalter im Haushalt meist ab?",
+        "antworten": ["3 A", "300 mA", "30 mA", "3 mA"],
+        "richtig": 2,
+        "erklaerung": "Üblich sind 30 mA – weil schon solche kleinen Ströme durch den Körper gefährlich sein können."
+      }
+    ],
+    "sicherheit": null,
+    "quellen": [
+      {"titel": "Wikipedia: Elektrische Stromstärke", "url": "https://de.wikipedia.org/wiki/Elektrische_Stromstärke"},
+      {"titel": "Wikipedia: Fehlerstrom-Schutzschalter", "url": "https://de.wikipedia.org/wiki/Fehlerstromschutzschalter"},
+      {"titel": "Wikipedia: Stromunfall", "url": "https://de.wikipedia.org/wiki/Stromunfall"}
+    ],
+    "dauer_min": 4,
+    "stufe": 1
+  },
+  {
+    "id": "widerstand",
+    "modul": "A",
+    "titel": "Widerstand – die Engstelle",
+    "ziel": "Du verstehst, was elektrischer Widerstand bewirkt und in welcher Einheit man ihn angibt.",
+    "erklaerung": "Widerstand bremst den Strom – wie eine Engstelle im Wasserrohr. Er wird in Ohm (Ω) angegeben; große Werte schreibt man als Kiloohm (kΩ, tausend Ohm) oder Megaohm (MΩ, eine Million Ohm). Kupferdraht hat sehr wenig Widerstand, deshalb nimmt man ihn für Leitungen. Kunststoff, Glas oder Luft haben riesige Widerstände – sie isolieren. Dazwischen gibt es das Bauteil Widerstand: Es wird absichtlich eingebaut, um Ströme zu begrenzen oder Spannungen einzustellen. Was ein Widerstand an Energie bremst, wird zu Wärme. Ein langer, dünner Draht hat übrigens mehr Widerstand als ein kurzer, dicker – deshalb werden sehr dünne Kabel bei großen Strömen warm.",
+    "merksatz": "Widerstand bremst Strom und macht daraus Wärme.",
+    "interaktiv": {
+      "typ": "regler",
+      "titel": "Draht-Labor",
+      "ablauf": "Ein Draht mit drei Reglern: Länge, Dicke, Material (Kupfer, Eisen, Konstantan). Der Widerstandswert ändert sich live, eine Lampe im Kreis wird heller oder dunkler, der Draht färbt sich bei viel Strom warm (nur Farbe/Deckkraft animieren)."
+    },
+    "quiz": [
+      {
+        "frage": "Wie viel Ohm sind 4,7 kΩ?",
+        "antworten": ["47 Ω", "470 Ω", "4700 Ω", "4,7 Millionen Ω"],
+        "richtig": 2,
+        "erklaerung": "Kilo heißt tausend: 4,7 × 1000 = 4700 Ω."
+      },
+      {
+        "frage": "Welcher Draht hat mehr Widerstand?",
+        "antworten": ["Kurz und dick", "Lang und dünn", "Beide gleich", "Das hängt nur von der Farbe ab"],
+        "richtig": 1,
+        "erklaerung": "Länge erhöht den Widerstand, ein größerer Querschnitt senkt ihn."
+      },
+      {
+        "frage": "Was passiert mit der Energie, die ein Widerstand bremst?",
+        "antworten": ["Sie verschwindet", "Sie wird zu Wärme", "Sie wird in der Batterie gespeichert", "Sie wird zu Licht"],
+        "richtig": 1,
+        "erklaerung": "Ein Widerstand wandelt elektrische Energie in Wärme um. Deshalb haben Widerstände eine maximale Belastbarkeit."
+      }
+    ],
+    "sicherheit": null,
+    "quellen": [
+      {"titel": "Wikipedia: Elektrischer Widerstand", "url": "https://de.wikipedia.org/wiki/Elektrischer_Widerstand"},
+      {"titel": "Wikipedia: Widerstand (Bauelement)", "url": "https://de.wikipedia.org/wiki/Widerstand_(Bauelement)"}
+    ],
+    "dauer_min": 4,
+    "stufe": 1
+  },
+  {
+    "id": "ohmsches-gesetz",
+    "modul": "A",
+    "titel": "Das Ohmsche Gesetz",
+    "ziel": "Du kannst Spannung, Strom oder Widerstand ausrechnen, wenn du zwei davon kennst.",
+    "erklaerung": "Spannung, Strom und Widerstand hängen fest zusammen: U = R × I. U ist die Spannung in Volt, R der Widerstand in Ohm, I der Strom in Ampere. Umgestellt gilt I = U ÷ R und R = U ÷ I. Eine Merkhilfe ist das Dreieck: U steht oben, R und I unten. Halte den gesuchten Wert zu – was übrig bleibt, ist die Rechnung. Beispiel: Eine 9-V-Batterie an einem Widerstand von 450 Ω ergibt I = 9 ÷ 450 = 0,02 A, also 20 mA. Beim Reparieren ist das Gesetz ein Werkzeug: Kennt man den Widerstand und misst die Spannung daran, weiß man den Strom – ganz ohne den Kreis aufzutrennen. Achtung bei Einheiten: Rechnet man mit kΩ und mA, kommt direkt Volt heraus (1 kΩ × 1 mA = 1 V).",
+    "merksatz": "U = R × I – zwei kennen, den dritten rechnen.",
+    "interaktiv": {
+      "typ": "regler",
+      "titel": "Ohm-Regler",
+      "ablauf": "Drei Regler für U, R und I. Der Spieler tippt auf ein Schloss, um einen Wert festzuhalten; verändert er einen zweiten, rechnet sich der dritte live mit. Darunter ein Dreieck, in dem der gesuchte Wert aufleuchtet. Danach fünf Rechenaufgaben mit Eingabefeld und Lösungsweg.",
+      "daten": {
+        "aufgaben": [
+          {"gegeben": "U = 12 V, R = 4 Ω", "gesucht": "I", "loesung": "3 A"},
+          {"gegeben": "U = 5 V, I = 20 mA", "gesucht": "R", "loesung": "250 Ω"},
+          {"gegeben": "R = 1 kΩ, I = 10 mA", "gesucht": "U", "loesung": "10 V"},
+          {"gegeben": "U = 9 V, R = 450 Ω", "gesucht": "I", "loesung": "20 mA"},
+          {"gegeben": "U = 3,3 V, I = 1 mA", "gesucht": "R", "loesung": "3,3 kΩ"}
+        ]
+      }
+    },
+    "quiz": [
+      {
+        "frage": "12 V liegen an 4 Ω. Wie groß ist der Strom?",
+        "antworten": ["48 A", "3 A", "0,33 A", "16 A"],
+        "richtig": 1,
+        "erklaerung": "I = U ÷ R = 12 ÷ 4 = 3 A."
+      },
+      {
+        "frage": "Durch einen 1-kΩ-Widerstand fließen 5 mA. Welche Spannung liegt an ihm?",
+        "antworten": ["0,5 V", "5 V", "50 V", "200 V"],
+        "richtig": 1,
+        "erklaerung": "U = R × I = 1000 Ω × 0,005 A = 5 V. Kurz: kΩ × mA ergibt direkt Volt."
+      },
+      {
+        "frage": "Ein Bauteil soll an 5 V genau 20 mA ziehen. Welcher Widerstand passt?",
+        "antworten": ["100 Ω", "250 Ω", "1 kΩ", "4 Ω"],
+        "richtig": 1,
+        "erklaerung": "R = U ÷ I = 5 ÷ 0,02 = 250 Ω."
+      }
+    ],
+    "sicherheit": null,
+    "quellen": [
+      {"titel": "Wikipedia: Ohmsches Gesetz", "url": "https://de.wikipedia.org/wiki/Ohmsches_Gesetz"},
+      {"titel": "Wikipedia (engl.): Ohm's law", "url": "https://en.wikipedia.org/wiki/Ohm%27s_law"}
+    ],
+    "dauer_min": 8,
+    "stufe": 1
+  },
+  {
+    "id": "leistung",
+    "modul": "A",
+    "titel": "Leistung und Wärme",
+    "ziel": "Du kannst ausrechnen, wie viel Leistung ein Bauteil umsetzt, und weißt, warum Bauteile eine Belastungsgrenze haben.",
+    "erklaerung": "Leistung sagt, wie viel Energie pro Sekunde umgesetzt wird. Einheit ist Watt (W). Die Grundformel lautet P = U × I. Mit dem Ohmschen Gesetz gibt es zwei weitere Formen: P = I² × R und P = U² ÷ R. Beispiel: Ein Gerät zieht an 12 V einen Strom von 2 A – das sind 24 W. In Widerständen, Reglern und Transistoren wird diese Leistung zu Wärme. Jedes Bauteil hält nur eine bestimmte Leistung aus. Kleine Widerstände sind oft für 0,25 W gebaut. Liegt an einem 100-Ω-Widerstand eine Spannung von 5 V, fließen 50 mA, und er setzt genau 0,25 W um – das ist schon die Grenze, ein Widerstand für 0,5 W wäre die bessere Wahl. Verfärbte Platinenstellen oder angekokelte Widerstände in alten Geräten zeigen, dass dort jahrelang zu viel Wärme war – ein guter Hinweis bei der Fehlersuche.",
+    "merksatz": "P = U × I – und jede Leistung wird irgendwo zu Wärme.",
+    "interaktiv": {
+      "typ": "regler",
+      "titel": "Hitze-Ampel",
+      "ablauf": "Ein Widerstand mit wählbarer Belastbarkeit (0,25 W, 0,5 W, 1 W) an einer einstellbaren Spannung. Der Spieler verändert Spannung und Widerstandswert; die berechnete Leistung erscheint, und der Widerstand färbt sich von normal über warm bis zu überlastet (nur Farbwechsel). Ziel: für drei Aufgaben die passende Belastbarkeit wählen."
+    },
+    "quiz": [
+      {
+        "frage": "Ein Gerät zieht an 12 V einen Strom von 2 A. Wie groß ist die Leistung?",
+        "antworten": ["6 W", "14 W", "24 W", "144 W"],
+        "richtig": 2,
+        "erklaerung": "P = U × I = 12 V × 2 A = 24 W."
+      },
+      {
+        "frage": "An einem 100-Ω-Widerstand liegen 10 V. Reicht ein Widerstand mit 0,25 W?",
+        "antworten": ["Ja, locker", "Nein, er müsste 1 W aushalten", "Ja, wenn er grün ist", "Das kann man nicht rechnen"],
+        "richtig": 1,
+        "erklaerung": "P = U² ÷ R = 100 ÷ 100 = 1 W. Ein 0,25-W-Widerstand würde überhitzen."
+      },
+      {
+        "frage": "Was bedeutet eine braun verfärbte Stelle rund um einen Widerstand auf einer alten Platine?",
+        "antworten": ["Gar nichts", "Dort wurde es über lange Zeit heiß", "Die Platine ist neu", "Ein Fehler beim Drucken"],
+        "richtig": 1,
+        "erklaerung": "Verfärbungen deuten auf dauerhafte Wärme hin. Bauteil und Lötstellen dort genau prüfen."
+      }
+    ],
+    "sicherheit": {
+      "stufe": "hinweis",
+      "text": "Überlastete Bauteile können sehr heiß werden. Nach dem Ausschalten erst abkühlen lassen, bevor du sie anfasst."
+    },
+    "quellen": [
+      {"titel": "Wikipedia: Elektrische Leistung", "url": "https://de.wikipedia.org/wiki/Elektrische_Leistung"},
+      {"titel": "Wikipedia: Stromwärmegesetz", "url": "https://de.wikipedia.org/wiki/Stromwärmegesetz"}
+    ],
+    "dauer_min": 6,
+    "stufe": 1
+  },
+  {
+    "id": "reihenschaltung",
+    "modul": "A",
+    "titel": "Reihenschaltung",
+    "ziel": "Du erkennst eine Reihenschaltung und weißt, wie sich Spannung, Strom und Widerstand darin verhalten.",
+    "erklaerung": "In einer Reihenschaltung liegen Bauteile hintereinander wie Perlen auf einer Kette. Es gibt nur einen Weg, also fließt durch alle derselbe Strom. Die Widerstände zählen zusammen: Rgesamt = R1 + R2 + … Die Spannung der Quelle teilt sich auf die Bauteile auf – am größeren Widerstand liegt der größere Teil. Beispiel: 1 kΩ und 2 kΩ in Reihe an 9 V ergeben 3 kΩ. Es fließen 3 mA; am 1-kΩ-Widerstand liegen 3 V, am 2-kΩ-Widerstand 6 V. Zusammen wieder 9 V. Typisch für Reihenschaltungen: Fällt ein Teil aus und unterbricht, ist alles aus – wie bei manchen alten Lichterketten. Auch Batterien schaltet man oft in Reihe: Vier Mignonzellen hintereinander ergeben etwa 6 V.",
+    "merksatz": "Reihe: gleicher Strom, Spannungen und Widerstände addieren sich.",
+    "interaktiv": {
+      "typ": "schaltplan-puzzle",
+      "titel": "Perlenkette",
+      "ablauf": "Der Spieler setzt zwei bis drei Widerstände in eine Kette an einer Batterie. Neben jedem Widerstand erscheint die Teilspannung als Balken, oben der gemeinsame Strom. Antippen eines Widerstands entfernt ihn kurz – der ganze Kreis geht aus."
+    },
+    "quiz": [
+      {
+        "frage": "Wie groß ist der Gesamtwiderstand von 220 Ω und 330 Ω in Reihe?",
+        "antworten": ["110 Ω", "132 Ω", "550 Ω", "72.600 Ω"],
+        "richtig": 2,
+        "erklaerung": "In Reihe wird addiert: 220 + 330 = 550 Ω."
+      },
+      {
+        "frage": "Was ist in einer Reihenschaltung an allen Bauteilen gleich?",
+        "antworten": ["Die Spannung", "Der Strom", "Die Leistung", "Die Farbe"],
+        "richtig": 1,
+        "erklaerung": "Es gibt nur einen Weg, also fließt überall derselbe Strom."
+      },
+      {
+        "frage": "1 kΩ und 2 kΩ hängen in Reihe an 9 V. Welche Spannung liegt am 2-kΩ-Widerstand?",
+        "antworten": ["3 V", "4,5 V", "6 V", "9 V"],
+        "richtig": 2,
+        "erklaerung": "Strom: 9 V ÷ 3 kΩ = 3 mA. Am 2-kΩ-Widerstand: 2 kΩ × 3 mA = 6 V."
+      }
+    ],
+    "sicherheit": null,
+    "quellen": [
+      {"titel": "Wikipedia: Reihenschaltung", "url": "https://de.wikipedia.org/wiki/Reihenschaltung"},
+      {"titel": "Wikipedia: Kirchhoffsche Regeln", "url": "https://de.wikipedia.org/wiki/Kirchhoffsche_Regeln"}
+    ],
+    "dauer_min": 6,
+    "stufe": 1
+  },
+  {
+    "id": "parallelschaltung",
+    "modul": "A",
+    "titel": "Parallelschaltung",
+    "ziel": "Du erkennst eine Parallelschaltung und kannst den Gesamtwiderstand abschätzen.",
+    "erklaerung": "In einer Parallelschaltung liegen Bauteile nebeneinander, wie Spuren einer Autobahn. Jedes bekommt dieselbe Spannung, und die Ströme addieren sich. Der Gesamtwiderstand wird dadurch kleiner als der kleinste Einzelwiderstand, denn der Strom hat mehr Wege. Formel: 1 ÷ Rgesamt = 1 ÷ R1 + 1 ÷ R2 + … Für zwei gleiche Widerstände gilt einfach: die Hälfte. Zwei mal 1 kΩ parallel ergeben 500 Ω. Steckdosen im Haushalt sind parallel geschaltet – deshalb geht die Lampe nicht aus, wenn man den Fernseher aussteckt. Für Reparaturen ist das wichtig: Misst man einen Widerstand, der noch in der Schaltung eingelötet ist, misst man oft andere Bauteile parallel mit. Das Ergebnis ist dann kleiner als der aufgedruckte Wert.",
+    "merksatz": "Parallel: gleiche Spannung, Ströme addieren sich, Gesamtwiderstand sinkt.",
+    "interaktiv": {
+      "typ": "regler",
+      "titel": "Autobahn-Spuren",
+      "ablauf": "Eine Batterie mit einer bis vier parallelen Spuren, in jeder ein Widerstand mit Regler. Strompunkte zeigen, wie sich der Strom aufteilt; oben stehen Gesamtstrom und Gesamtwiderstand. Bonus: ein Messgerät, das einen eingelöteten Widerstand misst und wegen der Parallelspuren zu wenig anzeigt."
+    },
+    "quiz": [
+      {
+        "frage": "Zwei Widerstände von je 1 kΩ sind parallel geschaltet. Gesamtwiderstand?",
+        "antworten": ["2 kΩ", "1 kΩ", "500 Ω", "250 Ω"],
+        "richtig": 2,
+        "erklaerung": "Zwei gleiche Widerstände parallel ergeben die Hälfte: 500 Ω."
+      },
+      {
+        "frage": "Was ist in einer Parallelschaltung an allen Zweigen gleich?",
+        "antworten": ["Der Strom", "Die Spannung", "Der Widerstand", "Nichts"],
+        "richtig": 1,
+        "erklaerung": "Alle Zweige hängen an denselben zwei Punkten, also an derselben Spannung."
+      },
+      {
+        "frage": "Du misst einen eingelöteten 10-kΩ-Widerstand und das Messgerät zeigt 6 kΩ. Was ist die wahrscheinlichste Erklärung?",
+        "antworten": ["Der Widerstand ist sicher kaputt", "Andere Bauteile liegen parallel und werden mitgemessen", "Das Messgerät ist falsch eingestellt", "Widerstände werden mit der Zeit kleiner"],
+        "richtig": 1,
+        "erklaerung": "Parallele Wege senken den gemessenen Wert. Für eine sichere Messung ein Bein auslöten."
+      }
+    ],
+    "sicherheit": null,
+    "quellen": [
+      {"titel": "Wikipedia: Parallelschaltung", "url": "https://de.wikipedia.org/wiki/Parallelschaltung"},
+      {"titel": "Wikipedia (engl.): Series and parallel circuits", "url": "https://en.wikipedia.org/wiki/Series_and_parallel_circuits"}
+    ],
+    "dauer_min": 6,
+    "stufe": 1
+  },
+  {
+    "id": "spannungsteiler",
+    "modul": "A",
+    "titel": "Spannungsteiler und Poti",
+    "ziel": "Du verstehst, wie zwei Widerstände eine kleinere Spannung erzeugen und wie ein Poti das einstellbar macht.",
+    "erklaerung": "Zwei Widerstände in Reihe teilen eine Spannung auf. Greift man den Punkt zwischen ihnen ab, bekommt man einen Teil der Spannung: Uaus = Uein × R2 ÷ (R1 + R2). Zwei gleiche Widerstände an 9 V liefern in der Mitte also 4,5 V. Ein Potentiometer (Poti) ist ein Spannungsteiler zum Drehen: Eine Widerstandsbahn mit einem Schleifer, der darüber gleitet. Potis stecken in Lautstärkereglern, Schiebereglern und oft im Kontrastregler von Displays. Wird das Display plötzlich zu blass oder ganz dunkel, kann ein verstellter oder verschmutzter Kontrastregler die Ursache sein. Wichtig: Ein Spannungsteiler liefert nur ein Signal oder eine Steuerspannung. Hängt man einen kräftigen Verbraucher daran, bricht die Spannung ein.",
+    "merksatz": "Zwei Widerstände teilen die Spannung – das Poti macht es einstellbar.",
+    "interaktiv": {
+      "typ": "regler",
+      "titel": "Kontrast-Drehknopf",
+      "ablauf": "Ein Drehknopf (Poti) an einer Spannung; die Ausgangsspannung erscheint als Zahl und steuert live den Kontrast eines gezeichneten Displays (Deckkraft der Zeichen). Danach Rechenmodus: zwei Widerstände wählen und die Mittenspannung vorhersagen."
+    },
+    "quiz": [
+      {
+        "frage": "Zwei gleiche Widerstände liegen in Reihe an 9 V. Welche Spannung liegt in der Mitte?",
+        "antworten": ["9 V", "4,5 V", "3 V", "0 V"],
+        "richtig": 1,
+        "erklaerung": "Bei gleichen Widerständen teilt sich die Spannung genau zur Hälfte."
+      },
+      {
+        "frage": "Wofür wird ein Poti in einem Gerät häufig benutzt?",
+        "antworten": ["Als Sicherung", "Als Lautstärke- oder Kontrastregler", "Als Lautsprecher", "Als Batterie"],
+        "richtig": 1,
+        "erklaerung": "Potis sind einstellbare Spannungsteiler, zum Beispiel für Lautstärke oder Displaykontrast."
+      },
+      {
+        "frage": "Warum kann man an einem Spannungsteiler keinen starken Motor betreiben?",
+        "antworten": ["Weil die Spannung dann einbricht", "Weil Motoren Wechselstrom brauchen", "Weil das verboten ist", "Das geht problemlos"],
+        "richtig": 0,
+        "erklaerung": "Ein großer Strom durch den unteren Zweig verschiebt die Aufteilung. Für Leistung nimmt man Spannungsregler."
+      }
+    ],
+    "sicherheit": null,
+    "quellen": [
+      {"titel": "Wikipedia: Spannungsteiler", "url": "https://de.wikipedia.org/wiki/Spannungsteiler"},
+      {"titel": "Wikipedia: Potentiometer", "url": "https://de.wikipedia.org/wiki/Potentiometer"}
+    ],
+    "dauer_min": 6,
+    "stufe": 2
+  },
+  {
+    "id": "kurzschluss-unterbrechung",
+    "modul": "A",
+    "titel": "Kurzschluss und Unterbrechung",
+    "ziel": "Du kennst die zwei Grundfehler jeder Schaltung und ihre typischen Ursachen.",
+    "erklaerung": "Sehr viele Defekte lassen sich auf zwei Grundfehler zurückführen. Eine Unterbrechung ist ein Weg, der getrennt ist: ein Kabelbruch, eine kalte Lötstelle, eine gerissene Leiterbahn, eine durchgebrannte Sicherung oder ein oxidierter Kontakt. Dann fließt dort kein Strom mehr – Teile des Geräts bleiben stumm. Ein Kurzschluss ist das Gegenteil: ein Weg fast ohne Widerstand, wo keiner sein soll. Zum Beispiel eine Lötbrücke zwischen zwei Beinchen, ein durchgeschlagenes Bauteil oder ein Metallspan auf der Platine. Dann fließt sehr viel Strom, es wird heiß, und eine Sicherung löst aus. Dazu kommt eine dritte, leisere Fehlerart: Bauteile, die mit dem Alter ihre Werte verändern, etwa ausgetrocknete Elkos. Mit dem Multimeter findet man Unterbrechungen und Kurzschlüsse im stromlosen Gerät über die Durchgangsprüfung.",
+    "merksatz": "Zu wenig Weg ist Unterbrechung, zu viel Weg ist Kurzschluss.",
+    "interaktiv": {
+      "typ": "fehler-finden",
+      "titel": "Lampen-Detektiv",
+      "ablauf": "Eine Schaltung mit Lampe, die nicht leuchtet. Der Spieler hat ein virtuelles Durchgangsmessgerät und tippt nacheinander auf Prüfpunkte. Mal ist es eine Unterbrechung (Kabelbruch, gerissene Leiterbahn), mal ein Kurzschluss (Lötbrücke). Punkte gibt es für möglichst wenige Messungen.",
+      "daten": {
+        "faelle": ["Kabelbruch im Zuleitungsdraht", "Lötbrücke zwischen zwei Pads", "Durchgebrannte Sicherung", "Gerissene Leiterbahn"]
+      }
+    },
+    "quiz": [
+      {
+        "frage": "Eine Lötstelle hat einen feinen Riss rund um das Bein. Welcher Fehler ist das?",
+        "antworten": ["Kurzschluss", "Unterbrechung (oft als Wackelkontakt)", "Kein Fehler", "Überspannung"],
+        "richtig": 1,
+        "erklaerung": "Ein Riss trennt den Weg – je nach Wärme und Erschütterung mal mehr, mal weniger. Das ist ein klassischer Wackelkontakt."
+      },
+      {
+        "frage": "Was passiert bei einem Kurzschluss typischerweise?",
+        "antworten": ["Es fließt gar kein Strom", "Es fließt sehr viel Strom, es wird heiß", "Die Spannung steigt", "Das Gerät wird schneller"],
+        "richtig": 1,
+        "erklaerung": "Ohne Widerstand bremst nichts den Strom. Deshalb gibt es Sicherungen."
+      },
+      {
+        "frage": "Womit findet man Unterbrechungen im stromlosen Gerät?",
+        "antworten": ["Mit der Durchgangsprüfung", "Mit dem Geruchstest", "Durch Schütteln", "Mit einem Magneten"],
+        "richtig": 0,
+        "erklaerung": "Die Durchgangsprüfung piept bei einer leitenden Verbindung und bleibt still, wenn der Weg unterbrochen ist."
+      }
+    ],
+    "sicherheit": {
+      "stufe": "achtung",
+      "text": "Auch Akkus und Batterien nie kurzschließen. Besonders Lithium-Akkus können dabei sehr heiß werden und in Brand geraten."
+    },
+    "quellen": [
+      {"titel": "Wikipedia: Kurzschluss", "url": "https://de.wikipedia.org/wiki/Kurzschluss"},
+      {"titel": "Wikipedia: Durchgangsprüfer", "url": "https://de.wikipedia.org/wiki/Durchgangsprüfer"},
+      {"titel": "Wikipedia: Lithium-Ionen-Akkumulator", "url": "https://de.wikipedia.org/wiki/Lithium-Ionen-Akkumulator"}
+    ],
+    "dauer_min": 6,
+    "stufe": 1
+  },
+  {
+    "id": "gleich-wechselstrom",
+    "modul": "A",
+    "titel": "Gleichstrom und Wechselstrom",
+    "ziel": "Du kannst Gleich- und Wechselstrom unterscheiden und weißt, wo im Gerät welcher vorkommt.",
+    "erklaerung": "Bei Gleichstrom (englisch DC) fließt der Strom immer in dieselbe Richtung. Batterien, Akkus und fast alle Schaltungen im Inneren von Geräten arbeiten damit. Bei Wechselstrom (englisch AC) ändert er ständig die Richtung. Aus der Steckdose kommt in Europa Wechselspannung mit 50 Hertz, also 50 vollen Schwingungen pro Sekunde. Die angegebenen 230 V sind ein Mittelwert (Effektivwert); die Spitzen der Welle erreichen etwa 325 V. Ein Netzteil hat die Aufgabe, aus dieser Wechselspannung eine saubere, kleine Gleichspannung zu machen. Auf dem Multimeter gibt es deshalb getrennte Stellungen: V mit gerader Linie für Gleichspannung und V mit Wellenlinie für Wechselspannung. Auch manche Steckernetzteile alter Geräte liefern Wechselspannung – das steht auf dem Typenschild und ist beim Ersatz wichtig.",
+    "merksatz": "DC fließt in eine Richtung, AC wechselt sie – im Gerät arbeitet fast alles mit DC.",
+    "interaktiv": {
+      "typ": "regler",
+      "titel": "Linie oder Welle",
+      "ablauf": "Ein gezeichneter Bildschirm wie bei einem Oszilloskop. Umschalter DC/AC: DC zeigt eine gerade Linie, AC eine Sinuswelle. Regler für die Frequenz. Daneben eine Lampe, deren Strompunkte bei AC hin und her pendeln. Zuordnungsrunde: Batterie, Steckdose, USB, Trafo-Ausgang – DC oder AC?"
+    },
+    "quiz": [
+      {
+        "frage": "Mit welcher Frequenz arbeitet das Stromnetz in Europa?",
+        "antworten": ["5 Hz", "50 Hz", "60 Hz", "230 Hz"],
+        "richtig": 1,
+        "erklaerung": "In Europa sind es 50 Hz. In Nordamerika sind 60 Hz üblich."
+      },
+      {
+        "frage": "Was liefert eine Batterie?",
+        "antworten": ["Wechselstrom", "Gleichstrom", "Beides abwechselnd", "Drehstrom"],
+        "richtig": 1,
+        "erklaerung": "Batterien liefern Gleichspannung mit festem Plus- und Minuspol."
+      },
+      {
+        "frage": "Woran erkennst du am Multimeter die Stellung für Gleichspannung?",
+        "antworten": ["V mit Wellenlinie", "V mit gerader Linie", "Ω-Zeichen", "A mit Welle"],
+        "richtig": 1,
+        "erklaerung": "Gerade Linie steht für Gleichspannung, Wellenlinie für Wechselspannung."
+      }
+    ],
+    "sicherheit": {
+      "stufe": "gefahr",
+      "text": "Netz-Wechselspannung wird in diesem Kurs nur erklärt, nicht gemessen. Messungen an der Steckdose und im Netzteil gehören zu Fachleuten mit geeigneten Messgeräten."
+    },
+    "quellen": [
+      {"titel": "Wikipedia: Gleichstrom", "url": "https://de.wikipedia.org/wiki/Gleichstrom"},
+      {"titel": "Wikipedia: Wechselstrom", "url": "https://de.wikipedia.org/wiki/Wechselstrom"},
+      {"titel": "Wikipedia: Effektivwert", "url": "https://de.wikipedia.org/wiki/Effektivwert"}
+    ],
+    "dauer_min": 5,
+    "stufe": 1
+  }
+]

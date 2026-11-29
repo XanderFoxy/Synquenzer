@@ -56,4 +56,13 @@ def anwenden(D):
     # Erdsee: Seitenzahl laut DNB
     k = kat(D, W, 'fantasy')
     ersetze(k['geheimtipp'], 'deutsche_ausgabe', '592 Seiten', '587 Seiten laut DNB', log, "Erdsee: Seitenzahl 587 (DNB) statt 592")
+
+    # Links auf https umstellen, wo die Seite https sicher anbietet (zeno.org, soundonsound.com)
+    import json as _j
+    for datei in D:
+        roh = _j.dumps(D[datei], ensure_ascii=False)
+        neu = roh.replace('http://www.zeno.org/', 'https://www.zeno.org/').replace('http://www.soundonsound.com/', 'https://www.soundonsound.com/')
+        if neu != roh:
+            D[datei].clear(); D[datei].update(_j.loads(neu))
+            log.append(f"Links auf https umgestellt in {datei}")
     return log
