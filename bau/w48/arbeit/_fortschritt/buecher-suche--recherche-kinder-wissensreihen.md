@@ -4,4 +4,5 @@
 - Ziel-JSON: scratchpad/arbeit/umdieecke/daten/buecher-wissensreihen.json
 - Runde 1 erledigt (Benny Blu, Wer Wie Was, Maus, Pixi Wissen) -> funde.md
 - Runde 2+3 erledigt (siehe funde.md 5-17)
-- Naechster Schritt: Runde 4 (Boys Book Buster dt., Fleurus Kinderwissen, Moses Expedition Natur, Pixi Wissen Start, Benny Blu Start/Kiosk, Wieso-Start), dann JSON
+- Runde 4 erledigt (funde.md 18-24)
+- Naechster Schritt: WP Hans Ticha kurz, dann JSON bauen (Skript buecher_wr_tools/bau_json.py)
