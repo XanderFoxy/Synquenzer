@@ -1,0 +1,74 @@
+{
+  "stand": "2026-11-29",
+  "suchweg": "Suche über die Beispielinhalte (Dosentelefon, Feuer ohne Feuerzeug, Toilette im Freien, Hose nähen), Deutsch und Englisch, nur WebSearch. foren.json und kataloge.json des parallelen Laufs gelesen; „So geht das!“ dort schon gefunden und hier nicht neu gesucht, nur am Inhalt geprüft.",
+  "ergebnis_kurz": "Kein Buch gefunden, in dem alle vier Beispiele belegt vorkommen. Die Inhaltssuche stützt weiter „So geht das!“ (Moewig, = „Show Me How“): Der englische Survival-Band „Show Me How to Survive“ (Weldon Owen 2011) hat z. B. ‚Feuer mit Schokolade anzünden‘. Dosentelefon, Toilette und Hose nähen sind für diese Reihe aber nicht belegt. Neu dazu kommt ein schwächerer Kandidat: „Ich kann alles! Das Handbuch für Jungs“ bzw. „… für Mädchen“ (Fischer 2007, aus dem Englischen von Buster Books) mit Lagerfeuer und ‚Feuer ohne Streichhölzer‘. Format und Bildstil passen hier aber schlechter.",
+  "kandidaten": [
+    {
+      "rang": 1,
+      "reihe": "So geht das! (Moewig) = Show Me How (Weldon Owen / Collins Design), schon in foren.json/kataloge.json",
+      "neu_belegt": "Englischer Survival-Band „Show Me How to Survive“ (Outdoor Life, Joseph Pred), Weldon Owen 2011, 144 Seiten; laut Verlagstext u. a. ‚light a fire with chocolate‘, ‚stave off hyena attacks‘, ‚outride an avalanche‘. Laut Leserstimmen ist der Hauptband nach Bereichen wie Zuhause, Unterwegs und Überleben gegliedert, ‚fast nur Bilder, wenige Worte‘.",
+      "nicht_belegt": "Dosentelefon, Toilette im Freien und Hose nähen wurden in keinem Treffer für diese Reihe genannt; ein deutscher Survival-Band wurde nicht gefunden.",
+      "belege": [
+        "https://www.simonandschuster.ca/books/Show-Me-How-to-Survive-(Outdoor-Life)/Joseph-Pred/9781616281328",
+        "https://makezine.com/article/craft/book-review-show-me-how/",
+        "https://www.goodreads.com/book/show/3475581.Show_Me_How",
+        "https://www.shortform.com/best-books/book/show-me-how-book-reviews-lauren-smith-derek-fagerstrom"
+      ]
+    },
+    {
+      "rang": 2,
+      "reihe": "„Ich kann alles!“ – Das Handbuch für Jungs / Handbuch für Mädchen (Original: Buster Books „The Boys' Book / The Girls' Book – How to Be the Best at Everything“)",
+      "verlag": "Fischer Taschenbuch Verlag, Frankfurt (2007); später als Lizenz bei Anaconda, Köln (2017) als „Handbuch für Jungs“ / „Handbuch für Mädchen“",
+      "jahre": "Original 2004/2006 (Buster), deutsch 2007",
+      "autoren": "Dominique Enright und Guy Macdonald (Jungs), Juliana Foster (Mädchen); Illustration Niki Catlow; Übersetzung Peter Schwertner",
+      "inhalt_belegt": "Im Inhaltsverzeichnis stehen u. a. Lagerfeuer bauen, Feuer ohne Streichhölzer, Wasser mit der Wünschelrute suchen, Jonglieren, Kuh melken und Ollie auf dem Skateboard (aus Suchtreffer-Auszügen der Leseprobe). Im Original kommen Geheimschrift, Kompass, Bumerang und Stinkbombe vor.",
+      "passt": "Gesammeltes Praxiswissen als Anleitungen, Feuer ohne Streichhölzer ist belegt, die Zeit passt (2007), es gibt eine Reihe mit Parallelbänden (Jungs/Mädchen, im Original weitere Bände)",
+      "passt_nicht": "Für Kinder, eher klein und nicht quadratisch-dick; gezeichnete Illustrationen statt schlichter Fotos; Dosentelefon, Toilette und Hose nähen nicht belegt; kein Kachel-Cover belegt",
+      "belege": [
+        "https://www.lehmanns.ch/media/87224390",
+        "https://www.lehmanns.ch/media/87181581",
+        "https://kirkusreviews.com/book-reviews/dominique-enright/the-boys-book/print",
+        "https://search.icpl.org/Record/1297297"
+      ],
+      "cover_suchlink": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Ich+kann+alles+Handbuch+f%C3%BCr+Jungs"
+    },
+    {
+      "rang": 3,
+      "reihe": "OutdoorHandbuch bzw. „Basixx – Basiswissen für draußen“",
+      "verlag": "Conrad Stein Verlag",
+      "jahre": "seit den 1990ern laufend, Hunderte Bände",
+      "inhalt_belegt": "Themenbände mit gleichem Obertitel, z. B. „How to shit in the woods“ (Band 103 = Toilette draußen), „Allein im Wald – Survival für Kinder“ (Band 14, 87 S., ISBN 978-3-86686-014-8), „Survival“ (Band 463, Fabian Schmitz, ISBN 978-3-86686-785-7), Spuren und Fährten (Band 30)",
+      "passt": "Viele Themenbände mit demselben Obertitel; die Toilette draußen und Survival/Feuer sind als Themen belegt; schlichte Abbildungen",
+      "passt_nicht": "Kleine, dünne Taschenbücher, nicht quadratisch-dick; je Band nur ein Thema; kein Dosentelefon und kein Nähen; kein Kachel-Cover",
+      "belege": [
+        "https://www.conrad-stein-verlag.de/downloads/katalog_2026.pdf",
+        "https://berger-camping.com/item/conrad-stein-verlag-alone-in-the-forest-outdoorhandbook-volume-14-287543",
+        "https://www.conrad-stein-verlag.de/wp-content/uploads/2022/08/9783866867857.pdf"
+      ]
+    },
+    {
+      "rang": 4,
+      "reihe": "Making Stuff and Doing Things – DIY Guides to Just About Everything (Kyle Bravo)",
+      "verlag": "Microcosm Publishing, Portland (englisch; eine deutsche Ausgabe ist nicht belegt)",
+      "jahre": "2005 (ISBN 978-0-9726967-9-1), weitere Auflagen 2014 und 2016 (ISBN 978-1-62106-647-7)",
+      "passt": "Dicker Sammelband mit Bild-Anleitungen für alles Mögliche (Nähen, Reparieren, Selbermachen); comicartig, ‚wie ein Heft für Erwachsene‘",
+      "passt_nicht": "Handgezeichnete Zines statt gedruckter Bilder, keine Reihe, englisch; die vier Beispiele nicht einzeln belegt",
+      "belege": [
+        "https://reado.app/book/making-stuff-and-doing-things-a-collection-of-diy-guides-to-just-about-everything-kyle-bravo/9780972696791",
+        "https://lehmanns.de/shop/naturwissenschaften/35125432-9781621066477-making-stuff-amp-doing-things-4th-edition"
+      ]
+    }
+  ],
+  "gesucht": [
+    "Dosentelefon + Feuer ohne Feuerzeug + Toilette im Freien (deutsch): nur einzelne Anleitungen und Survival-Bücher, kein Sammelband",
+    "tin can telephone + latrine + fire without matches + sew (englisch): nur alte Pfadfinder-Bücher (Dan Beard, Kephart, gemeinfrei, vor 1930)",
+    "Hose nähen + Feuer + Dosentelefon: nur Nähbücher",
+    "Latrine + Dosentelefon im Inhaltsverzeichnis: nichts",
+    "Pfadfinderhandbuch-Inhalte: nur Verbandsmaterial (VCP, pfadi.swiss), keine Buchreihe",
+    "„Dinge, die man können muss“, „Was Jungs können müssen“: führte zu „Ich kann alles!“ (Fischer) und zu „Das gefährliche Buch für Jungs“ (cbj, gebunden, nicht aufgenommen)",
+    "„Gewusst wie“: nur Finanztest-Einzelband 2011 und ein Lernratgeber von 1979",
+    "„1000 Dinge“-Reihe: nichts Neues (nur englische „1000 Survival Hacks“, Life-Hacks-Umfeld)",
+    "„Show Me How“-Inhalte: Feuer belegt (Survival-Band), Dosentelefon, Toilette und Nähen nicht"
+  ],
+  "grenzen": "WebFetch erreichte keinen Shop (lehmanns, ebay, goodreads, pavilionbooks, rebuy nicht freigegeben). Google-Books-API: Tageskontingent 0 (429). Open-Library-Volltextsuche: keine Antwort. Alle Angaben stammen aus Auszügen der Suchtreffer; Inhaltsverzeichnisse und Cover habe ich nicht selbst gesehen."
+}

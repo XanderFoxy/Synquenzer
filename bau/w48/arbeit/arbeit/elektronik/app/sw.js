@@ -3,8 +3,8 @@
    Das Skript schreibt V, DATEIEN und PRUEF neu – geänderte Bytes in sw.js lösen auf dem Gerät das Update aus. */
 'use strict';
 // >>> automatisch (bau/sw-liste.mjs)
-const V = 'ew-1.0.0';
-const PRUEF = '9304f0127107771e';
+const V = 'ew-1.0.1';
+const PRUEF = 'bbb600bde6883146';
 const KERN = ["./","index.html","app.css","app.js","grafik.js","speicher.js","manifest.webmanifest","icon.svg","icon-180.png","daten/index.json"];
 const REST = ["daten/faelle.json","daten/modul-a.json","daten/modul-b.json","daten/modul-c.json","daten/modul-d.json","daten/modul-e.json","daten/reparatur.json","icon-192.png","icon-512.png","icon-maskable-512.png","ueb-labor.js","ueb-mm.js","uebungen.js"];
 // <<< automatisch

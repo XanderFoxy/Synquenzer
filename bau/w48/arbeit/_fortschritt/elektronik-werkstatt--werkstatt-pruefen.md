@@ -21,3 +21,10 @@ Start: 2026-11-29. Arbeitsordner: arbeit/elektronik/. App-Daten werden mit `pyth
 - Plan: Patch-Skript bau/korrekturen.py (idempotent), angewendet auf daten/*.json + in daten_bauen.py; neuer gefahr-Typ "klein" in app.js gefahrBox; je Baum Ergebnis "e-*-netzgeraet" (Fachwerkstatt).
 ## Nächster Schritt
 - cfg_*.py/Übungs-JS Rechnungen prüfen, dann korrekturen.py schreiben
+## Stand 3 (Korrekturen angewendet)
+- NEU bau/korrekturen.py (idempotent, geprüft: 2. Lauf gleiche md5). Angewendet auf daten/lehrplan.json, daten/teile/teil1-3.json, daten/reparatur.json, daten/fallbeispiele.json.
+  Sicherungskopie der Originale: arbeit/elektronik/bau/pruef2/vorher/
+- bau/daten_bauen.py ruft korrekturen.lehrplan/reparatur/faelle auf; App-Daten neu gebaut (OK 47 Lektionen). Bäume: 95 Knoten (5 neue "e-*-netzgeraet"), alle erreichbar, Quellen ok.
+- Übungen gerechnet: Ohm-Aufgaben, Teiler, Leistung (AUF), LED, Regler, Draht (Materialwerte), MM-Simulator 7,3 mA – alles richtig.
+## Nächster Schritt
+- app.js: gefahrBox 'klein' + FINGERWEG Inverter-Text + VERSION 1.0.1; ueb-labor.js Ohm-Regler: außerhalb Bereich zurücksetzen statt klemmen; dann node --check, sw-liste.mjs, Tests

@@ -6,6 +6,7 @@ from cfg_a import CFG_A
 from cfg_b import CFG_B
 from cfg_c import CFG_C
 from cfg_de import CFG_D, CFG_E
+import korrekturen  # Prüfungs-Korrekturen (idempotent), siehe bau/korrekturen.py
 
 BASIS = os.path.dirname(HIER)
 QUELLE = os.path.join(BASIS, 'daten')
@@ -41,7 +42,7 @@ def texte(o, pfad=''):
             yield from texte(v, pfad + f'[{i}]')
 
 fehler = []
-lp = lade('lehrplan.json')
+lp = korrekturen.lehrplan(lade('lehrplan.json'))[0]
 CFG = {**CFG_A, **CFG_B, **CFG_C, **CFG_D, **CFG_E}
 ids = [l['id'] for l in lp['lektionen']]
 for k in CFG:
@@ -103,10 +104,10 @@ def neutral(q):
         for a, b in NEUTRAL:
             v['titel'] = re.sub(a, b, v['titel'])
     return q
-rep = lade('reparatur.json')
+rep = korrekturen.reparatur(lade('reparatur.json'))[0]
 neutral(rep['quellen'])
 groessen['reparatur.json'] = schreibe('reparatur.json', rep)
-fb = lade('fallbeispiele.json')
+fb = korrekturen.faelle(lade('fallbeispiele.json'))[0]
 neutral(fb['quellen'])
 for f in fb['faelle']:
     (f.get('geraet') or {}).pop('suchbegriffe', None)

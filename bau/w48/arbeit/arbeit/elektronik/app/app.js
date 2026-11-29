@@ -3,7 +3,7 @@
 import * as Sp from './speicher.js';
 import { icon, abzeichen } from './grafik.js';
 
-export const VERSION = '1.0.0';
+export const VERSION = '1.0.1';
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 export const esc = (t) => String(t ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -102,6 +102,7 @@ function sicherBox(s) {
 }
 function gefahrBox(g) {
   if (!g) return '';
+  if (g === 'klein') return `<div class="hinweis-box achtung">${icon('warn')}<div><b>Nur bei Kleinspannung</b>Dieser Schritt gilt nur für Geräte, die ihren Strom von außen über ein Steckernetzteil oder Batterien bekommen. Ein Gerät mit eingebautem Netzteil wird nicht offen betrieben – dann hilft die Fachwerkstatt. <a href="#/sicher">Sicherheitsregeln</a></div></div>`;
   const t = g === 'hochspannung' ? 'Hochspannung: Inverter, Röhre oder Leuchtfolie nicht anfassen, auch nicht im ausgeschalteten Gerät. Bei Zweifel: Fachwerkstatt.'
     : 'Netzspannung: Nur am ausgesteckten Gerät. Netzteil-Bereich nicht berühren, Elkos dort nicht selbst entladen. Messungen auf der Netzseite gehören in die Fachwerkstatt.';
   return `<div class="hinweis-box gefahr">${icon('warn')}<div><b>Finger weg – warum</b>${t} <a href="#/sicher">Sicherheitsregeln</a></div></div>`;
@@ -393,7 +394,7 @@ const FINGERWEG = [
   { t: 'Netzanschluss und Netzteil', w: 'Hier liegen 230 V Wechselspannung an. Schon ein kleiner Strom durch den Körper kann das Herz aus dem Takt bringen.', s: 'Gerät immer ausstecken. Den Netzteil-Bereich nicht öffnen. Fehler auf der Netzseite: Fachwerkstatt oder Elektrofachkraft.', q: ['sam-safety'] },
   { t: 'Große Elkos im Netzteil', w: 'Sie speichern Ladung und können auch nach dem Ausstecken noch gefährlich geladen sein. Warten allein ist keine Garantie.', s: 'Nicht anfassen, nicht selbst entladen, nicht kurzschließen. Das macht eine Fachkraft mit Prüfgerät.', q: ['sam-safety'] },
   { t: 'Trafo-Primärseite', w: 'Die Primärwicklung hängt direkt am Netz, ebenso Sicherung und Netzschalter davor.', s: 'Nur auf der Kleinspannungsseite und nur am ausgesteckten Gerät arbeiten.', q: ['sam-tshoot'] },
-  { t: 'Inverter fürs Hintergrundlicht', w: 'Wandler für Leuchtröhren und Leuchtfolien erzeugen mehrere hundert Volt, im Leerlauf teils noch mehr.', s: 'Inverter nicht anfassen, auch nicht im Betrieb in die Nähe greifen. Umbau auf LED nur mit Anleitung oder in der Werkstatt.', q: ['adi-dn1004', 'sam-safety'] },
+  { t: 'Inverter fürs Hintergrundlicht', w: 'Wandler für Leuchtröhren und Leuchtfolien erzeugen mehrere hundert Volt, im Leerlauf teils noch mehr.', s: 'Inverter nicht öffnen, nicht anfassen und nicht daran messen, auch nicht im ausgesteckten Gerät. Prüfung und Umbau auf LED macht die Fachwerkstatt.', q: ['adi-dn1004', 'sam-safety'] },
   { t: 'Bildröhren alter Fernseher und Monitore', w: 'An der Röhre liegen viele tausend Volt. Die Ladung kann lange gespeichert bleiben.', s: 'Röhrengeräte nicht öffnen. Fachwerkstatt.', q: ['sam-safety'] },
   { t: 'Mikrowellengeräte', w: 'Hochspannungs-Trafo und Hochspannungs-Kondensator sind lebensgefährlich, auch ausgesteckt.', s: 'Nicht öffnen. Reparatur nur durch Fachleute.', q: ['sam-safety'] }
 ];

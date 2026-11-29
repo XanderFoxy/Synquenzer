@@ -13,3 +13,10 @@ Start: 2026-11-29
 ## Fixliste (noch anwenden in essenz-teil*.py bzw. _essenz.json)
 - technik spar_umweg.quelle -> t3n
 - buecher-geist-gesellschaft foto -> null
+## Zwischenstand 2 (Stichproben 6-20, alle per WebSearch)
+- essenz-zusammen.py: filme-horror in Ausnahmeliste (sonst Abbruch); Ausgabe identisch mit vorher (Backup pruef-essenz/_essenz_vorher.json)
+- OK: Quest3 457,98 BW2025; Duck 9,99$/99,99$; RC-505 B-Stock 459/499; Launchkey Live 12 Lite; CeraVe 14,39/16,85; Ninja 277 Prime; Lavazza Rossmann 12,60; Leatherman billiger ab 127,20; Garmin UVP 749,99 (965 ab 499 unbelegt, schon "teilweise")
+- FEHLER: AirPods Tiefstpreis 2026 = 177,64 € (Amazon, 16.06.2026, mydealz magazin 66559), nicht 186,99
+- FEHLER: iPhone: seit 9.9.2026 Apple iPhone 17 256 GB 1.099 €, iPhone 16 128 GB 999 € (netzwelt 258428) -> Spar-Umweg veraltet
+- FEHLER: Tausendundeine Nacht Ott dtv TB "Wie alles begann" 22,00 € (nicht 16)
+- unsicher: 1%-Methode 12 € (eBay neu 15 €), Bildung 14 € (penguin 16?) -> bleiben als ca., schon markiert

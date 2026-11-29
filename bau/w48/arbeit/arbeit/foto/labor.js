@@ -63,7 +63,7 @@ export const BILD_BAENDER = Object.freeze([
   { id: 'struktur', titel: 'Struktur', beschreibung: 'Haare, Augen, Stoff – im ganzen Bild sichtbar', anteil: 0.0008, min: 0.6 },
   { id: 'kontur', titel: 'Kontur', beschreibung: 'Kanten und Formen knackig – im ganzen Bild sichtbar', anteil: 0.0033, min: 1.6 },
 ]);
-const GI_MAX = [2.2, 1.6];
+const GI_MAX = [3.6, 2.6];
 const G_MAX = [2.4, 2.0, 1.6, 1.2], G5_MAX = 0.9;        // Verstärkung bei Regler 100
 const SIGMA_MIN = [0.5, 0.8, 1.3, 2.0];                 // kleinste Gauß-Stufe in der aktuellen Auflösung (Vorschau verkleinert)
 const RAUSCH_BAND = [0.715, 0.295, 0.133, 0.069];       // Anteil (σ) weißen Rauschens je Band – gemessen mit bandEnergie (nu)
@@ -388,7 +388,7 @@ void main(){ vec4 p = E(); vec3 c = max(p.rgb, 0.0); float l = F(Lt);
   if (mitI == 1){ s1 = F(S1); s2 = F(S2); cI1 = kern(l - s1, tauI.x)*(1.0 - 0.75*hs)*(1.0 + 0.6*km.g)*br; cI2 = kern(s1 - s2, tauI.y)*(1.0 - 0.5*hs)*(1.0 - 0.5*smoothstep(0.2, 0.6, spK));
     // höchstens die halbe Strecke bis zum örtlichen Min/Max (3×3 bzw. 5×5): steilere Kanten, aber Nachbarn tauschen nie die Reihenfolge
     float dI = gI.x*cI1 + gI.y*cI2; vec2 lr = mitMM == 1 ? F4(mmK).rg : vec2(l - 0.02, l + 0.02);
-    e += dI > 0.0 ? min(dI, 0.5*max(lr.y - l, 0.0) + 0.002) : max(dI, -0.5*max(l - lr.x, 0.0) - 0.002); }
+    e += dI > 0.0 ? min(dI, 0.6*max(lr.y - l, 0.0) + 0.002) : max(dI, -0.6*max(l - lr.x, 0.0) - 0.002); }
   // Halo-Begrenzung: Überschwinger nur bis zu einem Anteil der örtlichen Spanne über das Min/Max (5×5) hinaus
   // 0.9.1: an harten Kanten (Arm vor Himmel) fast kein Überschwingen mehr – dort entstand ein heller/dunkler Saum
   if (mitMM == 1){ float dk = 0.0015 + ueber*spK*(1.0 - 0.95*smoothstep(0.15, 0.45, spK)); e = clamp(e, lk.x - dk, lk.y + dk); }

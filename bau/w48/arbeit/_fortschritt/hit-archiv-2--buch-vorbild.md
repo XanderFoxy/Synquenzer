@@ -12,3 +12,6 @@ Nächster Schritt: gezielt Apple Books nach Bold Rain / Cashbox-Eighties suchen,
   965 Lieder, Ansichten nach Jahr und nach Künstler; je Lied Spitzenplatz, Datum Spitze, Wochen in Top 10, YouTube-Aufrufe, Videolink.
 - Verwandt: "Billboard Number One Hits 1955-2016 with Video Links" (Bold Rain).
 Nächster Schritt: 1 Suche Details/ähnliche, dann JSON schreiben.
+## Schritt 3 erledigt: JSON geschrieben und geprüft
+- arbeit/musik/daten/buch-vorbild.json (gültiges JSON)
+FERTIG. Nur noch Bericht.

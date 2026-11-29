@@ -121,6 +121,7 @@ P.ohm = (el, ctx) => {
   L.q('.regler').innerHTML = ['U', 'R', 'I'].map(reg).join('');
   const r = (k) => L.q('#r-' + k);
   r('U').value = 12; r('R').value = 24; r('I').value = 0.5;
+  let gut = { U: 12, R: 24, I: 0.5 };
   const zeige = () => {
     const U = +r('U').value, R = +r('R').value, I = +r('I').value;
     L.o('U', fx(U, 1) + ' V'); L.o('R', fx(R, 0) + ' Ω'); L.o('I', fx(I, 2) + ' A');
@@ -136,10 +137,11 @@ P.ohm = (el, ctx) => {
   ['U', 'R', 'I'].forEach((k) => r(k).oninput = () => {
     const ziel = ['U', 'R', 'I'].find((x) => x !== k && x !== fest);
     const U = +r('U').value, R = +r('R').value, I = +r('I').value;
-    let v = ziel === 'U' ? R * I : ziel === 'I' ? U / R : I > 0 ? U / I : B.R[1];
+    let v = ziel === 'U' ? R * I : ziel === 'I' ? U / R : I > 0 ? U / I : Infinity;
     const [mn, mx] = B[ziel];
-    if (v > mx || v < mn) { L.melde(`${ziel} müsste ${fx(v, 2)} sein – außerhalb des Reglers. Ändere einen anderen Wert.`, 'warn'); v = clamp(v, mn, mx); } else L.melde('');
-    r(ziel).value = v; zuletzt = ziel; zeige();
+    // Außerhalb des Bereichs: Regler zurück auf den letzten gültigen Wert, damit U = R × I immer stimmt
+    if (v > mx || v < mn) { L.melde(`${ziel} müsste ${fx(v, 2)} sein – außerhalb des Reglers. Ändere einen anderen Wert.`, 'warn'); r(k).value = gut[k]; zeige(); return; }
+    L.melde(''); r(ziel).value = v; zuletzt = ziel; gut = { U: +r('U').value, R: +r('R').value, I: +r('I').value }; zeige();
   });
   el.querySelectorAll('[data-f]').forEach((b) => b.onclick = () => { fest = b.dataset.f; if (fest === 'U') start = { R: +r('R').value, I: +r('I').value }; zuletzt = ['U', 'R', 'I'].find((x) => x !== fest && x !== 'R') || 'I'; zeige(); });
   zeige();

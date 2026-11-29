@@ -1,0 +1,102 @@
+{
+  "zweck": "Vorbild-Recherche für das Hit-Archiv: Bücher im Apple Book Store, die die Charts der 80er Jahr für Jahr auflisten und je Lied auf das Musikvideo verlinken. Nur Aufbau übernehmen, keine Inhalte (Listen, Texte, Auswahl) kopieren.",
+  "stand": "2026-11-29",
+  "methode": "Nur Websuche (Suchmaschinen-Auszüge der Shop-Seiten). Die Shopseiten selbst konnten in dieser Sitzung nicht geöffnet werden; Angaben mit 'sicher: false' sind nicht am Original geprüft.",
+  "wahrscheinlichster_titel": {
+    "titel": "Billboard Top Ten Hits 1980-1989 with Video Links",
+    "autor": "Bold Rain (als Herausgeber/Autor geführt; kein Personenname gefunden)",
+    "verlag": "Bold Rain (Eigenverlag, im Apple Book Store vor allem mit Bibel-Ausgaben vertreten)",
+    "jahr": 2016,
+    "sprache": "Englisch",
+    "link": "https://books.apple.com/us/book/billboard-top-ten-hits-1980-1989-with-video-links/id1112044261",
+    "umfang": "965 Lieder, alle Titel, die 1980–1989 die Top 10 der US-Billboard-Hot-100 erreichten",
+    "warum_passend": "Einziger gefundener Apple-Books-Titel, der genau 80er-Charts nach Jahr plus Videolink je Lied verbindet.",
+    "sicher": true
+  },
+  "aehnliche_buecher": [
+    {
+      "titel": "Billboard Top Ten Hits 1980-2015 with Youtube Links",
+      "autor": "Bold Rain",
+      "jahr": 2016,
+      "umfang": "2548 Lieder (Top 10 der Billboard Hot 100, 1980–2015)",
+      "aufbau": "Ansicht nach Jahr, jedes Lied mit direktem Videolink",
+      "link": null,
+      "hinweis": "Erweiterte Fassung desselben Musters; Apple-Books-Eintrag nicht bestätigt (nur Katalogseite eines Buchportals gefunden).",
+      "sicher": false
+    },
+    {
+      "titel": "Top 2500 Great Songs with Youtube Links",
+      "autor": "Bold Rain",
+      "jahr": 2016,
+      "link": "https://books.apple.com/us/book/top-2500-great-songs-with-youtube-links/id1112045678",
+      "aufbau": "Große Liedliste mit Videolinks; Gliederung (Jahr oder Künstler) nicht geprüft. Schwesterbuch: 'Top 1200 Great Songs by 100 Artists' (2016), nach Künstler gegliedert.",
+      "sicher": true
+    },
+    {
+      "titel": "Billboard Number One Hits 1955-2016 with Video Links",
+      "autor": "Bold Rain",
+      "jahr": null,
+      "link": null,
+      "aufbau": "Nur die Nummer-eins-Hits, vermutlich gleiches Muster (Jahr/Künstler, Videolink) – nicht geprüft, nur als 'weitere Bücher'-Verweis gesehen.",
+      "sicher": false
+    },
+    {
+      "titel": "80s Chart-Toppers: Every Chart-Topper Tells a Story",
+      "autor": "Sharon Davis",
+      "verlag": "Mainstream Digital (Penguin-Gruppe)",
+      "isbn": "9781780574110",
+      "jahr": null,
+      "link": "https://goto.applebooks.apple/gb/9781780574110",
+      "aufbau": "UK-Nummer-eins-Hits Jahr für Jahr und Monat für Monat, je Lied eine erzählte Geschichte; keine Videolinks bekannt. Gutes Vorbild für den Erzählteil.",
+      "sicher": true
+    }
+  ],
+  "aufbau_solcher_buecher": {
+    "gliederung": [
+      "Einleitung: welche Charts (Land, Liste, Zeitraum), Auswahlregel (z. B. 'erreichte Top 10'), Bedienhinweis zu den Links",
+      "Zwei Einstiege im Inhaltsverzeichnis: 'Nach Jahr' (ein Kapitel je Jahr 1980 … 1989) und 'Nach Künstler' (alphabetisch)",
+      "Jahreskapitel: alle Lieder des Jahres als kompakte Liste, ein Lied pro Eintrag",
+      "Künstlerkapitel: alle Treffer eines Künstlers über alle Jahre, so sieht man Karrieren",
+      "Sprungverweise zwischen beiden Ansichten (Lied -> Künstler, Künstler -> Jahr)"
+    ],
+    "je_lied": [
+      "Titel",
+      "Interpret",
+      "Spitzenplatz (höchste Platzierung)",
+      "Datum, an dem der Spitzenplatz erreicht wurde",
+      "Wochen in den Top 10",
+      "Videoaufrufe (Zahl zum Zeitpunkt der Veröffentlichung)",
+      "Link zum Musikvideo"
+    ],
+    "erzaehlbuecher_zusaetzlich": [
+      "kurze Geschichte zum Lied (Entstehung, Besonderheit)",
+      "Monats-Zeitleiste der Nummer-eins-Wechsel"
+    ],
+    "schwaechen_der_buecher": [
+      "feste Videolinks veralten (Videos gelöscht oder gesperrt)",
+      "Aufrufzahlen sind eingefroren und schnell falsch",
+      "nur US-Charts, kein Deutschland/UK-Vergleich",
+      "keine Suche, kein Filter, kein Abspielen ohne App-Wechsel",
+      "Listen ohne Zusammenhang (Stil, Herkunft, Geschichte) fast reine Textwand"
+    ]
+  },
+  "uebernahme_fuer_app": {
+    "behalten": [
+      "Zwei Einstiege: Jahr-Leiste (1980–1989) und Künstler-Register A–Z",
+      "Ein Lied = eine kompakte Karte: Titel, Interpret, Spitzenplatz, Datum, Wochen, Abspielknopf",
+      "Querverweise Lied <-> Künstler <-> Jahr mit einem Tipp"
+    ],
+    "besser_machen": [
+      "Suchlinks statt fester Video-IDs (bleiben gültig), wie in charts-1980er.json bereits umgesetzt",
+      "keine Aufrufzahlen anzeigen (veralten); stattdessen Wochen auf Platz 1 / in den Top 10 aus eigenen Daten",
+      "Länder-Umschalter Deutschland / UK / USA statt nur USA",
+      "Volltextsuche und Filter (Stil, nur Nummer eins)",
+      "kurzer eigener Satz je Jahr (was den Jahrgang prägte) statt Fremdtexte"
+    ],
+    "rechtlich": "Chartplätze und Daten sind Fakten und aus eigenen Daten der App zu nehmen; Auswahl, Reihenfolge und Texte der Bücher nicht übernehmen. Auf die Bücher höchstens verlinken."
+  },
+  "offen": [
+    "Shopseiten nicht direkt geöffnet (Netz gesperrt): Preis, Seitenzahl und genaue Sortierung innerhalb der Jahreskapitel ungeprüft",
+    "Ob es eine deutschsprachige Fassung mit deutschen Charts gibt: nichts gefunden"
+  ]
+}
