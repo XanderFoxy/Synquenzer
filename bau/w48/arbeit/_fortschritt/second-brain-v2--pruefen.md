@@ -13,3 +13,7 @@
   (40-quellen und 90-archiv/sb1-Fortschritt: laut Auftrag ausgenommen)
 - Werkzeuge: $S/sb2-pruef-werkzeug/
 - nachtrag.py: ziele, potenzial, widersprueche, datenschutz-pruefung, wissen-verweis geschrieben
+- ERLEDIGT von Hand: 10-projekte/{_moc + 5}, entwicklung/_moc, 99-system/pflege.md, skripte/{lint.sh,buendel.sh}
+- Nächster Schritt: index/README/log Links auf 40-quellen, 90-archiv/sb1-Notizen, 80-buendel, _PLAN reparieren (nicht im Paket), dann lint.sh laufen lassen
+- ERLEDIGT (2) Links: index/README/log/neuigkeiten/offene-fragen repariert (40-quellen, sb1-Notizen, Bündel, Plan = "nur lokal, nicht im Paket"); lint.sh: 0 Funde
+- Nächster Schritt: YAML-Prüfung mit Parser, Vollständigkeit Zeilenabgleich alt->neu, Namens-Abgleich gegen _quellen

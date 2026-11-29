@@ -1,0 +1,336 @@
+{
+ "land": "Italien",
+ "iso2": "IT",
+ "referenz": {
+  "name_des_gerichts": "Neapolitanische Pizza (Pizza napoletana)",
+  "schon_vorhanden": true,
+  "warum": "Italien hat kein amtliches Nationalgericht. Pizza und Pasta gelten im In- und Ausland als Inbegriff der italienischen Küche; die neapolitanische Pizza ist seit 2010 als garantiert traditionelle Spezialität in der EU eingetragen, und die Kunst der neapolitanischen Pizzaioli steht seit 2017 auf der UNESCO-Liste. Ehrlich: Viele Italiener würden eher ein Nudelgericht nennen – deshalb stehen hier mehrere Pasta-Klassiker gleichrangig daneben.",
+  "quelle": "https://ich.unesco.org/en/RL/art-of-neapolitan-pizzaiuolo-00722 ; https://en.wikipedia.org/wiki/National_dish"
+ },
+ "korrekturen": [],
+ "neue_gerichte": [
+  {
+   "name": "Tagliatelle mit Ragù alla bolognese",
+   "original": "Tagliatelle al ragù alla bolognese",
+   "kurz": "Breite Eiernudeln mit einem stundenlang geschmorten Fleischragù aus Rind, Pancetta, Weißwein, Milch und nur wenig Tomate. International als „Spaghetti Bolognese“ bekannt – in Bologna isst man das Ragù aber mit frischen Tagliatelle, nicht mit Spaghetti.",
+   "herkunft": "Fleischragùs zur Pasta tauchen in der Gegend um Bologna im späten 18. Jahrhundert auf: Ein frühes Rezept stammt von Alberto Alvisi, dem Koch des Kardinals Barnaba Chiaramonti (später Papst Pius VII.) in Imola. Pellegrino Artusi veröffentlichte 1891 in seinem Kochbuch „Maccheroni alla bolognese“ – noch ganz ohne Tomate. Am 17. Oktober 1982 hinterlegte die Accademia Italiana della Cucina eine Referenzfassung des „klassischen Ragù alla bolognese“ bei der Handelskammer Bologna; im April 2023 folgte eine überarbeitete Fassung. Die Accademia betont selbst, dass es nicht das einzig mögliche Rezept ist. „Spaghetti Bolognese“ entstand außerhalb Italiens, vermutlich unter Auswanderern; ein frühes Beispiel ist ein amerikanisches Kochbuch von 1917.",
+   "urrezept": "Gehacktes Rindfleisch und fein gewürfelte Pancetta werden mit einem Soffritto aus Zwiebel, Möhre und Staudensellerie angebraten, mit trockenem Weißwein abgelöscht, mit etwas Tomatenmark oder Passata und Brühe sehr langsam geschmort; Milch macht das Ragù mild. Kein Knoblauch, keine Kräuter.",
+   "heute": "In Bologna gehört das Ragù zu frischen Tagliatelle und in die grüne Lasagne. Weltweit kocht man es meist tomatenreicher und kürzer, oft mit Spaghetti – als „Spag Bol“ ist es etwa in Großbritannien und Australien ein Alltagsessen.",
+   "echt_tipps": [
+    "Breite, frische Eiernudeln statt Spaghetti – sie halten die Soße",
+    "Wenig Tomate: Das Ragù ist braun-rot, keine Tomatensoße mit Fleisch",
+    "Weißwein, nicht Rotwein; Milch gegen Ende",
+    "Mindestens zwei, besser drei Stunden leise köcheln lassen",
+    "Kein Knoblauch, kein Oregano, kein Basilikum"
+   ],
+   "beruehmte_versionen": [
+    {
+     "wer": "Accademia Italiana della Cucina (Bologna)",
+     "was": "Hinterlegte 1982 und erneut 2023 eine Referenzfassung bei der Handelskammer Bologna."
+    },
+    {
+     "wer": "Pellegrino Artusi",
+     "was": "Beschrieb 1891 in „La scienza in cucina e l'arte di mangiar bene“ eine frühe Bologneser Fleischsoße für Makkaroni."
+    }
+   ],
+   "zutaten": [
+    {"menge": 400, "einheit": "g", "zutat": "Rinderhack, grob (aus Bauch oder Schulter)"},
+    {"menge": 120, "einheit": "g", "zutat": "Pancetta, fein gewürfelt"},
+    {"menge": 1, "einheit": "Stk", "zutat": "Zwiebel (ca. 60 g), fein gewürfelt"},
+    {"menge": 1, "einheit": "Stk", "zutat": "Möhre (ca. 60 g), fein gewürfelt"},
+    {"menge": 1, "einheit": "Stange", "zutat": "Staudensellerie (ca. 60 g), fein gewürfelt"},
+    {"menge": 2, "einheit": "EL", "zutat": "Olivenöl"},
+    {"menge": 150, "einheit": "ml", "zutat": "trockener Weißwein"},
+    {"menge": 200, "einheit": "g", "zutat": "Tomatenpassata (oder 2 EL Tomatenmark)"},
+    {"menge": 300, "einheit": "ml", "zutat": "Fleischbrühe, heiß"},
+    {"menge": 200, "einheit": "ml", "zutat": "Vollmilch"},
+    {"menge": 1, "einheit": "TL", "zutat": "Salz"},
+    {"menge": 1, "einheit": "Prise", "zutat": "schwarzer Pfeffer"},
+    {"menge": 400, "einheit": "g", "zutat": "frische Eier-Tagliatelle (oder 320 g getrocknete)"},
+    {"menge": 40, "einheit": "g", "zutat": "Parmigiano Reggiano, gerieben"}
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Pancetta im Olivenöl in einem schweren Topf bei mittlerer Hitze 5 Minuten auslassen.",
+    "Zwiebel, Möhre und Sellerie zugeben und 8–10 Minuten weich dünsten, ohne dass sie braun werden.",
+    "Das Hackfleisch zugeben, mit dem Kochlöffel zerkleinern und 8–10 Minuten braten, bis es nicht mehr rosa ist und leise brutzelt.",
+    "Mit dem Weißwein ablöschen und einkochen lassen, bis der Alkoholgeruch verflogen ist (etwa 3 Minuten).",
+    "Passata und die Hälfte der Brühe einrühren, salzen und pfeffern. Halb zugedeckt bei kleinster Hitze 2½ Stunden leise köcheln lassen; wird es zu trocken, etwas Brühe nachgießen.",
+    "In der letzten halben Stunde die Milch nach und nach einrühren. Das Ragù soll dick und glänzend sein, nicht wässrig.",
+    "Tagliatelle in reichlich Salzwasser nach Packungsangabe kochen (frische 2–3 Minuten), abgießen und eine Tasse Kochwasser aufheben.",
+    "Nudeln im Topf mit dem Ragù mischen, bei Bedarf mit einem Schuss Kochwasser geschmeidig machen und mit Parmigiano servieren."
+   ],
+   "zeit_min": 190,
+   "schwierigkeit": "mittel",
+   "quellen": [
+    {"titel": "Ragù alla bolognese – Rezept der Accademia Italiana della Cucina (Fassung 2023, PDF)", "url": "https://accademiaitalianadellacucina.it/sites/default/files/Rag%C3%B9%20alla%20bolognese%20-%20ricetta%20aggiornata%2020%20aprile%202023.pdf"},
+    {"titel": "Ragù alla bolognese – Bologna Welcome (Tourismus Bologna)", "url": "https://www.bolognawelcome.com/en/home/live/food-drink/gastronomic-tradition/traditional-recipes/ragu-alla-bolognese"},
+    {"titel": "Bolognese sauce – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Bolognese_sauce"}
+   ],
+   "weltberuehmt": true,
+   "weltberuehmt_grund": "Als „Spaghetti Bolognese“ eines der weltweit meistgekochten Nudelgerichte – in Restaurants, Kantinen, Fertigsoßen und Kochbüchern auf allen Kontinenten."
+  },
+  {
+   "name": "Lasagne nach Bologneser Art",
+   "original": "Lasagne verdi alla bolognese",
+   "kurz": "Grüne Nudelplatten, Schicht um Schicht mit Ragù, Béchamel und Parmigiano, im Ofen goldbraun überbacken – das Sonntagsessen der Emilia-Romagna.",
+   "herkunft": "Breite Teigplatten heißen schon in der Antike ähnlich (griechisch „laganon“, lateinisch „laganum“). Ein mittelalterliches Kochbuch aus Süditalien, der „Liber de coquina“ (um 1300), beschreibt bereits gekochte Teigblätter, die mit Käse geschichtet werden. Die Bologneser Form mit Fleischragù und Béchamel setzte sich erst viel später durch; typisch für Bologna ist, dass der Nudelteig mit Spinat grün gefärbt wird. Daneben gibt es eigene Lasagne-Traditionen, etwa die neapolitanische Karnevals-Lasagne mit Ricotta und kleinen Fleischbällchen.",
+   "urrezept": "Grüne Eiernudelplatten (mit Spinat) werden kurz vorgegart und abwechselnd mit Ragù alla bolognese, Béchamelsoße und geriebenem Parmigiano geschichtet, dann im Ofen gebacken, bis die Oberfläche knusprig ist.",
+   "heute": "Weltweit eines der bekanntesten Ofengerichte, oft mit Tomatensoße, Mozzarella oder als vegetarische Variante; in Italien gibt es viele regionale Formen.",
+   "echt_tipps": [
+    "Ragù nach Bologneser Art, nicht Tomatensoße mit Hack",
+    "Béchamel und Parmigiano statt Mozzarella oder Cheddar",
+    "Viele dünne Schichten statt weniger dicker",
+    "Vor dem Anschneiden 15 Minuten ruhen lassen"
+   ],
+   "beruehmte_versionen": [
+    {
+     "wer": "Neapel",
+     "was": "Lasagna di Carnevale mit Ricotta, kleinen Fleischbällchen und Tomatenragù – das süditalienische Gegenstück."
+    }
+   ],
+   "zutaten": [
+    {"menge": 1, "einheit": "Stk", "zutat": "Ragù alla bolognese aus 400 g Rinderhack (Zutaten wie bei Tagliatelle al ragù, ohne Nudeln)"},
+    {"menge": 400, "einheit": "g", "zutat": "grüne Lasagneplatten (frisch oder getrocknet)"},
+    {"menge": 60, "einheit": "g", "zutat": "Butter (Béchamel)"},
+    {"menge": 60, "einheit": "g", "zutat": "Weizenmehl (Béchamel)"},
+    {"menge": 800, "einheit": "ml", "zutat": "Vollmilch (Béchamel)"},
+    {"menge": 1, "einheit": "Prise", "zutat": "Muskatnuss, frisch gerieben"},
+    {"menge": 1, "einheit": "TL", "zutat": "Salz"},
+    {"menge": 120, "einheit": "g", "zutat": "Parmigiano Reggiano, gerieben"},
+    {"menge": 20, "einheit": "g", "zutat": "Butter für die Form und in Flöckchen"}
+   ],
+   "portionen": 6,
+   "schritte": [
+    "Ragù wie bei den Tagliatelle al ragù beschrieben zubereiten (etwa 2½ Stunden) – es kann auch am Vortag gekocht werden.",
+    "Für die Béchamel die Butter schmelzen, das Mehl einrühren und 2 Minuten anschwitzen, ohne dass es braun wird.",
+    "Die Milch nach und nach mit dem Schneebesen einrühren und unter Rühren 8–10 Minuten köcheln lassen, bis die Soße cremig ist. Mit Salz und Muskat würzen.",
+    "Backofen auf 190 °C Ober-/Unterhitze vorheizen. Frische Lasagneplatten 1 Minute in Salzwasser vorgaren und auf einem Tuch abtropfen lassen (getrocknete nach Packung).",
+    "Eine gebutterte Auflaufform (ca. 20 × 30 cm) mit etwas Béchamel ausstreichen. Dann schichten: Platten, Ragù, Béchamel, Parmigiano – fünf- bis sechsmal wiederholen.",
+    "Mit Béchamel, reichlich Parmigiano und Butterflöckchen abschließen.",
+    "35–40 Minuten backen, bis die Oberfläche goldbraun und am Rand knusprig ist.",
+    "15 Minuten ruhen lassen, dann in Stücke schneiden."
+   ],
+   "zeit_min": 240,
+   "schwierigkeit": "mittel",
+   "quellen": [
+    {"titel": "Lasagna – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Lasagna"},
+    {"titel": "Bolognese sauce – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Bolognese_sauce"},
+    {"titel": "Lasagne – Wikipedia (deutsch)", "url": "https://de.wikipedia.org/wiki/Lasagne"}
+   ],
+   "weltberuehmt": true,
+   "weltberuehmt_grund": "Lasagne ist auf allen Kontinenten in Restaurants, Kantinen und als Fertiggericht verbreitet und praktisch überall unter diesem Namen bekannt."
+  },
+  {
+   "name": "Mailänder Safranrisotto",
+   "original": "Risotto alla milanese",
+   "kurz": "Goldgelber Risotto mit Safran, Butter, Rindermark und Grana – cremig wie eine Welle, oft zusammen mit Ossobuco serviert.",
+   "herkunft": "Reis wird in der Poebene seit dem späten Mittelalter angebaut. Eine beliebte Legende erzählt, ein flämischer Glasmaler, der am Mailänder Dom arbeitete und Safran als Farbstoff benutzte, habe ihn bei einer Hochzeit in ein Reisgericht gegeben – belegt ist das nicht. Das erste Rezept, das man als Risotto erkennt, stammt von 1809: Reis in Butter angeröstet, mit Mark, Zwiebel und nach und nach zugegossener Brühe mit Safran. Wer das Gericht erfunden hat, lässt sich nicht sagen.",
+   "urrezept": "Rundkornreis wird in Butter mit Zwiebel und Rindermark angeröstet, mit Weißwein abgelöscht und unter Rühren nach und nach mit heißer Fleischbrühe gegart; Safran gibt Farbe und Duft. Zum Schluss werden kalte Butter und geriebener Käse kräftig eingerührt (mantecatura).",
+   "heute": "In Mailand oft als „risotto giallo“ bezeichnet und klassisch zum geschmorten Kalbshaxen-Gericht Ossobuco serviert. Reste werden am nächsten Tag als knuspriger Reiskuchen (risotto al salto) gebraten.",
+   "echt_tipps": [
+    "Reis nicht waschen – die Stärke macht ihn cremig",
+    "Carnaroli oder Vialone Nano statt gewöhnlichem Milchreis",
+    "Brühe immer heiß und in kleinen Mengen zugießen",
+    "Echter Safran (Fäden oder Pulver), kein Kurkuma",
+    "Zum Schluss vom Herd nehmen und kalte Butter mit Käse einrühren"
+   ],
+   "beruehmte_versionen": [
+    {
+     "wer": "Mailänder Tradition",
+     "was": "Risotto alla milanese mit Ossobuco als gemeinsames Hauptgericht – eine der wenigen Ausnahmen von der italienischen Folge erster und zweiter Gang."
+    }
+   ],
+   "zutaten": [
+    {"menge": 320, "einheit": "g", "zutat": "Risottoreis (Carnaroli oder Vialone Nano)"},
+    {"menge": 1.2, "einheit": "l", "zutat": "Rinder- oder Fleischbrühe"},
+    {"menge": 1, "einheit": "Stk", "zutat": "kleine Zwiebel, sehr fein gehackt"},
+    {"menge": 30, "einheit": "g", "zutat": "Rindermark (nach Wunsch; sonst mehr Butter)"},
+    {"menge": 60, "einheit": "g", "zutat": "Butter, davon 40 g kalt gewürfelt"},
+    {"menge": 100, "einheit": "ml", "zutat": "trockener Weißwein"},
+    {"menge": 0.2, "einheit": "g", "zutat": "Safranfäden oder -pulver"},
+    {"menge": 60, "einheit": "g", "zutat": "Grana Padano oder Parmigiano Reggiano, gerieben"},
+    {"menge": 1, "einheit": "Prise", "zutat": "Salz"}
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Die Brühe in einem Topf erhitzen und am Siedepunkt halten. Den Safran in einer kleinen Tasse mit 3 EL heißer Brühe einweichen.",
+    "20 g Butter und das Mark in einem breiten Topf schmelzen, die Zwiebel darin 5 Minuten glasig dünsten.",
+    "Den Reis zugeben und 2 Minuten unter Rühren rösten, bis die Körner glasig glänzen.",
+    "Mit dem Wein ablöschen und rühren, bis er aufgesogen ist.",
+    "Jeweils eine Kelle heiße Brühe zugießen und unter häufigem Rühren einkochen lassen, bevor die nächste folgt. Nach etwa 10 Minuten den Safran mit seiner Flüssigkeit einrühren.",
+    "Nach insgesamt 16–18 Minuten ist der Reis cremig, aber im Kern noch bissfest. Leicht flüssig lassen.",
+    "Vom Herd nehmen, die kalte Butter und den Käse kräftig einrühren, 2 Minuten zugedeckt ruhen lassen und sofort auf flachen Tellern servieren."
+   ],
+   "zeit_min": 40,
+   "schwierigkeit": "mittel",
+   "quellen": [
+    {"titel": "Risotto – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Risotto_alla_milanese"},
+    {"titel": "Risotto alla milanese – Wikipedia (italienisch)", "url": "https://it.wikipedia.org/wiki/Risotto_alla_milanese"}
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "Risotto als Gattung ist weltbekannt; die Mailänder Safranfassung selbst kennt man außerhalb Italiens aber vor allem aus italienischen Restaurants und Kochbüchern – nach dem einheitlichen Maßstab nicht weltweit verbreitet."
+  },
+  {
+   "name": "Trofie mit Genueser Pesto",
+   "original": "Trofie al pesto (pesto alla genovese)",
+   "kurz": "Kleine gedrehte Nudeln aus Ligurien mit einer im Mörser geriebenen Soße aus Basilikum, Pinienkernen, Knoblauch, Käse und Olivenöl – oft mit Kartoffeln und grünen Bohnen.",
+   "herkunft": "Pesto kommt aus Genua und der ligurischen Küste; der Name kommt von „pestare“, zerstoßen. Mit Knoblauch und Käse zerstoßene Kräutersoßen sind alt, die Basilikum-Fassung erscheint gedruckt im 19. Jahrhundert, u. a. in Giovanni Battista Rattos Kochbuch „La Cuciniera Genovese“ (1863). Das Basilikum aus Ligurien ist als „Basilico Genovese“ in der EU geschützt (g. U.), und in Genua wird regelmäßig eine Weltmeisterschaft im Pesto-Mörsern ausgetragen. Klassisch dazu sind Trofie oder Trenette, in Ligurien gern mit Kartoffeln und grünen Bohnen im selben Topf gekocht.",
+   "urrezept": "Junge Basilikumblätter werden mit Knoblauch, grobem Salz und Pinienkernen im Marmormörser mit einem Holzstößel zerrieben, dann kommen Parmigiano und Pecorino (traditionell Fiore Sardo) und mildes ligurisches Olivenöl dazu – ohne Erhitzen.",
+   "heute": "Pesto gibt es weltweit im Glas; frisch gemörsert schmeckt es deutlich anders. Varianten mit anderen Kräutern, Nüssen oder Tomate (Pesto rosso) sind eigene Soßen.",
+   "echt_tipps": [
+    "Junges, kleinblättriges Basilikum, Blätter trocken tupfen",
+    "Im Mörser reiben statt im Mixer – sonst wird es bitter und dunkel",
+    "Pesto nie erhitzen, nur mit der heißen Pasta und etwas Kochwasser mischen",
+    "Mildes Olivenöl, nicht scharf-pfeffrig"
+   ],
+   "beruehmte_versionen": [
+    {
+     "wer": "Campionato Mondiale di Pesto Genovese al Mortaio (Genua)",
+     "was": "Wettbewerb, bei dem Teilnehmer aus vielen Ländern Pesto im Marmormörser zubereiten."
+    }
+   ],
+   "zutaten": [
+    {"menge": 50, "einheit": "g", "zutat": "Basilikumblätter (junge, kleine Blätter)"},
+    {"menge": 1, "einheit": "Zehe", "zutat": "Knoblauch"},
+    {"menge": 1, "einheit": "Prise", "zutat": "grobes Meersalz"},
+    {"menge": 15, "einheit": "g", "zutat": "Pinienkerne"},
+    {"menge": 40, "einheit": "g", "zutat": "Parmigiano Reggiano, fein gerieben"},
+    {"menge": 20, "einheit": "g", "zutat": "Pecorino (z. B. Fiore Sardo), fein gerieben"},
+    {"menge": 80, "einheit": "ml", "zutat": "mildes Olivenöl extra vergine"},
+    {"menge": 400, "einheit": "g", "zutat": "Trofie oder Trenette"},
+    {"menge": 200, "einheit": "g", "zutat": "festkochende Kartoffeln, in kleinen Würfeln (nach Wunsch)"},
+    {"menge": 150, "einheit": "g", "zutat": "grüne Bohnen, in Stücken (nach Wunsch)"}
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Knoblauch mit dem groben Salz im Mörser zu einer Paste reiben.",
+    "Die Basilikumblätter portionsweise zugeben und mit kreisenden Bewegungen gegen die Mörserwand reiben, bis eine grüne Creme entsteht.",
+    "Pinienkerne zugeben und mitreiben, dann beide Käsesorten einarbeiten.",
+    "Zum Schluss das Olivenöl in dünnem Strahl einrühren. Das Pesto beiseitestellen – nicht erhitzen.",
+    "Kartoffeln in reichlich Salzwasser 5 Minuten vorkochen, dann Nudeln und Bohnen dazugeben und alles zusammen bissfest garen.",
+    "Abgießen, dabei eine halbe Tasse Kochwasser auffangen.",
+    "Nudeln, Kartoffeln und Bohnen in einer Schüssel mit dem Pesto und 2–3 EL Kochwasser mischen, bis alles cremig glänzt. Sofort servieren."
+   ],
+   "zeit_min": 35,
+   "schwierigkeit": "leicht",
+   "quellen": [
+    {"titel": "Pesto – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Pesto"},
+    {"titel": "Pesto genovese – Wikipedia (italienisch)", "url": "https://it.wikipedia.org/wiki/Pesto_alla_genovese"},
+    {"titel": "Trofie – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Trofie"}
+   ],
+   "weltberuehmt": true,
+   "weltberuehmt_grund": "Pesto wird auf allen Kontinenten im Supermarkt verkauft und ist unter diesem Namen weltweit bekannt."
+  },
+  {
+   "name": "Tiramisu",
+   "original": "Tiramisù",
+   "kurz": "Löffelbiskuits in Espresso getränkt, dazu eine Creme aus Mascarpone, Eigelb und Zucker, mit Kakao bestäubt – das Dessert, das „zieh mich hoch“ heißt.",
+   "herkunft": "Tiramisù ist erstaunlich jung und seine Herkunft umstritten. Venetien verweist auf das Restaurant Le Beccherie in Treviso, wo es in den 1960er- oder frühen 1970er-Jahren auf die Karte kam; das Rezept des Hauses wurde 2010 bei der Accademia Italiana della Cucina hinterlegt. Friaul verweist auf frühere Schichtdesserts, etwa im Hotel Roma in Tolmezzo, wo eine Rechnung von 1959 als Beleg angeführt wird. Beide Regionen haben ihren Anspruch auch behördlich angemeldet; ein schriftlicher Beweis, der den Streit eindeutig entscheidet, fehlt. Weltweit bekannt wurde das Dessert ab den 1980er-Jahren.",
+   "urrezept": "Eigelb wird mit Zucker cremig aufgeschlagen und mit Mascarpone verrührt; Löffelbiskuits werden kurz in kalten Espresso getaucht und mit der Creme geschichtet, obenauf Kakao. Die Treviser Fassung kommt ohne Alkohol und ohne Eischnee aus.",
+   "heute": "Viele Rezepte geben Marsala, Amaretto oder Eischnee dazu; es gibt Varianten mit Erdbeeren, Zitrone oder Pistazie. Der 21. März wird in Italien als Tiramisù-Tag gefeiert.",
+   "echt_tipps": [
+    "Biskuits nur kurz eintauchen, sonst zerfallen sie",
+    "Espresso vorher abkühlen lassen",
+    "Mindestens 6 Stunden, besser über Nacht kühlen",
+    "Kakao erst kurz vor dem Servieren darübersieben"
+   ],
+   "beruehmte_versionen": [
+    {
+     "wer": "Le Beccherie (Treviso)",
+     "was": "Gilt in Venetien als Geburtsort; die Hausfassung wurde 2010 bei der Accademia Italiana della Cucina hinterlegt."
+    },
+    {
+     "wer": "Hotel Roma (Tolmezzo, Friaul)",
+     "was": "Wird in Friaul als früherer Ursprung genannt; als Beleg gilt eine Rechnung von 1959."
+    }
+   ],
+   "zutaten": [
+    {"menge": 4, "einheit": "Stk", "zutat": "sehr frische Eier (Eigelb; siehe Hinweis in Schritt 1)"},
+    {"menge": 100, "einheit": "g", "zutat": "Zucker"},
+    {"menge": 500, "einheit": "g", "zutat": "Mascarpone, kalt"},
+    {"menge": 300, "einheit": "ml", "zutat": "starker Espresso, abgekühlt"},
+    {"menge": 250, "einheit": "g", "zutat": "Löffelbiskuits (Savoiardi)"},
+    {"menge": 2, "einheit": "EL", "zutat": "ungesüßtes Kakaopulver"}
+   ],
+   "portionen": 6,
+   "schritte": [
+    "Eier trennen. Hinweis: Die Creme enthält rohes Eigelb – nur ganz frische Eier verwenden; für Schwangere, Kleinkinder und ältere Menschen besser pasteurisiertes Ei nehmen.",
+    "Eigelb mit dem Zucker 5 Minuten hell und dickcremig aufschlagen.",
+    "Mascarpone löffelweise unterrühren, bis eine glatte Creme entsteht (nicht zu lange schlagen).",
+    "Den kalten Espresso in einen flachen Teller gießen. Die Löffelbiskuits nacheinander 1–2 Sekunden je Seite eintauchen und eine Form (ca. 20 × 25 cm) damit auslegen.",
+    "Die Hälfte der Creme darauf verstreichen, eine zweite Lage getränkter Biskuits auflegen und mit der restlichen Creme abschließen.",
+    "Abgedeckt mindestens 6 Stunden, besser über Nacht, kühl stellen.",
+    "Kurz vor dem Servieren dick mit Kakao bestäuben."
+   ],
+   "zeit_min": 30,
+   "schwierigkeit": "leicht",
+   "quellen": [
+    {"titel": "Tiramisu – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Tiramisu"},
+    {"titel": "Storia del tiramisù – Dissapore", "url": "https://www.dissapore.com/cucina/storia-del-tiramisu/"},
+    {"titel": "Everything you need to know about Italy's tiramisu rivalry – Culture Trip", "url": "https://theculturetrip.com/europe/italy/articles/everything-you-need-to-know-about-italys-tiramisu-rivalry"}
+   ],
+   "weltberuehmt": true,
+   "weltberuehmt_grund": "Steht weltweit auf Dessertkarten und im Kühlregal; eines der bekanntesten italienischen Wörter überhaupt."
+  },
+  {
+   "name": "Sizilianische Reisbällchen",
+   "original": "Arancine (Palermo) / Arancini (Catania)",
+   "kurz": "Knusprig frittierte Reisbällchen mit Safranreis, gefüllt mit Ragù und Erbsen oder Schinken und Käse – Siziliens berühmtestes Straßenessen.",
+   "herkunft": "Der Name bedeutet „kleine Orangen“, nach Form und Farbe. Oft heißt es, die Araber hätten im 10. Jahrhundert Reis und Safran nach Sizilien gebracht und damit die Grundlage gelegt – für das frittierte Bällchen selbst gibt es aus dieser Zeit aber keinen Beleg. Schriftlich taucht das Wort erst im 19. Jahrhundert auf, zunächst für eine süße Reisspeise; die herzhafte Fassung mit Ragù ist jünger. Auf Sizilien wird bis heute gestritten: In Palermo sagt man „arancina“ und formt sie rund, in Catania „arancino“ und oft spitz wie ein Kegel.",
+   "urrezept": "Mit Safran gekochter Rundkornreis wird mit Käse gebunden, abgekühlt, um eine Füllung aus Fleischragù mit Erbsen und Käse geformt, paniert und in heißem Öl frittiert.",
+   "heute": "In Bars und Imbissen auf ganz Sizilien, mit vielen Füllungen: Schinken und Mozzarella (al burro), Spinat, Pistazie oder Auberginen. In Palermo isst man sie besonders am 13. Dezember (Santa Lucia), wenn auf Brot und Pasta verzichtet wird.",
+   "echt_tipps": [
+    "Reis am Vortag kochen und gut auskühlen lassen – dann hält er die Form",
+    "Hände beim Formen mit Wasser anfeuchten",
+    "Panade aus dünnem Mehl-Wasser-Teig und feinen Semmelbröseln",
+    "In ausreichend heißem Öl (170–175 °C) frittieren"
+   ],
+   "beruehmte_versionen": [
+    {
+     "wer": "Palermo und Catania",
+     "was": "Die beiden Städte streiten um Name und Form: rund und weiblich (arancina) gegen kegelförmig und männlich (arancino)."
+    }
+   ],
+   "zutaten": [
+    {"menge": 400, "einheit": "g", "zutat": "Rundkornreis (z. B. Originario oder Arborio)"},
+    {"menge": 1, "einheit": "l", "zutat": "Gemüse- oder Fleischbrühe"},
+    {"menge": 0.2, "einheit": "g", "zutat": "Safran"},
+    {"menge": 40, "einheit": "g", "zutat": "Butter"},
+    {"menge": 50, "einheit": "g", "zutat": "Pecorino oder Caciocavallo, gerieben"},
+    {"menge": 200, "einheit": "g", "zutat": "Rinderhack"},
+    {"menge": 1, "einheit": "Stk", "zutat": "kleine Zwiebel, fein gehackt"},
+    {"menge": 2, "einheit": "EL", "zutat": "Olivenöl"},
+    {"menge": 150, "einheit": "g", "zutat": "Tomatenpassata"},
+    {"menge": 100, "einheit": "g", "zutat": "Erbsen (TK)"},
+    {"menge": 80, "einheit": "g", "zutat": "Caciocavallo oder Mozzarella, gewürfelt"},
+    {"menge": 150, "einheit": "g", "zutat": "Weizenmehl (Panade)"},
+    {"menge": 200, "einheit": "ml", "zutat": "Wasser (Panade)"},
+    {"menge": 150, "einheit": "g", "zutat": "feine Semmelbrösel"},
+    {"menge": 1, "einheit": "l", "zutat": "Pflanzenöl zum Frittieren"},
+    {"menge": 1, "einheit": "TL", "zutat": "Salz"}
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Reis in der Brühe mit dem Safran zugedeckt bei kleiner Hitze 15–18 Minuten garen, bis die Flüssigkeit aufgesogen ist. Butter und geriebenen Käse unterrühren, auf einem Blech ausbreiten und vollständig abkühlen lassen (am besten über Nacht).",
+    "Für die Füllung Zwiebel im Olivenöl andünsten, Hack krümelig braten, Passata und Salz zugeben und 30 Minuten dick einkochen. Die Erbsen in den letzten 5 Minuten zugeben. Abkühlen lassen.",
+    "Mit feuchten Händen eine Portion Reis (ca. 80 g) flach drücken, 1 EL Ragù und einen Käsewürfel daraufsetzen und zu einer Kugel (oder einem Kegel) schließen.",
+    "Mehl und Wasser zu einem glatten, dünnen Teig verrühren. Jedes Bällchen darin wenden und dann rundum in Semmelbröseln wälzen.",
+    "Öl in einem hohen Topf auf 170–175 °C erhitzen. Die Bällchen portionsweise 4–5 Minuten goldbraun frittieren. Vorsicht mit heißem Öl: Topf höchstens zur Hälfte füllen.",
+    "Auf Küchenpapier abtropfen lassen und warm servieren."
+   ],
+   "zeit_min": 120,
+   "schwierigkeit": "anspruchsvoll",
+   "quellen": [
+    {"titel": "Arancini – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Arancini"},
+    {"titel": "Arancina – Wikipedia (italienisch)", "url": "https://it.wikipedia.org/wiki/Arancina"}
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "Außerhalb Italiens vor allem in italienischen Lokalen und Feinkostläden bekannt, nicht allgemein verbreitet."
+  }
+ ],
+ "weltberuehmt_vorhandene": [
+  {"gericht": "Neapolitanische Pizza", "grund": "Pizza ist eines der weltweit meistgegessenen Gerichte, auf allen Kontinenten unter diesem Namen bekannt; die neapolitanische Form ist ihr Ursprung."},
+  {"gericht": "Spaghetti Carbonara", "grund": "Auf Speisekarten weltweit verbreitet und eines der bekanntesten Nudelgerichte überhaupt."}
+ ]
+}

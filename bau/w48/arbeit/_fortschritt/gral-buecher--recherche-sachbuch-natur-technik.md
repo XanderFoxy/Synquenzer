@@ -12,3 +12,4 @@
 - Recherche-Stand: funde.md enthält Physik, Kosmos, Chemie, Bio, Medizin, Mathe, Informatik, Technik, Klima, Wiss.gesch. (teilw.). Offen: Aventis-Preis Bryson, Kuhn, Sobel, ggf. Gehirn. Danach Bau teil1.py/teil2.py -> bau.py
 - Bau: hilfe.py fertig; als nächstes teil1.py (physik, kosmos, chemie, biologie)
 - teil1.py fertig (physik, kosmos-astronomie, chemie, biologie-evolution). Nächster: teil2.py (medizin, mathe, informatik, technik)
+- teil2.py fertig (medizin-koerper, mathematik, informatik-programmieren, ingenieurwesen-erfindungen). Nächster: teil3.py (klima-umwelt, wissenschaftsgeschichte, gehirn-denken) + bau.py

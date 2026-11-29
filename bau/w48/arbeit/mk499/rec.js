@@ -382,8 +382,9 @@ async function delAll(){const E=EWX();if(!E)return;try{for(const k of Object.key
 /* Dateien */
 async function files(F,test){
 if(test){const f=F[0];Z.u.fs.textContent='prüfe „'+f.name+'“ …';const r=await fileAn(f,{k:'test'});Z.u.fs.textContent=r.err?'✗ „'+f.name+'“: '+r.err:(r.ok?'✓ ':'✗ ')+r.msg;return;}
-const Q=[],un=[];for(const f of F){const m=nameOf(f.name);if(m&&m.k!=='test')Q.push({f,m});else if(!m)un.push(f);}
-Z.fl={q:Q,un,abort:false,run:false,done:0,err:[]};
+const Q=[],un=[],er=[];for(const f of F){let id='';try{const v=new Uint8Array(await f.slice(0,12).arrayBuffer());id=String.fromCharCode(...v.subarray(0,4))+String.fromCharCode(...v.subarray(8,12));}catch(e){}
+if(!/^(RIFFWAVE|FORMAIF[FC])$/.test(id)){er.push('„'+f.name+'“: '+FMTMSG);continue;}const m=nameOf(f.name);if(m&&m.k!=='test')Q.push({f,m});else if(!m)un.push(f);}
+Z.fl={q:Q,un,abort:false,run:false,done:0,err:er};if(er.length&&!Q.length&&!un.length){Z.u.fs.textContent='✗ '+er.join(' · ');return;}
 if(un.length){mapShow(un);if(!Q.length)return;}
 await fileRun();
 }
