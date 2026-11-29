@@ -18,7 +18,7 @@ K.append(k(
     schritte=[
         "Beim neuen Anbieter nachsehen, ob es einen Wechselbonus gibt und wie lange die Aktion läuft.",
         "Neue SIM oder eSIM aktivieren und im Kundenbereich die Rufnummernmitnahme beantragen (bei manchen erst nachträglich möglich).",
-        "Beim alten Anbieter nichts kündigen, wenn es Prepaid ist: Die Portierung beendet die alte Karte ohnehin. Restguthaben vorher verbrauchen oder auszahlen lassen.",
+        "Bei Prepaid beendet die Portierung meist auch die alte Karte: Restguthaben vorher verbrauchen oder danach auszahlen lassen (siehe „Restguthaben zurückholen“). Bei einem Laufzeitvertrag die Kündigung nicht vergessen.",
         "Bonus-Gutschrift nach der Portierung im Kundenbereich prüfen. Wer einen Freundes-Code von Bekannten bekommt, vorher die Bedingungen lesen."
     ],
     warum="Seit dem 1. Dezember 2021 dürfen Anbieter Endkunden für die Mitnahme keine direkten Entgelte berechnen (§ 59 TKG); vorher waren bis zu 30 € üblich, später höchstens 6,82 €. Für neue Anbieter ist die mitgebrachte Nummer viel wert, weil man so eher bleibt – deshalb der Bonus. Beispiel: ein Discounter im o2-Netz gibt üblicherweise 10 € Guthaben, in einer Aktion im Februar 2026 waren es 30 €.",
@@ -118,7 +118,7 @@ K.append(k(
     kniff="Es gibt Telefon-Apps, die eine eigene deutsche Handynummer übers Internet vergeben. Beispiel: die App „satellite“ eines deutschen Telefonanbieters – laut App-Store kostenlos, mit kostenpflichtigen Zusatzoptionen. Die Nummer funktioniert über WLAN oder mobile Daten.",
     schritte=[
         "Die App aus dem App-Store laden und die aktuellen Bedingungen (Freiminuten, Preise, Laufzeit) in der App lesen.",
-        "Registrieren und die vorgeschriebene Identitätsprüfung durchführen.",
+        "Registrieren und die verlangte Identitätsprüfung durchführen (laut einem Bericht einmalig per Post).",
         "In den App-Einstellungen festlegen, wann sie klingeln darf.",
         "Die App-Nummer nur dort angeben, wo man sie später ohne Schaden aufgeben kann."
     ],
@@ -134,7 +134,7 @@ K.append(k(
         dict(titel="iphone-ticker: Preise der App-Option unverändert", url="https://www.iphone-ticker.de/sipgate-hoehere-preise-in-allen-tarifen-satellite-unveraendert-205297/"),
         dict(titel="isdown: Störung der App am 2. September 2026", url="https://isdown.app/status/sipgate/incidents/647869-die-satellite-app-ist-nicht-erreichbar")
     ],
-    beleg_hinweis="Aktuelle Freiminuten und Preise 2026 nicht offiziell bestätigt – in der App prüfen."
+    beleg_hinweis="Aktuelle Freiminuten und Preise 2026 nicht offiziell bestätigt – in der App prüfen. Hinweise zu Notruf und Banken aus allgemeinem Wissen."
 ))
 
 K.append(k(
@@ -159,7 +159,7 @@ K.append(k(
         dict(titel="Sir Apfelot: Rufnummer unterdrücken am iPhone – Tipps", url="https://www.sir-apfelot.de/iphone-rufnummer-unterdruecken-40858/"),
         dict(titel="Bundesnetzagentur: Unerlaubte Telefonwerbung (Rufnummernunterdrückung)", url="https://www.bundesnetzagentur.de/UnerlaubteTelefonwerbung")
     ],
-    beleg_hinweis="Der Code *31# ist nur in einer Anleitung belegt und kann je nach Netz abweichen."
+    beleg_hinweis="Der Code *31# ist nur in einer Anleitung belegt und kann je nach Netz abweichen. Dass Notrufzentralen die Nummer trotzdem sehen, stammt aus allgemeinem Wissen."
 ))
 
 K.append(k(
@@ -174,7 +174,7 @@ K.append(k(
         "Erwartete Anrufe (Arzt, Handwerker, Lieferdienst) vorher als Kontakt speichern.",
         "Lästige Nummern im Anrufverlauf über das i-Symbol blockieren."
     ],
-    warum="Werbe-Roboter legen meist auf, wenn sie erst eine Frage beantworten sollen; echte Menschen nennen kurz ihren Namen. Die Prüfung läuft auf dem Gerät. Die Option „Stummschalten“ schickt Unbekannte gleich auf die Mailbox, und sie stehen trotzdem in der Anrufliste.",
+    warum="Werbe-Roboter legen meist auf, wenn sie erst eine Frage beantworten sollen; echte Menschen nennen kurz ihren Namen. Die Option „Stummschalten“ schickt Unbekannte gleich auf die Mailbox, und sie stehen trotzdem in der Anrufliste.",
     kosten=dict(ueblich_eur=None, kniff_eur=0, hinweis="Kostenlos, im System enthalten."),
     zeit=dict(ueblich_min=None, kniff_min=2),
     grenzen="Wichtige Anrufe von unbekannten Nummern (Klinik, Paketbote, Behörde) können hängen bleiben – Nutzer berichten davon. Android-Handys haben je nach Hersteller ähnliche, aber anders benannte Funktionen. Die Menünamen können je nach iOS-Version leicht abweichen.",
@@ -195,7 +195,7 @@ K.append(k(
     schritte=[
         "Auf der Anmeldeseite den Knopf „Mit Apple anmelden“ antippen.",
         "„E-Mail-Adresse verbergen“ auswählen und bestätigen.",
-        "Nervt der Dienst später: In den Einstellungen unter dem eigenen Namen › iCloud › „E-Mail-Adresse verbergen“ die Weiterleitung abschalten.",
+        "Nervt der Dienst später: In den Einstellungen unter dem eigenen Namen bei „Mit Apple anmelden“ die App wählen und die Weiterleitung abschalten.",
         "Mit iCloud+-Abo: dort auch Adressen für beliebige Formulare erzeugen."
     ],
     warum="Die Weiterleitungsadresse ist für jede App anders. Wird sie weiterverkauft oder geleakt, weiß man sofort, von wem – und schaltet nur diese eine ab. Apple hatte 2026 einen Domain-Wechsel geplant, der solche Adressen leichter blockierbar gemacht hätte, und hat ihn nach Kritik für „E-Mail-Adresse verbergen“ zurückgenommen.",
@@ -208,6 +208,7 @@ K.append(k(
         dict(titel="iphone-ticker: Apple verwirft geplante Änderung", url="https://www.iphone-ticker.de/e-mail-adresse-verbergen-apple-verwirft-geplante-aenderung-284025/"),
         dict(titel="MacRumors: Domain bleibt nach Kritik (Aug. 2026)", url="https://www.macrumors.com/2026/08/24/apple-hide-my-email-domain/")
     ],
+    beleg_hinweis="Menüwege können je nach iOS-Version leicht abweichen.",
     beste_wahl=True
 ))
 

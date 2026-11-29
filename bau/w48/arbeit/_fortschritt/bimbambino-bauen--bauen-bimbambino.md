@@ -17,3 +17,8 @@ Schritt 1 (kern erweitern).
 - normalisiere.py + baue.py gepatcht via fanseiten-sicherung/patch_bau.py (auslassen-Hook, Thema-dateien, vorladen, reihe+bimbambino)
 - Schrift: themen/bimbambino-fredoka.woff2 (29,7 KB, OFL) + themen/bimbambino-OFL.txt
 - Nächster Schritt: adapter_bimbambino.py schreiben
+## Stand 3
+- Bilder-Info für 3 Fotos ergänzt (bilder-info.json, Original gesichert), Skript fanseiten-sicherung/bilder_info_bino.py (de.wikipedia-API; commons.wikimedia.org gesperrt)
+- zeichne.py um bimbambino() erweitert (Baustein fanseiten-sicherung/zeichne_bimbambino.py) -> themen/bimbambino-buehne.svg, -icon.svg, -motiv.svg
+- themen/bimbambino.json geschrieben (hell, Primärfarben, Fredoka selbst gehostet, Fernseher-Rahmen-CSS)
+- Nächster Schritt: bau-werkzeug/adapter_bimbambino.py
