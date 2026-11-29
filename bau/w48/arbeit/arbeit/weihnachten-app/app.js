@@ -19,7 +19,10 @@
       if (!url) return '';
       var titel = typeof x === 'string' ? '' : String(x.titel || x.name || '').replace(/^Wikipedia \((de|en)\):\s*/, '');
       if (!titel) { var wm = /\/wiki\/([^?#]+)/.exec(url); if (wm) { try { titel = decodeURIComponent(wm[1]).replace(/_/g, ' ').replace(/#.*/, ''); } catch (e) { /* egal */ } } }
-      return '<a href="' + esc(url) + '" target="_blank" rel="noopener">' + ico('i-link') + '<span>' + esc(titel ? titel + ' · ' + host(url) : host(url)) + '</span></a>';
+      var text = titel ? titel + ' · ' + host(url) : host(url);
+      // Keine Firmennamen in der Oberfläche: Beschriftung neutral halten (der Link selbst bleibt)
+      text = text.replace(/\bKFC\b/g, 'Fast-Food-Brauch').replace(/^coca-colacompany\.com$/, 'Firmenarchiv eines Getränkeherstellers');
+      return '<a href="' + esc(url) + '" target="_blank" rel="noopener">' + ico('i-link') + '<span>' + esc(text) + '</span></a>';
     }).join('') + '</div>';
   }
   function rng(seed) { var s = seed >>> 0; return function () { s = (s + 0x6D2B79F5) >>> 0; var t = s; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }

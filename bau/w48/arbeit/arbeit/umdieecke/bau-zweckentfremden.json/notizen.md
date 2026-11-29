@@ -44,3 +44,8 @@
 - Schraubenausdreher-Set 5-tlg: ab ca. 10 € (Hornbach), Marken 20-35 €
 - Trocknerbälle 2er: 3,49 € (Rossmann Eigenmarke) bis ~9 € https://www.vergleich.org/trocknerbaelle/
 - Möbel-Reparaturset Wachs/Marker: ca. 10-30 € https://www.testberichte.de/testsieger/level3_farben_lacke_und_kleber_holz_wachs_220.html
+## Wikipedia-Fakten (wiki/)
+- PET Glasübergang ca. 80 °C (de Polyethylenterephthalat) -> kein kochendes Wasser in PET-Trichter
+- PLA wird bei 50–60 °C weich (de Polylactide) -> 3D-Druck-Halter nicht ins heiße Auto
+- Alkalizelle: Stahlbecher ist Kathoden-(Plus-)Anschluss (en Alkaline battery) -> Alufolie seitlich = Kurzschlussgefahr
+- Graphit: Schichten gleiten (van-der-Waals) (en Graphite) -> Trockenschmierstoff

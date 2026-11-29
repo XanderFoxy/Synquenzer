@@ -157,3 +157,10 @@ def K(id, unterthema, titel, ziel, ueblicher_weg, kniff, schritte, warum, kosten
         k["beleg_hinweis"] = beleg_hinweis
     k["beste_wahl"] = beste_wahl
     return k
+
+Q.update({
+    "wp_pet": ("Wikipedia: Polyethylenterephthalat (Glasübergang ca. 80 °C)", "https://de.wikipedia.org/wiki/Polyethylenterephthalat"),
+    "wp_pla": ("Wikipedia: Polylactide (wird bei etwa 50–60 °C weich)", "https://de.wikipedia.org/wiki/Polylactide"),
+    "wp_alkaline": ("Wikipedia (en): Alkaline battery (Stahlbecher ist der Pluspol-Anschluss)", "https://en.wikipedia.org/wiki/Alkaline_battery"),
+    "wp_graphite": ("Wikipedia (en): Graphite (Schichten gleiten aneinander ab)", "https://en.wikipedia.org/wiki/Graphite"),
+})

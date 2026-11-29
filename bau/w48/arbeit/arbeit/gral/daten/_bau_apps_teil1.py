@@ -105,7 +105,7 @@ KAT1 = [
   },
   "geheimtipp": {
    "produkt": "TickTick (Premium)",
-   "hersteller": "Appest Inc. (TickTick)",
+   "hersteller": "Appest (TickTick)",
    "preis_ca_eur": 32,
    "preis_hinweis": "ca., Stand Nov 2026: Premium ca. 35,99 $/Jahr; Gratisversion vorhanden.",
    "warum": "Kostet weniger als Todoist Pro, packt aber Kalenderansicht, Pomodoro-Timer mit Zeiterfassung, Gewohnheits-Tracker und Eisenhower-Matrix in eine einzige App. Wer sonst drei Apps (Aufgaben, Fokus-Timer, Habit-Tracker) bräuchte, spart sich zwei Abos.",

@@ -25,3 +25,6 @@ README.md, AGENTS.md, CLAUDE.md, index.md, ueber-mich.md, log.md, 00-inbox/neuig
 - Nächster Schritt: log.md, vorlagen/* (6), dann Lint (Links, Größen, Datenschutz-grep)
 - FERTIG: log.md (5 Einträge), 99-system/vorlagen/{notiz,moc,app,projekt,thema,quelle}.md
 - Nächster Schritt: Lint meiner Dateien (Links gegen Plan-Pfade, Größen, Frontmatter, Datenschutz-grep), dann Bericht
+- Lint (lint_kern.py): 0 Fehler außer Beispiel-Link in Backticks (AGENTS §9, gewollt); Datenschutz-grep ohne Treffer; Größen ok
+- Vollständigkeit geprüft (Wortvergleich alt/neu): nur gewollte Umbauten fehlen
+- STATUS: FERTIG bis auf Bericht
