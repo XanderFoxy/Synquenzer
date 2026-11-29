@@ -18,3 +18,15 @@
 - erster Bühnenauftritt 26. März (Jahr unklar, 1988?) Sporthalle Hamburg-Alsterdorf, Radio Schleswig-Holstein (last.fm ru wiki, unbelegt)
 - Sopot Opera Leśna 19.8.1989 (concertarchives); 17.11.1989 Westfalenhalle/Peters Pop Show bzw. Deutschlandhalle/Wetten dass – widersprüchlich
 - YouTube "live in Kaunas 1990": poqiqil7k9o (48 Hours), KvjdA3eloh4 (Magic Symphony), l6Il0mvVvTs (Under My Skin); "Live in Kiev 1990": QjR2LyGq8Kg (Magic Symphony) – Nutzer-Uploads
+## Blue System UdSSR / Ost (Suchauszüge)
+- 3.–16.11.1989 erste UdSSR-Reise, 13 Shows, Moskau Olimpijski (Clip Love Me on the Rocks dort gedreht) – ok.ru Gruppe 52602914078908 topic 64460818494908; moderntalking.ru/library/der_macher/part7.htm
+- 02.02.1990 "3. Konzert in Russland" (Forum-Videoliste); tabloid.net.ru: 3. Feb. Olimpijski 63.800 (Jahr offen)
+- Mitte Mai–14.6.1990 zweite UdSSR-Tour, 21 Konzerte (moderntalking.ru der_macher part7); Minsk Juni 1990 (vk.ru @mt_world-diter-bolen-i-blue-system-v-minske-iun-1990-goda-vospominani); Kaunas 1990, Kiew 1990 (YouTube-Mitschnitte)
+- 21.07.1990 Leipzig, 1. "Leipziger Tanzhouse"-Festival, BS als Ehrengast, direkt nach UdSSR-Tour (modern-talking.ru showthread t=2546) – noch DDR-Zeit
+- 01.06.1991 Moskau Olimpijski (Suchauszug, unsicher); 22.5.1991 "Elf 99" (setlist.fm, Ort Leipzig? Elf 99 = DFF-Jugendsendung Berlin) 
+- 1991: Westfalenhalle Dortmund 16.11.1991, Europahalle Castrop-Rauxel 31.12.1991 (concertarchives); Peters Pop Show Ende 1991 (TIDAL-Video)
+- 1992 (Forum-Videoliste "Концертография Blue System 1988-1998", modern-talking.ru showthread p=268475): Rostock 18.04.1992; Leipzig 25.07.1992 (YouTube dbbvMRqSG0Y); Walddrehna 01.08.1992 (YouTube -v2YCBeBgJc, SpXWPYzH5Z0); Dresden 08.08.1992; Gelsenkirchen 04.10.1992; Norderstedt 17.10.1992
+- 1993: Europahalle Castrop-Rauxel 18.9.1993 (concertarchives)
+- 1995: MDR DanceHouse Leipzig 1.10.1995 (setlist.fm/setlist/blue-system/1995/mdr-dancehouse-leipzig-germany-2b51b40e.html)
+- 1997: Kremlpalast Moskau 8.3.1997; 1998: Tallinn Eesti Näitused 21.3.1998 (setlist.fm/setlist/blue-system/1998/eesti-naitused-tallinn-estonia-43c7fbf7.html); Moskau 1998 (setlist.fm)
+- TV: Formel Eins München 7.4.1988 (setlist.fm); ZDF-Hitparade 15.6.1988 (setlist.fm/setlist/blue-system/1988/zdf-hitparade-berlin-germany-2b51b4e2.html); Ihr Einsatz bitte Berlin 21.2.1990; ZDF-Fernsehgarten 9.9.1990; Nimm dir Zeit 7.9.1991; Der große Preis 21.11.1991; Musik liegt in der Luft 15.2.1992; ARD-Wunschkonzert 7.5.1992; ZDF Länderjournal 14.5.1992

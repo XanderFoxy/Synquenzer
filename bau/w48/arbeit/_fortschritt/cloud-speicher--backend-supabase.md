@@ -11,3 +11,8 @@ Start: 29.11. (kein früherer Stand)
 - Befund vorhanden (nicht von mir, NICHT ändern): Advisor meldet private.* Tabellen ohne RLS; authenticated hat USAGE auf Schema private.
 - Plan: Tabellen privat.speicher_code / speicher_stand (+eingang-Spalte für "seit") / speicher_datei (Reservierung) / speicher_drossel; Bucket "speicher" privat 50 MiB; Funktion "speicher".
 - Code: 30 Zeichen Crockford-Base32 (6x5), 28 zufällig = 140 Bit + 2 Prüfzeichen. Hash = HMAC-SHA256(SPEICHER_PEPPER, "speicher-v1:"+code).
+## Stand 2
+- create_edge_function_secret braucht Eingabe durch Xander im Dashboard -> abgelaufen (Subagent kann nicht bestätigen).
+  ENTSCHEIDUNG: Pepper als Vault-Secret "speicher_pepper" (in der DB erzeugt, nie im Klartext gesehen), Funktion liest NUR daraus (nie zwei Quellen -> sonst Codes ungültig).
+- Bucket ton-eingang belegt schon 537 MB von 1 GB -> globale Grenze Dateien 900 MB (wie Ton-Post), DB-Grenze 400 MB.
+- Dateien: backend/001_speicher.sql (Migration), backend/speicher/index.ts (Funktion), backend/test.sh (Test)

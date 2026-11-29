@@ -5,12 +5,12 @@ HIER = os.path.dirname(__file__)
 UA = 'Mozilla/5.0 (compatible; GralDatenCheck/1.0)'
 def api(host, params):
     url = f'https://{host}/w/api.php?' + urllib.parse.urlencode(dict(params, format='json', formatversion=2))
-    for v in range(4):
+    for v in range(7):
         r = subprocess.run(['curl', '-s', '-m', '40', '-A', UA, url], capture_output=True, text=True)
         try:
             return json.loads(r.stdout)
         except Exception:
-            time.sleep(3 + v * 3)
+            time.sleep(8 + v * 8)
     raise SystemExit('API-Fehler ' + r.stdout[:200])
 en = [t[2] for t in TITEL]
 erg = {}
@@ -25,7 +25,7 @@ for i in range(0, len(en), 40):
         z = norm.get(t, t); z = redir.get(z, z)
         p = seiten.get(z, {})
         erg[t] = {'en': z, 'fehlt': bool(p.get('missing')), 'de': (p.get('langlinks') or [{}])[0].get('title'), 'wd': (p.get('pageprops') or {}).get('wikibase_item')}
-    time.sleep(1.5)
+    time.sleep(5)
 de = [v['de'] for v in erg.values() if v['de']]
 inhalt = {}
 for i in range(0, len(de), 20):
@@ -40,7 +40,7 @@ for i in range(0, len(de), 20):
     for a, b in redir.items():
         if b in inhalt:
             inhalt[a] = inhalt[b]
-    time.sleep(1.5)
+    time.sleep(5)
 def feld(txt, name):
     m = re.search(r'\|\s*' + name + r'\s*=\s*([^\n]*)', txt)
     if not m:

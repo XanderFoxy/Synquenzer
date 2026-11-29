@@ -33,3 +33,14 @@ Quellen: https://www.regioactive.de/alphaville/tour-termine-tickets ; https://ww
 - 30.01.2027 Prag O2 arena: Alphaville + Tublatanka + Argema („45 Jahre“, drei eigene Konzerte) – Hallen-Ankündigung https://www.o2arena.cz/three-legends-one-night-alphaville-tublatanka-and-argema-will-celebrate-45-years-at-the-o2-arena  (KEINE 80s Super Show)
 - 15.06.2027 Mainz Zitadelle 19:00 (MSK Events, mvp.de) ; 04.07.2027 Festung Königstein Open Air 19:00 ; 29.04.2027 Strasbourg „Forever! Best of 40 years“ (Ort offen) ; 20.08.2027 Walbeck 20:00 (Ort offen) – regioactive „6 Termine 04.12.2026–20.08.2027“
 - Burgarena Finkenstein (bandsintown, Datum offen) https://bandsintown.com/de/e/1031997553-alphaville-at-burgarena-finkenstein
+## Fakten aus Wikipedia (für bau.py)
+- Toten Hosen feat. Marian Gold „Für immer Punk“ (Mash-up) live 02.09.2026 Halle Münsterland, nach Glücksgefühle-Ausladung (de-WP Forever Young, Belege rollingstone.de/fm4.orf.at); auch „Die Toten Hosen feat. Alphaville – Forever Young“ 2026
+- Goldene Zitronen „Für immer Punk“ 1986: Gold singt letzten Refrain (viertausendhertz.de Interview, Min. 46)
+- Tschernobyl (Das letzte Signal) 1986: Gold im Unterstützungs-Chor (Begleitgesang), DE 24; VÖ 26.06.1986, Autor/Produzent Wolf Maahn, Chlodwig/EMI
+- Nackt im Wind (Band für Afrika) 23.01.1985: Alphaville beteiligt; Musik Grönemeyer, Text Niedecken; DE 3
+- Klaus Schulze: Koproduktion Breathtaking Blue 1988/89; Remix „Big in Japan“ 1988, „And As 4 Love“ 2001 (de-WP Klaus Schulze Diskografie); Gold sang 2003 in Schulze-Oper „L'invenzione degli angeli / Die Erfindung der Engel“
+- Atlantic Popes (Lloyd + Max Holler): Gold Backing Vocals auf „Games“ (en-WP)
+- Schiller „Summer in Berlin“ (Album 12.02.2021, Sony): Gold Gesang auf Originalaufnahme von „Summer in Berlin“
+- Kai Hawaii „Für Dich“ 2005 Duett (Spiel Dark Age of Camelot); Sputnik Roadhouse TV-Film 2001; Night of the Proms 2002; Sing meinen Song 2018
+- Lyrics-Link laut de-WP: https://www.musixmatch.com/lyrics/Alphaville/Forever-Young/translation/german
+- Apple-Künstler-ID laut en-WP: https://music.apple.com/us/artist/alphaville/4157274 ; iTunes So80s id921992859

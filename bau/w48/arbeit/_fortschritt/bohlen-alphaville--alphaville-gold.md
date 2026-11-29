@@ -21,3 +21,6 @@ Nächster Schritt: Rohtexte lesen, fehlende Artikel holen (Singles, Alben, Gold-
 - roh/youtube-belegt.json: 12 offizielle Video-IDs mit Wikipedia-Beleg
 - Plan JSON: entstehung{zeitleiste,mitglieder}, marian_gold, diskografie{studioalben,...,singles,promo,gold_solo}, mitwirkungen, konzerte{chronologie,termine}, bohlen_verbindung
 - Nächster Schritt: werkzeug/bau.py schreiben (Baustein A Entstehung/Gold, B Diskografie, C Mitwirkungen, D Konzerte, E Bohlen)
+## Stand 3
+- Rohdaten gelesen (Band, Gold, Mitglieder, Alben, Singles, Mitwirkungen); Fakten-Notizen in roh/notizen-netz.md
+- Nächster Schritt: kurze Websuche (Gold-Soloalben Details, Bohlen-Verbindung, Absagen 2025/26), dann werkzeug/bau.py
