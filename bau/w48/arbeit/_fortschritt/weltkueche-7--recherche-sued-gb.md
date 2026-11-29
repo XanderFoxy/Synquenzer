@@ -19,3 +19,16 @@ Quellen gelesen: daten/europa_west_sued.json (IT, SM, MT, ES, PT, GR, CY), daten
 
 ## Nächster Schritt
 Web-Prüfung Kernfakten, dann Land für Land Baustein schreiben.
+
+## Zwischenstand 1 (Web-Prüfung)
+- Käsekuchen: en.wikipedia Basque cheesecake: Namen euskal gazta-tarta / tarta de queso vasca / tarta de queso de La Viña; intern. Basque (burnt) cheesecake, San Sebastián cheesecake; 1988 Santiago Rivera; "burnt" lokal selten; NYT: Trendvorschau 2021. Deutsch: meist "Baskischer Käsekuchen" / "San Sebastian Cheesecake" (lecker.de, berliner-kurier), "gebrannter" selten.
+- Carbonara 1939 De Koerier: bestätigt (Feb. 2026, ilpost/gamberorosso) -> keine Korrektur.
+- Ftira UNESCO 2020: https://ich.unesco.org/en/RL/il-ftira-culinary-art-and-culture-flattened-sourdough-bread-in-malta-01580
+- San Marino: en.wikipedia Sammarinese cuisine: Nidi di rondine, Fagioli con le cotiche (Weihnachten), Bustrengo; kein Nationalgericht; La Serenissima 1942 dort NICHT belegt.
+- PT 7 Maravilhas 2011: Alheira, Queijo Serra da Estrela, Caldo verde, Arroz de marisco, Sardinha assada, Leitão da Bairrada, Pastel de Belém (Quelle marketeer.sapo.pt/?p=18789)
+- CY: kein offizielles Nationalgericht; Kandidaten Kleftiko, Souvla, Halloumi.
+- Ragù: Accademia Bologna deponiert 17.10.1982, neu 20.04.2023 (bo.camcom.gov.it, accademiaitalianadellacucina.it); Tagliatella-Maß 1972.
+- Tiramisù: Treviso (Le Beccherie) vs Friuli (Tolmezzo, Roma, Beleg 1959); kein eindeutiger Beweis.
+- Chicken tikka masala: Robin Cook 19.04.2001; Ali Ahmed Aslam Shish Mahal Glasgow (Anspruch 1970er), umstritten.
+- Fasolada: "national food of the Greeks" (inoffiziell). Cawl: als Nationalgericht Wales. Welsh rabbit 1725 erstmals, rarebit 1781.
+- Wikipedia-API rate-limited; holen_langsam.sh in _bau_sued_gb_wiki/

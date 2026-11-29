@@ -12,3 +12,4 @@
   20-bereiche/entwicklung/{_moc,ziele,potenzial}.md, 99-system/{pflege,widersprueche,datenschutz-pruefung}.md, 90-archiv/sb1/wissen-verweis.md
   (40-quellen und 90-archiv/sb1-Fortschritt: laut Auftrag ausgenommen)
 - Werkzeuge: $S/sb2-pruef-werkzeug/
+- nachtrag.py: ziele, potenzial, widersprueche, datenschutz-pruefung, wissen-verweis geschrieben
