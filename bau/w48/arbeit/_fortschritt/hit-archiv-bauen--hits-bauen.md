@@ -34,3 +34,5 @@ Stand: Start 29.11.2026
 - Server: cd hits && python3 -m http.server 8765 --bind 127.0.0.1 ; Test: NODE_PATH=$(npm root -g) node hits-bau/test.js 8765
 ## Naechster Schritt
 - Fotos ansehen, Optik nachbessern
+## Schritt 5 (Optik): Kachel-Aufbau (Jahre oben links, Motiv oben rechts, Text unten), Weg-Plaketten, Leeren-Knopf [hidden], Sheet visibility, Hero-Motiv kleiner
+- Sichtpruefung: hits-bau/fotos-jz.js <port> <w> <h> -> fotos/jz-<w>-*.png
