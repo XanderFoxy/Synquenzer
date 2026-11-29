@@ -22,8 +22,9 @@ if(!D.on){if(d>=thr){if(++D.up>=3){D.on=true;D.s=Math.max(0,k-D.up-2);D.dn=0;}}e
 else if(d<thr-6){if(++D.dn>=8){D.on=false;const e=k-D.dn+1;if((e-D.s)*D.hop>=.3*D.sr)D.tones.push([D.s*D.hop,e*D.hop]);D.up=0;}}else D.dn=0;
 }
 function detEnd(D){if(D.on){const e=D.n;if((e-D.s)*D.hop>=.3*D.sr)D.tones.push([D.s*D.hop,e*D.hop]);D.on=false;}return D.tones;}
-function tonesOf(x,sr){
-const D=Det(sr);detPush(D,x);const T=detEnd(D),out=[];
+function tonesOf(x,sr){return tonesFin(x,sr,(()=>{const D=Det(sr);detPush(D,x);return D;})());}
+async function tonesOfA(x,sr){const D=Det(sr),C=1<<16;for(let i=0;i<x.length;i+=C){detPush(D,x.subarray(i,Math.min(x.length,i+C)));await yld();}return tonesFin(x,sr,D);}
+function tonesFin(x,sr,D){const T=detEnd(D),out=[];
 for(const[s0,e0]of T){
 const a=Math.max(0,s0-3*D.hop),b=Math.min(x.length,e0+6*D.hop);let pk=0;for(let n=a;n<b;n++){const v=Math.abs(x[n]);if(v>pk)pk=v;}
 const th=.1*pk;let s=a,e=b-1;while(s<b&&Math.abs(x[s])<th)s++;while(e>s&&Math.abs(x[e])<th)e--;
@@ -108,7 +109,7 @@ const rms=db(Math.sqrt(e/(b-a)));row={v:1,sr,at:Date.now(),rms:+rms.toFixed(2),p
 if(rms>-50){row.st='warn';row.why.push('nicht still ('+dbs(rms)+' dBFS)');}if(rms<-200){row.st='warn';row.why.push('digitale Stille – Eingang richtig?');}
 Z.trim=[0,x.length];}
 else{
-const T=tonesOf(x,sr);Z.notes=T.tones.length;
+const T=await tonesOfA(x,sr);Z.notes=T.tones.length;
 Z.trim=T.tones.length?[Math.max(0,T.tones[0].s-Math.round(.04*sr)),Math.min(x.length,T.tones[T.tones.length-1].e+Math.round(.04*sr))]:[0,x.length];
 if(st.k==='pegel'){const t=T.tones[0],pk=t?db(t.pk):-240;row={v:1,sr,at:Date.now(),pk:+pk.toFixed(2),tones:T.tones.length,why:[],st:'ok'};
 if(!t){row.st='bad';row.why.push('kein Ton erkannt');}else if(pk>=-1){row.st='bad';row.why.push('übersteuert – GAIN zurückdrehen');}else if(pk<-30){row.st='bad';row.why.push('zu leise – GAIN aufdrehen');}
@@ -118,17 +119,17 @@ row.ms=Math.round(performance.now()-t0);return row;
 }
 /* ---------- Dateien lesen (WAV, AIFF/AIFC) ---------- */
 function ext80(v,o){const e=((v.getUint8(o)&127)<<8)|v.getUint8(o+1),hi=v.getUint32(o+2),lo=v.getUint32(o+6);if(!e&&!hi&&!lo)return 0;return(hi*4294967296+lo)*Math.pow(2,e-16383-63);}
-function pcm(v,off,nf,ch,bits,le,fl){
+async function pcm(v,off,nf,ch,bits,le,fl){
 const C=[];for(let c=0;c<Math.min(2,ch);c++)C.push(new Float32Array(nf));const bps=bits/8,fs=bps*ch;
-for(let i=0;i<nf;i++)for(let c=0;c<C.length;c++){const p=off+i*fs+c*bps;let s;
+for(let i=0;i<nf;i++){if(!(i&65535))await yld();for(let c=0;c<C.length;c++){const p=off+i*fs+c*bps;let s;
 if(fl)s=bits===64?v.getFloat64(p,le):v.getFloat32(p,le);
 else if(bits===16)s=v.getInt16(p,le)/32768;
 else if(bits===24){const b0=v.getUint8(p),b1=v.getUint8(p+1),b2=v.getUint8(p+2);let q=le?(b2<<16)|(b1<<8)|b0:(b0<<16)|(b1<<8)|b2;if(q&0x800000)q-=0x1000000;s=q/8388608;}
 else if(bits===32)s=v.getInt32(p,le)/2147483648;else if(bits===8)s=le?(v.getUint8(p)-128)/128:v.getInt8(p)/128;else s=0;
-C[c][i]=s;}
+C[c][i]=s;}}
 return C;
 }
-function readAudio(buf){
+async function readAudio(buf){
 const v=new DataView(buf),t=o=>String.fromCharCode(v.getUint8(o),v.getUint8(o+1),v.getUint8(o+2),v.getUint8(o+3));
 if(buf.byteLength<12)throw new Error('Datei zu kurz');
 const id=t(0);
@@ -137,18 +138,18 @@ while(o+8<=buf.byteLength){const c=t(o),n=v.getUint32(o+4,true);if(c==='fmt ')fm
 else if(c==='data')data={o:o+8,n:Math.min(n,buf.byteLength-o-8)};o+=8+n+(n&1);}
 if(!fmt||!data)throw new Error('WAV ohne Daten');const f=fmt.f===65534?fmt.sub:fmt.f;
 if(f!==1&&f!==3)throw new Error('WAV-Format '+f+' wird nicht gelesen (nur PCM oder Float)');
-const nf=Math.floor(data.n/(fmt.bits/8*fmt.ch));return{sr:fmt.sr,ch:fmt.ch,bits:fmt.bits,fl:f===3,C:pcm(v,data.o,nf,fmt.ch,fmt.bits,true,f===3),fmt:'WAV'};}
+const nf=Math.floor(data.n/(fmt.bits/8*fmt.ch));return{sr:fmt.sr,ch:fmt.ch,bits:fmt.bits,fl:f===3,C:await pcm(v,data.o,nf,fmt.ch,fmt.bits,true,f===3),fmt:'WAV'};}
 if(id==='FORM'&&(t(8)==='AIFF'||t(8)==='AIFC')){let o=12,cm=null,sd=null;const ac=t(8)==='AIFC';
 while(o+8<=buf.byteLength){const c=t(o),n=v.getUint32(o+4);if(c==='COMM')cm={ch:v.getUint16(o+8),nf:v.getUint32(o+10),bits:v.getUint16(o+14),sr:ext80(v,o+16),ct:ac&&n>=22?t(o+26):'NONE'};
 else if(c==='SSND')sd={o:o+16+v.getUint32(o+8)};o+=8+n+(n&1);}
 if(!cm||!sd)throw new Error('AIFF ohne Daten');const ct=cm.ct.toLowerCase();
 const fl=ct==='fl32'||ct==='fl64',le=ct==='sowt';if(!(ct==='none'||le||fl))throw new Error('AIFF-Kompression „'+cm.ct+'“ wird nicht gelesen');
 const bits=fl?(ct==='fl64'?64:32):cm.bits,nf=Math.min(cm.nf,Math.floor((buf.byteLength-sd.o)/(bits/8*cm.ch)));
-return{sr:Math.round(cm.sr),ch:cm.ch,bits,fl,C:pcm(v,sd.o,nf,cm.ch,bits,le,fl),fmt:ac?'AIFC':'AIFF'};}
+return{sr:Math.round(cm.sr),ch:cm.ch,bits,fl,C:await pcm(v,sd.o,nf,cm.ch,bits,le,fl),fmt:ac?'AIFC':'AIFF'};}
 if(t(4)==='ftyp'||id==='caff'||id.startsWith('ID3')||(v.getUint8(0)===255&&(v.getUint8(1)&224)===224))throw new Error('FMT');
 throw new Error('FMT');
 }
-function pickCh(C){if(C.length<2)return{x:C[0],ch:0,n:1};const r=C.map(x=>{let e=0;for(let i=0;i<x.length;i+=3)e+=x[i]*x[i];return e;});const k=r[1]>r[0]?1:0;return{x:C[k],ch:k,n:2,other:db(Math.sqrt(r[1-k]/Math.max(1,C[1-k].length/3)))};}
+async function pickCh(C){if(C.length<2)return{x:C[0],ch:0,n:1};await yld();const r=C.map(x=>{let e=0;for(let i=0;i<x.length;i+=3)e+=x[i]*x[i];return e;});const k=r[1]>r[0]?1:0;return{x:C[k],ch:k,n:2,other:db(Math.sqrt(r[1-k]/Math.max(1,C[1-k].length/3)))};}
 function nameOf(fn){
 const b=String(fn||'').toLowerCase().replace(/\.(wav|wave|aif|aiff|aifc)$/,'').trim();let m;
 if(/^test\b/.test(b))return{k:'test'};if(/^ref[-_ ]?s(ae|ä)ge\b/.test(b))return{k:'ref'};if(/^stille\b/.test(b))return{k:'stille'};
@@ -162,13 +163,13 @@ const G=[[]];for(let i=0;i<T.length;i++){if(i&&T[i].s-T[i-1].e>=2.6*sr)G.push([]
 }
 const FMTMSG='Format nicht lesbar – bitte als WAV oder AIFF sichern (in der Aufnahme-App: Teilen → Song → AIFF, nicht AAC/M4A → In Dateien sichern)';
 async function fileAn(f,as){
-let A;try{A=readAudio(await f.arrayBuffer());}catch(e){return{err:e.message==='FMT'?FMTMSG:e.message};}
-const P_=pickCh(A.C),x=P_.x,sr=A.sr,info=A.fmt+' · '+(A.fl?A.bits+'-Bit-Float':A.bits+' Bit')+' · '+(sr/1000).toString().replace('.',',')+' kHz · '+(P_.n===2?'Stereo, Kanal '+(P_.ch+1)+' genutzt':'Mono')+' · '+(x.length/sr).toFixed(1).replace('.',',')+' s';
+let A;try{A=await readAudio(await f.arrayBuffer());}catch(e){return{err:e.message==='FMT'?FMTMSG:e.message};}
+const P_=await pickCh(A.C),x=P_.x,sr=A.sr,info=A.fmt+' · '+(A.fl?A.bits+'-Bit-Float':A.bits+' Bit')+' · '+(sr/1000).toString().replace('.',',')+' kHz · '+(P_.n===2?'Stereo, Kanal '+(P_.ch+1)+' genutzt':'Mono')+' · '+(x.length/sr).toFixed(1).replace('.',',')+' s';
 if(as.k==='test'){let pk=0,e=0;for(let i=0;i<x.length;i++){const v=Math.abs(x[i]);if(v>pk)pk=v;e+=v*v;}const p=db(pk),r=db(Math.sqrt(e/Math.max(1,x.length)));
 const m=r<-70||p<-60?'stille Datei':p>=-1?'übersteuert (Spitze '+dbs(p)+' dBFS) – GAIN zurückdrehen':p<-30?'zu leise (Spitze '+dbs(p)+' dBFS)':'Pegel gut (Spitze '+dbs(p)+' dBFS)';
 return{test:true,ok:r>=-70&&p>=-30&&p<-1,msg:m+' · '+info};}
 const out=[];
-if(as.k==='sam'){const T=tonesOf(x,sr).tones,G=splitSam(T,sr);if(G.length!==8)return{err:'Sammel-Datei: '+G.length+' Gruppen statt 8 erkannt (zwischen zwei Wellen mindestens 3 s Stille)',info};
+if(as.k==='sam'){const T=(await tonesOfA(x,sr)).tones,G=splitSam(T,sr);if(G.length!==8)return{err:'Sammel-Datei: '+G.length+' Gruppen statt 8 erkannt (zwischen zwei Wellen mindestens 3 s Stille)',info};
 for(let g=0;g<8;g++){const w=as.a+g;out.push({k:'sw'+w,row:await waveRow(x,sr,STEPS[w+1],G[g],noiseOf())});if(Z.fl&&Z.fl.abort)break;}}
 else{const st=STEPS.find(s=>s.k===as.k);out.push({k:as.k,row:await analyze(st,x,sr)});}
 for(const o of out){o.row.src='datei';o.row.file=String(f.name).slice(0,60);}
@@ -469,5 +470,5 @@ const ok=STEPS.map(s=>okOf(s.k));return{step:Z.cur+1,steps:NS,key:STEPS[Z.cur].k
 input:{label:Z.inp.label,ec:Z.inp.ec,ns:Z.inp.ns,agc:Z.inp.agc,ch:Z.inp.ch,sr:Z.inp.sr},peakDb:+Z.lv.pk.toFixed(2),rmsDb:+Z.lv.rms.toFixed(2),notes:Z.notes,ok,
 res:Z.res?JSON.parse(JSON.stringify(Z.res,(k,v)=>v instanceof Float32Array?v.length:v)):null,trim:Z.trim,files:Z.fl?{n:Z.fl.q.length,done:Z.fl.done,run:Z.fl.run,err:Z.fl.err.slice(),ms:Z.fl.ms}:null,pk:Z.pk||null,persist:Z.persist,mute:Z.mute};
 }
-return{open,close,info,STEPS,analyze,readAudio,tonesOf,nameOf,paket,share,Z,files,micStart,micStop,recStart,recStop};
+return{open,close,info,STEPS,analyze,readAudio,tonesOf,tonesOfA,nameOf,paket,share,Z,files,micStart,micStop,recStart,recStop};
 })();

@@ -34,20 +34,76 @@
     }
    ],
    "zutaten": [
-    {"menge": 400, "einheit": "g", "zutat": "Rinderhack, grob (aus Bauch oder Schulter)"},
-    {"menge": 120, "einheit": "g", "zutat": "Pancetta, fein gewürfelt"},
-    {"menge": 1, "einheit": "Stk", "zutat": "Zwiebel (ca. 60 g), fein gewürfelt"},
-    {"menge": 1, "einheit": "Stk", "zutat": "Möhre (ca. 60 g), fein gewürfelt"},
-    {"menge": 1, "einheit": "Stange", "zutat": "Staudensellerie (ca. 60 g), fein gewürfelt"},
-    {"menge": 2, "einheit": "EL", "zutat": "Olivenöl"},
-    {"menge": 150, "einheit": "ml", "zutat": "trockener Weißwein"},
-    {"menge": 200, "einheit": "g", "zutat": "Tomatenpassata (oder 2 EL Tomatenmark)"},
-    {"menge": 300, "einheit": "ml", "zutat": "Fleischbrühe, heiß"},
-    {"menge": 200, "einheit": "ml", "zutat": "Vollmilch"},
-    {"menge": 1, "einheit": "TL", "zutat": "Salz"},
-    {"menge": 1, "einheit": "Prise", "zutat": "schwarzer Pfeffer"},
-    {"menge": 400, "einheit": "g", "zutat": "frische Eier-Tagliatelle (oder 320 g getrocknete)"},
-    {"menge": 40, "einheit": "g", "zutat": "Parmigiano Reggiano, gerieben"}
+    {
+     "menge": 400,
+     "einheit": "g",
+     "zutat": "Rinderhack, grob (aus Bauch oder Schulter)"
+    },
+    {
+     "menge": 120,
+     "einheit": "g",
+     "zutat": "Pancetta, fein gewürfelt"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk",
+     "zutat": "Zwiebel (ca. 60 g), fein gewürfelt"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk",
+     "zutat": "Möhre (ca. 60 g), fein gewürfelt"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stange",
+     "zutat": "Staudensellerie (ca. 60 g), fein gewürfelt"
+    },
+    {
+     "menge": 2,
+     "einheit": "EL",
+     "zutat": "Olivenöl"
+    },
+    {
+     "menge": 150,
+     "einheit": "ml",
+     "zutat": "trockener Weißwein"
+    },
+    {
+     "menge": 200,
+     "einheit": "g",
+     "zutat": "Tomatenpassata (oder 2 EL Tomatenmark)"
+    },
+    {
+     "menge": 300,
+     "einheit": "ml",
+     "zutat": "Fleischbrühe, heiß"
+    },
+    {
+     "menge": 200,
+     "einheit": "ml",
+     "zutat": "Vollmilch"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "Salz"
+    },
+    {
+     "menge": 1,
+     "einheit": "Prise",
+     "zutat": "schwarzer Pfeffer"
+    },
+    {
+     "menge": 400,
+     "einheit": "g",
+     "zutat": "frische Eier-Tagliatelle (oder 320 g getrocknete)"
+    },
+    {
+     "menge": 40,
+     "einheit": "g",
+     "zutat": "Parmigiano Reggiano, gerieben"
+    }
    ],
    "portionen": 4,
    "schritte": [
@@ -63,9 +119,18 @@
    "zeit_min": 190,
    "schwierigkeit": "mittel",
    "quellen": [
-    {"titel": "Ragù alla bolognese – Rezept der Accademia Italiana della Cucina (Fassung 2023, PDF)", "url": "https://accademiaitalianadellacucina.it/sites/default/files/Rag%C3%B9%20alla%20bolognese%20-%20ricetta%20aggiornata%2020%20aprile%202023.pdf"},
-    {"titel": "Ragù alla bolognese – Bologna Welcome (Tourismus Bologna)", "url": "https://www.bolognawelcome.com/en/home/live/food-drink/gastronomic-tradition/traditional-recipes/ragu-alla-bolognese"},
-    {"titel": "Bolognese sauce – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Bolognese_sauce"}
+    {
+     "titel": "Ragù alla bolognese – Rezept der Accademia Italiana della Cucina (Fassung 2023, PDF)",
+     "url": "https://accademiaitalianadellacucina.it/sites/default/files/Rag%C3%B9%20alla%20bolognese%20-%20ricetta%20aggiornata%2020%20aprile%202023.pdf"
+    },
+    {
+     "titel": "Ragù alla bolognese – Bologna Welcome (Tourismus Bologna)",
+     "url": "https://www.bolognawelcome.com/en/home/live/food-drink/gastronomic-tradition/traditional-recipes/ragu-alla-bolognese"
+    },
+    {
+     "titel": "Bolognese sauce – Wikipedia (englisch)",
+     "url": "https://en.wikipedia.org/wiki/Bolognese_sauce"
+    }
    ],
    "weltberuehmt": true,
    "weltberuehmt_grund": "Als „Spaghetti Bolognese“ eines der weltweit meistgekochten Nudelgerichte – in Restaurants, Kantinen, Fertigsoßen und Kochbüchern auf allen Kontinenten."
@@ -90,19 +155,100 @@
     }
    ],
    "zutaten": [
-    {"menge": 1, "einheit": "Stk", "zutat": "Ragù alla bolognese aus 400 g Rinderhack (Zutaten wie bei Tagliatelle al ragù, ohne Nudeln)"},
-    {"menge": 400, "einheit": "g", "zutat": "grüne Lasagneplatten (frisch oder getrocknet)"},
-    {"menge": 60, "einheit": "g", "zutat": "Butter (Béchamel)"},
-    {"menge": 60, "einheit": "g", "zutat": "Weizenmehl (Béchamel)"},
-    {"menge": 800, "einheit": "ml", "zutat": "Vollmilch (Béchamel)"},
-    {"menge": 1, "einheit": "Prise", "zutat": "Muskatnuss, frisch gerieben"},
-    {"menge": 1, "einheit": "TL", "zutat": "Salz"},
-    {"menge": 120, "einheit": "g", "zutat": "Parmigiano Reggiano, gerieben"},
-    {"menge": 20, "einheit": "g", "zutat": "Butter für die Form und in Flöckchen"}
+    {
+     "menge": 500,
+     "einheit": "g",
+     "zutat": "Rinderhack, grob (Ragù)"
+    },
+    {
+     "menge": 150,
+     "einheit": "g",
+     "zutat": "Pancetta, fein gewürfelt (Ragù)"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk",
+     "zutat": "Zwiebel, fein gewürfelt (Ragù)"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk",
+     "zutat": "Möhre, fein gewürfelt (Ragù)"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stange",
+     "zutat": "Staudensellerie, fein gewürfelt (Ragù)"
+    },
+    {
+     "menge": 2,
+     "einheit": "EL",
+     "zutat": "Olivenöl (Ragù)"
+    },
+    {
+     "menge": 150,
+     "einheit": "ml",
+     "zutat": "trockener Weißwein (Ragù)"
+    },
+    {
+     "menge": 250,
+     "einheit": "g",
+     "zutat": "Tomatenpassata (Ragù)"
+    },
+    {
+     "menge": 400,
+     "einheit": "ml",
+     "zutat": "Fleischbrühe (Ragù)"
+    },
+    {
+     "menge": 200,
+     "einheit": "ml",
+     "zutat": "Vollmilch (Ragù)"
+    },
+    {
+     "menge": 400,
+     "einheit": "g",
+     "zutat": "grüne Lasagneplatten (frisch oder getrocknet)"
+    },
+    {
+     "menge": 60,
+     "einheit": "g",
+     "zutat": "Butter (Béchamel)"
+    },
+    {
+     "menge": 60,
+     "einheit": "g",
+     "zutat": "Weizenmehl (Béchamel)"
+    },
+    {
+     "menge": 800,
+     "einheit": "ml",
+     "zutat": "Vollmilch (Béchamel)"
+    },
+    {
+     "menge": 1,
+     "einheit": "Prise",
+     "zutat": "Muskatnuss, frisch gerieben"
+    },
+    {
+     "menge": 2,
+     "einheit": "TL",
+     "zutat": "Salz"
+    },
+    {
+     "menge": 120,
+     "einheit": "g",
+     "zutat": "Parmigiano Reggiano, gerieben"
+    },
+    {
+     "menge": 20,
+     "einheit": "g",
+     "zutat": "Butter für die Form und in Flöckchen"
+    }
    ],
    "portionen": 6,
    "schritte": [
-    "Ragù wie bei den Tagliatelle al ragù beschrieben zubereiten (etwa 2½ Stunden) – es kann auch am Vortag gekocht werden.",
+    "Für das Ragù Pancetta im Olivenöl auslassen, Zwiebel, Möhre und Sellerie 10 Minuten weich dünsten, das Hack krümelig braten, mit Wein ablöschen, Passata, Brühe und 1 TL Salz zugeben und halb zugedeckt 2½ Stunden leise köcheln; in der letzten halben Stunde die Milch einrühren. Das Ragù kann auch am Vortag gekocht werden.",
     "Für die Béchamel die Butter schmelzen, das Mehl einrühren und 2 Minuten anschwitzen, ohne dass es braun wird.",
     "Die Milch nach und nach mit dem Schneebesen einrühren und unter Rühren 8–10 Minuten köcheln lassen, bis die Soße cremig ist. Mit Salz und Muskat würzen.",
     "Backofen auf 190 °C Ober-/Unterhitze vorheizen. Frische Lasagneplatten 1 Minute in Salzwasser vorgaren und auf einem Tuch abtropfen lassen (getrocknete nach Packung).",
@@ -114,9 +260,18 @@
    "zeit_min": 240,
    "schwierigkeit": "mittel",
    "quellen": [
-    {"titel": "Lasagna – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Lasagna"},
-    {"titel": "Bolognese sauce – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Bolognese_sauce"},
-    {"titel": "Lasagne – Wikipedia (deutsch)", "url": "https://de.wikipedia.org/wiki/Lasagne"}
+    {
+     "titel": "Lasagna – Wikipedia (englisch)",
+     "url": "https://en.wikipedia.org/wiki/Lasagna"
+    },
+    {
+     "titel": "Bolognese sauce – Wikipedia (englisch)",
+     "url": "https://en.wikipedia.org/wiki/Bolognese_sauce"
+    },
+    {
+     "titel": "Lasagne – Wikipedia (deutsch)",
+     "url": "https://de.wikipedia.org/wiki/Lasagne"
+    }
    ],
    "weltberuehmt": true,
    "weltberuehmt_grund": "Lasagne ist auf allen Kontinenten in Restaurants, Kantinen und als Fertiggericht verbreitet und praktisch überall unter diesem Namen bekannt."
@@ -142,15 +297,51 @@
     }
    ],
    "zutaten": [
-    {"menge": 320, "einheit": "g", "zutat": "Risottoreis (Carnaroli oder Vialone Nano)"},
-    {"menge": 1.2, "einheit": "l", "zutat": "Rinder- oder Fleischbrühe"},
-    {"menge": 1, "einheit": "Stk", "zutat": "kleine Zwiebel, sehr fein gehackt"},
-    {"menge": 30, "einheit": "g", "zutat": "Rindermark (nach Wunsch; sonst mehr Butter)"},
-    {"menge": 60, "einheit": "g", "zutat": "Butter, davon 40 g kalt gewürfelt"},
-    {"menge": 100, "einheit": "ml", "zutat": "trockener Weißwein"},
-    {"menge": 0.2, "einheit": "g", "zutat": "Safranfäden oder -pulver"},
-    {"menge": 60, "einheit": "g", "zutat": "Grana Padano oder Parmigiano Reggiano, gerieben"},
-    {"menge": 1, "einheit": "Prise", "zutat": "Salz"}
+    {
+     "menge": 320,
+     "einheit": "g",
+     "zutat": "Risottoreis (Carnaroli oder Vialone Nano)"
+    },
+    {
+     "menge": 1.2,
+     "einheit": "l",
+     "zutat": "Rinder- oder Fleischbrühe"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk",
+     "zutat": "kleine Zwiebel, sehr fein gehackt"
+    },
+    {
+     "menge": 30,
+     "einheit": "g",
+     "zutat": "Rindermark (nach Wunsch; sonst mehr Butter)"
+    },
+    {
+     "menge": 60,
+     "einheit": "g",
+     "zutat": "Butter, davon 40 g kalt gewürfelt"
+    },
+    {
+     "menge": 100,
+     "einheit": "ml",
+     "zutat": "trockener Weißwein"
+    },
+    {
+     "menge": 0.2,
+     "einheit": "g",
+     "zutat": "Safranfäden oder -pulver"
+    },
+    {
+     "menge": 60,
+     "einheit": "g",
+     "zutat": "Grana Padano oder Parmigiano Reggiano, gerieben"
+    },
+    {
+     "menge": 1,
+     "einheit": "Prise",
+     "zutat": "Salz"
+    }
    ],
    "portionen": 4,
    "schritte": [
@@ -165,8 +356,14 @@
    "zeit_min": 40,
    "schwierigkeit": "mittel",
    "quellen": [
-    {"titel": "Risotto – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Risotto_alla_milanese"},
-    {"titel": "Risotto alla milanese – Wikipedia (italienisch)", "url": "https://it.wikipedia.org/wiki/Risotto_alla_milanese"}
+    {
+     "titel": "Risotto – Wikipedia (englisch)",
+     "url": "https://en.wikipedia.org/wiki/Risotto_alla_milanese"
+    },
+    {
+     "titel": "Risotto alla milanese – Wikipedia (italienisch)",
+     "url": "https://it.wikipedia.org/wiki/Risotto_alla_milanese"
+    }
    ],
    "weltberuehmt": false,
    "weltberuehmt_grund": "Risotto als Gattung ist weltbekannt; die Mailänder Safranfassung selbst kennt man außerhalb Italiens aber vor allem aus italienischen Restaurants und Kochbüchern – nach dem einheitlichen Maßstab nicht weltweit verbreitet."
@@ -175,7 +372,7 @@
    "name": "Trofie mit Genueser Pesto",
    "original": "Trofie al pesto (pesto alla genovese)",
    "kurz": "Kleine gedrehte Nudeln aus Ligurien mit einer im Mörser geriebenen Soße aus Basilikum, Pinienkernen, Knoblauch, Käse und Olivenöl – oft mit Kartoffeln und grünen Bohnen.",
-   "herkunft": "Pesto kommt aus Genua und der ligurischen Küste; der Name kommt von „pestare“, zerstoßen. Mit Knoblauch und Käse zerstoßene Kräutersoßen sind alt, die Basilikum-Fassung erscheint gedruckt im 19. Jahrhundert, u. a. in Giovanni Battista Rattos Kochbuch „La Cuciniera Genovese“ (1863). Das Basilikum aus Ligurien ist als „Basilico Genovese“ in der EU geschützt (g. U.), und in Genua wird regelmäßig eine Weltmeisterschaft im Pesto-Mörsern ausgetragen. Klassisch dazu sind Trofie oder Trenette, in Ligurien gern mit Kartoffeln und grünen Bohnen im selben Topf gekocht.",
+   "herkunft": "Pesto kommt aus Genua und der ligurischen Küste; der Name kommt von „pestare“, zerstoßen. Mit Knoblauch und Käse zerriebene Kräutersoßen sind alt, Basilikum als Hauptzutat ist aber erst seit den 1850er-Jahren belegt – in den genuesischen Kochbüchern von Emanuele Rossi (1852) und Giovanni Battista Ratto (1863). Das Basilikum aus Ligurien ist als „Basilico Genovese“ in der EU geschützt (g. U.), und in Genua wird regelmäßig eine Weltmeisterschaft im Pesto-Mörsern ausgetragen. Klassisch dazu sind Trofie oder Trenette, in Ligurien gern mit Kartoffeln und grünen Bohnen im selben Topf gekocht.",
    "urrezept": "Junge Basilikumblätter werden mit Knoblauch, grobem Salz und Pinienkernen im Marmormörser mit einem Holzstößel zerrieben, dann kommen Parmigiano und Pecorino (traditionell Fiore Sardo) und mildes ligurisches Olivenöl dazu – ohne Erhitzen.",
    "heute": "Pesto gibt es weltweit im Glas; frisch gemörsert schmeckt es deutlich anders. Varianten mit anderen Kräutern, Nüssen oder Tomate (Pesto rosso) sind eigene Soßen.",
    "echt_tipps": [
@@ -191,16 +388,56 @@
     }
    ],
    "zutaten": [
-    {"menge": 50, "einheit": "g", "zutat": "Basilikumblätter (junge, kleine Blätter)"},
-    {"menge": 1, "einheit": "Zehe", "zutat": "Knoblauch"},
-    {"menge": 1, "einheit": "Prise", "zutat": "grobes Meersalz"},
-    {"menge": 15, "einheit": "g", "zutat": "Pinienkerne"},
-    {"menge": 40, "einheit": "g", "zutat": "Parmigiano Reggiano, fein gerieben"},
-    {"menge": 20, "einheit": "g", "zutat": "Pecorino (z. B. Fiore Sardo), fein gerieben"},
-    {"menge": 80, "einheit": "ml", "zutat": "mildes Olivenöl extra vergine"},
-    {"menge": 400, "einheit": "g", "zutat": "Trofie oder Trenette"},
-    {"menge": 200, "einheit": "g", "zutat": "festkochende Kartoffeln, in kleinen Würfeln (nach Wunsch)"},
-    {"menge": 150, "einheit": "g", "zutat": "grüne Bohnen, in Stücken (nach Wunsch)"}
+    {
+     "menge": 50,
+     "einheit": "g",
+     "zutat": "Basilikumblätter (junge, kleine Blätter)"
+    },
+    {
+     "menge": 1,
+     "einheit": "Zehe",
+     "zutat": "Knoblauch"
+    },
+    {
+     "menge": 1,
+     "einheit": "Prise",
+     "zutat": "grobes Meersalz"
+    },
+    {
+     "menge": 15,
+     "einheit": "g",
+     "zutat": "Pinienkerne"
+    },
+    {
+     "menge": 40,
+     "einheit": "g",
+     "zutat": "Parmigiano Reggiano, fein gerieben"
+    },
+    {
+     "menge": 20,
+     "einheit": "g",
+     "zutat": "Pecorino (z. B. Fiore Sardo), fein gerieben"
+    },
+    {
+     "menge": 80,
+     "einheit": "ml",
+     "zutat": "mildes Olivenöl extra vergine"
+    },
+    {
+     "menge": 400,
+     "einheit": "g",
+     "zutat": "Trofie oder Trenette"
+    },
+    {
+     "menge": 200,
+     "einheit": "g",
+     "zutat": "festkochende Kartoffeln, in kleinen Würfeln (nach Wunsch)"
+    },
+    {
+     "menge": 150,
+     "einheit": "g",
+     "zutat": "grüne Bohnen, in Stücken (nach Wunsch)"
+    }
    ],
    "portionen": 4,
    "schritte": [
@@ -215,9 +452,18 @@
    "zeit_min": 35,
    "schwierigkeit": "leicht",
    "quellen": [
-    {"titel": "Pesto – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Pesto"},
-    {"titel": "Pesto genovese – Wikipedia (italienisch)", "url": "https://it.wikipedia.org/wiki/Pesto_alla_genovese"},
-    {"titel": "Trofie – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Trofie"}
+    {
+     "titel": "Pesto – Wikipedia (englisch)",
+     "url": "https://en.wikipedia.org/wiki/Pesto"
+    },
+    {
+     "titel": "Pesto genovese – Wikipedia (italienisch)",
+     "url": "https://it.wikipedia.org/wiki/Pesto_alla_genovese"
+    },
+    {
+     "titel": "Trofie – Wikipedia (englisch)",
+     "url": "https://en.wikipedia.org/wiki/Trofie"
+    }
    ],
    "weltberuehmt": true,
    "weltberuehmt_grund": "Pesto wird auf allen Kontinenten im Supermarkt verkauft und ist unter diesem Namen weltweit bekannt."
@@ -246,12 +492,36 @@
     }
    ],
    "zutaten": [
-    {"menge": 4, "einheit": "Stk", "zutat": "sehr frische Eier (Eigelb; siehe Hinweis in Schritt 1)"},
-    {"menge": 100, "einheit": "g", "zutat": "Zucker"},
-    {"menge": 500, "einheit": "g", "zutat": "Mascarpone, kalt"},
-    {"menge": 300, "einheit": "ml", "zutat": "starker Espresso, abgekühlt"},
-    {"menge": 250, "einheit": "g", "zutat": "Löffelbiskuits (Savoiardi)"},
-    {"menge": 2, "einheit": "EL", "zutat": "ungesüßtes Kakaopulver"}
+    {
+     "menge": 4,
+     "einheit": "Stk",
+     "zutat": "sehr frische Eier (Eigelb; siehe Hinweis in Schritt 1)"
+    },
+    {
+     "menge": 100,
+     "einheit": "g",
+     "zutat": "Zucker"
+    },
+    {
+     "menge": 500,
+     "einheit": "g",
+     "zutat": "Mascarpone, kalt"
+    },
+    {
+     "menge": 300,
+     "einheit": "ml",
+     "zutat": "starker Espresso, abgekühlt"
+    },
+    {
+     "menge": 250,
+     "einheit": "g",
+     "zutat": "Löffelbiskuits (Savoiardi)"
+    },
+    {
+     "menge": 2,
+     "einheit": "EL",
+     "zutat": "ungesüßtes Kakaopulver"
+    }
    ],
    "portionen": 6,
    "schritte": [
@@ -266,9 +536,18 @@
    "zeit_min": 30,
    "schwierigkeit": "leicht",
    "quellen": [
-    {"titel": "Tiramisu – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Tiramisu"},
-    {"titel": "Storia del tiramisù – Dissapore", "url": "https://www.dissapore.com/cucina/storia-del-tiramisu/"},
-    {"titel": "Everything you need to know about Italy's tiramisu rivalry – Culture Trip", "url": "https://theculturetrip.com/europe/italy/articles/everything-you-need-to-know-about-italys-tiramisu-rivalry"}
+    {
+     "titel": "Tiramisu – Wikipedia (englisch)",
+     "url": "https://en.wikipedia.org/wiki/Tiramisu"
+    },
+    {
+     "titel": "Storia del tiramisù – Dissapore",
+     "url": "https://www.dissapore.com/cucina/storia-del-tiramisu/"
+    },
+    {
+     "titel": "Everything you need to know about Italy's tiramisu rivalry – Culture Trip",
+     "url": "https://theculturetrip.com/europe/italy/articles/everything-you-need-to-know-about-italys-tiramisu-rivalry"
+    }
    ],
    "weltberuehmt": true,
    "weltberuehmt_grund": "Steht weltweit auf Dessertkarten und im Kühlregal; eines der bekanntesten italienischen Wörter überhaupt."
@@ -277,9 +556,9 @@
    "name": "Sizilianische Reisbällchen",
    "original": "Arancine (Palermo) / Arancini (Catania)",
    "kurz": "Knusprig frittierte Reisbällchen mit Safranreis, gefüllt mit Ragù und Erbsen oder Schinken und Käse – Siziliens berühmtestes Straßenessen.",
-   "herkunft": "Der Name bedeutet „kleine Orangen“, nach Form und Farbe. Oft heißt es, die Araber hätten im 10. Jahrhundert Reis und Safran nach Sizilien gebracht und damit die Grundlage gelegt – für das frittierte Bällchen selbst gibt es aus dieser Zeit aber keinen Beleg. Schriftlich taucht das Wort erst im 19. Jahrhundert auf, zunächst für eine süße Reisspeise; die herzhafte Fassung mit Ragù ist jünger. Auf Sizilien wird bis heute gestritten: In Palermo sagt man „arancina“ und formt sie rund, in Catania „arancino“ und oft spitz wie ein Kegel.",
+   "herkunft": "Der Name bedeutet „kleine Orangen“, nach Form und Farbe. Oft heißt es, die Reisbällchen stammten aus dem 10. Jahrhundert, als Sizilien unter arabischer Herrschaft stand und Reis und Safran auf die Insel kamen – ein Beleg für das frittierte Bällchen aus dieser Zeit fehlt, und manche Forscher setzen den Ursprung erst im 18. Jahrhundert an. Auf Sizilien wird bis heute gestritten: In Palermo sagt man „arancina“ und formt sie rund, in Catania „arancino“ und oft spitz wie ein Kegel.",
    "urrezept": "Mit Safran gekochter Rundkornreis wird mit Käse gebunden, abgekühlt, um eine Füllung aus Fleischragù mit Erbsen und Käse geformt, paniert und in heißem Öl frittiert.",
-   "heute": "In Bars und Imbissen auf ganz Sizilien, mit vielen Füllungen: Schinken und Mozzarella (al burro), Spinat, Pistazie oder Auberginen. In Palermo isst man sie besonders am 13. Dezember (Santa Lucia), wenn auf Brot und Pasta verzichtet wird.",
+   "heute": "In Bars und Imbissen auf ganz Sizilien, mit vielen Füllungen: Schinken und Mozzarella (al burro), Spinat, Pistazie oder Auberginen. In Palermo, Syrakus und Trapani isst man sie traditionell am 13. Dezember (Santa Lucia), wenn auf Brot und Pasta verzichtet wird.",
    "echt_tipps": [
     "Reis am Vortag kochen und gut auskühlen lassen – dann hält er die Form",
     "Hände beim Formen mit Wasser anfeuchten",
@@ -293,22 +572,86 @@
     }
    ],
    "zutaten": [
-    {"menge": 400, "einheit": "g", "zutat": "Rundkornreis (z. B. Originario oder Arborio)"},
-    {"menge": 1, "einheit": "l", "zutat": "Gemüse- oder Fleischbrühe"},
-    {"menge": 0.2, "einheit": "g", "zutat": "Safran"},
-    {"menge": 40, "einheit": "g", "zutat": "Butter"},
-    {"menge": 50, "einheit": "g", "zutat": "Pecorino oder Caciocavallo, gerieben"},
-    {"menge": 200, "einheit": "g", "zutat": "Rinderhack"},
-    {"menge": 1, "einheit": "Stk", "zutat": "kleine Zwiebel, fein gehackt"},
-    {"menge": 2, "einheit": "EL", "zutat": "Olivenöl"},
-    {"menge": 150, "einheit": "g", "zutat": "Tomatenpassata"},
-    {"menge": 100, "einheit": "g", "zutat": "Erbsen (TK)"},
-    {"menge": 80, "einheit": "g", "zutat": "Caciocavallo oder Mozzarella, gewürfelt"},
-    {"menge": 150, "einheit": "g", "zutat": "Weizenmehl (Panade)"},
-    {"menge": 200, "einheit": "ml", "zutat": "Wasser (Panade)"},
-    {"menge": 150, "einheit": "g", "zutat": "feine Semmelbrösel"},
-    {"menge": 1, "einheit": "l", "zutat": "Pflanzenöl zum Frittieren"},
-    {"menge": 1, "einheit": "TL", "zutat": "Salz"}
+    {
+     "menge": 400,
+     "einheit": "g",
+     "zutat": "Rundkornreis (z. B. Originario oder Arborio)"
+    },
+    {
+     "menge": 1,
+     "einheit": "l",
+     "zutat": "Gemüse- oder Fleischbrühe"
+    },
+    {
+     "menge": 0.2,
+     "einheit": "g",
+     "zutat": "Safran"
+    },
+    {
+     "menge": 40,
+     "einheit": "g",
+     "zutat": "Butter"
+    },
+    {
+     "menge": 50,
+     "einheit": "g",
+     "zutat": "Pecorino oder Caciocavallo, gerieben"
+    },
+    {
+     "menge": 200,
+     "einheit": "g",
+     "zutat": "Rinderhack"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stk",
+     "zutat": "kleine Zwiebel, fein gehackt"
+    },
+    {
+     "menge": 2,
+     "einheit": "EL",
+     "zutat": "Olivenöl"
+    },
+    {
+     "menge": 150,
+     "einheit": "g",
+     "zutat": "Tomatenpassata"
+    },
+    {
+     "menge": 100,
+     "einheit": "g",
+     "zutat": "Erbsen (TK)"
+    },
+    {
+     "menge": 80,
+     "einheit": "g",
+     "zutat": "Caciocavallo oder Mozzarella, gewürfelt"
+    },
+    {
+     "menge": 150,
+     "einheit": "g",
+     "zutat": "Weizenmehl (Panade)"
+    },
+    {
+     "menge": 200,
+     "einheit": "ml",
+     "zutat": "Wasser (Panade)"
+    },
+    {
+     "menge": 150,
+     "einheit": "g",
+     "zutat": "feine Semmelbrösel"
+    },
+    {
+     "menge": 1,
+     "einheit": "l",
+     "zutat": "Pflanzenöl zum Frittieren"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "Salz"
+    }
    ],
    "portionen": 4,
    "schritte": [
@@ -322,15 +665,27 @@
    "zeit_min": 120,
    "schwierigkeit": "anspruchsvoll",
    "quellen": [
-    {"titel": "Arancini – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Arancini"},
-    {"titel": "Arancina – Wikipedia (italienisch)", "url": "https://it.wikipedia.org/wiki/Arancina"}
+    {
+     "titel": "Arancini – Wikipedia (englisch)",
+     "url": "https://en.wikipedia.org/wiki/Arancini"
+    },
+    {
+     "titel": "Arancina – Wikipedia (italienisch)",
+     "url": "https://it.wikipedia.org/wiki/Arancina"
+    }
    ],
    "weltberuehmt": false,
    "weltberuehmt_grund": "Außerhalb Italiens vor allem in italienischen Lokalen und Feinkostläden bekannt, nicht allgemein verbreitet."
   }
  ],
  "weltberuehmt_vorhandene": [
-  {"gericht": "Neapolitanische Pizza", "grund": "Pizza ist eines der weltweit meistgegessenen Gerichte, auf allen Kontinenten unter diesem Namen bekannt; die neapolitanische Form ist ihr Ursprung."},
-  {"gericht": "Spaghetti Carbonara", "grund": "Auf Speisekarten weltweit verbreitet und eines der bekanntesten Nudelgerichte überhaupt."}
+  {
+   "gericht": "Neapolitanische Pizza",
+   "grund": "Pizza ist eines der weltweit meistgegessenen Gerichte, auf allen Kontinenten unter diesem Namen bekannt; die neapolitanische Form ist ihr Ursprung."
+  },
+  {
+   "gericht": "Spaghetti Carbonara",
+   "grund": "Auf Speisekarten weltweit verbreitet und eines der bekanntesten Nudelgerichte überhaupt."
+  }
  ]
 }

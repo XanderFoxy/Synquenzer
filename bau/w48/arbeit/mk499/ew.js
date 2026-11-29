@@ -22,8 +22,8 @@ const B=new Map();
 for(const o of ref.oct){if(!o||!o.a)continue;for(let k=1;k<o.a.length;k++){const f=k*o.f0,m=o.a[k]/(2/Math.PI/k);if(!(m>0)||f<15||f>24000)continue;const b=Math.round(6*Math.log2(f/20));let L=B.get(b);if(!L)B.set(b,L=[]);L.push(Math.log(m));}}
 const P=[...B.keys()].sort((a,b)=>a-b).map(b=>{const L=B.get(b).sort((x,y)=>x-y);return[b,L[L.length>>1]];});
 if(!P.length)return null;
-return f=>{const x=6*Math.log2(Math.max(1,f)/20);if(x<=P[0][0])return Math.exp(P[0][1]);const z=P[P.length-1];if(x>=z[0])return Math.exp(z[1]);
-let j=1;while(P[j][0]<x)j++;const a=P[j-1],b=P[j],t=(x-a[0])/(b[0]-a[0]);return Math.exp(a[1]+(b[1]-a[1])*t);};
+const b0=P[0][0],b1=P[P.length-1][0],G=new Float64Array(b1-b0+1);for(let j=0;j+1<P.length;j++){const a=P[j],c=P[j+1];for(let q=a[0];q<=c[0];q++)G[q-b0]=a[1]+(c[1]-a[1])*(q-a[0])/(c[0]-a[0]);}G[b1-b0]=P[P.length-1][1];
+return f=>{const x=6*Math.log2(Math.max(1,f)/20)-b0;if(x<=0)return Math.exp(G[0]);if(x>=G.length-1)return Math.exp(G[G.length-1]);const j=Math.floor(x),t=x-j;return Math.exp(G[j]+(G[j+1]-G[j])*t);};
 }
 const ewOkOct=o=>!!(o&&o.a&&o.a.length>1&&!o.bad);
 function ewWave(w,H,sc){
