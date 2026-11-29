@@ -932,6 +932,540 @@
    ],
    "sicherheit": "teilweise",
    "neu_pruefen": "2026-12 (Flow-Modellwechsel am 05.12.2026; Kling-Tagescredits)"
+  },
+  {
+   "id": "lippensync",
+   "name": "Lippensynchrone Videos (Foto oder Video spricht/singt)",
+   "warum_wichtig": "Ein Foto, das einen Text spricht, ein Avatar für Erklärvideos oder ein Musikclip, in dem die Figur mitsingt: Lippensynchron-KI macht das in Minuten. Gratis gibt es fast überall nur wenige, kurze Clips mit Wasserzeichen – und weil Gesicht und Stimme im Spiel sind, ist Vorsicht Pflicht.",
+   "gral": {
+    "produkt": "Magic Hour – Lip Sync (Gastzugang)",
+    "hersteller": "Magic Hour (USA)",
+    "preis_ca_eur": 0,
+    "preis_hinweis": "Gastzugang gratis, Stand Nov 2026; Konto-Credits und Abos für mehr",
+    "warum": "Die einzige bekannte Lippensynchron-KI, die ohne Anmeldung sofort im Browser geht: Video oder Foto hochladen (oder Vorlage wählen), Tonspur dazu, starten. Drei Versuche am Tag, je bis zehn Sekunden. Für einen ersten Test oder einen kurzen Gruß reicht das.",
+    "einzigartig": {
+     "was_nur_er_kann": "Lippensynchron ohne Konto – drei Clips täglich direkt im Browser.",
+     "gegenueber": "Dreamface, Hedra, HeyGen, Kling und Dreamina verlangen alle ein Konto.",
+     "beleg": "Magic-Hour-Produktseite und Hilfe-Artikel „No-signup product and tool routes“ (3 pro Tag, bis 10 s, 576 px, Wasserzeichen) – Herstellerangabe."
+    },
+    "login_noetig": "nein",
+    "kostenlos_umfang": "3 Clips pro Tag, je bis 10 Sekunden, Ausgabe 576 px",
+    "wasserzeichen": "ja",
+    "werbung": "nein (Upgrade-Hinweise)",
+    "datenschutz_hinweis": "Gesicht und Stimme sind biometrische Daten und landen auf Servern in den USA. Nur eigene Aufnahmen oder solche mit ausdrücklicher Erlaubnis verwenden – nie Fotos fremder Personen oder von Kindern.",
+    "plattform": "Browser",
+    "link": "https://magichour.ai/products/lip-sync",
+    "zuletzt_geprueft": "2026-11-29",
+    "sicherheit": "teilweise",
+    "links": [
+     {
+      "shop": "Offizielle Seite",
+      "url": "https://magichour.ai/products/lip-sync"
+     }
+    ]
+   },
+   "preis_leistung": {
+    "produkt": "Hedra (Free-Tarif, Character-3)",
+    "hersteller": "Hedra (USA)",
+    "preis_ca_eur": 0,
+    "preis_hinweis": "gratis mit Konto, Stand Nov 2026; Lite-Abo mit 1000 Credits ohne Wasserzeichen",
+    "warum": "Hedra ist auf sprechende Figuren spezialisiert: Mimik, Kopfbewegung und Lippen wirken natürlicher als bei den meisten Gratis-Apps, auch bei gemalten oder KI-erzeugten Figuren. Laut Hedras Tarifseite gibt es im Free-Tarif 300 Credits im Monat; Character-3 kostet 6 Credits pro Sekunde – das sind gut 45 Sekunden fertiges Video im Monat. Nur nicht kommerziell, mit Wasserzeichen.",
+    "einzigartig": {
+     "was_nur_er_kann": "Ganze Gesichtsmimik (Augen, Kopf, Emotion) passend zur Stimme, nicht nur bewegte Lippen – im Gratis-Tarif.",
+     "gegenueber": "Dreamface und viele Handy-Apps bewegen vor allem den Mund; Magic Hour gratis nur 10-s-Clips in 576 px.",
+     "beleg": "hedra.com/plans (Free 300 Credits/Monat, langsamer, nicht kommerziell); Dritte nennen 100 bzw. 400 Credits – widersprüchlich; activepieces (6 Credits/s Character-3)."
+    },
+    "login_noetig": "ja",
+    "kostenlos_umfang": "laut Hersteller 300 Credits pro Monat (≈ 45–50 s Character-3), Credits verfallen am Monatsende",
+    "wasserzeichen": "ja",
+    "werbung": "nein",
+    "datenschutz_hinweis": "Gesichtsbilder und Stimmen liegen auf Servern in den USA. Nur eigene Aufnahmen oder mit Erlaubnis.",
+    "plattform": "Browser, App (iPhone)",
+    "link": "https://www.hedra.com",
+    "zuletzt_geprueft": "2026-11-29",
+    "sicherheit": "teilweise",
+    "links": [
+     {
+      "shop": "Offizielle Seite",
+      "url": "https://www.hedra.com"
+     },
+     {
+      "shop": "Tarife",
+      "url": "https://www.hedra.com/plans"
+     }
+    ]
+   },
+   "geheimtipp": {
+    "produkt": "LatentSync 1.6",
+    "hersteller": "ByteDance (Open Source, Apache-2.0)",
+    "preis_ca_eur": 0,
+    "preis_hinweis": "gratis und offen, Stand Nov 2026",
+    "warum": "Ein offenes Lippensynchron-Modell, das ein vorhandenes Video an eine neue Tonspur anpasst – etwa für eine Übersetzung oder einen gesungenen Text. In einer Hugging-Face-Demo im Browser ausprobierbar, auf einem eigenen PC mit Grafikkarte (ca. 8–20 GB Grafikspeicher je Version) unbegrenzt und ohne Wasserzeichen.",
+    "einzigartig": {
+     "was_nur_er_kann": "Lippensynchron ohne Wasserzeichen und ohne Kontingent, lokal auf dem eigenen Rechner – keine Gesichtsdaten in fremder Cloud.",
+     "gegenueber": "Alle App-Angebote (Dreamface, Hedra, HeyGen, Magic Hour) rechnen in der Cloud und setzen gratis ein Wasserzeichen.",
+     "beleg": "GitHub bytedance/LatentSync (Apache 2.0, Version 1.6 vom 11.06.2025, 512×512 trainiert, Demo-Link auf Hugging Face)."
+    },
+    "login_noetig": "optional",
+    "kostenlos_umfang": "lokal unbegrenzt; Online-Demo mit geteilter Gratis-Grafikkarte (Warteschlange, Zeitlimit je Lauf)",
+    "wasserzeichen": "nein",
+    "werbung": "nein",
+    "datenschutz_hinweis": "lokal: Gesicht bleibt auf dem Rechner. Online-Demo: Upload zu Hugging Face (USA).",
+    "plattform": "Windows/Linux mit Grafikkarte (lokal), Browser (Demo)",
+    "link": "https://github.com/bytedance/LatentSync",
+    "zuletzt_geprueft": "2026-11-29",
+    "sicherheit": "belegt",
+    "links": [
+     {
+      "shop": "Projektseite",
+      "url": "https://github.com/bytedance/LatentSync"
+     },
+     {
+      "shop": "Online-Demo",
+      "url": "https://huggingface.co/spaces/fffiloni/LatentSync"
+     }
+    ]
+   },
+   "alternativen": [
+    {
+     "produkt": "Dreamface",
+     "wofuer": "Handy-App: Foto singt oder spricht, viele Vorlagen",
+     "preis_ca_eur": 0,
+     "login_noetig": "ja",
+     "kostenlos_umfang": "Tages-Credits; laut Vergleich etwa 5 Erstellungen pro Tag, bis 30 s (nicht offiziell bestätigt)",
+     "wasserzeichen": "ja",
+     "werbung": "ja (Abo-Hinweise)",
+     "datenschutz_hinweis": "Gesichtsfotos gehen an den Anbieter (Sitz/Server nicht eindeutig, aus_wissen: China/Singapur).",
+     "plattform": "iPhone, Android, Browser",
+     "link": "https://apps.apple.com/app/id1624172324",
+     "zuletzt_geprueft": "2026-11-29",
+     "sicherheit": "teilweise"
+    },
+    {
+     "produkt": "Kling AI – Lip Sync",
+     "wofuer": "Lippensynchron für Kling-Videos aus den 66 Tages-Credits",
+     "preis_ca_eur": 0,
+     "login_noetig": "ja",
+     "kostenlos_umfang": "aus dem Tageskontingent von 66 Credits",
+     "wasserzeichen": "ja (klein)",
+     "werbung": "nein",
+     "datenschutz_hinweis": "chinesischer Anbieter, Upload in dessen Cloud.",
+     "plattform": "Browser, App",
+     "link": "https://klingai.com",
+     "zuletzt_geprueft": "2026-11-29",
+     "sicherheit": "teilweise"
+    },
+    {
+     "produkt": "HeyGen (Free)",
+     "wofuer": "Avatar-Erklärvideos mit Übersetzung",
+     "preis_ca_eur": 0,
+     "login_noetig": "ja",
+     "kostenlos_umfang": "3 Videos pro Monat (laut VEED-Vergleich)",
+     "wasserzeichen": "ja",
+     "werbung": "nein",
+     "datenschutz_hinweis": "Upload in die Cloud des Anbieters (USA).",
+     "plattform": "Browser, App",
+     "link": "https://www.heygen.com",
+     "zuletzt_geprueft": "2026-11-29",
+     "sicherheit": "teilweise"
+    }
+   ],
+   "worauf_achten": [
+    "Dreamface-Frage ehrlich beantwortet: Ohne Anmeldung geht nur Magic Hour (3 kurze Clips/Tag). Natürlicher wirkt Hedra Character-3; mehr Menge gibt Kling über die Tages-Credits; ganz ohne Wasserzeichen nur lokal mit LatentSync.",
+    "Gutes Ausgangsmaterial: Gesicht frontal, gut beleuchtet, Mund sichtbar; Tonspur ohne Hall und Musik.",
+    "Länge: Gratis-Clips sind 10–30 s – lange Texte in Abschnitte teilen.",
+    "Kennzeichnen: KI-Videos mit echten Gesichtern beim Teilen als KI markieren (Plattform-Regeln, EU-KI-Verordnung)."
+   ],
+   "vermeiden": [
+    "Fotos fremder Menschen, Prominenter oder Kinder sprechen lassen – Persönlichkeitsrecht, bei Täuschung oder Bloßstellung strafbar.",
+    "Stimmklone fremder Personen als Tonspur.",
+    "Apps, die vor dem ersten Ergebnis ein Wochen-Abo abschließen lassen."
+   ],
+   "quellen": [
+    {
+     "titel": "Magic Hour Lip Sync (Produktseite)",
+     "url": "https://www.magichour.ai/products/lip-sync",
+     "art": "hersteller"
+    },
+    {
+     "titel": "Magic Hour: No-signup tool routes and daily allowances (Hilfe)",
+     "url": "https://help.magichour.ai/en/articles/16063259-no-signup-product-and-tool-routes-current-daily-allowances",
+     "art": "hersteller"
+    },
+    {
+     "titel": "Hedra – Plans",
+     "url": "https://www.hedra.com/plans",
+     "art": "hersteller"
+    },
+    {
+     "titel": "Hedra Pricing 2026 (Activepieces)",
+     "url": "https://www.activepieces.com/blog/hedra-pricing-2026-plans-credits-and-cost-per-video",
+     "art": "test"
+    },
+    {
+     "titel": "Best AI Lip Sync Tools 2026 (VEED)",
+     "url": "https://www.veed.io/learn/best-ai-lip-sync-tools",
+     "art": "test"
+    },
+    {
+     "titel": "DreamFace AI review (Filmora)",
+     "url": "https://filmora.wondershare.com/video-editor-review/dreamface-ai-review.html",
+     "art": "test"
+    },
+    {
+     "titel": "LatentSync (GitHub, ByteDance)",
+     "url": "https://github.com/bytedance/LatentSync",
+     "art": "hersteller"
+    }
+   ],
+   "sicherheit": "teilweise",
+   "neu_pruefen": "2027-02 (Hedra-Gratiscredits, Dreamface-Tageskontingent in der App selbst prüfen)"
+  },
+  {
+   "id": "untertitel-transkription",
+   "name": "Untertitel & Transkription (Sprache zu Text)",
+   "warum_wichtig": "Interviews abtippen, Vorlesungen nachlesen, Videos mit Untertiteln versehen (die meisten Handy-Videos werden ohne Ton geschaut): Spracherkennung spart Stunden. Seit es das offene Modell Whisper gibt, geht das in sehr guter Qualität auch kostenlos und sogar ohne Internet.",
+   "gral": {
+    "produkt": "Aiko",
+    "hersteller": "Sindre Sorhus (unabhängiger Entwickler)",
+    "preis_ca_eur": 0,
+    "preis_hinweis": "gratis im App Store, ohne In-App-Käufe, Stand Nov 2026 (in einzelnen Ländern abweichend gelistet)",
+    "warum": "Audio- oder Videodatei öffnen oder direkt aufnehmen, kurz warten, fertig: Aiko schreibt alles in rund 100 Sprachen mit, auch Deutsch, und exportiert als Text oder Untertitel-Datei (SRT/VTT). Die Erkennung läuft mit Whisper komplett auf dem Gerät – die Mac-Version hat nicht einmal eine Internet-Berechtigung. Kein Konto, keine Werbung, keine Minutengrenze. Schwächen: keine Bearbeitung in der App, keine Live-Mitschrift, und das Gerät wird bei langen Dateien warm.",
+    "einzigartig": {
+     "was_nur_er_kann": "Unbegrenzte Whisper-Transkription mit Untertitel-Export, die nachweislich nichts ins Internet schickt.",
+     "gegenueber": "TurboScribe, Otter und Co. laden jede Aufnahme in die Cloud und begrenzen Minuten; MacWhisper verlangt für große Modelle Geld (aus_wissen).",
+     "beleg": "App-Store-Eintrag Aiko (Whisper lokal, „nothing leaves your device“, keine Netzwerk-Berechtigung unter macOS; Mac: large-v2, iOS: medium/small; iOS 18.5+, A12+)."
+    },
+    "login_noetig": "nein",
+    "kostenlos_umfang": "unbegrenzt",
+    "wasserzeichen": "nein",
+    "werbung": "nein",
+    "datenschutz_hinweis": "Alles bleibt auf dem Gerät – ideal für vertrauliche Gespräche. Mitschnitte anderer Personen trotzdem nur mit deren Einverständnis aufnehmen.",
+    "plattform": "iPhone, iPad (iOS 18.5+, ab A12), Mac (macOS 15.5+, am besten Apple-Chip)",
+    "link": "https://apps.apple.com/app/aiko/id1672085276",
+    "zuletzt_geprueft": "2026-11-29",
+    "sicherheit": "belegt",
+    "links": [
+     {
+      "shop": "App Store",
+      "url": "https://apps.apple.com/app/aiko/id1672085276"
+     }
+    ]
+   },
+   "preis_leistung": {
+    "produkt": "TurboScribe (Free)",
+    "hersteller": "TurboScribe (USA)",
+    "preis_ca_eur": 0,
+    "preis_hinweis": "gratis mit Konto, Stand Nov 2026; Unlimited ca. 20 $/Monat oder 10 $/Monat bei Jahreszahlung",
+    "warum": "Für alle ohne Apple-Gerät oder mit schwachem Handy: Im Browser jeden Tag drei Dateien zu je bis zu 30 Minuten hochladen, in Minuten zurück als Text, mit Sprechern und Zeitmarken, Export als Word, PDF oder Untertitel. Läuft auf jedem Gerät, auch am Android-Handy oder Schul-PC.",
+    "einzigartig": {
+     "was_nur_er_kann": "Bis zu 90 Minuten Whisper-Transkription pro Tag gratis im Browser – auf jedem Gerät, ohne eigene Rechenleistung.",
+     "gegenueber": "Otter und Notta geben gratis deutlich weniger Minuten im Monat (aus_wissen); Aiko braucht ein Apple-Gerät.",
+     "beleg": "convertaudiototext (Juli 2026), dev.to, zoftwarehub: 3 Transkripte pro Tag, je 30 Minuten, keine Kreditkarte; Unlimited 20 $/Monat."
+    },
+    "login_noetig": "ja",
+    "kostenlos_umfang": "3 Dateien pro Tag, je bis 30 Minuten, eine nach der anderen",
+    "wasserzeichen": "nein",
+    "werbung": "nein (Upgrade-Hinweise)",
+    "datenschutz_hinweis": "Aufnahmen werden auf Server in den USA geladen – keine vertraulichen Gespräche (Arzt, Anwalt, Arbeitgeber) hochladen.",
+    "plattform": "Browser (alle Geräte)",
+    "link": "https://turboscribe.ai",
+    "zuletzt_geprueft": "2026-11-29",
+    "sicherheit": "teilweise",
+    "links": [
+     {
+      "shop": "Offizielle Seite",
+      "url": "https://turboscribe.ai"
+     }
+    ]
+   },
+   "geheimtipp": {
+    "produkt": "Subtitle Edit",
+    "hersteller": "Nikolaj Olsson (Open Source)",
+    "preis_ca_eur": 0,
+    "preis_hinweis": "gratis, Open Source, Stand Nov 2026",
+    "warum": "Die Werkbank für Untertitel unter Windows: Whisper ist direkt eingebaut („Audio zu Text“), danach lassen sich Zeilen bequem korrigieren, Zeiten an die Tonwelle anpassen, Rechtschreibung prüfen und in jedes Untertitel-Format speichern. Wer Untertitel nicht nur erzeugen, sondern sauber machen will, landet hier.",
+    "einzigartig": {
+     "was_nur_er_kann": "Erkennen, Nachbearbeiten und zeitgenaues Anpassen von Untertiteln an der Tonwelle in einem Gratis-Programm, offline.",
+     "gegenueber": "Aiko und TurboScribe liefern nur das Rohergebnis ohne Untertitel-Editor.",
+     "beleg": "aus_wissen (Projektseite nicht live geprüft)"
+    },
+    "login_noetig": "nein",
+    "kostenlos_umfang": "unbegrenzt",
+    "wasserzeichen": "nein",
+    "werbung": "nein",
+    "datenschutz_hinweis": "läuft offline; das Whisper-Modell wird einmalig heruntergeladen.",
+    "plattform": "Windows (Linux mit Zusatzpaket)",
+    "link": "https://www.nikse.dk/subtitleedit",
+    "zuletzt_geprueft": "2026-11-29",
+    "sicherheit": "aus_wissen",
+    "links": [
+     {
+      "shop": "Offizielle Seite",
+      "url": "https://www.nikse.dk/subtitleedit"
+     },
+     {
+      "shop": "Quellcode",
+      "url": "https://github.com/SubtitleEdit/subtitleedit"
+     }
+    ]
+   },
+   "alternativen": [
+    {
+     "produkt": "Buzz",
+     "wofuer": "Whisper offline am PC mit Fenster-Oberfläche, für Windows/Linux/Mac",
+     "preis_ca_eur": 0,
+     "login_noetig": "nein",
+     "kostenlos_umfang": "unbegrenzt (Open Source; Mac-App-Store-Fassung kostenpflichtig, aus_wissen)",
+     "wasserzeichen": "nein",
+     "werbung": "nein",
+     "datenschutz_hinweis": "offline.",
+     "plattform": "Windows, Linux, Mac",
+     "link": "https://github.com/chidiwilliams/buzz",
+     "zuletzt_geprueft": "2026-11-29",
+     "sicherheit": "aus_wissen"
+    },
+    {
+     "produkt": "Whisper Web",
+     "wofuer": "Whisper im Browser, rechnet auf dem eigenen Gerät (am besten PC mit aktuellem Browser)",
+     "preis_ca_eur": 0,
+     "login_noetig": "nein",
+     "kostenlos_umfang": "unbegrenzt, aber langsam auf schwachen Geräten",
+     "wasserzeichen": "nein",
+     "werbung": "nein",
+     "datenschutz_hinweis": "Audio bleibt im Browser; das Modell wird einmal geladen (aus_wissen).",
+     "plattform": "Browser",
+     "link": "https://huggingface.co/spaces/Xenova/whisper-web",
+     "zuletzt_geprueft": "2026-11-29",
+     "sicherheit": "aus_wissen"
+    },
+    {
+     "produkt": "CapCut – Auto-Untertitel",
+     "wofuer": "Untertitel direkt ins Handy-Video einbrennen, mit Stilvorlagen",
+     "preis_ca_eur": 0,
+     "login_noetig": "ja",
+     "kostenlos_umfang": "Grundfunktion gratis; einzelne Stile Pro",
+     "wasserzeichen": "nur bei Pro-Elementen",
+     "werbung": "ja (Pro-Hinweise)",
+     "datenschutz_hinweis": "Audio geht an ByteDance-Server.",
+     "plattform": "iPhone, Android, PC",
+     "link": "https://www.capcut.com",
+     "zuletzt_geprueft": "2026-11-29",
+     "sicherheit": "teilweise"
+    }
+   ],
+   "worauf_achten": [
+    "Lokal oder Cloud: Für Vertrauliches nur Programme, die auf dem Gerät rechnen (Aiko, Buzz, Subtitle Edit, Whisper Web).",
+    "Größeres Modell = genauer, aber langsamer. Am Handy lieber kürzere Stücke.",
+    "Namen und Fachwörter danach immer prüfen – auch Whisper verhört sich.",
+    "Untertitel-Format: SRT passt fast überall (YouTube, Schnittprogramme)."
+   ],
+   "vermeiden": [
+    "Gespräche heimlich aufnehmen und transkribieren – in Deutschland strafbar (§ 201 StGB).",
+    "Dienste mit unklarem Sitz für Arzt-, Anwalts- oder Firmengespräche."
+   ],
+   "quellen": [
+    {
+     "titel": "Aiko (App Store)",
+     "url": "https://apps.apple.com/app/aiko/id1672085276",
+     "art": "hersteller"
+    },
+    {
+     "titel": "TurboScribe Pricing: Every Plan and Cap (convertaudiototext, Juli 2026)",
+     "url": "https://convertaudiototext.com/pricing-comparison/turboscribe",
+     "art": "test"
+    },
+    {
+     "titel": "TurboScribe's free tier looks generous until you hit the 30-minute cap (dev.to)",
+     "url": "https://dev.to/pawmelmeller/turboscribes-free-tier-looks-generous-until-you-hit-the-30-minute-file-cap-10cl",
+     "art": "test"
+    },
+    {
+     "titel": "Subtitle Edit (Projektseite)",
+     "url": "https://www.nikse.dk/subtitleedit",
+     "art": "hersteller"
+    }
+   ],
+   "sicherheit": "teilweise",
+   "neu_pruefen": "2027-03 (TurboScribe-Gratisgrenze; Aiko-Preis bleibt gratis?)"
+  },
+  {
+   "id": "sprachausgabe",
+   "name": "Sprachausgabe & KI-Stimme (Text zu Sprache)",
+   "warum_wichtig": "Texte vorlesen lassen, Sprechertext für ein Video, eine Ansage für die Mailbox oder ein Hörbuch aus eigenen Notizen: Moderne KI-Stimmen klingen fast wie Menschen. Gratis-Angebote unterscheiden sich vor allem bei Zeichengrenze und ob man die Aufnahme kommerziell nutzen darf.",
+   "gral": {
+    "produkt": "TTSMaker",
+    "hersteller": "TTSMaker (Betreiber nicht klar ausgewiesen)",
+    "preis_ca_eur": 0,
+    "preis_hinweis": "gratis, Stand Nov 2026; bezahlte Stufe für mehr Zeichen",
+    "warum": "Text einfügen, Sprache und Stimme wählen (auch viele deutsche), auf „Umwandeln“ – und als MP3 oder WAV herunterladen. Kein Konto. 20.000 Zeichen pro Woche (etwa 15–20 Minuten Sprache), manche Stimmen sogar ohne Grenze. Laut Betreiber dürfen die Aufnahmen auch kommerziell genutzt werden, ohne Namensnennung.",
+    "einzigartig": {
+     "was_nur_er_kann": "Download fertiger Sprachdateien ohne Konto und mit erlaubter kommerzieller Nutzung.",
+     "gegenueber": "ElevenLabs gratis nur mit Konto, nur nicht kommerziell und mit Namensnennung; das Vorlesen in Browser oder Handy erzeugt keine Datei.",
+     "beleg": "ttsmaker.com (20.000 Zeichen/Woche, kommerzielle Nutzung frei), castreader-Review 2026, Play.ht-Überblick."
+    },
+    "login_noetig": "nein",
+    "kostenlos_umfang": "20.000 Zeichen pro Woche, einige Stimmen unbegrenzt",
+    "wasserzeichen": "nein",
+    "werbung": "ja",
+    "datenschutz_hinweis": "Texte gehen an die Server des Betreibers (Sitz unklar). Keine persönlichen Daten, Adressen oder vertraulichen Texte eingeben.",
+    "plattform": "Browser",
+    "link": "https://ttsmaker.com",
+    "zuletzt_geprueft": "2026-11-29",
+    "sicherheit": "belegt",
+    "links": [
+     {
+      "shop": "Offizielle Seite",
+      "url": "https://ttsmaker.com"
+     }
+    ]
+   },
+   "preis_leistung": {
+    "produkt": "ElevenLabs (Free)",
+    "hersteller": "ElevenLabs (USA/Polen)",
+    "preis_ca_eur": 0,
+    "preis_hinweis": "gratis mit Konto, Stand Nov 2026; Starter mit kommerzieller Lizenz ca. 5–6 $/Monat",
+    "warum": "Die natürlichsten KI-Stimmen am Markt, mit Gefühl, Betonung und sehr gutem Deutsch. Gratis gibt es 10.000 Credits im Monat – rund 10 Minuten Sprache. Dazu Stimmen-Bibliothek, Soundeffekte und Synchronisation aus demselben Topf. Haken: gratis nur nicht kommerziell und mit Nennung von ElevenLabs.",
+    "einzigartig": {
+     "was_nur_er_kann": "Ausdrucksstarke Stimmen, die flüstern, lachen oder betonen, in fast 30 Sprachen – auch im Gratis-Tarif.",
+     "gegenueber": "TTSMaker klingt hörbar maschineller; offene Modelle brauchen einen eigenen Rechner.",
+     "beleg": "ElevenLabs-Abrechnungsdoku (Free: nicht kommerziell mit Namensnennung); bigvu, dupple (10.000 Credits/Monat, Starter 5–6 $)."
+    },
+    "login_noetig": "ja",
+    "kostenlos_umfang": "10.000 Credits pro Monat (≈ 10 Minuten Sprache), nicht kommerziell, mit Namensnennung",
+    "wasserzeichen": "nein (aber Namensnennung Pflicht)",
+    "werbung": "nein",
+    "datenschutz_hinweis": "Texte und hochgeladene Stimmproben liegen auf ElevenLabs-Servern. Nur die eigene Stimme klonen, nie fremde.",
+    "plattform": "Browser, App (iPhone/Android)",
+    "link": "https://elevenlabs.io",
+    "zuletzt_geprueft": "2026-11-29",
+    "sicherheit": "belegt",
+    "links": [
+     {
+      "shop": "Offizielle Seite",
+      "url": "https://elevenlabs.io"
+     },
+     {
+      "shop": "Lizenzregeln",
+      "url": "https://elevenlabs.io/docs/overview/administration/billing"
+     }
+    ]
+   },
+   "geheimtipp": {
+    "produkt": "Chatterbox Multilingual",
+    "hersteller": "Resemble AI (Open Source, MIT-Lizenz)",
+    "preis_ca_eur": 0,
+    "preis_hinweis": "gratis und offen, Stand Nov 2026",
+    "warum": "Ein offenes Sprachmodell mit über 20 Sprachen einschließlich Deutsch, das aus zehn Sekunden Aufnahme die eigene Stimme nachbilden kann – im Browser über die Hugging-Face-Demo oder unbegrenzt auf dem eigenen PC. Ehrlich: Resemble hat das Projekt im August 2026 kommerziell eingestellt; der Code bleibt frei verfügbar, bekommt aber keine Updates mehr.",
+    "einzigartig": {
+     "was_nur_er_kann": "Stimmklon auf Deutsch, lokal und ohne Kontingent – die eigene Stimme verlässt den Rechner nicht.",
+     "gegenueber": "ElevenLabs klont nur in der Cloud und im Bezahl-Tarif; TTSMaker kann gar nicht klonen.",
+     "beleg": "Hugging-Face-Modellkarte ResembleAI/chatterbox (23 Sprachen inkl. Deutsch, V3); Resemble-Blog zu V3 (seit Aug 2026 kommerziell eingestellt, bleibt Open Source)."
+    },
+    "login_noetig": "optional",
+    "kostenlos_umfang": "lokal unbegrenzt; Online-Demo mit geteiltem Gratis-Rechenkontingent",
+    "wasserzeichen": "unhörbares Audio-Wasserzeichen eingebettet (laut Resemble)",
+    "werbung": "nein",
+    "datenschutz_hinweis": "lokal: Stimme bleibt auf dem Rechner. Demo: Upload zu Hugging Face (USA). Nur die eigene Stimme klonen.",
+    "plattform": "PC mit Grafikkarte (lokal), Browser (Demo)",
+    "link": "https://huggingface.co/ResembleAI/chatterbox",
+    "zuletzt_geprueft": "2026-11-29",
+    "sicherheit": "teilweise",
+    "links": [
+     {
+      "shop": "Modellkarte",
+      "url": "https://huggingface.co/ResembleAI/chatterbox"
+     }
+    ]
+   },
+   "alternativen": [
+    {
+     "produkt": "Vorlesen in Microsoft Edge",
+     "wofuer": "Webseiten und PDFs mit natürlichen Stimmen (auch Deutsch) anhören",
+     "preis_ca_eur": 0,
+     "login_noetig": "nein",
+     "kostenlos_umfang": "unbegrenzt, aber nur Anhören, keine Datei",
+     "wasserzeichen": "nein",
+     "werbung": "nein",
+     "datenschutz_hinweis": "Die natürlichen Stimmen laufen über Microsoft-Server (aus_wissen).",
+     "plattform": "Windows, Mac, iPhone, Android (Edge-Browser)",
+     "link": "https://www.microsoft.com/de-de/edge",
+     "zuletzt_geprueft": "2026-11-29",
+     "sicherheit": "aus_wissen"
+    },
+    {
+     "produkt": "„Bildschirminhalt sprechen“ (iPhone/iPad)",
+     "wofuer": "jeden Text am iPhone vorlesen lassen: Einstellungen > Bedienungshilfen > Gesprochene Inhalte, dann mit zwei Fingern von oben wischen",
+     "preis_ca_eur": 0,
+     "login_noetig": "nein",
+     "kostenlos_umfang": "unbegrenzt, nur Anhören",
+     "wasserzeichen": "nein",
+     "werbung": "nein",
+     "datenschutz_hinweis": "läuft auf dem Gerät.",
+     "plattform": "iPhone, iPad, Mac",
+     "link": "https://support.apple.com/de-de/guide/iphone/iph96b214f0/ios",
+     "zuletzt_geprueft": "2026-11-29",
+     "sicherheit": "aus_wissen"
+    },
+    {
+     "produkt": "Piper",
+     "wofuer": "schnelle Offline-Stimmen (u. a. deutsche Stimme „Thorsten“), läuft sogar auf dem Raspberry Pi",
+     "preis_ca_eur": 0,
+     "login_noetig": "nein",
+     "kostenlos_umfang": "unbegrenzt (Open Source)",
+     "wasserzeichen": "nein",
+     "werbung": "nein",
+     "datenschutz_hinweis": "offline.",
+     "plattform": "Windows, Linux, Mac (Kommandozeile/Zusatzprogramme)",
+     "link": "https://github.com/OHF-Voice/piper1-gpl",
+     "zuletzt_geprueft": "2026-11-29",
+     "sicherheit": "aus_wissen"
+    }
+   ],
+   "worauf_achten": [
+    "Kommerziell oder privat? Für YouTube mit Werbung oder Kundenprojekte nur Dienste mit erlaubter kommerzieller Nutzung (TTSMaker laut Betreiber, ElevenLabs erst ab Starter).",
+    "Namensnennung: ElevenLabs Free verlangt sie – sonst Lizenzverstoß.",
+    "Aussprache: Zahlen, Abkürzungen und Namen vorher ausschreiben („zwanzig Euro“ statt „20 €“).",
+    "Zum bloßen Anhören braucht man keinen Online-Dienst – Edge und das iPhone lesen eingebaut vor."
+   ],
+   "vermeiden": [
+    "Fremde Stimmen klonen (Prominente, Bekannte) – Persönlichkeitsrecht und Betrugsgefahr („Enkeltrick“ mit Stimmklon).",
+    "Kostenlose Stimmen-Apps mit Wochen-Abo-Falle."
+   ],
+   "quellen": [
+    {
+     "titel": "TTSMaker (offizielle Seite)",
+     "url": "https://ttsmaker.com",
+     "art": "hersteller"
+    },
+    {
+     "titel": "TTSMaker Review 2026 (castreader)",
+     "url": "https://castreader.com/blog/ttsmaker-review-2026",
+     "art": "test"
+    },
+    {
+     "titel": "ElevenLabs Billing (offizielle Doku)",
+     "url": "https://elevenlabs.io/docs/overview/administration/billing",
+     "art": "hersteller"
+    },
+    {
+     "titel": "ElevenLabs pricing 2026 (bigvu)",
+     "url": "https://bigvu.tv/blog/elevenlabs-pricing-2026-plans-credits-commercial-rights-api-costs/",
+     "art": "test"
+    },
+    {
+     "titel": "Chatterbox (Hugging Face, Resemble AI)",
+     "url": "https://huggingface.co/ResembleAI/chatterbox",
+     "art": "hersteller"
+    },
+    {
+     "titel": "Chatterbox Multilingual V3 (Resemble AI)",
+     "url": "https://www.resemble.ai/resources/chatterbox-multilingual-v3-tts-with-embedded-watermarking-for-25-languages",
+     "art": "hersteller"
+    }
+   ],
+   "sicherheit": "teilweise",
+   "neu_pruefen": "2027-03 (TTSMaker-Wochengrenze; ElevenLabs-Gratiscredits)"
   }
  ]
 }

@@ -11,6 +11,11 @@ Start: 2026-11-29
   [x] bau.py erneut: OK, sw.js VERSION koran-1.4-d2efa2b2, suche-de.json 1.57 MB (vorher 1.45), Privatsphäre-Prüfung bestanden (Log scratchpad/koran14/bau2.log)
   [x] test.cjs 111 ok „Alles ok“ (Testauswahl korrigiert: Klick auf Abschnitts-Treffer /ab…); test-arabisch.cjs 150 ok; test-netz.cjs 90 ok. Logs in scratchpad/koran14/
   [x] Prüfbild Suche „Gilgamesch“ 428/926: Gruppe „Themen (1)“, kein Querscrollen, 0 Konsolenfehler (scratchpad/koran14/foto-suche.cjs)
-- [ ] Schritt 3: push/koran kopieren, node --check, Krypto-grep, Übersicht (index.html, apps.json, verlauf.json), einbetten.py, test.mjs, commit, push, ls-remote
+- [~] Schritt 3:
+  [x] arbeit/koran (ohne werkzeug, ohne *.md) -> push/koran kopiert (tar mit Liste scratchpad/koran14/neu-liste.txt); nichts zu löschen (nur 4 neue Themen-Dateien); alle Dateien byte-gleich
+  [x] node --check 3 JS ok; Krypto-grep leer; notiz-Abgleich: keine neuen Inhalte (3 kurze Thesen-Etiketten/Titel standen schon in 1.3.1, erlaubte Thesen)
+  [x] Übersicht: scratchpad/koran14/patch_uebersicht.py (index.html ver 1.4, apps.json 1.4 + kurz „20 Themen“ + 2 neue ausprobieren (4 gesamt), verlauf.json Woche 23.–29.11. Version 1.4 + 3 Punkte oben, jetzt 8 Punkte = Hinweis); einbetten.py ok. Sicherung vorher: scratchpad/koran14/uebersicht-vorher/
+  [x] test.mjs wörtlich (arbeit/uebersicht/_test, prüft arbeit/uebersicht): „Alles in Ordnung.“ Gegen push-Kopie (scratchpad/koran14/uebersicht-test): 32 FEHLER – identisch vor/nach Änderung (Test veraltet: erwartet 22 Kacheln statt 28, Plaketten „Fassung 13/5“) -> nicht durch Koran verursacht
+  [ ] commit, push, ls-remote, sichern-einmal
 ## Nächster Schritt
-Schritt 3 (Veröffentlichen)
+Commit in scratchpad/push (nur koran/ + uebersicht/{index.html,apps.json,verlauf.json}), Push, ls-remote

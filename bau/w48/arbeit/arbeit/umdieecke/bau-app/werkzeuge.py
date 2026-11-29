@@ -78,6 +78,7 @@ def finder(kapitel_ids):
     roh = lies(os.path.join(QUELLE, 'zweckentfremden.json'))
     k = lies(os.path.join(ZIEL, 'k-zweck.json'))
     ids = {o['id'] for o in k['kn']}
+    titel = {o['id']: o['t'] for o in k['kn']}
     aus = []
     for x in roh.get('formfaktor_finder') or []:
         if not (isinstance(x, dict) and x.get('ich_brauche') and x.get('nimm')):
@@ -91,7 +92,7 @@ def finder(kapitel_ids):
         kid = x.get('kniff') if x.get('kniff') in ids else None
         gef = 'v' if x.get('gefahr') in ('vorsicht', 'finger_weg') else ''
         # Suchtext rechnet app.js selbst aus (norm); hier nur die Zusatzwörter
-        aus.append([a, b, c, 'zweck', kid, gef, ' '.join(tags)])
+        aus.append([a, b, c, 'zweck', kid, gef, ' '.join(tags), titel.get(kid, '')])
     return aus
 
 
