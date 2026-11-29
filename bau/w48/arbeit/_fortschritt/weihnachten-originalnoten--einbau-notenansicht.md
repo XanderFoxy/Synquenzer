@@ -18,3 +18,5 @@ Start: 2026-11-29 05:54 UTC. Arbeitsordner: scratchpad/arbeit/weihnachten-app/
 - [06:25] FERTIG Baustein 2 (Ansicht): _bau/noten/teile/4-blatt.js (OSMD-Lader jsdelivr→unpkg mit SRI, detailBlatt, Umschalter, Tempo-Regler 40–120 %, Hände, Zoom, Cursor+rote Noten, Antippen=ab Takt, Fehlerfall offline).
   4-ansicht.js angepasst (Route blatt, Abschnitt „Original und heute“ in Übersicht, Verweis im freien Lied, Tonart/Schwierigkeit/„exakt wie die Aufnahme“ bei geschützten). noten.js neu gebaut (bauen.sh).
 - Nächster: noten.css ergänzen, sw.js wz-5 (+CDN-Cache), app.js/index.html v5, Test
+- [06:35] FERTIG Baustein 3: noten.css + Block aus _bau/originalnoten/blatt.css; sw.js wz-5 (noten-fassungen.json + 25 Original-Dateien in REST, OSMD-CDN Speicher-zuerst, OSMD-Kopie aus alter Version übernehmen); app.js VERSION '5'; index.html ?v=5; VEROEFFENTLICHEN.txt ergänzt.
+- Nächster: Playwright-Test _bau/originalnoten/test-blatt.js (OSMD per context.route lokal)
