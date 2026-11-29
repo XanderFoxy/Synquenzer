@@ -47,3 +47,7 @@
 - Tassenkuchen: wird gegart, nicht gebacken -> keine Kruste; zu lang = gummiartig; ~2 min 800 W; Tasse max halb voll; Tasse heiß https://www.lecker.de/tassenkuchen-die-besten-rezepte-51386.html ; https://www.fuersie.de/kochen/backrezepte/artikel/kuchen-aus-der-tasse-rezept-und-tipps-0
 - Instantkaffee: Röstkaffee extrahiert, konzentriert, gefrier-/sprühgetrocknet; Instant-Espresso 30–50 ml Wasser + gehäufter TL https://www.coffeeness.de/instantkaffee/ ; https://www.apotheken-umschau.de/gesund-bleiben/ernaehrung/wie-gesund-ist-loeslicher-kaffee-799045.html
 - Gemüsebrühe Pulver: ~0,19–0,21 €/L (Alnatura 2,99 € für 16 L; enerBiO 2,99 € für 14,5 L, Rossmann) https://www.rossmann.de/de/lebensmittel-alnatura-bio-gemuese-bouillon-nachfuellpack/p/4104420031746
+- Fond im Glas 400 ml (Lacroix Rinder) ~4 € (eBay 4,04 €, Kaufland AT Kalbsfond 4,28 €) – Händlerpreis DE nicht sichtbar -> als Schätzung markieren
+- Erdnussbutterkekse ohne Mehl: Rezept-Beleg https://www.kuechengoetter.de/rezepte/download/Einfache-Peanutbutter-Cookies-98428.pdf ; Mechanismus aus_wissen
+## Bilder (Commons, über en.wikipedia API geprüft) -> bilder.json
+- Hollandaise_sauce.jpg CC BY-SA 4.0 Mark Miller; Chocolate_coffee_mousse.jpg CC BY 2.0 "Lu from Seattle, USA"; Peanut_butter_cookies,_September_2009.jpg CC BY 2.0 Janet Hudson; 3_types_of_lentil.png CC BY-SA 2.5 User:Justinc; Instant_coffee.jpg CC BY-SA 2.5 "Editor at Large"

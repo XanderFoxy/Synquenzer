@@ -70,10 +70,10 @@ function pruef(bed, text) { (bed ? ok : fehler).push(text); if (!bed) console.lo
     await page.screenshot({ path: path.join(BILDER, name + '-start.png') });
     const breit = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
     pruef(breit <= 0, name + ': kein seitliches Scrollen (' + breit + ')');
-    await page.tap('#kranz .kerze.brennt');
+    await page.tap('#kranz .kerze.brennt > rect', { force: true });
     await page.waitForTimeout(200);
     pruef(await page.$('#kranz .kerze.glimmt') !== null, name + ': brennende Kerze glimmt beim Antippen');
-    await page.tap('#kranz .kerze[data-i="2"]');
+    await page.tap('#kranz .kerze[data-i="2"] > rect', { force: true });
     await page.waitForTimeout(300);
     pruef((await page.textContent('#toast')).includes('13. Dezember'), name + ': aus-Kerze sagt Datum: ' + await page.textContent('#toast'));
     // Tab-Größen

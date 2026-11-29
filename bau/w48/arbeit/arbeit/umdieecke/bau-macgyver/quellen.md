@@ -44,3 +44,7 @@
 - nasser Schwamm im Gefrierbeutel, >=12 h, frischen Schwamm nehmen https://www.familie.de/familienleben/warum-ihr-euren-spuelschwamm-im-sommer-einfrieren-solltet--01KZ88NDN29K1Y1RTSX17FAYS8 ; Salzwasserflasche https://utopia.de/ratgeber/kuehlpad-selber-machen-so-gehts-ohne-schaedliche-gele_384628/
 ## Mayo
 - 1–2 min, ganzes Ei geht, Stab unten ansetzen langsam hochziehen, Zutaten zimmerwarm; Risikogruppen kein rohes Ei https://www.oekotest.de/essen-trinken/mayonnaise-selber-machen-so-geht-s-viel-einfacher-als-gedacht_13968_1.html ; https://www.rewe.de/lexikon/mayonnaise/ ; vegane Mayo (Sojamilch/Aquafaba) https://www.heidelberg24.de/ratgeber/machen-rezept-fuer-vegane-mayo-ganz-einfach-selber-zr-90785685.html
+## Karamell
+- weißer Zucker bräunt ~160–170 °C, >180 °C heiß/spritzt, Sahne beim Ablöschen spritzt -> vom Herd, portionsweise, Arme bedecken https://www.lecker.de/karamellisieren-zauberei-mit-zucker-49634.html ; https://www.oekotest.de/essen-trinken/Karamell-selber-machen-So-gelingt-Karamell-ohne-Klumpen_12150_1.html ; https://www.zwilling.com/de/magazin/cook-and-create/how-to-caramelize.html
+## No-churn
+- Kondensmilch: wenig freies Wasser + viel Zucker -> Gefrierpunkt sinkt, kleine Kristalle; Schlagsahne liefert Luft; Kondensmilch ungezuckert (evaporiert) geht NICHT https://www.biggerbolderbaking.com/no-churn-ice-cream-why-it-works/ ; https://www.americastestkitchen.com/recipes/11749-vanilla-no-churn-ice-cream

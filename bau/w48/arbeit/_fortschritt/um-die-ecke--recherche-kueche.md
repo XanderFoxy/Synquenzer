@@ -1,11 +1,12 @@
 # Fortschritt: Um die Ecke – Recherche Küche & Getränke
 Start: 29.11.2026
-Ziel: arbeit/umdieecke/daten/kueche.json (~35 Kniffe), Bausteine in arbeit/umdieecke/bau-kueche.json/
+Ziel: arbeit/umdieecke/daten/kueche.json (~38 Kniffe), Bausteine in arbeit/umdieecke/bau-kueche.json/
 ## Erledigt
-- Ordner angelegt
-- Recherche Teil 1+2 (Kaffee, Eis, Cacio e pepe, BfR Knoblauchöl, Reis, Alkohol, Brot, MHD, Wasser, Hollandaise/Eier, Joghurtteig, Airfryer-Strom, Bananeneis, Linsen/Hafer-Preise, Salz/Öl-Mythen, Getränke kühlen, Ethylen, Tomaten PNAS, Avocado, Hervé This) -> bau-kueche.json/quellen-notizen.md
+- Recherche Teil 1–3 -> bau-kueche.json/quellen-notizen.md (alle Quellen-URLs dort)
+- Bilder geprüft -> bau-kueche.json/bilder.json (Skript bilder_holen.py)
+- Plan der 38 Kniffe -> bau-kueche.json/plan.md
 ## Hinweis
-- commons.wikimedia.org per curl NICHT erreichbar; de/en.wikipedia.org API geht (mit User-Agent).
+- commons.wikimedia.org per curl NICHT erreichbar; en/de.wikipedia.org API geht (User-Agent, 2–4 s Pause).
 ## Nächster Schritt
-- Kurz-Recherche Rest: Tassenkuchen/Mikrowelle-Ei, Gelatine-Brühe/Schnellkochtopf, Fond-Preis, Airfryer Backpapier, Erdnussbutterkekse, Kräuter, Pizza aufwärmen Pfanne
-- dann Kniffe schreiben: teil1.json (Kaffee+Getränke), teil2 (Eis+Süßes), teil3 (Brühe+Saucen+Brot), teil4 (Mikro/Airfryer+Cent+Rest), teil5 (Frischhalten+Mythen)
+- Rest-Quellen: BfR Kräutertee kochend, Mikrowelle Vitamine, Staling, Fettbrand, Aquafaba, Linse, Blei UBA, Eiskugelpreis
+- dann teil1.json … teil4.json schreiben, dann zusammenbauen.py -> daten/kueche.json
