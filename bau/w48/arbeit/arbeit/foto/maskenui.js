@@ -15,6 +15,8 @@ const ICON = {
   haut: S('<path d="M8.2 20.5v-5.2L5.4 11.6a1.6 1.6 0 0 1 2.5-2l1.6 2V5a1.4 1.4 0 0 1 2.8 0v5.5V3.9a1.4 1.4 0 0 1 2.8 0v6.6V5.4a1.4 1.4 0 0 1 2.8 0v8.4c0 3.8-2.2 6.7-5.6 6.7z"/>'),
   gesicht: S('<ellipse cx="12" cy="12" rx="6.6" ry="8.4"/><path d="M9.4 10.6h.01M14.6 10.6h.01" stroke-width="2.4"/><path d="M9.7 15.2c1.4 1 3.2 1 4.6 0"/>'),
   haar: S('<path d="M5 19c-1.2-6.5 1.6-12.5 7-12.5S20.2 12.5 19 19"/><path d="M8.6 19c-.6-4.3.8-8.3 3.4-10M15.4 19c.6-4.3-.8-8.3-3.4-10M12 9v10"/>'),
+  kleidung: S('<path d="M8.5 3.5L4 6.5l2 4 2-1.2V20.5h8V9.3l2 1.2 2-4-4.5-3c-.6 1.6-2 2.6-3.5 2.6S9.1 5.1 8.5 3.5z"/>'),
+  fertig: S('<path d="M5 12.5l4.5 4.5L19 7.5"/>', 20),
   himmel: S('<path d="M6.8 18.5h10.4a3.9 3.9 0 0 0 .4-7.8 5.4 5.4 0 0 0-10.4 1.5 3.2 3.2 0 0 0-.4 6.3z"/><path d="M18.6 3.2v1.6M22 6.6h-1.6M20.9 4.3l-1.1 1.1"/>'),
   hintergrund: S('<path d="M2.5 19.5l5.6-7.2 3.4 4.3 2.7-3.2 7.3 6.1z"/><circle cx="16.5" cy="7" r="2.2"/>'),
   pinsel: S('<path d="M14.5 4.5l5 5-7.5 7.5-5-5z"/><path d="M7 12c-2.5 0-3.5 2-3.5 4.5S2 20 2 20s5 .5 6.5-1.5S9 15 9 14"/>'),
@@ -43,6 +45,7 @@ const WZ = [
   { id: 'haut', titel: 'Haut', quelle: 'haut', auto: true, text: 'Die ganze Haut der Person – Gesicht, Hals, Arme, Hände, auch im Schatten.' },
   { id: 'gesicht', titel: 'Gesicht', quelle: 'gesicht', auto: true },
   { id: 'haar', titel: 'Haare', quelle: 'haar', auto: true },
+  { id: 'kleidung', titel: 'Kleidung', quelle: 'kleidung', auto: true, text: 'Die Kleidung der Person. Auf eine Person tippen: nur ihre Kleidung.' },
   { id: 'himmel', titel: 'Himmel', quelle: 'himmel', auto: true },
   { id: 'hintergrund', titel: 'Hintergrund', quelle: 'hintergrund', auto: true },
   { id: 'pinsel', titel: 'Pinsel', quelle: 'pinsel', zug: 'pinsel', text: 'Mit dem Finger über die Stellen malen.' },
@@ -87,7 +90,9 @@ const VORLAGEN = [
   { id: 'waermer', titel: 'Wärmer', werte: { temp: 22, toenung: 4 } },
   { id: 'null', titel: 'Zurücksetzen', werte: {} },
 ];
-const START = { person: 'hervor', haut: 'haut', gesicht: 'heller', haar: 'glanz', himmel: 'himmel', hintergrund: 'zurueck' };
+const START = { person: 'hervor', haut: 'haut', gesicht: 'heller', haar: 'glanz', kleidung: 'plastisch', himmel: 'himmel', hintergrund: 'zurueck' };
+/** 1.0 „Was ist hier?“: Bildteile, die ein Tipp ins Bild anbietet (Reihenfolge = Rangliste am Punkt). */
+const WAHL_TEILE = [['haut', 'Haut'], ['person', 'Person'], ['haar', 'Haare'], ['kleidung', 'Kleidung'], ['himmel', 'Himmel'], ['hintergrund', 'Hintergrund']];
 /** Feinregler je Teil (in teil.params). */
 const TEIL_REGLER = {
   haut: [{ id: 'toleranz', titel: 'Toleranz', min: 0, max: 100, standard: 50, hinweis: 'Wie weit die Hautfarbe abweichen darf (Schatten, Rötungen)' }],
@@ -131,7 +136,7 @@ export function maskenUI(ctx) {
     else ui.status('Masken', 'Werkzeug wählen');
   }
   const zeigen = { an: false };
-  function overlay() { const s = aktiv(); const an = !!s && (zeigen.an || !!blitz || laeuft > 0 && MERK.sicht === 'auswahl'); app.zeigeMaske(an ? (s.maske.rasterId || s.maske.id) : null); }
+  function overlay() { const s = aktiv(); const an = !!s && (zeigen.an || !!blitz || (WAHL.el && WAHL.maske) || laeuft > 0 && MERK.sicht === 'auswahl'); app.zeigeMaske(an ? (s.maske.rasterId || s.maske.id) : null); }
   function maskeRegistrieren() { ui.maske(aktiv() ? (an) => { zeigen.an = an; if (!an && blitz) { clearTimeout(blitz); blitz = 0; } overlay(); } : null, 'Maske'); }
   function blitze(ms = 1400) { clearTimeout(blitz); blitz = setTimeout(() => { blitz = 0; overlay(); }, ms); overlay(); }
   function blitzAus() { if (!blitz) return; clearTimeout(blitz); blitz = 0; overlay(); }
@@ -262,6 +267,7 @@ export function maskenUI(ctx) {
     }
     if (['person', 'hintergrund'].includes(id)) { if (!(await sichereKlassen(true))) { ctx.meldung('Ohne Modell nicht möglich – „Antippen“, „Farbe“ oder „Pinsel“ nutzen.'); return null; } if (p.punkt) t.params.punkt = p.punkt; }
     if (id === 'haut') { await sichereKlassen(true); t.params.toleranz = 50; if (p.punkt) t.params.punkt = p.punkt; }
+    if (id === 'kleidung') { if (!(await sichereKlassen(true))) { ctx.meldung('Kleidung geht nur mit dem Modell „Haut, Haare, Kleidung“ – sonst „Pinsel“ oder „Farbe“ nutzen.'); return null; } if (p.punkt) t.params.punkt = p.punkt; }
     if (id === 'himmel') { await sichereKlassen(false); t.params.toleranz = 50; }
     if (id === 'gesicht') {
       if (!doc()?.gesichter?.length) {
@@ -297,28 +303,32 @@ export function maskenUI(ctx) {
     return t;
   }
   /** Neue Maske mit einem ersten Teil anlegen (ein Rückgängig-Schritt). */
-  function neueMaske(id, p = {}) {
-    auftrag({ lauf: async () => {
-      status(`${WZ_ID[id].titel} wird gewählt …`);
-      const t = await neuerTeil(id, 'plus', p); if (!t) return;
+  function neueMaske(id, p = {}) { auftrag({ lauf: () => neueMaskeJetzt(id, p) }); }
+  async function neueMaskeJetzt(id, p = {}, titel = WZ_ID[id].titel) {
+    {
+      status(`${titel} wird gewählt …`);
+      const t = await neuerTeil(id, 'plus', p); if (!t) return null;
       const nr = Math.max(0, ...masken().map((s) => s.nr || 0)) + 1;
       const ref = { v: 2, id: `maske-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 6)}`, teile: [t], weich: 0, verfeinern: id === 'farbe' || id === 'luminanz', umkehren: false };   // Verlauf/Pinsel bleiben glatt (Pinsel: „Kanten folgen“)
       const r = await rechne(ref, true);
       const vor = VORLAGEN.find((v) => v.id === START[id]);
-      const s = neuerSchritt(ART.LOKAL, { regler: { ...(vor?.werte || {}) }, menge: 100 }, { maske: r.ref, name: `Maske ${nr} – ${WZ_ID[id].titel}` });
+      const s = neuerSchritt(ART.LOKAL, { regler: { ...(vor?.werte || {}) }, menge: 100 }, { maske: r.ref, name: `Maske ${nr} – ${titel}` });
       s.nr = nr;
       app.aendere((d) => { d.schritte.push(s); return d; }, { name: s.name });
       MERK.aktiv = s.id; MERK.teil = 0; werkzeug = WZ_ID[id].zug === 'pinsel' ? { id, modus: 'plus', ziel: s.id } : null;
       // Auswahl zeigen, wenn noch etwas anzutippen ist (nichts gefunden, mehrere Personen, Haut ohne Modell)
       const inf = r.teile[0]?.info || {};
       MERK.sicht = WZ_ID[id].auto && !inf.leer && !(inf.personen > 1) && !inf.ohneModell ? 'anpassen' : 'auswahl';
+      if (WAHL.el) MERK.sicht = 'anpassen';
       meldeInfo(r); baue(); blitze();
-      if (vor) ctx.meldung(`${WZ_ID[id].titel}: ${vor.titel} – mit „Anpassen“ fein einstellen`);
-    } });
+      if (vor) ctx.meldung(`${titel}: ${vor.titel} – mit „Anpassen“ fein einstellen`);
+      return s.id;
+    }
   }
   /** Teil zu einer Maske hinzufügen (Plus/Minus/Schnitt). */
-  function teilDazu(schrittId, id, modus, p = {}) {
-    auftrag({ lauf: async () => {
+  function teilDazu(schrittId, id, modus, p = {}) { auftrag({ lauf: () => teilDazuJetzt(schrittId, id, modus, p) }); }
+  async function teilDazuJetzt(schrittId, id, modus, p = {}) {
+    {
       status(`${WZ_ID[id].titel} wird gewählt …`);
       const t = await neuerTeil(id, modus, p); if (!t) return;
       const s = doc()?.schritte.find((x) => x.id === schrittId); if (!s) return;
@@ -326,17 +336,30 @@ export function maskenUI(ctx) {
       const r = await rechne(ref, true), alt = s.maske.rasterId;
       app.aendere((d) => { const x = d.schritte.find((y) => y.id === schrittId); if (x) x.maske = r.ref; return d; }, { name: `${titelVon(s)}: ${MODUS[modus].kurz} ${WZ_ID[id].titel}` });
       aufraeumenRaster(alt);
-      MERK.teil = r.ref.teile.length - 1; MERK.sicht = 'auswahl';
+      MERK.teil = r.ref.teile.length - 1; MERK.sicht = WAHL.el ? 'anpassen' : 'auswahl';
       if (WZ_ID[id].zug !== 'pinsel') werkzeug = null;
-      meldeInfo(r); baue(); blitze();
-    } });
+      meldeInfo(r); baue(); blitze(); if (WAHL.el) zeigeWahl(null, WAHL.liste, aktiv()?.maske.teile?.[0]?.quelle);
+    }
   }
 
   // ---------------------------------------------------------------- Bildfläche: Tippen, Pinsel, Verlauf ziehen
   const teilAktiv = () => { const s = aktiv(); return s && v2(s) && MERK.sicht === 'auswahl' ? s.maske.teile[MERK.teil] || null : null; };
+  // ---------------------------------------------------------------- 1.0 „Was ist hier?“ – Tippen ins Bild wählt aus
+  // Ohne aktives Werkzeug (und nicht in „Auswahl“ eines Teils) öffnet ein Tipp nahe am Finger die Bildteile an dieser Stelle.
+  // Die erste Wahl ist sofort aktiv (rote Maske + passende Vorlage); Alternativen tauschen den Teil, Plus/Minus: der nächste
+  // Tipp fügt hinzu bzw. zieht ab. Doppeltipp (Zoom) löst nichts aus.
+  let tippTimer = 0, letzterT = 0;
   function tipp(p) {
     if (!doc() || p.x < -0.02 || p.x > 1.02 || p.y < -0.02 || p.y > 1.02) return;
+    const jetzt = performance.now(), doppelt = jetzt - letzterT < 340; letzterT = jetzt;
+    clearTimeout(tippTimer); if (doppelt) return;   // zweiter Tipp eines Doppeltipps = Zoom
+    tippTimer = setTimeout(() => tippJetzt(p), 330);
+  }
+  function wahlFrei() { return !werkzeug && (WAHL.modus || !aktiv() || MERK.sicht !== 'auswahl'); }
+  function tippJetzt(p) {
+    if (!doc()) return;
     const pt = { x: kl(p.x, 0, 1), y: kl(p.y, 0, 1) };
+    if (wahlFrei()) { wahlTipp({ ...pt, cssX: p.cssX, cssY: p.cssY }); return; }
     if (werkzeug) {
       const w = WZ_ID[werkzeug.id]; if (w.zug) return;
       if (w.tippen || w.auto) { const wk = werkzeug; if (w.tippen) werkzeug = null; if (wk.ziel) teilDazu(wk.ziel, wk.id, wk.modus, { punkt: pt }); else neueMaske(wk.id, { punkt: pt }); baue(); }
@@ -356,6 +379,75 @@ export function maskenUI(ctx) {
     }
   }
   aus.push(app.on('tipp', tipp));
+
+  const WAHL = { el: null, punkt: null, liste: null, ziel: null, modus: null, maske: true };
+  async function wasHier(pt) {
+    try { if (await imCache('klassen')) await sichereKlassen(false); } catch { /* ohne Modell: nach Farbe */ }
+    const schl = await kontextSchl();
+    try { return await app.rechnen.rufe('masken-was', { schl, punkt: pt }); } catch (e) { if (e.code === 'kontext') { K.schl = null; return app.rechnen.rufe('masken-was', { schl: await kontextSchl(), punkt: pt }); } throw e; }
+  }
+  function wahlTipp(pt) {
+    const punkt = { x: pt.x, y: pt.y };
+    auftrag({ lauf: async () => {
+      const r = await wasHier(punkt), liste = r.liste.filter((x) => WAHL_TEILE.some(([id]) => id === x.id));
+      if (WAHL.modus && WAHL.ziel && aktiv()?.id === WAHL.ziel) {
+        // Plus/Minus: denselben Teil wie die Maske bevorzugen, wenn er hier plausibel ist (z. B. Arm zur Haut)
+        const s = aktiv(), eigen = s.maske.teile?.[0]?.quelle, e = liste.find((x) => x.id === eigen);
+        const id = e && e.p >= 0.25 ? eigen : liste[0].id;
+        WAHL.punkt = punkt; zeigeWahl(pt, liste, id);
+        schlange.unshift({ lauf: async () => { await teilDazuJetzt(s.id, id, WAHL.modus, { punkt }); } });
+        return;
+      }
+      WAHL.punkt = punkt; WAHL.liste = liste; WAHL.modus = null;
+      const id = liste[0].id; zeigeWahl(pt, liste, id);
+      schlange.unshift({ lauf: async () => { const sid = await neueMaskeJetzt(id, { punkt }, WAHL_TEILE.find(([k]) => k === id)[1]); WAHL.ziel = sid; zeigeWahl(null, WAHL.liste, id); } });
+    } });
+  }
+  /** Teil 0 einer Maske gegen einen anderen Bildteil tauschen (ein Rückgängig-Schritt, passende Vorlage). */
+  function wahlTauschen(id) {
+    const sid = WAHL.ziel, s = doc()?.schritte.find((x) => x.id === sid); if (!WAHL.punkt) return; if (!s) { wahlTipp({ ...WAHL.punkt }); return; }
+    const titel = WAHL_TEILE.find(([k]) => k === id)[1];
+    auftrag({ lauf: async () => {
+      status(`${titel} wird gewählt …`);
+      const t = await neuerTeil(id, 'plus', { punkt: WAHL.punkt }); if (!t) { zeigeWahl(null, WAHL.liste, s.maske.teile[0]?.quelle); return; }
+      const ref = structuredClone(s.maske); ref.teile = [t]; ref.verfeinern = false;
+      const r = await rechne(ref, true), alt = s.maske.rasterId, vor = VORLAGEN.find((v) => v.id === START[id]), nr = s.nr || 1;
+      app.aendere((d) => { const x = d.schritte.find((y) => y.id === sid); if (x) { x.maske = r.ref; x.name = `Maske ${nr} – ${titel}`; x.params = { ...x.params, regler: { ...(vor?.werte || {}) }, menge: 100 }; } return d; }, { name: `Maske ${nr} – ${titel}` });
+      aufraeumenRaster(alt); MERK.teil = 0; meldeInfo(r); baue(); zeigeWahl(null, WAHL.liste, id); blitze();
+      if (vor) ctx.meldung(`${titel}: ${vor.titel}`);
+    } });
+  }
+  function wahlZu() { WAHL.el?.remove(); WAHL.el = null; WAHL.modus = null; overlay(); app.tippHinweis?.(null); status(); }
+  /** Wähler nahe am Finger zeichnen (pt = Bildschirm-Punkt; null = an derselben Stelle neu). */
+  function zeigeWahl(pt, liste, aktivId) {
+    const fl = app.bildflaeche; if (!fl) return;
+    if (!WAHL.el) { WAHL.el = fl.ownerDocument.createElement('div'); WAHL.el.className = 'wahl'; WAHL.el.setAttribute('role', 'dialog'); WAHL.el.setAttribute('aria-label', 'Was ist hier?'); fl.appendChild(WAHL.el);
+      WAHL.el.addEventListener('pointerdown', (e) => e.stopPropagation()); WAHL.el.addEventListener('click', wahlKlick); }
+    const reihe = (liste || WAHL_TEILE.map(([id]) => ({ id, p: 0 }))).map((x) => x.id), alle = [...reihe, ...WAHL_TEILE.map(([id]) => id).filter((id) => !reihe.includes(id))];
+    WAHL.el.innerHTML = `<div class="wahl-kopf"><b>${WAHL.modus === 'plus' ? 'Tippe, was dazukommt' : WAHL.modus === 'minus' ? 'Tippe, was weg soll' : 'Was ist hier?'}</b><button type="button" data-w="zu" aria-label="Fertig">${ICON.fertig}</button></div>
+      <div class="wahl-teile">${alle.map((id) => { const t = WAHL_TEILE.find(([k]) => k === id); return `<button type="button" data-wt="${id}" aria-pressed="${id === aktivId}">${ICON[id === 'person' ? 'person' : id === 'haar' ? 'haar' : id]}<span>${t[1]}</span></button>`; }).join('')}</div>
+      <div class="wahl-fuss"><button type="button" data-w="plus" aria-pressed="${WAHL.modus === 'plus'}">${ICON.plus}<span>Dazu</span></button><button type="button" data-w="minus" aria-pressed="${WAHL.modus === 'minus'}">${ICON.minus}<span>Weg</span></button><button type="button" data-w="maske" aria-pressed="${WAHL.maske}">${ICON.auge}<span>Maske</span></button></div>`;
+    if (pt && pt.cssX != null) {
+      const r = fl.getBoundingClientRect(), w = Math.min(300, r.width - 16), h = 168;
+      const x = kl(pt.cssX - w / 2, 8, r.width - w - 8), y = pt.cssY > r.height / 2 ? Math.max(8, pt.cssY - h - 28) : Math.min(r.height - h - 8, pt.cssY + 28);
+      WAHL.el.style.cssText = `left:${Math.round(x)}px;top:${Math.round(y)}px;width:${Math.round(w)}px`;
+    }
+    requestAnimationFrame(() => WAHL.el?.classList.add('an'));
+    if (WAHL.modus) app.tippHinweis?.(`<b>${WAHL.modus === 'plus' ? 'Dazu' : 'Weg'}</b> · ins Bild tippen · zwei Finger zoomen`); else app.tippHinweis?.(null);
+    overlay();
+  }
+  function wahlKlick(e) {
+    e.stopPropagation();
+    const t = e.target.closest('[data-wt]'), w = e.target.closest('[data-w]');
+    if (t) { if (arbeitet) { ctx.meldung('Einen Moment – die Maske wird noch gerechnet.'); return; } WAHL.modus = null; const s = aktiv(); if (s && s.id === WAHL.ziel && s.maske.teile?.[0]?.quelle === t.dataset.wt && s.maske.teile.length === 1) return; wahlTauschen(t.dataset.wt); return; }
+    if (!w) return;
+    if (w.dataset.w === 'zu') { wahlZu(); return; }
+    if (w.dataset.w === 'maske') { WAHL.maske = !WAHL.maske; w.setAttribute('aria-pressed', String(WAHL.maske)); overlay(); return; }
+    const m = w.dataset.w; WAHL.modus = WAHL.modus === m ? null : m; if (!WAHL.ziel) WAHL.ziel = aktiv()?.id || null;
+    zeigeWahl(null, WAHL.liste, aktiv()?.maske.teile?.[0]?.quelle);
+    status(WAHL.modus ? (WAHL.modus === 'plus' ? 'Dazu – ins Bild tippen' : 'Weg – ins Bild tippen') : null);
+  }
+  aus.push(() => { clearTimeout(tippTimer); WAHL.el?.remove(); WAHL.el = null; app.tippHinweis?.(null); });
 
   /** Zeichnen aktivieren je nach Werkzeug / gewähltem Teil. */
   function flaecheEinrichten() {
@@ -443,6 +535,7 @@ export function maskenUI(ctx) {
     }
     // b) keine Maske gewählt: Werkzeuge
     if (!s) {
+      box('mo-karte mk-karte', `<span class="mo-symbol">${ICON.objekt}</span><div><strong>Ins Bild tippen</strong><p>Tippe auf Haut, Haare, Kleidung, Himmel oder Hintergrund – die App zeigt, was dort ist, und wählt es gleich aus. Mit <b>Dazu</b> und <b>Weg</b> tippst du mehr dazu oder nimmst etwas weg.</p></div>`);
       box('', kacheln('neu'));
       box('mo-leise', 'Jede Maske hat eigene Regler. Teile lassen sich hinzufügen, abziehen und schneiden. Lichter und Tiefen bleiben dabei geschützt.');
       return;
@@ -458,7 +551,7 @@ export function maskenUI(ctx) {
         const w = lese(s.params, d.id);
         const z = reglerZeile(rbox, d, w ?? d.standard, (id, wert, phase) => {
           const x = aktiv(); if (!x) return;
-          if (phase === 'start') { app.setzeQualitaet('zieh'); blitzAus(); }
+          if (phase === 'start') { app.setzeQualitaet('zieh'); blitzAus(); if (WAHL.el) wahlZu(); }
           app.aendere((dd) => { const y = dd.schritte.find((q) => q.id === x.id); if (y) setze(y.params, d.id, wert); return dd; }, { zusammenfassen: `mk:${x.id}:${d.id}`, name: `${titelVon(x)}: ${d.titel}` });
           ui.wert(titelVon(x), `${d.titel} ${reglerWert(d, wert)}`, phase);
           if (phase === 'ende') { app.setzeQualitaet('voll'); app.zugEnde(); }
@@ -539,7 +632,8 @@ export function maskenUI(ctx) {
     if (el('[data-dazu]')) { const s = aktiv(); if (!s) return; werkzeug = { id: null, modus: el('[data-dazu]').dataset.dazu, ziel: s.id, waehlen: true }; waehler(); return; }
     if (el('[data-vorlage]')) {
       const s = aktiv(); if (!s) return; const v = VORLAGEN.find((x) => x.id === el('[data-vorlage]').dataset.vorlage);
-      blitzAus(); app.aendere((d) => { const x = d.schritte.find((y) => y.id === s.id); if (x) x.params = { ...x.params, regler: { ...v.werte }, menge: 100 }; return d; }, { name: `${titelVon(s)}: ${v.titel}` });
+      blitzAus(); if (WAHL.el) { WAHL.maske = false; zeigeWahl(null, WAHL.liste, s.maske.teile?.[0]?.quelle); }
+      app.aendere((d) => { const x = d.schritte.find((y) => y.id === s.id); if (x) x.params = { ...x.params, regler: { ...v.werte }, menge: 100 }; return d; }, { name: `${titelVon(s)}: ${v.titel}` });
       regH?.setze(aktiv().params); ui.status('Du bearbeitest', `${titelVon(s)} – ${v.titel}`); return;
     }
     if (el('[data-tm]')) { const s = aktiv(), i = +el('[data-tm]').dataset.tm; if (!s) return; const reihe = ['plus', 'minus', 'schnitt'], neu = reihe[(reihe.indexOf(s.maske.teile[i].modus || 'plus') + 1) % 3];
@@ -550,7 +644,7 @@ export function maskenUI(ctx) {
     if (el('[data-pm]')) { MERK.pinsel.radieren = el('[data-pm]').dataset.pm === 'radieren'; for (const b of rg.querySelectorAll('[data-pm]')) b.setAttribute('aria-pressed', String(b === el('[data-pm]'))); return; }
     const a = el('[data-a]')?.dataset.a; if (!a) return;
     const s = aktiv();
-    if (a === 'neu') { MERK.aktiv = null; werkzeug = null; ui.maskeAus(); zeigen.an = false; baue(); }
+    if (a === 'neu') { MERK.aktiv = null; werkzeug = null; ui.maskeAus(); zeigen.an = false; if (WAHL.el) wahlZu(); baue(); }
     else if (a === 'abbrechen') { const malte = werkzeug?.id === 'pinsel' && aktiv(); werkzeug = null; if (malte) MERK.sicht = 'anpassen'; baue(); }
     else if (a === 'weg' && s) { ui.maskeAus(); zeigen.an = false; const alt = s.maske.rasterId; app.aendere((d) => { d.schritte = d.schritte.filter((x) => x.id !== s.id); return d; }, { name: `${titelVon(s)} löschen` }); aufraeumenRaster(alt); MERK.aktiv = masken().slice(-1)[0]?.id || null; baue(); }
     else if ((a === 'verfeinern' || a === 'umkehren') && s && v2(s)) aendereMaske(s.id, (r) => { r[a] = !r[a]; }, { name: `${titelVon(s)}: ${a === 'verfeinern' ? 'Kante verfeinern' : 'Umkehren'}`, danach: () => baue() });
@@ -576,7 +670,8 @@ export function maskenUI(ctx) {
   if (MERK.aktiv && !aktiv()) MERK.aktiv = null;
   if (!MERK.aktiv) MERK.aktiv = masken().slice(-1)[0]?.id || null;
   baue();
+  if (ctx.start) setTimeout(() => wahlTipp(ctx.start), 0);   // 1.0: Tipp ins Bild im Modus Auto → gleich hier auswählen
   // Kontext im Hintergrund vorbereiten (Führungsbild an den Worker) – das erste Werkzeug reagiert dann schneller
   setTimeout(() => { if (doc()) kontextSchl().catch(() => {}); }, 120);
-  return { zerstoere() { for (const f of aus.splice(0)) try { f(); } catch (e) { console.warn(e); } }, _neueMaske: neueMaske, _tipp: tipp, _merk: MERK };
+  return { zerstoere() { for (const f of aus.splice(0)) try { f(); } catch (e) { console.warn(e); } }, _neueMaske: neueMaske, _tipp: tipp, _merk: MERK, _wahl: WAHL, _wahlTipp: wahlTipp };
 }

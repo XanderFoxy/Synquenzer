@@ -20,3 +20,5 @@ Start: 2026-11-29
 - [x] B4 index.html (patch_html.py) + B5 stil.css (Block 'Fassung 7' angehängt; Sicherung werkzeug-wk7/stil.vor7.css, index.vor7.html). Nächster Schritt: erster Playwright-Blick, dann Tests anpassen
 - [x] Erster Blick (werkzeug-wk7/blick.js, Bilder werkzeug-wk7/bilder/): Start, Land DE/MR, Gericht, weltberühmt, Suche dumplings, Favoriten – keine Konsolenfehler. Nächster Schritt: Tests anpassen (pruefung.js, pruefung_offline.js, pruefung_logik.js)
 - [x] B6 Tests angepasst (werkzeug-wk7/patch_tests.py; alte Tests werkzeug-wk7/pruefung*.vor7.js). Nächster Schritt: Testläufe, Ausgaben in werkzeug-wk7/lauf-*.txt
+- [x] Tests grün: pruefung.js 162 ok (3 Größen), pruefung_logik.js 22 ok, pruefung_offline.js 94 ok. Ausgaben werkzeug-wk7/lauf-*.txt. Nächster Schritt: Bilder quer/aufgeklappt ansehen, README, gegenprobe.js optional
+- [x] gegenprobe.js: Erwartung #/favoriten ergänzt; Longtasks alt/neu gleich (0 unter 4x Drossel, einmal 61 ms = Schwankung)

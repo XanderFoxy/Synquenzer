@@ -228,6 +228,7 @@ const roh = (p, body) => p.evaluate(async ([adr, b]) => { const r = await fetch(
   } catch (e) {
     pruef(false, 'Ablauf abgebrochen', String(e && e.stack || e).slice(0, 400));
   } finally {
+    pruef(konsole.length === 0, 'keine Konsolenfehler', konsole.slice(0, 6)); // vor dem Aufräumen (danach meldet der Speicher absichtlich 403)
     // ---------- Aufräumen: Testcode mit allen Daten und Dateien löschen ----------
     if (code && nachsehen) {
       try {
@@ -237,7 +238,6 @@ const roh = (p, body) => p.evaluate(async ([adr, b]) => { const r = await fetch(
         pruef(!p.ok && p.fehler === 'code', 'Testcode danach ungültig', p.fehler);
       } catch (e) { pruef(false, 'Aufräumen fehlgeschlagen – Code von Hand löschen', String(e)); }
     }
-    pruef(konsole.length === 0, 'keine Konsolenfehler', konsole.slice(0, 6));
     await browser.close(); srv.close();
     fs.writeFileSync(path.join(HIER, 'ergebnis.txt'), `${new Date().toISOString()} · ${ok} OK, ${fehl} FEHL\n` + zeilen.join('\n') + '\n');
     console.log(`\n${ok} OK, ${fehl} FEHL`);

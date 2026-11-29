@@ -13,3 +13,5 @@ B4 serie.js (rein): zeitAus (EXIF), grau, ECC affin (Pyramide), pruefePaar, aehn
 B5 wk-rechnen: serie-pruefen, serie-tausch; entfernen.js flickenStufe(arten,name,stufe); typen.js ART.SERIE/STUFE.SERIE=5, VERSION 1.0.0
 B6 serieui.js: Retusche-Chip „Bestes Gesicht“ (leer → Serie wählen → Filmstreifen geprüft → Gesichter (Ringe) / antippen → Varianten → Tausch; Feiner: Augen|Gesicht, Übergang); ohne Modell = Lage + NCC; mit Gesichtspunkten = Ähnlichkeit aus starren Punkten; SFace nur wenn im Cache
 B7 sw.js v15 (+serie.js, serieui.js), README 1.0, Tests bw-test/b10 (ui-b.js, serie-node.mjs)
+- 14:10 ERLEDIGT B1 masken.js (teilKleidung, wasIstHier, kleidung in RASTER_TEILE/KLASSEN_TEILE/Cache), wk-rechnen 'masken-was'; B2 maskenui.js gepatcht (bw-test/b10/bausteine/maskenui-patch.py): Werkzeug Kleidung, Wähler „Was ist hier?“ (.wahl, Dazu/Weg/Maske, entprellt), ctx.start. node --check ok. CSS .wahl fehlt noch (index.html).
+  nächster Schritt: B3 app.js (Verlauf-Leiste, geführte Schritte Auto, Tipp im Auto → Masken, Halten = Erklärung, Über/Lizenzen)

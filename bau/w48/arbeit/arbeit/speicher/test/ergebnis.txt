@@ -1,0 +1,61 @@
+2026-11-29T13:52:32.311Z · 60 OK, 0 FEHL
+OK   Speicher-Knopf oben ≥ 44 px – {"x":316,"y":14,"width":44,"height":44}
+OK   Zeile „Speicher einrichten“ sichtbar (ohne Code)
+OK   Zeile ≥ 44 px hoch – {"x":16,"y":160,"width":396,"height":52}
+OK   kein seitliches Scrollen (hochkant)
+OK   ohne Code: Kachel ohne #sync
+OK   Zeile öffnet Blatt #speicher
+OK   Tippfläche [data-sp="neu"] ≥ 44 px – [392,52]
+OK   Tippfläche #sp-feld ≥ 44 px – [392,52]
+OK   Tippfläche [data-sp-verbinden] ≥ 44 px – [392,52]
+OK   Tippfläche #blatt [data-zu] ≥ 44 px – [44,44]
+OK   Code erzeugt und angezeigt
+OK   Code im Format 6×5 – "4JFS0…"
+OK   Code im Merker (localStorage speicher-code)
+OK   Hinweis „Wie ein Passwort aufbewahren …“
+OK   Status über liste: 0 von 2 Apps gesichert
+OK   Kopieren ≥ 44 px – 48
+OK   Kachel Kaninchenbau: Link mit #sync=CODE – "https://kaninchenbau.pages.dev/#sync=CODE"
+OK   Kachel Weltküche: #sync, keine Query
+OK   nicht angeschlossene App (Synquenzer) ohne Code im Link – "https://synquenzer.pages.dev"
+OK   Blatt der App: Öffnen-Knopf mit #sync
+OK   Blatt der App: Kopieren-Adresse OHNE Code
+OK   Punkt am Knopf: gelb (nicht alle gesichert) – "sp-punkt teil"
+OK   Zeile „einrichten“ verschwindet mit Code
+OK   #sync sofort aus der Adresse entfernt
+OK   App kennt den Code aus dem Link
+OK   App merkt sich den Code (localStorage)
+OK   Status „gesichert“ nach Speichern (entprellt)
+OK   Backend hat „notizen“ – {"n":1,"text":"hallo Welt","liste":[1,2,3]}
+OK   Backend hat Spiegel-Schlüssel tk.einst – "{\"thema\":\"dunkel\"}"
+OK   Status-Abzeichen gezeichnet, ≥ 44 px, „gesichert“ – {"w":122.734375,"h":44,"t":"gesichert"}
+OK   leeres Gerät: Spiegel-Schlüssel aus der Cloud in localStorage
+OK   Speicher.lade auf zweitem Gerät – {"n":1,"text":"hallo Welt","liste":[1,2,3]}
+OK   Ereignis „aenderung“ aus der Cloud
+OK   Gerät B bekommt die Änderung von C
+OK   B lokal jetzt „von C“
+OK   offline: Status „offline – wird nachgeholt“ – {"zustand":"offline","text":"offline – wird nachgeholt","offen":1,"zuletzt":1795960340425,"fehler":null,"code":true,"app":"kaninchenbau"}
+OK   nach Neustart online: Warteschlange nachgeholt
+OK   Backend hat den Offline-Stand – {"name":"offline-test","wert":{"x":42},"geaendert":"2026-11-29T13:52:20.435Z","geraet":"Gerät-52jj5t"}
+OK   Datei 1 MB hochgeladen – {"name":"test/eins.bin","groesse":1048576,"typ":"application/octet-stream","gesichert":true,"ms":1416}
+OK   Datei auf Gerät C geholt, sha256 gleich – {"n":1048576,"ms":1592}
+OK   Übernahme: 3 hoch (kb.liste + 2 IDB), 1 Datei, 1 behalten – {"hochgeladen":3,"gleich":0,"behalten":1,"dateien":1,"uebersprungen":[],"wartet":0}
+OK   Übernahme läuft je Quelle nur einmal – {"schon":1795960344979}
+OK   Cloud-Stand NICHT mit älterem Gerätestand überschrieben – "{\"thema\":\"dunkel\"}"
+OK   Gerätestand liegt daneben als ~alt/…/tk.einst (geht nicht verloren)
+OK   idbAusCloud auf Gerät C: Datum, Datei (Blob), Zahl-Schlüssel zurück – {"n":2,"datum":"2026-11-01T10:00:00.000Z","blob":3000,"typ":"audio/wav","zwei":"Zwei"}
+OK   Übersicht: 1 von 2 Apps gesichert
+OK   Zeile Kaninchenbau „gesichert · Größe · Zeit“ – "Kaninchenbau | gesichert · 1 MB · heute 13:52"
+OK   Zeile Weltküche „noch nichts in der Cloud“
+OK   kein seitliches Scrollen (quer)
+OK   kein seitliches Scrollen (aufgeklappt 760×1000)
+OK   Tippfehler wird vor dem Senden erkannt
+OK   richtiger Code (klein, mit Leerzeichen) wird erkannt
+OK   Code eingegeben → verbunden
+OK   zweites Gerät sieht denselben Stand
+OK   Abmelden: Code auf diesem Gerät vergessen
+OK   speicher.min.js: lädt denselben Stand – {"n":2,"text":"von C","liste":[]}
+OK   speicher.min.js: speichert
+OK   keine Konsolenfehler – []
+OK   Aufräumen: Testcode + Daten gelöscht – {"ok":true,"geloescht":true,"dateien_geloescht":2}
+OK   Testcode danach ungültig – "code"

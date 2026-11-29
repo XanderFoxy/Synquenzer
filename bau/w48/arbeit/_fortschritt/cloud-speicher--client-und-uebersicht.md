@@ -22,3 +22,7 @@
 - ERLEDIGT Baustein 2 (Entwurf): Übersicht-Bereich als Patch: arbeit/speicher/bau/{sp-stil.css, sp-block.js, uebersicht_einbauen.py}. Anwenden: python3 bau/uebersicht_einbauen.py push/uebersicht/index.html arbeit/speicher/uebersicht-neu/index.html (bricht ab, wenn eine Stelle nicht genau 1× passt). Syntax OK.
   Knopf (Wolke + Punkt) oben vor Hell/Dunkel, Zeile „Speicher einrichten“ (nur ohne Code + angeschlossene Apps), Blatt #speicher, linkVon(a) für Kachel/Öffnen/Enter.
 - NÄCHSTER Schritt: Playwright-Test arbeit/speicher/test/ (echtes Backend, Test-Code, danach code_loeschen).
+- ERLEDIGT Baustein 3: Test arbeit/speicher/test/test.cjs (+ testseite.html), echtes Backend, 60 OK / 0 FEHL (ergebnis.txt), Testcode danach gelöscht + geprüft ungültig. Fotos in test/fotos/ (01–09).
+  Dabei behoben: uebernehmeLokal(localStorage) stürzte ab (dateien fehlte) – speicher.js; Kachel-Link ohne „/“ vor #; Status in der Übersicht wird bei Öffnen/Rückkehr frisch geprüft.
+  Messwerte: speichern→gesichert ≈ 620 ms (inkl. 300 ms Entprellen), 1 MB hoch ≈ 1,8 s, runter ≈ 1,2 s (von hier, nicht aus DE).
+- NÄCHSTER Schritt: Fotos ansehen, dann EINBAU.md + PFLEGE.md-Absatz.

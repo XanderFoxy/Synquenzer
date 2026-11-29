@@ -395,7 +395,7 @@
       var lokal = [], muster = q.localStorage || [];
       if (LS && muster.length) for (var i = 0; i < LS.length; i++) {
         var k = LS.key(i);
-        if (k && muster.some(function (m) { return m.slice(-1) === '*' ? k.indexOf(m.slice(0, -1)) === 0 : k === m; })) lokal.push({ name: k, t: J(lsGet(k)) });
+        if (k && muster.some(function (m) { return m.slice(-1) === '*' ? k.indexOf(m.slice(0, -1)) === 0 : k === m; })) lokal.push({ name: k, t: J(lsGet(k)), dateien: [] });
       }
       return kette(q.indexedDB || [], function (s) { return idbLesen(s, lokal, erg); }).then(function () {
         if (!lokal.length) return;

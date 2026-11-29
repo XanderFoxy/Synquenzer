@@ -75,7 +75,7 @@ const SPION = () => {
   await page.waitForSelector('#g-spalten .block');
   await page.locator('#zurueck').tap();
   await page.waitForTimeout(400);
-  ok(await page.evaluate(() => location.hash) === '#/merkliste', 'Zurück nach Neuladen (Seiten-Wegwurf) führt zur Merkliste: ' + await page.evaluate(() => location.hash));
+  ok(['#/merkliste', '#/favoriten'].includes(await page.evaluate(() => location.hash)), 'Zurück nach Neuladen (Seiten-Wegwurf) führt zu den Favoriten (Fassung 7: #/favoriten, früher #/merkliste): ' + await page.evaluate(() => location.hash));
   await page.locator('#zurueck').tap().catch(() => {});
   await page.waitForTimeout(400);
   ok(['#/', ''].includes(await page.evaluate(() => location.hash)) && await page.isVisible('#start'), 'danach Zurück zum Start');
