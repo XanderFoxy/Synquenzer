@@ -117,7 +117,7 @@ for nr,v in sorted(roh.items(), key=lambda x:int(x[0])):
         if rem is None and nt.startswith(na)==False and not re.search(r'[a-z]',na): name_ok=True
         if not name_ok: log.append(f"{nr} Neuauflage statt Originalalbum: {album} / {ai['titel']}")
     if album and album.strip() in ('–','-','—'): album=None
-    if album: album=re.sub(r'\s*/.*$','',album).strip() if (not ai or not name_ok) else ai['titel']
+    if album: album=re.split(r'\s+•\s+',re.sub(r'\s*/.*$','',album))[0].strip() if (not ai or not name_ok) else ai['titel']
     if not name_ok: album_d=None; ai=None
     typ=(ai or {}).get('typ','') or ''
     kompil=any(x in typ for x in KOMP)

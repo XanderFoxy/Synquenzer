@@ -14,3 +14,6 @@ Nächster Schritt: Klavier Rundgang/Export/Perf kurz gegenlaufen, dann Ticke (sw
 Nächster Schritt: Erfinder (diff zu push, Rundgang, Chips, Personen, sw)
 - 05:45 ERFINDER geprüft: P3 gefunden + behoben: content-visibility-Schätzung 60 px, echt 65,5 px (Abstand 6 px bleibt durch die Eingrenzung im Eintrag) → ohne Scroll-Verankerung (Safari) springt die Liste beim Hochwischen um ~28 px je 300 px; vorher (push) 0. stil.css: contain-intrinsic-size auto 65.5px → 0 Sprünge in allen 3 Formen (erfinder-test/pruef/hoehen.cjs). sw.js neu: erfinder-2-fece38a5 (nur sw_eintragen() aus bau_app.py, Daten nicht neu gebaut). Hash 5c025b1b vorher nachgerechnet = stimmte.
 Nächster Schritt: personen/sw/chip Tests + Rundgang (läuft) prüfen, Klavier-Rundgang/Export-Ergebnis lesen, Bericht
+- 05:55 Tests nach Prüfer-Änderungen: Klavier unterbrechung 22/22 ×3, übungen 24/24 ×3, gegen 19/19 ×3, Export 24/24, Rundgang 92 Knöpfe (nur „Beide“ = aktiv), Hand-Knöpfe 44 px Treffer ok ×3. Perf 4× unter Last (load 6): neu und push gleich (Öffnen 130-270 ms, Abspielen 55-86 ms, vereinzelt 50-76 ms bei Note/Takt) → kein Rückschritt; Bau-Aussage „alle anderen 0“ nur ohne Last.
+  Erfinder: personen gleiche Stelle ×3, sw 17 Dateien erfinder-2-fece38a5 offline ok, Chips 44 ok, Rundgang 868 Seiten ok.
+- [x] Klavier  [x] Ticke  [x] Erfinder  → FERTIG, Bericht abgegeben
