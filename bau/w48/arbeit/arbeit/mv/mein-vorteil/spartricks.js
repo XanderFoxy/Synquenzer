@@ -239,6 +239,7 @@
     const leiste = el.querySelector('.sp-chips');
     if (links != null) leiste.scrollLeft = links; else zeigeChip(leiste, S.chip);
     if (fokusSuche) { const i = el.querySelector('#sp-suche'); i.focus(); i.setSelectionRange(i.value.length, i.value.length); }
+    spaeter(el.querySelector('#sp-liste'));
     zielZeigen();
   }
   function zeigeChip(leiste, k) {
@@ -260,6 +261,16 @@
     const l = el.querySelector('#sp-liste');
     l.setAttribute('aria-labelledby', `sp-c-${S.chip}`);
     l.innerHTML = listeHtml(S.chip);
+    spaeter(l);
+  }
+  // Fassung 16: lange Listen in zwei Bildern setzen – die ersten Karten sofort, der Rest (unter dem Rand) ein Bild später.
+  // So bleibt jeder Tipp auf einen Chip unter 50 ms (4× gedrosselt vorher bis 80 ms). Mit Sprungziel: alles sofort.
+  function spaeter(l) {
+    if (S.ziel) return;
+    const rest = [...l.querySelectorAll(':scope > .sp-karte')].slice(6);
+    if (!rest.length) return;
+    for (const k of rest) k.hidden = true;
+    requestAnimationFrame(() => setTimeout(() => { for (const k of rest) k.hidden = false; }, 0));
   }
   function waehle(k, fokus) {
     if (!S.n || !chipsDa().includes(k)) return;

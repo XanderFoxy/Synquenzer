@@ -17,7 +17,7 @@ def ext_video_blocks(t):
     return re.findall(r'\{\{\s*(?:External music video|Extra music video|External media)[^{}]*(?:\{\{[^{}]*\}\}[^{}]*)*\}\}', t, re.I)
 def tracks(t):
     res = []
-    for blk in re.findall(r'\{\{\s*Track ?listing(.*?)\n\}\}', t, re.S|re.I):
+    for blk in re.findall(r'\{\{\s*Track ?list(?:ing)?(.*?)\n\}\}', t, re.S|re.I):
         hd = re.search(r'\|\s*headline\s*=\s*(.*)', blk)
         rows = {}
         for m in re.finditer(r'\|\s*(title|writer|note|length|extra)(\d+)\s*=\s*([^\n|]*(?:\[\[[^\]]*\]\][^\n|]*)*)', blk):

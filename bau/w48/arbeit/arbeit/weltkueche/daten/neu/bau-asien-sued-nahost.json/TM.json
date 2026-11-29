@@ -1,0 +1,63 @@
+{
+"land": "Turkmenistan", "iso2": "TM",
+"referenz": {
+ "name_des_gerichts": "Dograma (Brot-Fleisch-Suppe)",
+ "schon_vorhanden": true,
+ "warum": "Für Turkmenistan gibt es kein allgemein anerkanntes Nationalgericht. Dograma steht als Referenz, weil es ein typisch turkmenisches Festgericht ist, das bei Feiern gemeinsam zubereitet wird. Ehrlich zum Streit: Plov (Palaw) gilt in Turkmenistan als „König der Küche“ und wird zu jedem großen Anlass gekocht – er ist mit den Nachbarländern geteilt und steht in dieser Sammlung bei Usbekistan.",
+ "quelle": ["Turkmen cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Turkmen_cuisine"]
+},
+"korrekturen": [
+ {"gericht": "Dograma (Brot-Fleisch-Suppe)", "feld": "herkunft", "alt": "Fleischeinlage nur als Hammelfleisch beschrieben", "neu": "Hinweis in herkunft ergänzen: „Manche Beschreibungen nennen gewürfelte Innereien als Fleischeinlage (Dogramaly şurpa).“", "grund": "Die Quelle beschreibt Dograma als Suppe mit gewürfelten Innereien, Brot, Zwiebel und Tomate; der vorhandene Eintrag nennt nur Hammelfleisch. Beides kommt vor, die Variante sollte genannt werden.", "quelle": "https://en.wikipedia.org/wiki/Turkmen_cuisine"}
+],
+"neue_gerichte": [
+ {
+  "name": "Ishlekli (gefüllter Fleischkuchen)",
+  "original": "Içlekli",
+  "kurz": "Ein flacher, runder Kuchen aus dünnem Teig, gefüllt mit Lamm und Zwiebeln, gebacken bis er goldbraun ist – oft „turkmenische Pizza mit Deckel“ genannt, das Gericht für Ehrengäste.",
+  "herkunft": "Ishlekli ist eine geschlossene Teigpastete mit einer Füllung aus Fleisch, meist Hammel, und Zwiebeln, die in Turkmenistan, Afghanistan und anderen Gegenden, in denen Turkmenen leben, für besondere Gäste gebacken wird. Traditionell wurde sie in einer Feuerstelle in heißem Sand vergraben gebacken; heute legt man sie zwischen zwei Bleche in den Lehmofen oder in die Glut. Wegen der runden, flachen Form wird sie gern mit einer Pizza verglichen, hat aber einen Teigdeckel.",
+  "urrezept": "Zwei dünne Teigkreise aus Mehl, Wasser und Salz umschließen eine Füllung aus fein geschnittenem Hammelfleisch, Fett und Zwiebeln mit Salz und Pfeffer; der Kuchen wird in heißem Sand unter der Glut oder im Ofen gebacken und mit Butter bestrichen.",
+  "heute": "Zu Hause im Backofen oder in einer großen Pfanne mit Deckel gebacken.",
+  "echt_tipps": ["Fleisch fein schneiden und mit viel Zwiebel und etwas Fett mischen", "Den Teigdeckel einstechen, damit Dampf entweichen kann", "Nach dem Backen sofort mit Butter bestreichen", "In Tortenstücke schneiden und warm mit Tee servieren"],
+  "beruehmte_versionen": [],
+  "zutaten": ["500|g|Weizenmehl", "250|ml|Wasser", "1|TL|Salz (Teig)", "500|g|Lammschulter, fein geschnitten oder grob gehackt", "50|g|Lammfett oder Butter, gewürfelt", "3|Stück|Zwiebeln, fein gehackt", "1|TL|schwarzer Pfeffer", "1.5|TL|Salz (Füllung)", "40|g|Butter zum Bestreichen"],
+  "portionen": 6,
+  "schritte": [
+   "Mehl, Wasser und Salz zu einem geschmeidigen Teig kneten, 30 Minuten ruhen lassen und in zwei Hälften teilen.",
+   "Fleisch, Fett, Zwiebeln, Pfeffer und Salz gut vermengen.",
+   "Backofen auf 220 °C vorheizen. Eine Teighälfte zu einem dünnen Kreis von 30 cm ausrollen und auf ein gefettetes Blech legen.",
+   "Füllung gleichmäßig darauf verteilen, dabei 2 cm Rand lassen. Zweite Hälfte ebenso ausrollen, darüberlegen, Ränder fest zusammendrücken und einrollen.",
+   "Den Deckel mehrmals mit einer Gabel einstechen und 40–45 Minuten backen, bis er goldbraun ist.",
+   "Sofort mit Butter bestreichen, 10 Minuten ruhen lassen und in Stücke schneiden."
+  ],
+  "zeit_min": 100, "schwierigkeit": "mittel",
+  "quellen": ["Ishlykly – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Ishlykly", "Turkmen cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Turkmen_cuisine"],
+  "weltberuehmt": false,
+  "weltberuehmt_grund": "Außerhalb Turkmenistans kaum bekannt."
+ },
+ {
+  "name": "Gutap (dünne Teigtaschen mit Spinat oder Kürbis)",
+  "original": "Gutap",
+  "kurz": "Hauchdünne, halbmondförmige Teigfladen mit Spinat, Kräutern oder Kürbis, in der Pfanne gebraten und mit Butter bestrichen – Straßenessen für Reisende und Taxifahrer.",
+  "herkunft": "Gutap sind dünne, gefüllte Teigfladen, die in Turkmenistan an Straßenständen und in Basaren verkauft werden; Reisende und Taxifahrer essen sie gern unterwegs. Gefüllt werden sie oft mit Spinat und Kräutern, mit Kürbis oder mit Fleisch. Verwandt sind die aserbaidschanischen Qutab.",
+  "urrezept": "Ein weicher, ungesäuerter Teig wird sehr dünn ausgerollt, mit gehacktem Spinat und Kräutern oder geriebenem Kürbis mit Zwiebel belegt, zum Halbmond gefaltet und auf einer trockenen, heißen Platte oder in wenig Fett gebraten; danach mit Butter bestrichen.",
+  "heute": "Meist in der Pfanne mit wenig Öl gebraten; Kürbis-Gutap sind im Herbst besonders beliebt.",
+  "echt_tipps": ["Den Teig sehr dünn ausrollen", "Spinat roh und gut abgetropft einfüllen, nicht vorkochen", "Ohne oder mit sehr wenig Fett braten und danach mit Butter bestreichen", "Mehrere Gutap übereinanderstapeln, damit sie weich bleiben"],
+  "beruehmte_versionen": [],
+  "zutaten": ["300|g|Weizenmehl", "170|ml|lauwarmes Wasser", "1|TL|Salz (Teig)", "400|g|frischer Blattspinat, fein gehackt", "1|Bund|Dill oder Koriandergrün, gehackt", "1|Stück|Zwiebel, sehr fein gehackt", "1|TL|Salz (Füllung)", "0.5|TL|schwarzer Pfeffer", "1|EL|Öl", "50|g|Butter, geschmolzen"],
+  "portionen": 4,
+  "schritte": [
+   "Mehl, Wasser und Salz zu einem weichen Teig kneten und 20 Minuten ruhen lassen.",
+   "Spinat, Kräuter und Zwiebel mit Salz und Pfeffer mischen, 5 Minuten ziehen lassen und die Flüssigkeit gut ausdrücken.",
+   "Teig in 8 Kugeln teilen und jede zu einem sehr dünnen Kreis von 18 cm ausrollen.",
+   "Füllung auf eine Hälfte verteilen, zuklappen und den Rand fest andrücken.",
+   "In einer kaum geölten Pfanne bei mittlerer Hitze auf jeder Seite 2–3 Minuten braten, bis braune Flecken entstehen.",
+   "Sofort mit Butter bestreichen und warm servieren."
+  ],
+  "zeit_min": 50, "schwierigkeit": "leicht",
+  "quellen": ["Turkmen cuisine – Wikipedia (englisch), Abschnitt gefüllte Teigwaren|https://en.wikipedia.org/wiki/Turkmen_cuisine", "Qutab – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Qutab"],
+  "weltberuehmt": false,
+  "weltberuehmt_grund": "Außerhalb Turkmenistans und Aserbaidschans kaum bekannt."
+ }
+],
+"weltberuehmt_vorhandene": []
+}

@@ -49,3 +49,6 @@ https://www.fullcompass.com/prod/174768-yamaha-wk480900-edmmug2bnf-lcd-display-f
   -> PSR-7000 als möglicher Spender (unbestätigt, Fan-Quelle), WK480900 = PSR-7000-LCD -> Kandidat, NICHT bestätigt
 - Forum: PSR-8000 Hauptplatine + ROM-Platine stark korrodiert, bootet nicht (yamahamusicians p=11231 o.ä.)
 - Repair Cafés: https://www.reparatur-initiativen.de (anstiftung, ~1750 Cafés lt. VZ 2024), https://repaircafe.org/de ; VZ: https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/nachhaltigkeit/repaircafes-8208
+- TEST-Modus-Tastenkombi PSR-8000: NICHT gefunden (Liste nennt PSR7000/PSR9000-Kombis, nicht übertragbar) yamahamusicians p=21223
+- Hintergrundlicht-Typ PSR-8000: NICHT belegt. Verwandte Yamaha (PSR-6000, CVP-509, PSR-S700, Tyros4): CCFL-Röhre + Inverter, Inverter typ. Ausfall (Elko/Transistor), CCFL ~420-1350 V; CCFL-Röhre eBay ~9,90 GBP (CVP-509). https://yamahamusicians.com/forum/threads/cvp-509-dim-flashing-screen-repair.9620/ ; https://electro-tech-online.com/threads/psr-6000-went-up-in-smoke.119376 ; https://yamahamusicians.com/forum/threads/psr-s700-display-replacement.10054/
+- Yamaha TG77 LCD Replacement Guide (manualslib) – Beispiel Yamaha-Anleitung für LCD-Tausch anderes Gerät

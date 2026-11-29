@@ -1,0 +1,93 @@
+{
+"land": "Brasilien", "iso2": "BR",
+"referenz": {
+ "name_des_gerichts": "Feijoada (schwarzer Bohneneintopf mit Schweinefleisch)",
+ "schon_vorhanden": true,
+ "warum": "Die Feijoada wird in Brasilien und international allgemein als Nationalgericht bezeichnet; die englische Wikipedia nennt Feijoada und Churrasco. Sie wird im ganzen Land, traditionell samstags, gegessen. Ehrlich zum Streit: Das Churrasco (Grillfleisch, vor allem im Süden) ist ebenso ein Aushängeschild und jetzt ergänzt; die Moqueca aus Bahia (vorhanden) wurde in einer Umfrage sogar vor der Feijoada genannt.",
+ "q": ["National dish – Wikipedia (englisch), Abschnitt Brazil|https://en.wikipedia.org/wiki/National_dish", "Feijoada – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Feijoada"]
+},
+"korrekturen": [],
+"weltberuehmt_vorhandene": [],
+"neue_gerichte": [
+{
+ "name": "Churrasco mit Picanha (brasilianisches Grillfleisch)",
+ "original": "Churrasco de picanha",
+ "kurz": "Die Hüftkappe vom Rind mit ihrem Fettdeckel, nur mit grobem Salz am Spieß über Glut gegrillt und hauchdünn abgeschnitten – Brasiliens liebstes Grillfleisch, dazu Farofa und Vinagrete.",
+ "herkunft": "Das Churrasco stammt von den Gaúchos, den Viehhirten der Pampa im Süden Brasiliens, vor allem in Rio Grande do Sul. Sie garten Rindfleisch an großen Spießen, die schräg neben der Glut im Boden steckten, gewürzt nur mit grobem Salz. Aus dem Süden verbreitete sich das Grillen im ganzen Land; die Churrascarias mit „espeto corrido“ oder Rodízio, bei dem Kellner die Spieße an den Tisch bringen und direkt auf den Teller schneiden, wurden in ganz Brasilien und später weltweit bekannt. Die Picanha, die Hüftkappe, gilt in Brasilien als das begehrteste Grillstück.",
+ "urrezept": "Große Fleischstücke werden mit grobem Salz eingerieben, auf Spieße gesteckt und neben oder über Holzkohle- oder Holzglut gegart; man schneidet die äußere, gare Schicht ab und grillt den Rest weiter.",
+ "heute": "Am Wochenende im Garten mit Familie und Freunden oder in der Churrascaria. Dazu gibt es Farofa (geröstetes Maniokmehl), Vinagrete (Tomaten-Zwiebel-Salsa), Reis, Pão de queijo und gegrillte Würste und Hühnerherzen.",
+ "echt_tipps": ["Nur grobes Salz (sal grosso), kein Pfeffer und keine Marinade", "Picanha in drei bis vier dicke Scheiben schneiden, zu einem C biegen und mit der Fettseite außen auf den Spieß stecken", "Fettdeckel nicht entfernen – er macht das Stück saftig", "Quer zur Faser in dünne Scheiben schneiden"],
+ "bv": ["Rio Grande do Sul|Heimat der Gaúchos und des Churrasco; dort wird traditionell über Holzglut gegrillt."],
+ "z": ["1.2|kg|Picanha (Hüftkappe) am Stück mit Fettdeckel", "3|EL|grobes Meersalz", "4|Stk|Tomaten", "1|Stk|Zwiebel", "1|Stk|grüne Paprika", "4|EL|Weißweinessig", "4|EL|Olivenöl", "0.5|Bund|glatte Petersilie", "200|g|Maniokmehl (farinha de mandioca)", "60|g|Butter", "100|g|Frühstücksspeck, gewürfelt", "1|TL|Salz"],
+ "portionen": 6,
+ "schritte": ["Holzkohlegrill anheizen, bis die Kohle weiß überzogen ist.", "Picanha quer zur Faser in 3–4 cm dicke Scheiben schneiden, jede Scheibe C-förmig biegen und auf einen langen Spieß stecken, Fettseite außen. Rundum kräftig mit grobem Salz bestreuen.", "Für die Vinagrete Tomaten, Zwiebel und Paprika fein würfeln, mit Essig, Öl, gehackter Petersilie und Salz mischen.", "Für die Farofa Speck in der Butter knusprig braten, Maniokmehl einrühren und bei mittlerer Hitze unter Rühren 5–8 Minuten goldbraun rösten. Salzen.", "Spieß zuerst mit der Fettseite nahe an die Glut legen, bis das Fett knusprig ist, dann höher und unter Wenden 20–30 Minuten grillen, bis das Fleisch innen rosa ist.", "Salz abklopfen, das Fleisch in dünnen Scheiben vom Spieß schneiden und sofort mit Farofa und Vinagrete servieren."],
+ "zeit_min": 70, "schwierigkeit": "mittel",
+ "q": ["Churrasco – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Churrasco", "Picanha – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Picanha"],
+ "wb": false, "wbg": "Brasilianische Churrascarias gibt es auf mehreren Kontinenten, das Gericht wird außerhalb Brasiliens aber vor allem in solchen Landesküche-Lokalen angeboten."
+},
+{
+ "name": "Pão de queijo (Käsebällchen aus Maniokstärke)",
+ "original": "Pão de queijo",
+ "kurz": "Kleine, goldene Käsebrötchen aus Maniokstärke – außen knusprig, innen zäh-weich und glutenfrei, warm zum Kaffee. Wörtlich „Käsebrot“.",
+ "herkunft": "Pão de queijo stammt aus Minas Gerais. Nach dem Goldfund bei Ouro Preto um 1700 lebten dort viele Menschen, vor allem Versklavte, von Maniok; aus der Stärke, die beim Auswaschen der geriebenen Wurzel zurückbleibt, wurden kleine Brote gebacken. Später kamen Käse und Milch der Milchwirtschaft von Minas dazu. Ab der Mitte des 20. Jahrhunderts wurde das Gebäck in ganz Brasilien populär, heute gibt es es auch tiefgekühlt.",
+ "urrezept": "Süße und saure Maniokstärke (polvilho doce und azedo) wird mit heißer Milch und Öl überbrüht, mit Eiern und geriebenem Käse aus Minas zu einem Teig verknetet, zu Kugeln geformt und gebacken.",
+ "heute": "Zum Frühstück und Nachmittagskaffee, in Bäckereien und Cafés im ganzen Land; dazu ein kleiner Kaffee (cafezinho).",
+ "echt_tipps": ["Eine Mischung aus süßer und saurer Maniokstärke ergibt die typische Mischung aus Knusper und Zähigkeit", "Stärke unbedingt mit kochender Milch überbrühen", "Würziger, gereifter Käse – Parmesan ersetzt den Minas-Käse am ehesten", "Mit geölten Händen formen; roh lassen sich die Kugeln einfrieren"],
+ "bv": [],
+ "z": ["250|g|süße Maniokstärke (polvilho doce, Tapiokastärke)", "250|g|saure Maniokstärke (polvilho azedo) – ersatzweise nur süße", "250|ml|Milch", "100|ml|Sonnenblumenöl", "1|TL|Salz", "2|Stk|Eier", "200|g|Parmesan oder würziger Hartkäse, fein gerieben"],
+ "portionen": 6,
+ "schritte": ["Beide Stärken in einer Schüssel mischen.", "Milch, Öl und Salz aufkochen und sofort über die Stärke gießen; mit einem Löffel verrühren, bis sie krümelig wird. Etwas abkühlen lassen.", "Eier einzeln einarbeiten, dann den Käse; mit den Händen kneten, bis ein glatter, klebriger Teig entsteht.", "Ofen auf 200 °C vorheizen. Mit geölten Händen walnussgroße Kugeln formen und mit Abstand auf ein Blech setzen.", "20–25 Minuten backen, bis sie aufgegangen und goldbraun sind. Warm servieren."],
+ "zeit_min": 45, "schwierigkeit": "leicht",
+ "q": ["Pão de queijo – Wikipedia (englisch)|https://en.wikipedia.org/wiki/P%C3%A3o_de_queijo", "Pão de queijo – Wikipedia (portugiesisch)|https://pt.wikipedia.org/wiki/P%C3%A3o_de_queijo"],
+ "wb": false, "wbg": "Bekannt und tiefgekühlt in einigen Ländern erhältlich, außerhalb Brasiliens aber vor allem in brasilianischen Cafés und Bäckereien."
+},
+{
+ "name": "Coxinha (Hähnchen-Krokette in Keulenform)",
+ "original": "Coxinha de frango",
+ "kurz": "Eine tropfenförmige, knusprig frittierte Krokette mit cremiger Hühnerfüllung – „Keulchen“ heißt sie, weil sie wie eine Hähnchenkeule aussieht; Brasiliens Lieblingssnack an jeder Bar.",
+ "herkunft": "Coxinha bedeutet „kleiner Schenkel“: Die Form soll an eine Hähnchenkeule erinnern. Die Krokette stammt aus dem Bundesstaat São Paulo; in ihrer heutigen Form entstand sie womöglich im 19. Jahrhundert in Limeira. Eine oft erzählte Geschichte verbindet sie mit dem Sohn der Prinzessin Isabel, der nur Hähnchenkeulen gegessen haben soll, bis eine Köchin eine Keule aus Teig formte – belegt ist das nicht. Im 20. Jahrhundert wurde die Coxinha mit der Industrialisierung São Paulos zum günstigen Imbiss der Arbeiter und Bars.",
+ "urrezept": "Ein Teig aus Mehl und Hühnerbrühe umhüllt gezupftes, gewürztes Hühnerfleisch; die Kroketten werden zu Tropfen geformt, paniert und frittiert.",
+ "heute": "In jeder Bäckerei und Bar (lanchonete), auf Kindergeburtstagen als Mini-Coxinhas; besonders beliebt ist die Füllung mit cremigem Frischkäse (catupiry).",
+ "echt_tipps": ["Teig mit der Brühe abbrennen wie einen Brandteig und gut auskühlen lassen", "Füllung saftig, aber nicht flüssig – sonst platzen die Kroketten", "Hände leicht mit Öl einfetten, dann klebt der Teig nicht", "Bei 175 °C frittieren, damit sie gleichmäßig goldbraun werden"],
+ "bv": [],
+ "z": ["500|g|Hähnchenbrust", "1|l|Wasser", "1|Stk|Zwiebel", "2|Zehen|Knoblauch", "1|EL|Butter", "2|EL|Tomatenmark", "0.5|Bund|Petersilie und Frühlingszwiebel, gehackt", "150|g|Frischkäse (z. B. Doppelrahmstufe)", "300|g|Weizenmehl", "2|TL|Salz", "2|Stk|Eier", "150|g|Semmelbrösel", "1|l|Öl zum Frittieren"],
+ "portionen": 6,
+ "schritte": ["Hähnchen mit halber Zwiebel, Knoblauch und 1 TL Salz im Wasser 20 Minuten kochen. Herausnehmen, fein zupfen. Brühe abseihen und 600 ml abmessen.", "Restliche Zwiebel fein hacken, in Butter anschwitzen, Tomatenmark und Hähnchen 3 Minuten mitbraten, Kräuter und Frischkäse unterrühren, abkühlen lassen.", "Brühe mit 1 TL Salz und 1 EL Butter aufkochen, Mehl auf einmal hineinschütten und kräftig rühren, bis sich ein glatter Kloß vom Topfboden löst. Auf der Arbeitsfläche kurz kneten und abkühlen lassen.", "Walnussgroße Teigstücke flach drücken, 1 TL Füllung daraufgeben, Teig darüber schließen und zu einem Tropfen mit Spitze formen.", "Durch verquirlte Eier ziehen und in Semmelbröseln wenden.", "Bei 175 °C in Portionen 4–5 Minuten goldbraun frittieren und auf Küchenpapier abtropfen lassen."],
+ "zeit_min": 90, "schwierigkeit": "mittel",
+ "q": ["Coxinha – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Coxinha", "Coxinha – Wikipedia (portugiesisch)|https://pt.wikipedia.org/wiki/Coxinha"],
+ "wb": false, "wbg": "Außerhalb Brasiliens fast nur in brasilianischen Lokalen und Bäckereien zu finden."
+},
+{
+ "name": "Brigadeiro (Schokoladentrüffel aus Kondensmilch)",
+ "original": "Brigadeiro",
+ "kurz": "Weiche Schokoladenkugeln aus eingekochter Kondensmilch, Kakao und Butter, in Schokostreuseln gewälzt – ohne sie ist in Brasilien kein Kindergeburtstag denkbar.",
+ "herkunft": "Der Brigadeiro ist nach einem Präsidentschaftskandidaten benannt: Für die Kampagne von Brigadeiro (Luftwaffen-General) Eduardo Gomes bei der Wahl 1945 erfand die Konditorin Heloísa Nabuco de Oliveira die Süßigkeit, die bei Veranstaltungen verkauft wurde. Gomes verlor die Wahl gegen Eurico Gaspar Dutra, die Süßigkeit aber blieb. Weil in der Nachkriegszeit frische Milch, Eier und Zucker knapp waren, war gezuckerte Kondensmilch eine praktische Grundlage.",
+ "urrezept": "Gezuckerte Kondensmilch wird mit Kakao und Butter unter ständigem Rühren eingekocht, bis sich die Masse vom Topfboden löst, nach dem Abkühlen zu Kugeln gerollt und in Schokoladenstreuseln gewälzt.",
+ "heute": "Auf jeder Feier in kleinen Papierförmchen, als „gourmet“-Variante mit dunkler Schokolade, Pistazie oder Kokos (beijinho) und weich aus dem Glas mit dem Löffel.",
+ "echt_tipps": ["Bei kleiner Hitze ständig rühren; fertig ist die Masse, wenn sie beim Neigen des Topfes als Ganzes nachrutscht", "Vor dem Rollen mindestens 2 Stunden kühlen", "Hände mit etwas Butter einfetten", "Gute Schokostreusel aus echter Schokolade machen den Unterschied"],
+ "bv": [],
+ "z": ["397|g|gezuckerte Kondensmilch (1 Dose)", "2|EL|Kakaopulver, ungesüßt", "1|EL|Butter plus etwas zum Formen", "100|g|Schokoladenstreusel"],
+ "portionen": 20,
+ "schritte": ["Kondensmilch, Kakao und Butter in einem Topf mit schwerem Boden verrühren.", "Bei kleiner bis mittlerer Hitze unter ständigem Rühren 10–15 Minuten einkochen, bis die Masse dick ist und sich als Ganzes vom Topfboden löst.", "Auf einen gebutterten Teller geben, abkühlen lassen und 2 Stunden kühlen.", "Mit gebutterten Händen kleine Kugeln (etwa 15 g) rollen.", "In Schokostreuseln wälzen und in Papierförmchen setzen."],
+ "zeit_min": 30, "schwierigkeit": "leicht",
+ "q": ["Brigadeiro – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Brigadeiro", "Brigadeiro – Wikipedia (portugiesisch)|https://pt.wikipedia.org/wiki/Brigadeiro"],
+ "wb": false, "wbg": "Bekannt bei Brasilianern im Ausland und in Konditoreien einiger Großstädte, aber nicht verbreitet erhältlich."
+},
+{
+ "name": "Acarajé (Bohnenkrapfen aus Bahia)",
+ "original": "Acarajé",
+ "kurz": "Knusprige Krapfen aus geschälten Augenbohnen, in Palmöl ausgebacken und mit Garnelen und würziger Paste gefüllt – das Straßenessen Salvadors, verkauft von Frauen in weißen Kleidern.",
+ "herkunft": "Acarajé geht auf den Akara der Yoruba zurück, einen Bohnenkrapfen aus dem Gebiet des heutigen Nigeria, Benin und Togo. Versklavte Yoruba brachten ihn nach Bahia. Dort ist er bis heute auch eine rituelle Speise des Candomblé, die der Gottheit Iansã (Oyá) geopfert wird. Verkauft wird er von den „Baianas de Acarajé“, Frauen in weißen Baumwollkleidern und Kopftüchern; ihr Handwerk ist beim brasilianischen Denkmalamt IPHAN als immaterielles Kulturerbe eingetragen.",
+ "urrezept": "Augenbohnen werden eingeweicht, geschält, mit Zwiebel und Salz zu einem Teig gemahlen und luftig geschlagen; Löffel davon werden in heißem Palmöl (dendê) ausgebacken.",
+ "heute": "Aufgeschnitten und gefüllt mit Vatapá (Brotpaste mit Garnelen, Erdnüssen und Kokos), Caruru (Okra-Gericht), getrockneten Garnelen und Salat; man bestellt „quente“ (scharf) oder „frio“ (mild).",
+ "echt_tipps": ["Die Bohnen müssen ganz von der Schale befreit werden – reiben und abspülen, bis die Haut aufschwimmt", "Teig kräftig schlagen, bis er heller und luftig wird", "Echtes Palmöl (dendê) gibt Farbe und Geschmack; mit Erdnussöl gemischt raucht es weniger", "Getrocknete Garnelen gibt es im Afro- und Asialaden"],
+ "bv": ["Baianas de Acarajé, Salvador|Die Verkäuferinnen in weißer Tracht, deren Handwerk als Kulturerbe Brasiliens anerkannt ist."],
+ "z": ["500|g|getrocknete Augenbohnen (Black-eyed peas)", "1|Stk|große Zwiebel", "1|TL|Salz", "500|ml|Palmöl (dendê), gemischt mit 500 ml Erdnussöl", "100|g|getrocknete Garnelen", "200|g|Weißbrot vom Vortag", "200|ml|Kokosmilch", "50|g|geröstete Erdnüsse", "30|g|Cashewkerne", "1|Stk|Stück Ingwer (2 cm)", "2|EL|Palmöl für die Paste", "2|Stk|Tomaten", "1|Stk|Chili (Malagueta oder Bird's Eye)"],
+ "portionen": 6,
+ "schritte": ["Bohnen über Nacht einweichen, dann zwischen den Händen reiben, bis die Schalen abgehen, und die Schalen mehrmals abspülen.", "Bohnen mit halber Zwiebel und Salz fein mahlen und den Teig mit dem Holzlöffel oder Rührgerät 5 Minuten luftig schlagen.", "Für die Vatapá-Paste Brot in Kokosmilch einweichen und mit Erdnüssen, Cashews, Ingwer, der Hälfte der getrockneten Garnelen und restlicher Zwiebel pürieren. In 2 EL Palmöl unter Rühren 10 Minuten zu einer dicken Paste kochen.", "Für die Salsa Tomaten und Chili fein würfeln und salzen.", "Öl auf 175 °C erhitzen. Mit zwei Löffeln längliche Klöße abstechen und 4–5 Minuten goldbraun ausbacken; abtropfen lassen.", "Krapfen seitlich aufschneiden, mit Vatapá, Salsa und restlichen Garnelen füllen und warm essen."],
+ "zeit_min": 120, "schwierigkeit": "anspruchsvoll",
+ "q": ["Acarajé – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Acaraj%C3%A9", "Acarajé – Wikipedia (portugiesisch)|https://pt.wikipedia.org/wiki/Acaraj%C3%A9"],
+ "wb": false, "wbg": "Vor allem in Bahia verbreitet; außerhalb Brasiliens kaum erhältlich."
+}
+]
+}

@@ -5,10 +5,11 @@ Rohnotizen: arbeit/elektronik/daten/fallbeispiele_roh/
 ## Stand
 - [x] Recherche Hauptfall (Notizen: arbeit/elektronik/daten/fallbeispiele_roh/notizen_psr8000.md; WebFetch/curl blockiert außer Wikipedia, nur WebSearch)
 - [ ] (alt) Recherche Hauptfall (Baujahr, Display, Anschluss, Teilenummer, Ersatz, Schwestermodelle, Adapter, typ. Fehler, Foren, Dienste DE)
-- [ ] 3 Kurzfälle
+- [x] 3 Kurzfälle recherchiert (fallbeispiele_roh/notizen_kurzfaelle.md: Korg 01/W Display, Kassettendeck, NES 72-Pin)
 - [ ] JSON schreiben + mit python3 prüfen
 - [ ] Bericht
 
 ## Notizen
 
 Nächster Schritt: 3 Kurzfälle recherchieren (Synth-Display z.B. Korg M1/Roland D-50, Kassettendeck ohne Ton, NES 72-Pin-Wackelkontakt), dann JSON-Baustein schreiben.
+Nächster Schritt: Baustein _bau/f1_fallbeispiele.py schreiben -> daten/fallbeispiele.json, mit python3 prüfen (Verweise auf reparatur.json-ids baeume/fehler/sicherheit).

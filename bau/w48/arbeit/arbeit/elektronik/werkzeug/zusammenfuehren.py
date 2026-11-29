@@ -1,0 +1,187 @@
+#!/usr/bin/env python3
+"""Fuehrt daten/teile/teil1..5.json mit den Meta-Angaben zu daten/lehrplan.json zusammen und prueft Schema + Inhalte.
+Aufruf: python3 -I zusammenfuehren.py <daten-ordner> [--urls]   (--urls prueft jede Quelle online; nur Wikipedia ist hier erreichbar)
+"""
+import json, sys, os, re, urllib.request, urllib.parse
+
+DATEN = sys.argv[1]
+URLS = "--urls" in sys.argv
+
+META = {
+    "titel": "Elektronik-Werkstatt",
+    "untertitel": "Schritt für Schritt vom ersten Stromkreis bis zur Reparatur alter Geräte",
+    "version": "1.0",
+    "stand": "2026-11-29",
+    "sprache": "de",
+    "zielgruppe": "Laien ohne Vorwissen, die alte Geräte (Unterhaltungselektronik, Musikinstrumente, Spielkonsolen, Haushaltskleingeräte) verstehen und Kleinspannungs-Fehler selbst beheben wollen.",
+    "aufbau": "47 Lektionen in 5 Modulen, aufeinander aufbauend. Jede Lektion: kurze Erklärung in eigenen Worten, Merksatz, eine Übung im Browser, 3 Quizfragen mit Erklärung, Sicherheitshinweis (falls nötig) und Quellen zum Weiterlesen.",
+    "module": [
+        {"id": "A", "titel": "Grundlagen der Elektrizität", "kurz": "Strom, Spannung, Widerstand, Leistung, Schaltungen"},
+        {"id": "B", "titel": "Bauteile erkennen", "kurz": "Was steckt auf der Platine und wie liest man es"},
+        {"id": "C", "titel": "Pläne lesen und messen", "kurz": "Schaltplan, Datenblatt, Multimeter"},
+        {"id": "D", "titel": "Werkstatt-Praxis", "kurz": "ESD, Werkzeug, Löten, Platinen, Kabel, Netzteile"},
+        {"id": "E", "titel": "Reparieren", "kurz": "Fehlersuche, Alterung, Displays, Ersatzteile, Abschluss"}
+    ],
+    "sicherheitsgrundsatz": [
+        "Gearbeitet wird nur an ausgesteckten Geräten bzw. ohne eingelegte Batterien.",
+        "Netzteil-Bereich, Netzanschluss und Wechselrichter für Hintergrundbeleuchtungen (Leuchtfolie, Kaltkathodenröhre) werden nicht geöffnet und nicht angefasst – dort können auch nach dem Ausstecken gefährliche Spannungen anliegen.",
+        "Elkos im Netzteil werden nicht selbst entladen oder kurzgeschlossen; Warten allein ist keine Garantie. Netzseitige Fehler gehören in eine Fachwerkstatt oder zu einer Elektrofachkraft.",
+        "Spannung und Strom werden nur an Batterien und an Geräten mit externer Kleinspannungsversorgung gemessen.",
+        "Nach Eingriffen an netzbetriebenen Geräten: Sicherheitsprüfung durch eine Elektrofachkraft.",
+        "Die App beschreibt keine Arbeiten unter Netzspannung oder Hochspannung."
+    ],
+    "orientierung_an_profis": [
+        "Berufsausbildung (Elektroniker/in): erst Grundgrößen und Gesetze, dann Bauteile, dann Messtechnik, dann Praxis – Sicherheit von Anfang an. Diese Reihenfolge übernimmt der Lehrplan.",
+        "Reparatur-Treffs (Repair-Cafés): gemeinsam reparieren, Sicherheit vor Ehrgeiz, einfache Ursachen zuerst, Grenzen kennen und an Fachleute abgeben. Daraus stammen die Lektionen Fehlersuche, Alterungsfehler und Abschluss.",
+        "Reparaturanleitungen im Netz: Schritt für Schritt mit Bildern, Werkzeugliste, Schwierigkeitsgrad und Zeitangabe. Daraus stammen die Felder stufe und dauer_min sowie die Dokumentationsregel (Foto vor jedem Schritt)."
+    ],
+    "interaktiv_typen": {
+        "regler": "Schieberegler/Drehknöpfe verändern Werte, das Ergebnis reagiert live (Zahl, Helligkeit, Farbe, Kurve).",
+        "farbcode-spiel": "Farbringe lesen und selbst setzen, mit Zeit- und Serienwertung.",
+        "schaltplan-puzzle": "Bauteile und Drähte per Ziehen verbinden, Verbindungen nachverfolgen.",
+        "messgeraet-simulator": "Gezeichnetes Multimeter mit Drehschalter, Buchsen und Messspitzen; realistische Anzeigen und Warnungen bei falscher Bedienung.",
+        "loet-quiz": "Gezeichnete Lötstellen beurteilen, Timing-Spiel für den Lötablauf.",
+        "fehler-finden": "Szene oder Platine mit verstecktem Fehler; mit wenigen, logischen Schritten finden.",
+        "zuordnen": "Paare bilden oder Karten den richtigen Feldern zuordnen (Memory, Typenschild, Ersatzteil).",
+        "sortieren": "Karten in die richtige Reihenfolge bringen (Arbeitsschritte, Werte).",
+        "entscheidungsbaum": "Wischkarten mit Ja/Nein-Fragen, am Ende ein Weg mit Aufwandsanzeige."
+    },
+    "hinweise_fuer_den_bau": [
+        "Alle Grafiken (Bauteile, Platinen, Messgerät, Displays) als eigene SVG-Zeichnungen, keine Fotos fremder Quellen und keine Emoji.",
+        "Animationen nur über transform und opacity (z. B. Strompunkte, aufblähender Elko, umklappender Relais-Anker).",
+        "Keine Marken- oder Produktnamen in der Oberfläche; Bauteilreihen wie 78xx sind allgemeine Typbezeichnungen.",
+        "Lektionen nacheinander freischalten; Lektion 1 (Sicherheit) ist Pflicht und wird vor Modul D und E kurz wiederholt.",
+        "Quizfragen eignen sich für Wiederholung in Abständen; Antworten in der App mischen, richtig ist 0-basiert.",
+        "Daten erst laden, wenn ein Modul geöffnet wird (z. B. je Modul eine Datei), damit die App schnell startet.",
+        "Was im Browser nicht geht (echtes Messen, echtes Löten), offen sagen: Die Übungen sind Simulationen, sie ersetzen keine Praxis mit echtem Werkzeug."
+    ],
+    "schema_lektion": {
+        "id": "eindeutiger Kurzname (a-z, 0-9, Bindestrich)",
+        "nr": "laufende Nummer 1..n in Lernreihenfolge",
+        "modul": "A..E",
+        "titel": "kurzer Titel",
+        "ziel": "ein Satz: was man danach kann",
+        "erklaerung": "eigene, einfache Worte",
+        "merksatz": "ein Satz zum Merken",
+        "interaktiv": "{typ, titel, ablauf, daten?}",
+        "quiz": "genau 3 × {frage, antworten[4], richtig (0-basiert), erklaerung}",
+        "sicherheit": "null oder {stufe: hinweis|achtung|gefahr, text}",
+        "quellen": "[{titel, url}] – nur geprüfte, erreichbare Seiten",
+        "dauer_min": "geschätzte Minuten",
+        "stufe": "1 leicht, 2 mittel, 3 fortgeschritten"
+    },
+    "quellen_allgemein": [
+        {"titel": "Wikipedia: Elektronik", "url": "https://de.wikipedia.org/wiki/Elektronik", "geprueft": True},
+        {"titel": "Wikipedia: Elektroniker (Ausbildungsberuf)", "url": "https://de.wikipedia.org/wiki/Elektroniker", "geprueft": True},
+        {"titel": "Wikipedia: Repair-Café", "url": "https://de.wikipedia.org/wiki/Repair-Café", "geprueft": True},
+        {"titel": "Wikipedia: Fünf Sicherheitsregeln", "url": "https://de.wikipedia.org/wiki/Fünf_Sicherheitsregeln", "geprueft": True},
+        {"titel": "Netzwerk Reparatur-Initiativen (Startseite)", "url": "https://www.reparatur-initiativen.de/", "geprueft": False},
+        {"titel": "Repair Café International (Startseite)", "url": "https://www.repaircafe.org/", "geprueft": False},
+        {"titel": "Freie Reparaturanleitungen (Startseite)", "url": "https://www.ifixit.com/", "geprueft": False}
+    ],
+    "offene_punkte": [
+        "Aus der Recherche-Umgebung waren nur Wikipedia-Seiten erreichbar. Die drei Startseiten mit geprueft=false bitte vor Veröffentlichung einmal öffnen; tiefere Links zu Lernseiten anderer Anbieter wurden bewusst weggelassen.",
+        "Zahlenangaben sind typische Richtwerte (z. B. LED-Spannungen, Löttemperaturen); die App sollte jeweils auf das Datenblatt verweisen."
+    ]
+}
+
+PFLICHT = ["id", "modul", "titel", "ziel", "erklaerung", "merksatz", "interaktiv", "quiz", "sicherheit", "quellen", "dauer_min", "stufe"]
+VERBOTEN = ["xander", "yamaha", "psr", "ifixit", "apple", "fluke", "weller", "ersa", "hakko", "wd-40", "wd40", "kontakt 60", "casio", "roland", "korg", "hitachi", "sony", "samsung", "iphone"]
+
+def pruefe(lekt):
+    fehler = []
+    ids = set()
+    for l in lekt:
+        for k in PFLICHT:
+            if k not in l:
+                fehler.append(f"{l.get('id')}: Feld {k} fehlt")
+        if not re.fullmatch(r"[a-z0-9-]+", l["id"]): fehler.append(f"{l['id']}: id-Format")
+        if l["id"] in ids: fehler.append(f"{l['id']}: doppelt")
+        ids.add(l["id"])
+        if l["modul"] not in "ABCDE": fehler.append(f"{l['id']}: modul")
+        if len(l["quiz"]) != 3: fehler.append(f"{l['id']}: quiz != 3")
+        for q in l["quiz"]:
+            if len(q["antworten"]) != 4: fehler.append(f"{l['id']}: antworten != 4")
+            if not (0 <= q["richtig"] < len(q["antworten"])): fehler.append(f"{l['id']}: richtig-Index")
+            if len(set(q["antworten"])) != len(q["antworten"]): fehler.append(f"{l['id']}: doppelte Antwort")
+            for k in ("frage", "erklaerung"):
+                if not q.get(k): fehler.append(f"{l['id']}: quiz.{k} leer")
+        i = l["interaktiv"]
+        if i.get("typ") not in META["interaktiv_typen"]: fehler.append(f"{l['id']}: interaktiv.typ {i.get('typ')}")
+        for k in ("titel", "ablauf"):
+            if not i.get(k): fehler.append(f"{l['id']}: interaktiv.{k}")
+        s = l["sicherheit"]
+        if s is not None and (s.get("stufe") not in ("hinweis", "achtung", "gefahr") or not s.get("text")):
+            fehler.append(f"{l['id']}: sicherheit")
+        if not l["quellen"]: fehler.append(f"{l['id']}: keine quellen")
+        for q in l["quellen"]:
+            if not q["url"].startswith("https://"): fehler.append(f"{l['id']}: url {q['url']}")
+        # Oberflaechentexte ohne Quellen auf Marken/Namen pruefen
+        txt = json.dumps({k: v for k, v in l.items() if k != "quellen"}, ensure_ascii=False).lower()
+        for w in VERBOTEN:
+            if re.search(r"(?<![a-zäöüß])" + re.escape(w) + r"(?![a-zäöüß])", txt):
+                fehler.append(f"{l['id']}: verbotenes Wort '{w}'")
+        if '"' in "".join([l["erklaerung"], l["merksatz"], l["ziel"]]): fehler.append(f"{l['id']}: ASCII-Anfuehrungszeichen im Text")
+    return fehler
+
+def wiki_kanonisch(url):
+    """Gibt (status, kanonischer Titel) per Wikipedia-API zurueck."""
+    m = re.match(r"https://(de|en)\.wikipedia\.org/wiki/(.+)", url)
+    if not m:
+        return None, None
+    lang, titel = m.group(1), urllib.parse.unquote(m.group(2))
+    api = f"https://{lang}.wikipedia.org/w/api.php?action=query&format=json&redirects=1&titles=" + urllib.parse.quote(titel)
+    req = urllib.request.Request(api, headers={"User-Agent": "lehrplan-pruefung/1.0"})
+    with urllib.request.urlopen(req, timeout=20) as r:
+        d = json.load(r)
+    seiten = d["query"]["pages"]
+    for pid, p in seiten.items():
+        if pid == "-1" or "missing" in p:
+            return "fehlt", None
+        return "ok", p["title"]
+    return "fehlt", None
+
+def main():
+    lekt = []
+    for n in range(1, 6):
+        with open(os.path.join(DATEN, "teile", f"teil{n}.json"), encoding="utf-8") as f:
+            lekt += json.load(f)
+    out = []
+    for nr, l in enumerate(lekt, 1):
+        neu = {"id": l["id"], "nr": nr}
+        neu.update({k: v for k, v in l.items() if k != "id"})
+        out.append(neu)
+    fehler = pruefe(out)
+    if URLS:
+        alle = sorted({q["url"] for l in out for q in l["quellen"]} | {q["url"] for q in META["quellen_allgemein"] if q["geprueft"]})
+        bericht = {}
+        for u in alle:
+            try:
+                st, t = wiki_kanonisch(u)
+            except Exception as e:
+                st, t = "fehler", str(e)
+            bericht[u] = (st, t)
+            if st == "fehlt" or st == "fehler":
+                fehler.append(f"URL {st}: {u} {t or ''}")
+            elif st == "ok":
+                soll = urllib.parse.unquote(u.split("/wiki/")[1]).replace("_", " ")
+                if soll != t:
+                    fehler.append(f"URL leitet um: {u} -> {t}")
+        with open(os.path.join(os.path.dirname(__file__), "url-bericht.json"), "w", encoding="utf-8") as f:
+            json.dump(bericht, f, ensure_ascii=False, indent=1)
+    plan = dict(META)
+    plan["anzahl_lektionen"] = len(out)
+    plan["dauer_gesamt_min"] = sum(l["dauer_min"] for l in out)
+    plan["lektionen"] = out
+    ziel = os.path.join(DATEN, "lehrplan.json")
+    with open(ziel, "w", encoding="utf-8") as f:
+        json.dump(plan, f, ensure_ascii=False, indent=1)
+        f.write("\n")
+    print(f"{len(out)} Lektionen, {plan['dauer_gesamt_min']} min, {os.path.getsize(ziel)} Bytes -> {ziel}")
+    for m in META["module"]:
+        print(" ", m["id"], m["titel"], sum(1 for l in out if l["modul"] == m["id"]))
+    print("FEHLER:" if fehler else "keine Fehler")
+    for x in fehler:
+        print("  ", x)
+
+main()

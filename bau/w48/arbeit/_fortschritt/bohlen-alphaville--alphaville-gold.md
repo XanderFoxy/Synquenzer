@@ -15,3 +15,9 @@ Nächster Schritt: Rohtexte lesen, fehlende Artikel holen (Singles, Alben, Gold-
 - Netz: nur Wikipedia (curl) + WebSearch. alphaville.earth/setlist.fm/Apple/YouTube gesperrt -> Suchlinks, Termine aus Suchindex (Veranstalter/Hallen) mit Quelle.
 - roh/notizen-netz.md: ~20 Termine 2025–2027 mit Quellen.
 - Nächster Schritt: Wikipedia-Artikel Singles/Alben/Gold-Solo/Mitglieder holen (werkzeug/fetch.py) -> roh/en_seiten.json, roh/de_seiten.json
+## Stand 2
+- roh/en_seiten.json (37 Artikel), roh/de_seiten.json (24 Artikel) via werkzeug/fetch.py
+- werkzeug/infobox.py -> roh/infobox.json (Autoren, Produzenten, Label, B-Seite, YouTube-IDs, Titellisten); roh/tracks-uebersicht.txt
+- roh/youtube-belegt.json: 12 offizielle Video-IDs mit Wikipedia-Beleg
+- Plan JSON: entstehung{zeitleiste,mitglieder}, marian_gold, diskografie{studioalben,...,singles,promo,gold_solo}, mitwirkungen, konzerte{chronologie,termine}, bohlen_verbindung
+- Nächster Schritt: werkzeug/bau.py schreiben (Baustein A Entstehung/Gold, B Diskografie, C Mitwirkungen, D Konzerte, E Bohlen)
