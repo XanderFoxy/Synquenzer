@@ -1,3 +1,25 @@
 # Fortschritt weltkueche-7 recherche asien-ost
-- Start 2026-11-29. Noch nichts erledigt.
-- Bausteine: daten/neu/bau-asien-ost.json/<ISO2>.json
+Stand: Schritt 1 (Bestand gelesen, Plan steht). Alle 16 Länder stehen NUR in daten/asien_ost_suedost.json.
+Bausteine: daten/neu/bau-asien-ost.json/<ISO2>.json  (je Land fertiges Objekt im Zielschema)
+Ziel: daten/neu/asien-ost.json
+
+## Plan neue Gerichte (Referenz = jeweils schon vorhanden)
+CN +7: Mapo Tofu, Gong Bao Jiding, Xiaolongbao, Har Gow, Gulaorou, Hongshao Rou, Chongqing Huoguo (Ref Peking-Ente)
+JP +7: Tempura, Misoshiru, Kare raisu, Okonomiyaki, Yakitori, Udon, Onigiri (Ref Sushi)
+KR +5: Bulgogi, Kimchi-jjigae, Tteokbokki, Samgyeopsal, Japchae (Ref Kimchi)
+KP +2: Pyongyang Onban, Nokdu-jijim (Ref Raengmyon)
+TW +4: Lu rou fan, Gua bao, Austern-Omelett, San bei ji (Ref Rindfleisch-Nudelsuppe)
+VN +5: Goi cuon, Bun cha, Nem ran/Cha gio, Banh xeo, Bun bo Hue (Ref Pho)
+TH +6: Som tam, Gruenes Curry, Massaman, Phat kaphrao, Tom kha kai, Khao niao mamuang (Ref Tom Yum Kung, Streit Pad Thai)
+ID +4: Sate ayam, Soto ayam, Gado-gado, Bakso (Ref Nasi goreng; Tumpeng 2014 erwaehnen)
+PH +4: Sinigang, Kare-kare, Lumpiang Shanghai, Halo-halo (Ref Adobo)
+MY +4: Roti canai, Char kway teow, Asam laksa, Bak kut teh (Ref Nasi lemak)
+SG +3: Katong Laksa, Hokkien mee, Fischkopf-Curry (Ref Huehnerreis, Streit Chili-Krabbe)
+MM +2: Shan khauk swe, Ohn no khao swe ; KH +3: Num banh chok, Samlor korko, Lok lak
+LA +3: Tam mak hoong, Khao piak sen, Or lam ; BN +1: Nasi katok ; TL +1: Ikan sabuko
+## Belege bisher
+- en.wikipedia National_dish: Listen je Land geprüft (BN ambuyat; KH amok/num banhchok/samlar kako; LA larb/sticky rice/tam mak hoong; MY nasi lemak/satay/roti canai; SG chilli crab/chicken rice/hokkien mee; TW beef noodle/minced pork rice; TH pad thai/pad gaprao/tom yum kung/som tam; TL kein Eintrag)
+- Nasi katok: Wikipedia (Name = klopfen, 1980er Mabohai, Artikel teils als KI-Text markiert -> vorsichtig)
+- East Timorese cuisine Wikipedia: Ikan sabuko = Makrele in Tamarinde mit Basilikum, Chili; kein Nationalgericht genannt
+## Nächster Schritt
+Kurz-Faktencheck (Chilli crab Jahre, Pho Kulturerbe 2024, PH Adobo Gesetzentwurf), dann Bausteine je Land schreiben.

@@ -12,6 +12,22 @@ def jahr(s):
     m = re.search(r'\b(19[4-9]\d)\b', str(s or '')); return int(m.group(1)) if m else None
 def de_liste_url(y): return 'https://de.wikipedia.org/wiki/' + urllib.parse.quote(f'Liste_der_Nummer-eins-Hits_in_Deutschland_({y})')
 def bb_url(y): return 'https://en.wikipedia.org/wiki/' + urllib.parse.quote(f'Billboard_Year-End_Hot_100_singles_of_{y}')
+UN1 = json.load(open('us_nr1.json')) if os.path.exists('us_nr1.json') else []
+def nr1_url(y): return 'https://en.wikipedia.org/wiki/' + urllib.parse.quote(f'List_of_Billboard_Hot_100_number_ones_of_{y}')
+def _tn(s, kurz=False):
+    s = unicodedata.normalize('NFKD', s.replace('’', "'")).encode('ascii', 'ignore').decode().lower()
+    if kurz: s = re.split(r'\s*[\(–-]\s*', s)[0]
+    return re.sub(r'[^a-z0-9]+', '', s)
+def _wn(s):
+    s = unicodedata.normalize('NFKD', s).encode('ascii', 'ignore').decode().lower()
+    return {w for w in re.findall(r'[a-z0-9]+', s) if w not in ('the', 'and', 'his', 'her', 'orchestra', 'with', 'feat', 'band')}
+def us_nr1(titel, interpret, jahr_, ohne_interpret_ok):
+    # Hot-100-Nummer-1 laut en.wikipedia-Liste: Titel gleich, Jahr ±1, Interpret mit gemeinsamem Namenswort
+    for kurz in (False, True):
+        tr = [o for o in UN1 if abs(o['jahr'] - jahr_) <= 1 and _tn(o['titel'], kurz) == _tn(titel, kurz) and _tn(titel, kurz)
+              and ((o['interpret'] and _wn(o['interpret']) & _wn(interpret)) or (not o['interpret'] and ohne_interpret_ok))]
+        if tr: return sum(o['wochen_im_jahr'] for o in tr), sorted({o['jahr'] for o in tr})
+    return None, []
 def am(term): return 'https://music.apple.com/de/search?term=' + urllib.parse.quote(re.sub(r'\s+', ' ', term).strip())
 def yt(term): return 'https://www.youtube.com/results?search_query=' + urllib.parse.quote(re.sub(r'\s+', ' ', term).strip())
 def sauber_interpret(i):
@@ -56,6 +72,7 @@ for l in L:
     if l['de_nr1']:
         n = l['de_nr1']; erst = n['erst']; liste = 'Media Control' if erst >= '1977-09-01' else 'Musikmarkt'
         chart = dict(land='DE', platz=1, wochen=n['wochen'], liste=liste, erstmals_platz_1=erst)
+        chart['wochen_bedeutung'] = 'Wochen auf Platz 1'
         if erst < '1971-01-01':
             chart['hinweis'] = 'Musikmarkt-Charts erschienen bis 1964 monatlich, 1965–1970 halbmonatlich; Wochenzahl aus dem Zeitraum umgerechnet.'
         quellen.append(de_liste_url(int(erst[:4]) if erst >= '1960' else 1960))
@@ -67,6 +84,7 @@ for l in L:
         if not dc and dk0.get('de_dauer'): dc = {'dauer': dk0['de_dauer']}
         wo = int(dc['dauer']) if dc.get('dauer') and re.fullmatch(r'\d+', dc['dauer']) else None
         chart = dict(land='DE', platz=pl, wochen=wo, liste='Jahreshitparade (Musikmarkt' + (', ab Sept. 1977 Media Control' if j['jahr'] >= 1977 else '') + ')', jahresplatz=j['platz'], jahr=j['jahr'])
+        if wo: chart['wochen_bedeutung'] = 'Wochen in der Hitparade'
         if dc.get('dauer') and not wo: chart['dauer'] = dc['dauer'].replace('Mt.', 'Monate')
         if not pl: chart['hinweis'] = 'Höchstplatz nicht belegt – sicher ist der Platz in der Jahreshitparade.'
         quellen.append(de_liste_url(j['jahr']))
@@ -74,9 +92,15 @@ for l in L:
         u = l['us_jahr']; dcu = f.get('de_charts_us') or {}
         pl = (f.get('en_charts') or {}).get('US') or dcu.get('platz')
         wo = int(dcu['dauer']) if dcu.get('dauer') and re.fullmatch(r'\d+', dcu['dauer']) else None
+        w1, j1 = us_nr1(l['titel'], l['interpret'], u['jahr'], True)
+        if w1 and pl not in (None, 1): w1 = None  # Widerspruch zur Charttabelle -> nicht übernehmen
+        if w1: pl = 1
         chart = dict(land='US', platz=pl, wochen=wo, liste='Billboard Hot 100 (Jahresliste)', jahresplatz=u['platz'], jahr=u['jahr'])
+        if wo: chart['wochen_bedeutung'] = 'Wochen in den Hot 100'
+        if w1: chart['wochen_platz_1'] = w1
         if not pl: chart['hinweis'] = 'Höchstplatz nicht belegt – sicher ist der Platz in der Billboard-Jahresliste.'
         quellen.append(bb_url(u['jahr']))
+        for y in j1: quellen.append(nr1_url(y))
         p1 = (f.get('de_charts') or {}).get('platz') if de else None; p2 = (f.get('en_charts') or {}).get('DE')
         de_pl = p1 if (p1 and (not p2 or p1 == p2)) else (p2 if (p2 and not p1) else None)
         if de_pl: weitere.append(dict(land='DE', platz=de_pl))
@@ -84,7 +108,13 @@ for l in L:
     if l['de_nr1'] or l['de_jahr']:
         if l['us_jahr']: weitere.append(dict(land='US', liste='Billboard Hot 100 (Jahresliste)', jahr=l['us_jahr']['jahr'], jahresplatz=l['us_jahr']['platz'])); quellen.append(bb_url(l['us_jahr']['jahr']))
         us_pl = (f.get('en_charts') or {}).get('US') or (f.get('de_charts_us') or {}).get('platz')
-        if us_pl and not l['us_jahr']: weitere.append(dict(land='US', platz=us_pl))
+        w1, j1 = us_nr1(l['titel'], l['interpret'], l['jahr_chart'], False)
+        if w1 and us_pl not in (None, 1): w1 = None
+        if w1:
+            weitere.append(dict(land='US', platz=1, wochen_platz_1=w1))
+            for y in j1: quellen.append(nr1_url(y))
+        elif us_pl and not l['us_jahr']: weitere.append(dict(land='US', platz=us_pl))
+        elif us_pl and l['us_jahr']: weitere[-1]['platz'] = us_pl
     if l['de_nr1'] and l['de_jahr'] and de_liste_url(l['de_jahr'][0]['jahr']) not in quellen: quellen.append(de_liste_url(l['de_jahr'][0]['jahr']))
     # ---- Veröffentlichung
     kand_d = [x for x in [datum(en['released']) if en and en.get('released') else None, datum(de['veröffentlichung']) if de and de.get('veröffentlichung') else None] if x]

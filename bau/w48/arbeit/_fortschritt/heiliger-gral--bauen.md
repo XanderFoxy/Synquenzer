@@ -10,3 +10,4 @@ Start 29.11. – Fortschrittsdatei neu angelegt (gab es noch nicht).
 - [ ] app/app.js (in Arbeit), dann sw.js, manifest, Icons (per Playwright aus SVG), bau_app.py laufen lassen, Test
 - [x] app.js, sw.js, manifest, icons (werkzeug-app/icons.cjs) fertig; bau_app.py gelaufen: 21 Bereiche/297 Kat. sichtbar, 4 Ab-18-Bereiche/32 Kat., keine Lesefehler
 - [ ] Playwright-Test (werkzeug-app/test.cjs) 428x926, 926x428, 760x1000
+- [x] Playwright 285 Prüfungen ok (3 Größen, offline, keine Konsolenfehler). Fix: .karten grid minmax(0,1fr) gegen Überbreite durch Tabellen
