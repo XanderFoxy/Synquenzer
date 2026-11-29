@@ -10,3 +10,14 @@ Stand: Start 29.11.2026
 - Dubletten: Schluessel Titel+Erst-Interpret normalisiert; Primaer = Jahrzehnt-Dateien, andere.json ergaenzt; Lied in jedem Jahrzehnt seiner Chartjahre
 ## Naechster Schritt
 - hits-bau/bau.py schreiben -> hits/daten/{1960..2020}.json + suche.json
+## Schritt 1 erledigt (bau.py)
+- arbeit/musik/hits-bau/bau.py -> hits/daten/1960..2020.json (je ~55 KB gzip), suche.json (116 KB roh/43 KB gzip), meta.json
+- 2191 Roheintraege -> 1625 Lieder; 3 Lieder in zwei Jahrzehnten (Maybe, Another Day in Paradise, Smooth)
+- Felder kompakt: t,a,j,jj,c[{l,p,w1,wc,jp,jj,ab,n}],e{a,t,j,lb,d,bs},alb,k[{s,u,h}],v{o,s},hg,q,si(g/w),vo,aus,nt,nb,id,cov,ld
+- Suchindex-Zeile: [id,titel,interpret,jahr,[jz],laender,bestplatz,cover]
+## Plan Oberflaeche
+- Routen #/ #/jz/1980 #/suche #/merk #/lied/<id> #/info; Liedkarte als Sheet aus Suche/Deep-Link
+- Looks: 60 Pop-Art creme/tomate, 70 Disco braun/orange, 80 Neon violett/pink/cyan, 90 Memphis gelb/lila Offset-Schatten, 00 Y2K Chrom/blau, 10 Flat koralle/mint, 20 Dunkel lila/lime
+- 80er/90er Kachel doppelt breit + Plakette "mit Jahres-Top 20" (sachlich)
+## Naechster Schritt
+- index.html, stil.css, merk.js, app.js, sw.js, manifest, icons schreiben
