@@ -16,3 +16,7 @@ Netz: Herstellerseiten (anker.com, service.anker.com, ugreen.com) gesperrt -> nu
 - [x] ERLEDIGT logik.js: bau/patch-pruefen-logik.py + patch-pruefen-logik2.py (idempotent) + Nachbesserung polFrei-Zweig: polFrei/MESS_HINWEIS/polBekannt; pruefe nie "passt" ohne eigene Messung + Hersteller-Kabelpolarität; Messung widerspricht -> "nein"; Adapter "Sitz prüfen"; kabel()-Titel "– vorher messen"; unsicher nie als bekannt; weg(): Hohlbuchse+USB-Bus = usb5 (KeyStep/MicroFreak/Bass Station/G1 Four waren fälschlich 12-V-PD-direkt); Kfz-Kabel "Polarität erst messen"; Warnung info bei Hersteller-belegt.
 - [x] bau/test-logik.mjs um Sicherheits-Sweep erweitert: alles OK.
 - NÄCHSTER: app.js (Produkte-LED in Gerätekarte, polMarke "?", Fußtext, setupWarnungen wahrsch., zettel Multimeter, polCheck-Text), signal.js gestrichelt; sw.js Version; Playwright.
+- [x] ERLEDIGT app.js/signal.js: bau/patch-pruefen-app.py (Marker PRUEF-RUNDE): polMarke "Mitte + ?", Produkte in Gerätekarte mit LED nach pruefe(), Übersicht nennt Händler-Polarität, Zettel Multimeter bei jedem Hohlstecker, Fußtext, Pol-Check-Text nach Herkunft; Signal gestrichelt + "· messen" bis gemessen.
+- [x] VERSION 1.0.1, node bau/sw-liste.mjs -> am-1.0.1 PRUEF 347aff06742f341a (nach weiteren Änderungen erneut laufen lassen!)
+- [x] Tests: test-logik OK, test-voll ALLES OK (103 ok, 3 Viewports, offline), test-kurz OK, neu bau/test-pruefen.cjs ALLES OK (428x926, 926x428).
+- NÄCHSTER: Prüfbilder ansehen (bau/bilder/pruefen-*.png), dann Bericht.
