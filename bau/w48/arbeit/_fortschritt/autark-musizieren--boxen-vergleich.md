@@ -10,3 +10,5 @@ Notizen laufend: $S/arbeit/autark/daten/_notizen-boxen.md
 - Netz: nur WebSearch + roland.com (rtings, ikmultimedia, boss.info, thomann.de, farnell gesperrt)
 - Erledigt auch: Yamaha, Mobile/Micro Cube, Soundboks Go, Hyperboom, Marshall Bromley 750 + Middleton II, Soundcore Boom 2/X600/Motion Boom Plus
 - Nächster: Preise DE, Gebrauchtpreise, CUBE Street II Laufzeit offiziell, Bose S1 Pro+ Eingänge, Straßenmusik-Regeln, dann JSON bauen (_bau_boxen.py)
+- NEU gefunden: Roland CUBE Street MINI (USB-C 5 V laden, 7 h, 10 W, XLR-Mic + Inst + BT) – in JSON aufnehmen (Mini-Cube-Kandidat Nr. 1)
+- Preise DE teilweise (EX, II, EON, Bose). Nächster: Preise Thump GO, iLoud, Mini Rig 4, Soundboks Go, Hyperboom, Middleton II, Soundcore; Gebrauchtpreise; dann JSON

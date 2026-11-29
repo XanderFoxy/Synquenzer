@@ -116,3 +116,16 @@ Netz: rtings, farnell, thomann.de ebenfalls gesperrt -> ab jetzt NUR WebSearch (
 - Augsburg: Lautsprecher/Verstärker verboten, Spielzeiten – https://Augsburg.de/fileadmin/user_upload/buergerservice_rathaus/buergerservice/bittedanke/181112_Strassenmusiker_screen.pdf
 - Konstanz: nach spätestens 1 h mind. 150 m weiter – https://konstanz.de/site/Konstanz/get/params_E466756442_Dattachment/137161/Flyer%20Stra%C3%9Fenmusik%20Deutsch.pdf
 - Ratgeber bonedo: https://www.bonedo.de/artikel/strassenmusik-was-muss-man-beachten/
+## WICHTIG: Roland CUBE Street MINI (neu, ~2026; roland.com Spezifikation geholt) – wahrscheinlich das gemeinte "Mini-Cube"
+- 10 W (5+5), 12-cm-Tieftöner + 2x 1,2-cm-Hochtöner (2.1)
+- MIC: Combo XLR/TRS sym. (-40 dBu); GUITAR/MIC/INST L(MONO)/R 6,3 (1 MOhm); Bluetooth 5.2 (A2DP); KEIN Aux; Ausgang PHONES/REC OUT 3,5
+- Effekte: Haupt: Reverb/Delay/Chorus, TYPE FLAT/BRIGHT/INST/CLEAN/LEAD/MIC; Mic: Reverb/Echo; Stimmgerät
+- Strom: eingebauter NiMH-Akku, Laden USB-C 5 V (>= 2 A), ~3 h; ~7 h Betrieb; Stromaufnahme 1500 mA; kein Netzteil gelistet; Akku laut B&H-Q&A nicht tauschbar
+- 2,2 kg; 274x110x192 mm
+- Preis 199 $ / 169 £ (TechRadar, guitarguitar); Kritik (Video-Zusammenfassung): verzerrt ab ~3/4 Lautstärke
+- Quellen: https://www.roland.com/global/products/cube_street_mini/specifications/ , https://www.techradar.com/audio/wireless-bluetooth-speakers/rolands-new-bluetooth-speaker-is-designed-for-performers-and-instruments-as-much-as-music-listening-and-is-a-pretty-amazing-price-for-something-so-well-connected , https://www.guitarworld.com/gear/combo-amps/roland-cube-street-mini-portable-pa , https://www.kirstein.de/en/Guitar-Combos/Roland-Cube-Street-Mini.html
+## Preise DE (Richtwerte)
+- CUBE Street EX: 579 € (Musikhaus Korn, UVP 734 €), billiger.de ab 511 €; Kirstein Retoure "sehr gut" – https://www.musikhaus-korn.de/en/roland-cube-street-ex-amplifier/pd/60289 , https://www.billiger.de/pricelist/484768093 , https://www.kirstein.de/en/Bargains-Accessories-Guitar-Bass/Roland-Cube-Street-EX-Battery-Powered-Stereo-Amplifier-Return-Condition-Very-Good.html
+- CUBE Street II: 285 € (Thomann AT) – https://www.thomann.at/boss_cube_street_ii_black_reviews.htm?rating=5
+- EON ONE Compact: 539–555 €, B-Ware ab 479 € (Thomann) – https://www.thomann.de/be/jbl_eon_one_compact.htm
+- Bose S1 Pro+: ab 679 € (heise Preisvergleich) – https://preisvergleich.heise.de/bose-s1-pro-a2966632.html?va=b
