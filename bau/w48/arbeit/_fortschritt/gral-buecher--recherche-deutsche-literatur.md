@@ -8,3 +8,5 @@ Nächster Schritt: Bau-Bausteine schreiben: arbeit/gral/notizen/bd_teil1.py (Kat
 - [x] Baustein bd_teil1.py (Kat 1-6) fertig + importiert
 - [x] Baustein bd_teil2.py (Kat 7-12) fertig + importiert; nächster: bd_teil3.py (13-18) + bd_bau.py
 - [x] Baustein bd_teil3.py (Kat 13-18) fertig + importiert (nach Neustart geprüft: 18 Kategorien ladbar); nächster: bd_bau.py
+- [x] bd_bau.py (Zusammenbau + Prüfung) fertig: arbeit/gral/daten/buecher-deutsch.json geschrieben (120200 Bytes, 18 Kat., 7 Gral gemeinfrei, 6 Bilder, 46 Gutenberg-Links), python3-Prüfung OK
+Nächster Schritt: nur noch Kurzbericht (4 Zeilen) an Hauptsitzung. FERTIG.

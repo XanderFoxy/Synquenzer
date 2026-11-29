@@ -52,7 +52,7 @@ for k in DATEN["kategorien"]:
     if s < 2 or s > 5: f(kid + ": gral.warum hat %d Saetze" % s)
 
 text = json.dumps(DATEN, ensure_ascii=False)
-if "xander" in text.lower(): f("Wort 'Xander' im Text")
+if re.search(r"\bxander", text.lower()): f("Wort Xander im Text")
 if EMOJI.search(text): f("Emoji gefunden: " + EMOJI.search(text).group())
 for url in re.findall(r'"(?:url|kostenlos_lesen_url|kostenlos_url|seite)": "([^"]+)"', text):
     if not url.startswith("https://"): f("URL nicht https: " + url)

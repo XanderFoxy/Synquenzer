@@ -21,3 +21,4 @@ Start: 2026-11-29
 - ERLEDIGT (Skript, 21 Dateien): ich/{denkweise,kommunikation,arbeitsweise,mindset-und-reflexion,staerken-und-werte,wie-man-ihm-hilft,zusammenarbeit-mit-ki}, 30-wissen/{9 Themen}, gesundheit-und-psyche/{belastung-und-grenzen,gesundheit-und-ruhe} (+ Ergänzungen aus Quellen), geld-und-amt/{krypto-und-trading,sparen-und-angebote}, alltag/lebensumstaende. Daten: $S/_fortschritt/sb2_ich_wissen_alltag_daten.py
 ## Nächster Schritt
 - Stichprobe prüfen; dann von Hand: geld-und-amt/{geld-ueberblick,amt-und-schriftverkehr,_moc}, beziehungen/{menschen-als-rollen,_moc}, gesundheit-und-psyche/_moc, alltag/_moc, ich/_moc, 30-wissen/_moc; dann Lint + Datenschutz-grep
+- ERLEDIGT von Hand: geld-und-amt/amt-und-schriftverkehr.md, geld-und-amt/geld-ueberblick.md (quellen noch per Lint füllen)
