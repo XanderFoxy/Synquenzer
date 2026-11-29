@@ -1,0 +1,61 @@
+{
+"land": "Tadschikistan", "iso2": "TJ",
+"referenz": {
+ "name_des_gerichts": "Qurutob (Brot in Joghurtsoße)",
+ "schon_vorhanden": true,
+ "warum": "Qurutob gilt als Nationalgericht Tadschikistans und ist – anders als Plov – ein rein tadschikisches Gericht, gemeinsam mit der Hand von der großen Platte gegessen. Ehrlich zum Streit: Ebenso oft wird Oshi Palav (Plov) als Nationalgericht genannt; die UNESCO nahm das tadschikische Oshi Palav 2016 in die Liste des immateriellen Kulturerbes auf. Plov steht in dieser Sammlung bei Usbekistan; Qurutob wird vor allem im Süden des Landes gegessen.",
+ "quelle": ["Tajik cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Tajik_cuisine", "National dish – Wikipedia (englisch), Eintrag Tajikistan: osh palov, qurutob|https://en.wikipedia.org/wiki/National_dish", "UNESCO: Oshi palav, a traditional meal and its social and cultural contexts in Tajikistan|https://ich.unesco.org/en/RL/oshi-palav-a-traditional-meal-and-its-social-and-cultural-contexts-in-tajikistan-01191"]
+},
+"korrekturen": [],
+"neue_gerichte": [
+ {
+  "name": "Fatiri Ravghani (blättriges Butter-Fladenbrot)",
+  "original": "Fatiri ravghanī (фатири равғанӣ)",
+  "kurz": "Ein rundes, aus vielen dünnen, mit Butter bestrichenen Teigschichten gewickeltes Fladenbrot, knusprig gebacken – das Brot, aus dem Qurutob gemacht wird.",
+  "herkunft": "Brot (Non) ist in Tadschikistan heilig: Wer kein Brot im Haus hat, sagt, er habe nichts zu essen, und heruntergefallenes Brot wird aufgehoben und erhöht abgelegt. Fatir ist die festliche, blättrige Form, für die der Teig mit Butter oder Talg bestrichen, aufgerollt und wieder flach gedrückt wird. Traditionell wird es an der heißen Innenwand des Lehmofens (Tanur) gebacken. Es ist die Grundlage von Qurutob und wird Gästen zu Tee gereicht.",
+  "urrezept": "Ein ungesäuerter oder leicht gesäuerter Teig aus Mehl, Wasser oder Milch und Salz wird hauchdünn ausgezogen, großzügig mit geschmolzener Butter oder Talg bestrichen, zu einem Strang aufgerollt, zur Schnecke gedreht, flach gedrückt und im Tanur gebacken.",
+  "heute": "Zu Hause wird Fatir im Backofen auf einem heißen Blech oder Stein gebacken; in Basaren wird es frisch aus dem Lehmofen verkauft.",
+  "echt_tipps": ["Den Teig so dünn wie möglich ausziehen – er darf fast durchscheinen", "Mit Butter nicht sparen, sie trennt die Schichten", "Die Schnecke vor dem Flachdrücken 15 Minuten ruhen lassen", "Sehr heiß backen, damit die Schichten aufblättern"],
+  "beruehmte_versionen": [],
+  "zutaten": ["500|g|Weizenmehl", "280|ml|lauwarme Milch oder Wasser", "1|TL|Salz", "150|g|Butter, geschmolzen"],
+  "portionen": 4,
+  "schritte": [
+   "Mehl, Milch und Salz 10 Minuten zu einem weichen, glatten Teig kneten. Abgedeckt 30 Minuten ruhen lassen.",
+   "Backofen mit Blech oder Pizzastein auf 250 °C vorheizen.",
+   "Teig halbieren. Jede Hälfte auf geölter Fläche zu einem sehr dünnen Rechteck ausrollen und ausziehen.",
+   "Großzügig mit Butter bestreichen, von der Längsseite her zu einem Strang aufrollen und den Strang zu einer Schnecke drehen. 15 Minuten ruhen lassen.",
+   "Schnecke zu einem Fladen von etwa 25 cm flach drücken, mit Butter bestreichen und auf dem heißen Blech 12–15 Minuten goldbraun backen.",
+   "Warm zu Tee servieren oder in Stücke gerissen für Qurutob verwenden."
+  ],
+  "zeit_min": 75, "schwierigkeit": "mittel",
+  "quellen": ["Tajik cuisine – Wikipedia (englisch), Abschnitte Qurutob und Non|https://en.wikipedia.org/wiki/Tajik_cuisine"],
+  "weltberuehmt": false,
+  "weltberuehmt_grund": "Außerhalb Zentralasiens kaum bekannt."
+ },
+ {
+  "name": "Sambusa aus dem Lehmofen (Fleisch- oder Kürbistaschen)",
+  "original": "Sambūsa (самбӯса)",
+  "kurz": "Dreieckige Teigtaschen mit Lamm und Zwiebeln oder mit Kürbis, an der Wand des Lehmofens knusprig gebacken – das schnelle Essen der tadschikischen Basare.",
+  "herkunft": "Sambusa sind gebackene Teigtaschen, die in ganz Zentralasien verbreitet sind; in Tadschikistan heißen sie Sambusa, in Usbekistan Somsa. Sie werden nicht frittiert, sondern an die heiße Innenwand des Tanur geklebt und gebacken. Gefüllt sind sie mit gewürfeltem Hammelfleisch und Zwiebeln oder, besonders im Herbst, mit Kürbis und Zwiebeln. Der Name ist mit dem der indischen Samosa verwandt; beide gehen auf das persische Sanbosag zurück.",
+  "urrezept": "Ein fester Teig aus Mehl, Wasser und Salz wird dünn ausgerollt, in Quadrate geschnitten, mit fein gewürfeltem Hammelfleisch, Schwanzfett, Zwiebeln, Kreuzkümmel und Pfeffer gefüllt, zu Dreiecken gefaltet und im Lehmofen gebacken.",
+  "heute": "Im Haushalt im Backofen gebacken, oft aus Blätterteig; in Duschanbe verkaufen Bäckereien und Straßenstände sie frisch aus dem Ofen.",
+  "echt_tipps": ["Fleisch mit dem Messer in kleine Würfel schneiden statt Hack zu verwenden", "Viel Zwiebel und etwas Fett in die Füllung, dann bleibt sie saftig", "Vor dem Backen mit Eigelb bestreichen und mit Sesam oder Schwarzkümmel bestreuen", "Sehr heiß backen, damit der Teig knusprig wird"],
+  "beruehmte_versionen": [],
+  "zutaten": ["400|g|Weizenmehl", "200|ml|Wasser", "50|g|Butter, geschmolzen (Teig)", "1|TL|Salz (Teig)", "500|g|Lammschulter, in kleinen Würfeln", "300|g|Zwiebeln, fein gewürfelt", "1|TL|Kreuzkümmel", "1|TL|schwarzer Pfeffer", "1.5|TL|Salz (Füllung)", "1|Stück|Eigelb", "1|EL|Sesam oder Schwarzkümmel"],
+  "portionen": 4,
+  "schritte": [
+   "Mehl, Wasser, Butter und Salz zu einem glatten, festen Teig kneten und 30 Minuten ruhen lassen.",
+   "Fleisch, Zwiebeln, Kreuzkümmel, Pfeffer und Salz gut vermengen.",
+   "Backofen auf 230 °C vorheizen. Teig dünn ausrollen und in Quadrate von 12 cm schneiden.",
+   "Je 2 EL Füllung in die Mitte setzen, zu einem Dreieck falten und die Ränder fest zusammendrücken.",
+   "Auf ein Blech mit Backpapier setzen, mit Eigelb bestreichen und mit Sesam bestreuen.",
+   "25–30 Minuten goldbraun backen und heiß servieren."
+  ],
+  "zeit_min": 80, "schwierigkeit": "mittel",
+  "quellen": ["Tajik cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Tajik_cuisine", "Samsa (food) – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Samsa_(food)"],
+  "weltberuehmt": false,
+  "weltberuehmt_grund": "In Zentralasien und Russland verbreitet, sonst kaum bekannt."
+ }
+],
+"weltberuehmt_vorhandene": []
+}

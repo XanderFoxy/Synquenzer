@@ -8,4 +8,5 @@ Arbeitsordner: religion/v2/dossiers-1-5/ (Bausteine in _bau_ueb/, Web-Auszüge i
 - [x] Web geprüft: Thesmophorien Ferkel in Gruben (megara), Persephone-Aufstieg; Robertson Smith Totem-/Kommunionsopfer, Kritik Evans-Pritchard; Nasr 71:23, Ibn al-Kalbi, Geier-Reliefs Himyar, Talmud Avoda Zara 11b; Nehuschtan 2 Kön 18,4; Jerobeams Kälber 1 Kön 12,28; Se'irim Lev 17,7, Jes 13,21/34,14; Frazer: Golden Bough 3. Aufl. Bd. 7-8 'Spirits of the Corn' 1912, selbst 'speculation'
 - Plan Ergänzung: 4 Abschnitte (Index 20-23 an schwein anhängen): A1 Jesaja+R.Smith+de Vaux; A2 Unterwelt (Hethiter Collins 2006, Babylon Lambert 1960, Lamaschtu, Thesmophorien, Pessinus/Attis); A3 andere Tiergötter (Stier: Rind blieb Opfertier!; Schlange Offb 12,9, Koran ohne Schlange; Bock se'irim; Geier Nasr); A4 unrein/Satan/Hölle/haram (5:90, 2:168, 6:142, 6:121, 37:62-65 Zaqqum; najis vs haram). Thesen 4, Tabelle 1, Korrekturen 2.
 - Bausteinskript: _bau_ueb/schwein_ergaenzung.py
-Nächster Schritt: schwein_ergaenzung.py schreiben und laufen lassen
+- [x] schwein-ergaenzung.json geschrieben (4 Abschnitte, 4 Thesen, 1 Tabelle, 2 Korrekturen), JSON ok. Maliki-Satz evtl. noch prüfen (najis-Seite)
+Nächster Schritt: Teil B – Zielabschnitte lesen (_bau_ueb/ziele.txt), dann ueberschneidungen.py
