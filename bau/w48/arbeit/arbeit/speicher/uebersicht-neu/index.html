@@ -302,6 +302,99 @@ details.werk .innen { padding-bottom: 14px; }
 .zeile.neu .taste { border-color: color-mix(in srgb, var(--neu) 45%, var(--rand)); }
 .notiz { margin: 10px 0 0; font-size: 15px; color: var(--tx2); }
 
+/* Speicher-Code: Knopf oben, Zeile „einrichten“, Blatt. Farbe = Akzent (lila), gesichert = grün, fehlt = gelb */
+.sp-knopf { position: relative; }
+.sp-knopf svg { width: 23px; height: 23px; }
+.sp-punkt { position: absolute; right: 5px; top: 6px; width: 11px; height: 11px; border-radius: 50%; border: 2px solid var(--fl); background: var(--tx2); }
+.sp-punkt.ok { background: var(--neu); }
+.sp-punkt.teil { background: var(--bra-akz); }
+.sp-punkt.bereit { background: var(--akz); }
+.sp-punkt.fehler { background: var(--bra-akz); }
+.sp-punkt.aus { background: transparent; border-color: transparent; }
+.sp-punkt.prueft { animation: sp-puls 1s ease-in-out infinite alternate; }
+@keyframes sp-puls { to { opacity: .3; } }
+.sp-zeile { display: flex; align-items: center; gap: 10px; min-height: 52px; margin-bottom: 12px; padding: 6px 12px; border-radius: 16px; text-decoration: none;
+  background: color-mix(in srgb, var(--akz) 11%, var(--fl)); border: 1px solid color-mix(in srgb, var(--akz) 38%, var(--rand)); transition: transform .12s ease; }
+.sp-zeile:active { transform: scale(.98); }
+.sp-zeile > svg:first-child { width: 26px; height: 26px; color: var(--akz); }
+.sp-zeile .b-text { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.sp-zeile strong { font-size: 16px; line-height: 1.25; }
+.sp-zeile small { font-size: 13px; line-height: 1.3; color: var(--tx2); }
+@media (max-height: 520px) and (min-width: 600px) { .leiste .sp-zeile { flex: 1 1 230px; min-width: 0; margin: 0; } }
+
+.sp-vorteile { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin: 6px 0 16px; }
+.sp-vorteile > div { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 12px 4px 10px; border-radius: 16px; text-align: center;
+  background: color-mix(in srgb, var(--akz) 9%, var(--fl)); min-width: 0; }
+.sp-vorteile span { width: 40px; height: 40px; margin-bottom: 4px; border-radius: 50%; display: grid; place-items: center; background: var(--akz); color: var(--akz-tx); }
+.sp-vorteile span svg { width: 22px; height: 22px; }
+.sp-vorteile b { font-size: 15px; line-height: 1.2; }
+.sp-vorteile small { font-size: 13px; line-height: 1.25; color: var(--tx2); }
+.sp-haupt, .sp-zweit { width: 100%; min-height: 52px; display: flex; align-items: center; justify-content: center; gap: 8px; border-radius: 16px;
+  font-size: 17px; font-weight: 750; transition: transform .12s ease, opacity .2s; }
+.sp-haupt { border: 0; background: var(--akz); color: var(--akz-tx); }
+.sp-zweit { border: 1px solid var(--rand); background: var(--fl); }
+.sp-haupt:active, .sp-zweit:active { transform: scale(.98); }
+.sp-haupt:disabled, .sp-zweit:disabled { opacity: .55; }
+.sp-haupt svg, .sp-zweit svg { width: 21px; height: 21px; stroke-width: 2.4; }
+.sp-oder { display: flex; align-items: center; gap: 10px; margin: 16px 0 4px; color: var(--tx2); font-size: 14px; }
+.sp-oder::before, .sp-oder::after { content: ""; flex: 1; height: 1px; background: var(--rand); }
+.sp-feld { width: 100%; min-height: 52px; margin: 2px 0 0; padding: 0 14px; border-radius: 14px; border: 1px solid var(--rand); background: var(--fl);
+  font: 700 16px/1.2 ui-monospace, "SF Mono", Menlo, Consolas, monospace; letter-spacing: .03em; text-transform: uppercase; outline: none; -webkit-appearance: none; appearance: none; }
+.sp-feld::placeholder { text-transform: none; letter-spacing: 0; font-weight: 500; color: var(--tx2); }
+.sp-feld:focus { border-color: var(--akz); box-shadow: 0 0 0 3px color-mix(in srgb, var(--akz) 25%, transparent); }
+.sp-feld.gut { border-color: var(--neu); }
+.sp-feld.falsch { border-color: var(--bra-akz); }
+.sp-meldung { min-height: 22px; margin: 6px 2px 8px; font-size: 14px; line-height: 1.35; color: var(--tx2); }
+.sp-meldung.falsch { color: var(--bra-tx); }
+.sp-leise { margin: 14px 2px 0; font-size: 14px; color: var(--tx2); text-align: center; }
+
+.sp-karte { margin-top: 6px; padding: 14px; border-radius: 20px; background: color-mix(in srgb, var(--akz) 10%, var(--fl)); border: 1px solid color-mix(in srgb, var(--akz) 30%, var(--rand)); }
+.sp-karte .etikett { margin-top: 0; }
+.sp-karte.frisch { animation: sp-rein .45s cubic-bezier(.2, .85, .25, 1); }
+@keyframes sp-rein { from { transform: scale(.96); opacity: 0; } }
+.sp-code-zeile { display: flex; flex-direction: column; gap: 10px; }
+.sp-code { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; margin: 0; user-select: all; -webkit-user-select: all; }
+.sp-code span { padding: 8px 0; border-radius: 10px; background: var(--fl); text-align: center; font: 800 21px/1.2 ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  letter-spacing: .06em; font-variant-numeric: tabular-nums; min-width: 0; }
+@media (min-width: 560px) { .sp-code { grid-template-columns: repeat(6, minmax(0, 1fr)); } .sp-code span { font-size: 19px; } }
+.sp-code-zeile .kopie { align-self: stretch; min-height: 48px; font-size: 16px; }
+.sp-hinweis { display: flex; align-items: flex-start; gap: 8px; margin: 12px 2px 0; font-size: 15px; line-height: 1.4; font-weight: 600; }
+.sp-hinweis svg { width: 20px; height: 20px; margin-top: 1px; color: var(--akz); }
+.sp-stand { display: flex; align-items: center; gap: 12px; margin: 18px 0 6px; }
+.sp-stand > span { flex: none; width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; background: var(--alt-bg); color: var(--tx2); }
+.sp-stand > span svg { width: 24px; height: 24px; stroke-width: 2.6; }
+.sp-stand.ok > span { background: var(--neu-bg); color: var(--neu); }
+.sp-stand.teil > span, .sp-stand.fehler > span { background: var(--bra-bg); color: var(--bra-akz); }
+.sp-stand.bereit > span { background: color-mix(in srgb, var(--akz) 16%, var(--fl)); color: var(--akz); }
+.sp-stand.prueft > span svg { animation: sp-dreh 1s linear infinite; }
+@keyframes sp-dreh { to { transform: rotate(360deg); } }
+.sp-stand div { flex: 1; min-width: 0; }
+.sp-stand b { display: block; font-size: 18px; line-height: 1.25; }
+.sp-stand small { display: block; font-size: 14px; line-height: 1.35; color: var(--tx2); }
+.sp-apps { list-style: none; margin: 4px 0 0; padding: 0; border-radius: 16px; border: 1px solid var(--rand); background: var(--fl); overflow: hidden; }
+.sp-apps li + li { border-top: 1px solid var(--rand); }
+.sp-app { display: flex; align-items: center; gap: 12px; min-height: 58px; padding: 8px 12px; text-decoration: none; }
+.sp-app-tx { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.sp-app-tx b { font-size: 16px; line-height: 1.25; overflow-wrap: anywhere; }
+.sp-app-tx small { font-size: 13.5px; line-height: 1.3; color: var(--tx2); }
+.sp-app > .sp-marke { flex: none; width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; }
+.sp-app > .sp-marke svg { width: 17px; height: 17px; stroke-width: 2.8; }
+.sp-marke.ok { background: var(--neu-bg); color: var(--neu); }
+.sp-marke.fehlt { background: var(--bra-bg); color: var(--bra-akz); }
+.sp-platz { margin: 12px 2px 0; }
+.sp-balken { height: 8px; border-radius: 4px; background: var(--alt-bg); overflow: hidden; }
+.sp-balken i { display: block; height: 100%; border-radius: inherit; background: var(--akz); transform-origin: left; transition: transform .5s ease; }
+.sp-platz small { display: block; margin-top: 5px; font-size: 13px; color: var(--tx2); }
+.sp-reihe { display: grid; grid-template-columns: 1fr; gap: 8px; margin-top: 16px; }
+details.sp-mehr { margin-top: 18px; border-top: 1px solid var(--rand); }
+details.sp-mehr > summary { list-style: none; cursor: pointer; min-height: 48px; display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  font-size: 15px; font-weight: 700; color: var(--tx2); }
+details.sp-mehr > summary::-webkit-details-marker { display: none; }
+details.sp-mehr > summary svg { width: 20px; height: 20px; transition: transform .15s; }
+details.sp-mehr[open] > summary svg { transform: rotate(180deg); }
+details.sp-mehr p { margin: 0 0 10px; font-size: 15px; color: var(--tx2); }
+.sp-weg { width: 100%; min-height: 48px; border-radius: 14px; border: 1px solid var(--bra-rand); background: var(--bra-bg); color: var(--bra-tx); font-size: 16px; font-weight: 750; }
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after, dialog.blatt[open], dialog.blatt[open]::backdrop { transition: none !important; animation: none !important; }
 }
@@ -316,6 +409,7 @@ details.werk .innen { padding-bottom: 14px; }
       <svg class="sym" viewBox="0 0 24 24" aria-hidden="true"><path class="voll" d="M10 3.5l1.6 4.6 4.6 1.6-4.6 1.6L10 16l-1.6-4.7-4.6-1.6 4.6-1.6z"/><path class="voll" d="M18 13.5l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8z"/></svg>
       <span>Neu</span><b id="neu-zahl" hidden></b>
     </button>
+    <button id="sp-knopf" class="rund sp-knopf" type="button" aria-label="Speicher-Code"><svg class="sym" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.4 19h9.8a4.4 4.4 0 0 0 .7-8.75A6 6 0 0 0 6.4 9.3 4.9 4.9 0 0 0 7.4 19z"/></svg><span class="sp-punkt aus"></span></button>
     <button id="thema" class="rund" type="button" aria-label="Hell oder dunkel: Auto" title="Auto"></button>
   </div>
   <p class="tipp">Antippen öffnet · <span class="i-mini" aria-hidden="true"><svg class="sym" viewBox="0 0 24 24"><circle class="voll" cx="12" cy="6.5" r="1.7"/><path d="M12 11v7"/></svg></span> oder lange drücken zeigt mehr.</p>
@@ -325,6 +419,7 @@ details.werk .innen { padding-bottom: 14px; }
   </div>
 </header>
 <div class="leiste">
+<a class="sp-zeile" id="sp-zeile" href="#speicher" hidden><svg class="sym" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.4 19h9.8a4.4 4.4 0 0 0 .7-8.75A6 6 0 0 0 6.4 9.3 4.9 4.9 0 0 0 7.4 19z"/><path d="M12 16.5v-5M9.6 13.8 12 11.4l2.4 2.4"/></svg><span class="b-text"><strong>Speicher einrichten</strong><small>Ein Code für alle Apps – nichts geht verloren</small></span><svg class="sym pf" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a>
 <a class="brauche" id="brauche" href="#brauche" hidden></a>
 <nav class="gruppen" id="gruppen" aria-label="Gruppen"></nav>
 </div>
@@ -452,6 +547,7 @@ const IKON = {
   noten: '<path d="M9 17.5V5.5l11-2v12"/><circle class="voll" cx="6.5" cy="17.5" r="2.5"/><circle class="voll" cx="17.5" cy="15.5" r="2.5"/>',
   topf: '<path d="M4 10h16v6a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z"/><path d="M2 10h20M9 6c0-1 1-1 1-2M14 6c0-1 1-1 1-2"/>',
   saeule: '<path d="M4 21h16M5 18h14M6 18V9M10 18V9M14 18V9M18 18V9M3 9h18L12 3z"/>',
+  wolke: '<path d="M7.4 19h9.8a4.4 4.4 0 0 0 .7-8.75A6 6 0 0 0 6.4 9.3 4.9 4.9 0 0 0 7.4 19z"/>',
   idee: '<path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2V16h5v-.1c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z"/>'
 };
 // Kleine Bedien-Symbole (gezeichnet, keine Schriftzeichen)
@@ -467,7 +563,13 @@ const S = {
   runter: '<path d="M6 9l6 6 6-6"/>',
   auto: '<circle cx="12" cy="12" r="8.5"/><path class="voll" d="M12 3.5a8.5 8.5 0 0 1 0 17z"/>',
   hell: '<circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.5 1.5M17.2 17.2l1.5 1.5M5.3 18.7l1.5-1.5M17.2 6.8l1.5-1.5"/>',
-  dunkel: '<path d="M20 14.6A8.5 8.5 0 1 1 9.4 4a7 7 0 0 0 10.6 10.6z"/>'
+  dunkel: '<path d="M20 14.6A8.5 8.5 0 1 1 9.4 4a7 7 0 0 0 10.6 10.6z"/>',
+  schluessel: '<circle cx="8" cy="15.5" r="4"/><path d="M10.9 12.6 19 4.5M15.5 8l2.6 2.6M13.4 10.1l2 2"/>',
+  person: '<circle cx="12" cy="8" r="3.6"/><path d="M5 20a7 7 0 0 1 14 0"/><path d="M4 4l16 16"/>',
+  geraete: '<rect x="2.5" y="5" width="13" height="9.5" rx="1.5"/><path d="M1.5 18h15"/><rect x="17.5" y="8" width="5" height="11" rx="1.3"/>',
+  plus: '<path d="M12 5v14M5 12h14"/>',
+  schloss: '<rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/>',
+  laden: '<path d="M20 12a8 8 0 1 1-2.34-5.66"/><path d="M20 4v4.5h-4.5"/>'
 };
 const svg = (d, k = '') => `<svg class="sym${k ? ' ' + k : ''}" viewBox="0 0 24 24" aria-hidden="true">${d}</svg>`;
 
@@ -556,7 +658,7 @@ const mini = a => `<span class="mini" style="${farbStil(a)}" aria-hidden="true">
 function kachel(a) {
   const plak = (a.ver ? `<span class="plak" data-ver="${esc(a.id)}">${esc(verText(a))}</span>` : '') + (NEU.has(a.id) ? '<span class="plak neu">Neu</span>' : '');
   return `<div class="kachel" style="${farbStil(a)}" data-id="${esc(a.id)}">
-    <a class="k-link" href="${esc(a.link)}"${a.extern ? ' rel="noopener"' : ''} aria-label="${esc(a.name)}${a.ver ? ', ' + esc(verText(a)) : ''}${NEU.has(a.id) ? ', neu diese Woche' : ''}${a.extern ? ', eigene Seite' : ''}">
+    <a class="k-link" href="${esc(linkVon(a))}"${a.extern ? ' rel="noopener"' : ''} aria-label="${esc(a.name)}${a.ver ? ', ' + esc(verText(a)) : ''}${NEU.has(a.id) ? ', neu diese Woche' : ''}${a.extern ? ', eigene Seite' : ''}">
       <span class="k-sym" aria-hidden="true">${svg(IKON[a.ikon] || IKON.idee)}${a.extern ? `<span class="k-ext">${svg(S.ext)}</span>` : ''}</span>
       <span class="k-fuss" aria-hidden="true"><span class="k-name">${esc(a.chip || a.name)}</span><span class="k-plak">${plak}</span></span>
     </a>
@@ -632,7 +734,7 @@ function blattApp(a, wege) {
   const i = REIHE.indexOf(a), vor = REIHE[i - 1], nach = REIHE[i + 1];
   bKopf.innerHTML = `${mini(a)}<div class="b-titel"><h2 id="blatt-titel">${esc(a.name)}</h2><div class="b-plak">${a.ver ? `<span class="ver" data-ver="${esc(a.id)}">${esc(verText(a))}</span>` : ''}${neu ? '<span class="ver neu">Neu diese Woche</span>' : ''}${gruppeVon(a) ? `<span class="ver alt">${esc(GRUPPEN[gruppeVon(a)])}</span>` : ''}</div></div>${zuKnopf}`;
   bInhalt.innerHTML = `
-    <a class="oeffnen" href="${esc(a.link)}"${a.extern ? ' rel="noopener"' : ''}>Öffnen${svg(a.extern ? S.ext : S.rein)}</a>
+    <a class="oeffnen" href="${esc(linkVon(a))}"${a.extern ? ' rel="noopener"' : ''}>Öffnen${svg(a.extern ? S.ext : S.rein)}</a>
     ${a.adr ? `<div class="adr-zeile"><span class="adr">${esc(a.adr)}</span><button type="button" class="kopie" data-kopie="https://${esc(a.adr)}">${svg(S.kopie)}<span>Kopieren</span></button></div>` : ''}
     ${a.kurz ? `<p class="b-kurz">${esc(a.kurz)}</p>` : ''}
     ${probierListe.length ? block(neu ? 'Neu – probier aus' : 'Probier aus', probierListe) : ''}
@@ -694,6 +796,7 @@ function ausHash() {
   if (h === 'neu' || h === 'woche') return { art: 'woche', key: WOCHEN[0] && WOCHEN[0].key };
   if ((m = h.match(/^woche=([\w-]+)$/)) && WOCHEN.some(w => w.key === m[1])) return { art: 'woche', key: m[1] };
   if (h === 'brauche' && offen.length) return { art: 'brauche' };
+  if (h === 'speicher') return { art: 'speicher' };
   return null;
 }
 let gezeigt = '', springen = null, geoeffnetUm = 0, zuTimer = 0;
@@ -704,6 +807,7 @@ function zeige() {
   if (!z) { schliesseSichtbar(); return; }
   if (z.art === 'app') blattApp(LISTE.find(a => a.id === z.id), z.wege);
   else if (z.art === 'woche') blattWoche(z.key);
+  else if (z.art === 'speicher') blattSpeicher();
   else blattBrauche();
   clearTimeout(zuTimer); dlg.classList.remove('geht');
   if (!dlg.open) { dlg.showModal(); geoeffnetUm = performance.now(); }
@@ -779,7 +883,7 @@ $('#inhalt').addEventListener('contextmenu', e => {
 eingabe.addEventListener('input', () => { gruppe = ''; zeichne(); });
 eingabe.addEventListener('keydown', e => {
   if (e.key === 'Escape' && eingabe.value) { eingabe.value = ''; zeichne(); }
-  if (e.key === 'Enter') { if (ersterTreffer) location.href = ersterTreffer.link; else eingabe.blur(); }
+  if (e.key === 'Enter') { if (ersterTreffer) location.href = linkVon(ersterTreffer); else eingabe.blur(); }
 });
 $('#neu-knopf').addEventListener('click', () => geh('neu'));
 
@@ -795,6 +899,195 @@ async function kopiere(knopf) {
   tx.textContent = ok ? 'Kopiert' : 'Markiert';
   clearTimeout(knopf._t); knopf._t = setTimeout(() => { if (knopf.isConnected) { knopf.querySelector('svg').outerHTML = svg(S.kopie); tx.textContent = 'Kopieren'; } }, 1600);
 }
+
+/* ---------- Speicher-Code: ein Code für alle angeschlossenen Apps (Cloud-Speicher, Anleitung: EINBAU.md beim Speicher-Baustein) ----------
+   Angeschlossen = Eintrag in APPS hat sync: '<Name der App im Speicher>' (genau der Name aus Speicher.start({ app })).
+   Nur diese Kacheln bekommen #sync=CODE an den Link – nur im #-Teil, der nie an einen Server geht; die App nimmt ihn sofort
+   aus der Adresse. Apps ohne Speicher-Baustein ließen den Code in der Adresszeile stehen (Gefahr beim Teilen), darum nicht dort. */
+const SP_ADR = 'https://dbdnsryoivvezspgydpx.supabase.co/functions/v1/speicher?forceFunctionRegion=eu-central-1';
+const SP_ABC = '0123456789ABCDEFGHJKMNPQRSTVWXYZ', SP_K = 'speicher-code';
+const SYNC = LISTE.filter(a => a.sync);
+const spaeterSp = f => (window.requestIdleCallback ? requestIdleCallback(f, { timeout: 2000 }) : setTimeout(f, 400));
+// Code prüfen wie der Server: 28 Zeichen + 2 Prüfzeichen (erkennt jeden Tippfehler und jeden Dreher). O = 0, I/L = 1, U = V.
+const spRoh = x => String(x || '').toUpperCase().replace(/[\s\-_.‐-―]/g, '').replace(/O/g, '0').replace(/[IL]/g, '1').replace(/U/g, 'V');
+function spNorm(x) {
+  const s = spRoh(x);
+  if (!/^[0-9A-HJKMNP-TV-Z]{30}$/.test(s)) return null;
+  let c = 0; for (const ch of s.slice(0, 28)) c = (c * 32 + SP_ABC.indexOf(ch)) % 1021;
+  return SP_ABC[c >> 5] + SP_ABC[c & 31] === s.slice(28) ? s : null;
+}
+const spZeige = c => (c ? c.replace(/(.{5})(?=.)/g, '$1-') : '');
+let spCode = null, spStand = null, spLaeuft = null, spFrisch = false;
+try { spCode = spNorm(localStorage.getItem(SP_K)); } catch (e) {}
+// Die Übersicht selbst mit #sync=CODE geöffnet (z. B. zweites Gerät): übernehmen und sofort aus der Adresse nehmen
+if (/(^|&)sync=/.test(location.hash.slice(1))) {
+  const teile = location.hash.slice(1).split('&'), roh = (teile.find(t => t.startsWith('sync=')) || '').slice(5);
+  const rest = teile.filter(t => t && !t.startsWith('sync='));
+  history.replaceState(null, '', location.pathname + location.search + (rest.length ? '#' + rest.join('&') : ''));
+  let c = null; try { c = spNorm(decodeURIComponent(roh)); } catch (e) {}
+  if (c) { spCode = c; try { localStorage.setItem(SP_K, c); } catch (e) {} }
+}
+function linkVon(a) {
+  if (!a.sync || !spCode || a.extern) return a.link;
+  return a.link + (a.link.includes('#') ? '&' : '#') + 'sync=' + spCode;
+}
+async function spRufe(b) {
+  const ab = new AbortController(), t = setTimeout(() => ab.abort(), 20000);
+  let r, j;
+  try { r = await fetch(SP_ADR, { method: 'POST', headers: { 'content-type': 'text/plain;charset=UTF-8' }, body: JSON.stringify(b), credentials: 'omit', cache: 'no-store', signal: ab.signal }); }
+  catch (e) { throw Object.assign(new Error('Keine Verbindung zum Speicher. Bitte gleich nochmal versuchen.'), { fehler: 'netz' }); }
+  finally { clearTimeout(t); }
+  try { j = await r.json(); } catch (e) { throw new Error(`Der Speicher hat unlesbar geantwortet (${r.status}).`); }
+  if (!j.ok) throw Object.assign(new Error(j.text || 'Das hat nicht geklappt.'), { fehler: j.fehler });
+  return j;
+}
+function spMerke(c) {
+  spCode = c; spStand = null;
+  try { if (c) localStorage.setItem(SP_K, c); else localStorage.removeItem(SP_K); } catch (e) {}
+  if (!c) { // auch die Kopie des Bausteins in der Datenbank dieses Geräts vergessen (sonst holen ihn die Apps hier zurück)
+    try {
+      const r = indexedDB.open('speicher-v1');
+      r.onupgradeneeded = () => r.transaction.abort();
+      r.onsuccess = () => { const d = r.result; if (d.objectStoreNames.contains('meta')) d.transaction('meta', 'readwrite').objectStore('meta').delete('code'); d.close(); };
+    } catch (e) {}
+  }
+  spNeuZeichnen();
+}
+// Was liegt im Speicher? Eine Anfrage (liste) für alle Apps: je App Einträge, Größe, letzte Änderung
+function spPruefe() {
+  if (!spCode) return Promise.resolve();
+  if (spLaeuft) return spLaeuft;
+  const code = spCode;
+  spStand = { prueft: true }; spNeuZeichnen();
+  spLaeuft = spRufe({ aktion: 'liste', code }).then(r => {
+    const je = {};
+    const zu = (app, n, g, zeit) => { const x = je[app] || (je[app] = { n: 0, groesse: 0, zuletzt: 0 }); x.n += n; x.groesse += g; x.zuletzt = Math.max(x.zuletzt, Date.parse(zeit) || 0); };
+    (r.eintraege || []).forEach(e => { if (!e.geloescht && !String(e.name).startsWith('~')) zu(e.app, 1, Number(e.groesse) || 0, e.geaendert); });
+    (r.dateien || []).forEach(d => zu(d.app, 1, Number(d.groesse) || 0, d.geaendert));
+    if (code === spCode) spStand = { je, belegt: Number(r.belegt) || 0, grenze: Number(r.grenze) || 0, zeit: Date.now() };
+  }, e => { if (code === spCode) spStand = { fehler: e.message, code: e.fehler === 'code' }; })
+    .finally(() => { spLaeuft = null; spNeuZeichnen(); });
+  return spLaeuft;
+}
+const spGesichert = () => (spStand && spStand.je ? SYNC.filter(a => spStand.je[a.sync]) : []);
+const spGroesse = n => (n < 1024 ? `${n} B` : n < 1048576 ? `${Math.max(1, Math.round(n / 1024))} KB` : `${(n / 1048576).toLocaleString('de-DE', { maximumFractionDigits: 1 })} MB`);
+function spWann(ms) {
+  const d = new Date(ms), h = new Date(), tag = x => Date.UTC(x.getFullYear(), x.getMonth(), x.getDate());
+  const t = Math.round((tag(h) - tag(d)) / TAG), uhr = d.toLocaleTimeString('de-DE', { hour: '2-digit', minute: '2-digit' });
+  return t <= 0 ? `heute ${uhr}` : t === 1 ? `gestern ${uhr}` : `${d.getDate()}.${d.getMonth() + 1}.${d.getFullYear() === h.getFullYear() ? '' : d.getFullYear()}`;
+}
+// Zustand für Knopf, Zeile und Blatt: aus (kein Code) · prueft · ok (alle gesichert) · teil (einige fehlen) · fehler
+function spZustand() {
+  if (!spCode) return { z: 'aus', text: 'Noch kein Speicher-Code' };
+  if (!spStand || spStand.prueft) return { z: 'prueft', text: 'Wird geprüft …' };
+  if (spStand.fehler) return { z: 'fehler', text: spStand.fehler };
+  const n = SYNC.length, g = spGesichert().length;
+  if (!n) return { z: 'bereit', text: 'Eingerichtet – noch keine App angeschlossen' };
+  return g === n ? { z: 'ok', text: n === 1 ? 'Die App ist gesichert' : `Alle ${n} Apps gesichert` } : { z: 'teil', text: `${g} von ${n} Apps gesichert` };
+}
+function spKnopf() {
+  const s = spZustand(), k = $('#sp-knopf'), z = $('#sp-zeile');
+  if (k) {
+    k.querySelector('.sp-punkt').className = 'sp-punkt ' + s.z;
+    k.setAttribute('aria-label', `Speicher-Code: ${s.text}`); k.title = s.text;
+  }
+  if (z) z.hidden = !!spCode || !SYNC.length;
+}
+function spNeuZeichnen() {
+  spKnopf();
+  if (document.querySelector('#inhalt .kachel')) zeichne(); // Links der Kacheln mit/ohne #sync
+  if (dlg.open && ausHash() && ausHash().art === 'speicher') blattSpeicher();
+}
+
+function blattSpeicher() {
+  const s = spZustand();
+  bKopf.innerHTML = `${mini({ farbe: 262, ikon: 'wolke' })}<div class="b-titel"><h2 id="blatt-titel">Dein Speicher-Code</h2><div class="b-plak"><span class="ver${s.z === 'ok' ? ' neu' : s.z === 'aus' || s.z === 'bereit' ? ' alt' : ''}">${esc(s.z === 'aus' ? 'nicht eingerichtet' : s.z === 'prueft' ? 'wird geprüft' : s.z === 'ok' ? 'gesichert' : s.z === 'fehler' ? 'Fehler' : 'eingerichtet')}</span></div></div>${zuKnopf}`;
+  dlg.style.cssText = '--h:262;--l:' + hellFuer(262) + '%';
+  bInhalt.innerHTML = spCode ? spMitCode(s) : spOhneCode();
+}
+function spOhneCode() {
+  return `<div class="sp-vorteile">
+      <div><span>${svg(S.schluessel)}</span><b>Ein Code</b><small>für alle Apps</small></div>
+      <div><span>${svg(S.person)}</span><b>Kein Konto</b><small>keine E-Mail</small></div>
+      <div><span>${svg(S.geraete)}</span><b>Jedes Gerät</b><small>alles wieder da</small></div>
+    </div>
+    <button type="button" class="sp-haupt" data-sp="neu">${svg(S.plus)}<span>Neuen Code erzeugen</span></button>
+    <div class="sp-oder">oder</div>
+    <form data-sp-form novalidate>
+      <label class="etikett" for="sp-feld">Code schon vorhanden?</label>
+      <input id="sp-feld" class="sp-feld" name="code" inputmode="text" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false" maxlength="40" placeholder="XXXXX-XXXXX-… eintippen oder einfügen" enterkeyhint="go">
+      <p class="sp-meldung" id="sp-meldung" aria-live="polite"></p>
+      <button type="submit" class="sp-zweit" data-sp-verbinden>${svg(S.rein)}<span>Verbinden</span></button>
+    </form>
+    <p class="sp-leise">Ohne Code bleibt alles nur auf diesem Gerät.</p>`;
+}
+function spMitCode(s) {
+  const st = spStand || {}, je = st.je || {};
+  const zeile = a => {
+    const x = je[a.sync];
+    const tx = x ? `gesichert · ${spGroesse(x.groesse)} · ${spWann(x.zuletzt)}` : st.je ? 'noch nichts in der Cloud – einmal öffnen' : '…';
+    return `<li style="${farbStil(a)}"><a class="sp-app" href="${esc(linkVon(a))}">${mini(a)}<span class="sp-app-tx"><b>${esc(a.name)}</b><small>${esc(tx)}</small></span>${st.je ? `<span class="sp-marke ${x ? 'ok' : 'fehlt'}" aria-hidden="true">${svg(x ? S.haken : S.pfeil)}</span>` : ''}</a></li>`;
+  };
+  const fremd = st.je ? Object.keys(je).filter(n => !SYNC.some(a => a.sync === n)) : [];
+  const klein = s.z === 'prueft' ? 'Einen Moment.' : s.z === 'fehler' ? (st.code ? 'Diesen Code kennt der Speicher nicht (mehr). Prüfe ihn oder richte einen neuen ein.' : 'Später nochmal prüfen.')
+    : !SYNC.length ? 'Die Apps bekommen den Speicher nach und nach – dein Code gilt dann für alle.'
+    : s.z === 'ok' ? `Zuletzt geprüft ${spWann(st.zeit)}. Eine Kopie bleibt auch auf jedem Gerät.` : 'Öffne die übrigen Apps einmal von hier aus – dann sichern sie sich selbst.';
+  const anteil = st.grenze ? Math.min(1, st.belegt / st.grenze) : 0;
+  return `<div class="sp-karte${spFrisch ? ' frisch' : ''}">
+      <span class="etikett" id="sp-code-titel">Dein Code</span>
+      <div class="sp-code-zeile">
+        <p class="sp-code" aria-labelledby="sp-code-titel">${spZeige(spCode).split('-').map(g => `<span>${g}</span>`).join('')}</p>
+        <button type="button" class="kopie" data-kopie="${esc(spZeige(spCode))}">${svg(S.kopie)}<span>Kopieren</span></button>
+      </div>
+      <p class="sp-hinweis">${svg(S.schloss)}<span>Wie ein Passwort aufbewahren – damit holst du alles auf jedes Gerät.</span></p>
+    </div>
+    <div class="sp-stand ${s.z}" aria-live="polite"><span>${svg(s.z === 'ok' ? S.haken : s.z === 'prueft' ? S.laden : S.achtung)}</span><div><b>${esc(s.text)}</b><small>${esc(klein)}</small></div></div>
+    ${SYNC.length ? `<ul class="sp-apps">${SYNC.map(zeile).join('')}</ul>` : ''}
+    ${fremd.length ? `<p class="sp-leise" style="text-align:left">Außerdem im Speicher: ${fremd.map(n => `${esc(n)} (${spGroesse(je[n].groesse)})`).join(' · ')}</p>` : ''}
+    ${st.grenze ? `<div class="sp-platz"><div class="sp-balken"><i style="transform:scaleX(${anteil.toFixed(4)})"></i></div><small>${spGroesse(st.belegt)} von ${spGroesse(st.grenze)} belegt</small></div>` : ''}
+    <div class="sp-reihe"><button type="button" class="sp-zweit" data-sp="pruefen"${s.z === 'prueft' ? ' disabled' : ''}>${svg(S.laden)}<span>Neu prüfen</span></button></div>
+    <details class="sp-mehr"><summary>Auf diesem Gerät abmelden${svg(S.runter)}</summary>
+      <p>Die Daten bleiben im Speicher und in den Apps auf diesem Gerät. Ohne den Code kommst du aber nicht mehr an die Cloud-Kopie – nur abmelden, wenn du ihn sicher aufgeschrieben hast.</p>
+      <button type="button" class="sp-weg" data-sp="vergiss">Abmelden</button>
+    </details>`;
+}
+// Bedienung im Blatt
+bInhalt.addEventListener('click', async e => {
+  const b = e.target.closest('[data-sp]'); if (!b) return;
+  const was = b.dataset.sp;
+  if (was === 'pruefen') { spStand = null; spPruefe(); return; }
+  if (was === 'vergiss') { spMerke(null); return; }
+  if (was === 'neu') {
+    b.disabled = true; b.querySelector('span').textContent = 'Wird erzeugt …';
+    try { const r = await spRufe({ aktion: 'neuer_code' }); spFrisch = true; spMerke(spNorm(r.code)); spFrisch = false; spPruefe(); }
+    catch (x) { b.disabled = false; b.querySelector('span').textContent = 'Neuen Code erzeugen'; spMeldung(x.message, true); }
+  }
+});
+function spMeldung(t, falsch) { const m = $('#sp-meldung'); if (m) { m.textContent = t; m.classList.toggle('falsch', !!falsch); } }
+// Eingabe: beim Tippen in Fünfergruppen setzen und gleich sagen, ob er stimmt
+bInhalt.addEventListener('input', e => {
+  if (e.target.id !== 'sp-feld') return;
+  const f = e.target, roh = spRoh(f.value).slice(0, 30), vorher = f.value;
+  const neu = roh.replace(/(.{5})(?=.)/g, '$1-');
+  if (neu !== vorher && (f.selectionStart === vorher.length)) f.value = neu;
+  const ok = roh.length === 30 && spNorm(roh);
+  f.classList.toggle('gut', !!ok); f.classList.toggle('falsch', roh.length === 30 && !ok);
+  spMeldung(roh.length === 30 ? (ok ? 'Passt – jetzt verbinden.' : 'Da stimmt ein Zeichen nicht. Bitte vergleichen.') : roh.length ? `${roh.length} von 30 Zeichen` : '', roh.length === 30 && !ok);
+});
+bInhalt.addEventListener('submit', async e => {
+  if (!e.target.matches('[data-sp-form]')) return;
+  e.preventDefault();
+  const c = spNorm(e.target.code.value), knopf = $('[data-sp-verbinden]', e.target);
+  if (!c) { spMeldung(spRoh(e.target.code.value).length < 30 ? 'Der Code hat 30 Zeichen (6 Gruppen zu 5).' : 'Da stimmt ein Zeichen nicht. Bitte vergleichen.', true); return; }
+  knopf.disabled = true; spMeldung('Wird geprüft …');
+  try { await spRufe({ aktion: 'pruefen', code: c }); spFrisch = true; spMerke(c); spFrisch = false; spPruefe(); }
+  catch (x) { knopf.disabled = false; spMeldung(x.message, true); }
+});
+// Anderer Tab hat den Code geändert
+addEventListener('storage', e => { if (e.key === SP_K) { spCode = spNorm(e.newValue); spStand = null; spNeuZeichnen(); if (spCode) spPruefe(); } });
+$('#sp-knopf').addEventListener('click', () => { geh('speicher'); if (spCode && !spLaeuft && (!spStand || spStand.fehler || Date.now() - (spStand.zeit || 0) > 60000)) spPruefe(); });
+spKnopf();
+if (spCode) spaeterSp(() => spPruefe());
 
 /* ---------- Einmal aufbauen: Brauche-Zeile, Neu-Zahl, Chips, Kacheln, Fuß ---------- */
 if (offen.length) {

@@ -6,6 +6,7 @@
 const SP_ADR = 'https://dbdnsryoivvezspgydpx.supabase.co/functions/v1/speicher?forceFunctionRegion=eu-central-1';
 const SP_ABC = '0123456789ABCDEFGHJKMNPQRSTVWXYZ', SP_K = 'speicher-code';
 const SYNC = LISTE.filter(a => a.sync);
+const spaeterSp = f => (window.requestIdleCallback ? requestIdleCallback(f, { timeout: 2000 }) : setTimeout(f, 400));
 // Code prüfen wie der Server: 28 Zeichen + 2 Prüfzeichen (erkennt jeden Tippfehler und jeden Dreher). O = 0, I/L = 1, U = V.
 const spRoh = x => String(x || '').toUpperCase().replace(/[\s\-_.‐-―]/g, '').replace(/O/g, '0').replace(/[IL]/g, '1').replace(/U/g, 'V');
 function spNorm(x) {

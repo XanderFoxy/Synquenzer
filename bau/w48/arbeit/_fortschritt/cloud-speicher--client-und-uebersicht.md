@@ -19,3 +19,6 @@
 - Übersicht-Entwurf: APPS-Eintrag bekommt `sync: '<cloud-app-name>'` = angeschlossen; nur diese Kacheln bekommen #sync. Mini-Client inline (neuer_code/pruefen/liste), gleicher LS-Schlüssel `speicher-code` wie speicher.js.
 - ERLEDIGT Baustein 1: speicher.js 1.0 korrigiert (Sicherung vorher: arbeit/speicher/_speicher-v1.0-vor-fix.js). Neu: idbAusCloud({db,store}), Datei-Fehler blockieren nicht mehr alles, IDB-Schlüssel eindeutig (#JSON). 43 KB roh, 14,1 KB gzip; speicher.min.js (esbuild 0.24 aus npx-Cache, --target=safari15) 28,9 KB / 11,0 KB gzip.
 - NÄCHSTER Schritt: Übersicht-Bereich „Dein Speicher-Code“ in arbeit/speicher/uebersicht-neu/index.html.
+- ERLEDIGT Baustein 2 (Entwurf): Übersicht-Bereich als Patch: arbeit/speicher/bau/{sp-stil.css, sp-block.js, uebersicht_einbauen.py}. Anwenden: python3 bau/uebersicht_einbauen.py push/uebersicht/index.html arbeit/speicher/uebersicht-neu/index.html (bricht ab, wenn eine Stelle nicht genau 1× passt). Syntax OK.
+  Knopf (Wolke + Punkt) oben vor Hell/Dunkel, Zeile „Speicher einrichten“ (nur ohne Code + angeschlossene Apps), Blatt #speicher, linkVon(a) für Kachel/Öffnen/Enter.
+- NÄCHSTER Schritt: Playwright-Test arbeit/speicher/test/ (echtes Backend, Test-Code, danach code_loeschen).

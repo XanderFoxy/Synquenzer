@@ -16,14 +16,22 @@ def de_vorlage(txt):
     for blk in re.findall(r'\{\{Nummer-eins-Hits Zeile(.*?)\n\s*\}\}', txt, flags=re.S):
         f = dict((m.group(1).strip(), m.group(2).strip()) for m in re.finditer(r'\|\s*(\w+)\s*=([^\n]*)', blk))
         if f.get('Chartein'):
-            out.append((f['Chartein'], f.get('Chartaus', ''), entlinke(f.get('Titel', '')), entlinke(f.get('Interpret', ''))))
+            a, b = f['Chartein'], f.get('Chartaus', '')
+            if len(a) == 7: a += '-01'
+            if len(b) == 7:
+                y, m = int(b[:4]), int(b[5:7]); n = datetime.date(y + (m == 12), m % 12 + 1, 1) - datetime.timedelta(days=1); b = n.isoformat()
+            out.append((a, b, entlinke(f.get('Titel', '')), entlinke(f.get('Interpret', ''))))
     return out
 def dt_de(s, jahr):
     m = re.match(r'\s*(\d+)\.\s*([A-Za-zäÄ]+)\s*(\d{4})?', s)
     if not m: return None
     return datetime.date(int(m.group(3) or jahr), MON[m.group(2).lower()], int(m.group(1)))
 def de_liste(txt, jahr):
-    sing = txt.split('|width="50%"')[1] if '|width="50%"' in txt else txt.split('width="50%" |')[1]
+    zl = txt.split('\n'); idx = [i for i, l in enumerate(zl) if re.match(r'\|\s*width\s*=', l)]
+    ende = len(zl)
+    for i in range(idx[0] + 1, len(zl)):
+        if re.match(r'\|\s*width\s*=', zl[i]) or zl[i].startswith('==') or zl[i].startswith('{|'): ende = i; break
+    sing = '\n'.join(zl[idx[0]:ende])
     out = []; cur = None
     for z in sing.split('\n'):
         if z.startswith('* '):
