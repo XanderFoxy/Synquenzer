@@ -270,7 +270,9 @@ for x in I:
     eu = ''
     if top10:
         lz = lied_zu(x, top10[1])
-        if lz and re.search(r'Eurovision', lz.get('hintergrund') or ''): eu = ' beim Eurovision Song Contest'
+        kx = (f.get('lied_kontext') or {}).get((lz or {}).get('id'))
+        eu = {'esc_sieg': 'Siegerlied beim Eurovision Song Contest', 'esc': 'Beitrag zum Eurovision Song Contest',
+              'film': 'aus einem Film'}.get(kx, '')
     if h.get('durchbruch'): durch = h['durchbruch']
     elif erster and erster['hoechster_platz'] == 1:
         durch = f"Gleich der erste deutsche Chart-Hit „{erster['titel']}“ ({erster['jahr']}) ging bis auf Platz 1" + (
@@ -288,7 +290,10 @@ for x in I:
             durch = f"Der große Erfolg kam in den USA: „{erster_archiv['titel']}“ ({erster_archiv['jahr']}) erreichte Platz {c.get('platz')} der Billboard Hot 100; ein Platz in den deutschen Charts ist hier nicht belegt."
         else:
             durch = f"„{erster_archiv['titel']}“ ({erster_archiv['jahr']}) wurde ein bekannter Titel; ein offizieller Chartplatz ist hier nicht belegt."
-    if eu and h.get('durchbruch') is None: durch = durch.rstrip('.') + f" (Beitrag{eu})."
+    if eu and not h.get('durchbruch'):
+        for tt in [top10[1], erster['titel'] if erster else '']:
+            if tt and f'„{tt}“' in durch and gleich(tt, top10[1]):
+                durch = durch.replace(f'„{tt}“', f'„{tt}“ ({eu})', 1); break
     # Video zum ersten Hit (sonst zum ersten Archiv-Titel)
     vt = erster['titel'] if erster else erster_archiv['titel']
     video = video_fuer(x, vt)

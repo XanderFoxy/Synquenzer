@@ -19,3 +19,4 @@ Bau-Ordner: arbeit/musik/steckbriefe80-bau/ (eigener Ordner; steckbriefe-bau/ ge
 - Kette im Hintergrund: en_titel2 -> en_art.json, de_titel.txt -> de_art.json, disko_titel.txt -> en_disko_roh.json (Logs hole_*.log, Ende = ALLES_FERTIG in hole_disko.log)
 - datum_einstieg: Chartein-Datum (Erstnotierung) ist auf Wikipedia nicht belegt (offiziellecharts nicht erreichbar) -> null; bei Nr.1 stattdessen nr1_ab
 - Nächster Schritt: Texte je Act (art, vorher, durchbruch, sicherheit) in Bausteinen texte_01.json ... (je ~50 Acts), dann baue.py
+- texte/t01..t03.txt geschrieben (Acts 0-137)

@@ -11,6 +11,10 @@ I = json.load(open('interpreten.json'))
 T = json.load(open('titel.json'))
 DISKO = json.load(open(B + 'art/disko.json'))
 NUR_CACHE = '--cache' in sys.argv
+LIED_DE = {}
+for _f in ['de', 'de2', 'de3', 'de4', 'erg_de', 'erg_de2']:
+    try: LIED_DE.update(json.load(open(B + f'art/{_f}.json')))
+    except Exception: pass
 LIED_EN = {}
 for _f in ['en', 'en2', 'en3', 'en4', 'erg_en']:
     try: LIED_EN.update(json.load(open(B + f'art/{_f}.json')))
@@ -160,6 +164,17 @@ for x in I:
         m = re.findall(r'(?i)\{\{\s*single ?chart\s*\|\s*(?:West )?Germany\d?\s*\|\s*(\d+)', v.get('wikitext') or '')
         if m: eld.append({'id': l['id'], 'titel': l['titel'], 'jahr': l['jahr'], 'platz': min(int(z) for z in m), 'url': v.get('url')})
     f['en_lied_de'] = eld
+    # Kontext des Liedes aus der Einleitung des de-Liedartikels (ESC, Film)
+    kx = {}
+    for l in x['lieder']:
+        v = LIED_DE.get(l.get('de_t') or '')
+        if not v or not v.get('wikitext'): continue
+        le = einleitung(v['wikitext'])
+        zwei = ' '.join(re.split(r'(?<=[.!?])\s+', le)[:2])
+        if re.search(r'Eurovision[^.]{0,120}(gewann|gewonnen|Sieg)|(gewann|gewonnen|Sieg)[^.]{0,120}(Eurovision|Grand Prix)', zwei): kx[l['id']] = 'esc_sieg'
+        elif re.search(r'Eurovision|Grand Prix', zwei): kx[l['id']] = 'esc'
+        elif re.search(r'(Titellied|Titelsong|Filmmusik|Soundtrack|Titelmelodie|Titelmusik)[^.]{0,40}\bFilm', zwei): kx[l['id']] = 'film'
+    f['lied_kontext'] = kx
     f['frueher_namen'] = frueher_name(texte)
     res[name] = f
 json.dump(res, open('fakten.json', 'w'), ensure_ascii=False, indent=0)

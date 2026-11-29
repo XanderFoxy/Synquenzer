@@ -11,3 +11,12 @@ Ziel: foto/PLAN-GESICHT.md schreiben. Kein Bau, kein git.
 - app.js liest exif (typen.js quelle.exif) -> prüfen, ob DateTimeOriginal drin ist.
 ## Nächster Schritt
 - Web-Recherche: Face Landmarker Blendshapes/Lizenz/Größe, Best-Take-Lösungen, Poisson/Laplace in WebGL, EXIF auf iOS.
+## Recherche erledigt (06:15)
+- face_landmarker.task float16/1: HEAD 3 758 596 B, last-modified 2023-05-03, md5 sOcnSQehZEQE/vZrKN1thQ==. Inhalt (zip): face_detector.tflite 229 746, face_landmarks_detector.tflite 2 553 590, geometry_pipeline_metadata 19 376, face_blendshapes.tflite 955 312 -> Blendshapes schon im Bündel (eyeBlinkLeft/Right, eyeLook*, eyeSquint*, eyeWide*, mouthSmile* vorhanden).
+- @mediapipe/tasks-vision 1.2.3 (latest, Apache-2.0): vision.d.ts hat outputFaceBlendshapes, outputFacialTransformationMatrixes, faceBlendshapes, facialTransformationMatrixes.
+- Modellkarten (storage.googleapis.com/mediapipe-assets): Face Mesh V2 + Blendshape V2 + BlazeFace short: Apache-2.0; BlazeFace short out-of-scope: Personen weiter als 2 m, weggedreht; Face Mesh: nicht >80° weggedreht, <50 % sichtbar, zu weit weg. -> Gruppenfotos: YuNet (MIT, im Katalog) zum Finden, dann Landmarker auf Gesichts-Ausschnitt.
+- Best Take (Pixel 8+): Serie innerhalb Sekunden (Berichte: ca. 10 s), Auto Best Take Pixel 10 bis 150 Bilder (Bericht). Quellen tomsguide/androidcentral/Google Store.
+- iOS: EXIF beim Hochladen oft entfernt (WebKit Bug 207088), HEIC->JPEG -> Zeitstempel nur optional.
+- Hosts ai.google.dev, developers.google.com, blog.google, cdn.jsdelivr.net hier gesperrt (egal für Plan).
+## Nächster Schritt
+- PLAN-GESICHT.md schreiben (foto/).
