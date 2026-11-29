@@ -1,84 +1,162 @@
 {
-"land": "Usbekistan", "iso2": "UZ",
-"referenz": {
- "name_des_gerichts": "Plov (Reis mit Lamm und Karotten)",
- "schon_vorhanden": true,
- "warum": "Plov (usbekisch Osh oder Palov) wird einhellig als Nationalgericht Usbekistans genannt; die UNESCO nahm die usbekische Plov-Kultur 2016 in die Liste des immateriellen Kulturerbes auf. Kein Streit innerhalb des Landes; Tadschikistan hat mit Oshi Palav einen eigenen UNESCO-Eintrag.",
- "quelle": ["National dish – Wikipedia (englisch), Eintrag Uzbekistan|https://en.wikipedia.org/wiki/National_dish", "UNESCO: Palov culture and tradition|https://ich.unesco.org/en/RL/palov-culture-and-tradition-01166"]
-},
-"korrekturen": [
- {"gericht": "Plov (Reis mit Lamm und Karotten)", "feld": "kurz", "alt": "(kein Hinweis auf die deutschen und internationalen Namen)", "neu": "Satz ergänzen: „Im Deutschen auch „Pilaw“, international „Pilaf“; die Familie reicht von der Türkei bis Indien.“", "grund": "Namens-Beinote: Unter Pilaw/Pilaf kennen die meisten Menschen außerhalb Zentralasiens das Gericht.", "quelle": "https://de.wikipedia.org/wiki/Pilaw"}
-],
-"neue_gerichte": [
- {
-  "name": "Shurpa (Hammelsuppe mit großen Gemüsestücken)",
-  "original": "Shoʻrva / Shurpa",
-  "kurz": "Eine klare, kräftige Suppe aus fettem Hammelfleisch mit großen Stücken Karotten, Kartoffeln, Zwiebeln und Paprika, mit frischen Kräutern bestreut.",
-  "herkunft": "Shurpa (usbekisch Shoʻrva) gehört neben Plov, Lagman und Norin zu den wichtigsten Gerichten Usbekistans. Der Name ist mit dem persischen Wort für Suppe (Shorba) verwandt, und ähnliche Suppen gibt es vom Balkan bis nach Indien. Die usbekische Art ist eine klare Brühe aus großen, fetten Hammelstücken mit grob geschnittenem Gemüse, die lange und sanft köchelt; häufig gibt es sie nach Festen, an kalten Tagen oder als kräftigende Mahlzeit.",
-  "urrezept": "Hammelfleisch mit Knochen wird in kaltem Wasser aufgesetzt, sorgfältig abgeschäumt und langsam gekocht. Nach und nach kommen ganze oder grob geschnittene Zwiebeln, Karotten, Paprika, Tomaten und Kartoffeln dazu; gewürzt wird mit Salz, Kreuzkümmel und Pfeffer, zum Schluss mit Dill, Koriander und Basilikum.",
-  "heute": "Es gibt auch eine gebratene Variante (Qovurma shoʻrva), bei der Fleisch und Gemüse vorher angebraten werden; mit Kichererbsen ist sie besonders sättigend.",
-  "echt_tipps": ["Fleisch in kaltem Wasser aufsetzen und gründlich abschäumen, dann bleibt die Brühe klar", "Nur ganz sanft köcheln lassen", "Gemüse in großen Stücken – es soll nicht zerfallen", "Frische Kräuter erst in der Schale darüberstreuen"],
-  "beruehmte_versionen": [],
-  "zutaten": ["1|kg|Hammel- oder Lammfleisch mit Knochen (Schulter, Rippe)", "3|l|Wasser", "2|Stück|Zwiebeln, geviertelt", "3|Stück|Karotten, in großen Stücken", "1|Stück|rote Paprika, in großen Stücken", "2|Stück|Tomaten, geviertelt", "4|Stück|Kartoffeln, halbiert", "1|TL|Kreuzkümmel", "1|TL|schwarzer Pfeffer", "2.5|TL|Salz", "1|Bund|Dill und Koriander, gehackt"],
-  "portionen": 6,
-  "schritte": [
-   "Fleisch mit kaltem Wasser aufsetzen, langsam erhitzen und den Schaum gründlich abschöpfen.",
-   "Zwiebeln zugeben und bei kleinster Hitze 90 Minuten sanft köcheln.",
-   "Karotten, Paprika und Tomaten zugeben und 20 Minuten weiterköcheln.",
-   "Kartoffeln, Kreuzkümmel, Pfeffer und Salz zugeben und 25 Minuten garen, bis die Kartoffeln weich sind.",
-   "Fleisch vom Knochen lösen, auf Schalen verteilen, mit Brühe und Gemüse auffüllen und mit Kräutern bestreuen. Dazu Fladenbrot."
-  ],
-  "zeit_min": 160, "schwierigkeit": "leicht",
-  "quellen": ["Uzbek cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Uzbek_cuisine", "Shurpa – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Shurpa"],
-  "weltberuehmt": false,
-  "weltberuehmt_grund": "In Zentralasien, dem Kaukasus und Russland bekannt, sonst kaum."
+ "land": "Usbekistan",
+ "iso2": "UZ",
+ "referenz": {
+  "name_des_gerichts": "Plov (Reis mit Lamm und Karotten)",
+  "schon_vorhanden": true,
+  "warum": "Plov (usbekisch Osh oder Palov) wird einhellig als Nationalgericht Usbekistans genannt; die UNESCO nahm die usbekische Plov-Kultur 2016 in die Liste des immateriellen Kulturerbes auf. Kein Streit innerhalb des Landes; Tadschikistan hat mit Oshi Palav einen eigenen UNESCO-Eintrag.",
+  "quelle": [
+   "National dish – Wikipedia (englisch), Eintrag Uzbekistan|https://en.wikipedia.org/wiki/National_dish",
+   "UNESCO: Palov culture and tradition|https://ich.unesco.org/en/RL/palov-culture-and-tradition-01166"
+  ]
  },
- {
-  "name": "Somsa (Fleischtaschen aus dem Tandir)",
-  "original": "Somsa (сомса)",
-  "kurz": "Knusprige, blättrige Teigtaschen mit Lammfleisch und Zwiebeln, an die Wand des Lehmofens geklebt und gebacken – das Straßenessen von Taschkent bis Samarkand.",
-  "herkunft": "Somsa sind gebackene Teigtaschen, die in ganz Zentralasien verbreitet sind und in Usbekistan an fast jeder Ecke frisch aus dem Tandir, dem Lehmofen, verkauft werden. Gefüllt sind sie meist mit gewürfeltem Hammelfleisch, Zwiebeln und Fett, gewürzt mit Kreuzkümmel und Pfeffer; im Frühjahr gibt es Somsa mit Kräutern, im Herbst mit Kürbis. Der Name geht wie bei der indischen Samosa auf das persische Sanbosag zurück. Die Tadschiken nennen sie Sambusa.",
-  "urrezept": "Ein Teig aus Mehl, Wasser und Salz wird dünn ausgerollt, mit Fett bestrichen und aufgerollt, damit er blättrig wird; Scheiben davon werden zu Kreisen ausgerollt, mit Fleisch und Zwiebeln gefüllt, zu Dreiecken geformt und an die Ofenwand geklebt.",
-  "heute": "Zu Hause im Backofen, oft mit Blätterteig. Es gibt viele Formen, von kleinen Dreiecken bis zu großen runden Somsa.",
-  "echt_tipps": ["Fleisch klein würfeln, nicht wolfen", "Ebenso viel Zwiebel wie Fleisch", "Mit Eigelb bestreichen und Schwarzkümmel oder Sesam darüberstreuen", "Sehr heiß backen – wie im Tandir"],
-  "beruehmte_versionen": [],
-  "zutaten": ["500|g|Weizenmehl", "250|ml|Wasser", "1|TL|Salz (Teig)", "80|g|weiche Butter (zum Bestreichen des Teigs)", "500|g|Lammschulter, in kleinen Würfeln", "400|g|Zwiebeln, fein gewürfelt", "1|TL|Kreuzkümmel", "1|TL|schwarzer Pfeffer", "1.5|TL|Salz (Füllung)", "1|Stück|Eigelb", "1|EL|Schwarzkümmel oder Sesam"],
-  "portionen": 6,
-  "schritte": [
-   "Mehl, Wasser und Salz zu einem festen Teig kneten und 30 Minuten ruhen lassen.",
-   "Teig sehr dünn zu einem großen Rechteck ausrollen, mit Butter bestreichen, fest aufrollen und 20 Minuten kalt stellen.",
-   "Fleisch, Zwiebeln, Kreuzkümmel, Pfeffer und Salz vermengen.",
-   "Backofen auf 230 °C vorheizen. Die Rolle in 12 Scheiben schneiden, jede mit der Schnittfläche nach oben zu einem Kreis von 12 cm ausrollen.",
-   "Füllung in die Mitte setzen, zu Dreiecken falten und gut verschließen. Mit der Naht nach unten aufs Blech setzen, mit Eigelb bestreichen und bestreuen.",
-   "25–30 Minuten goldbraun backen."
-  ],
-  "zeit_min": 90, "schwierigkeit": "mittel",
-  "quellen": ["Samsa (food) – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Samsa_(food)", "Uzbek cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Uzbek_cuisine"],
-  "weltberuehmt": false,
-  "weltberuehmt_grund": "In Zentralasien, Russland und der Türkei bekannt, auf anderen Kontinenten kaum."
- },
- {
-  "name": "Achichuk (Tomaten-Zwiebel-Salat zum Plov)",
-  "original": "Achchiq-chuchuk",
-  "kurz": "Hauchdünn geschnittene Tomaten und Zwiebeln mit Chili und Kräutern – der frische, scharfe Salat, der in Usbekistan zu jedem Plov gehört.",
-  "herkunft": "Achichuk (usbekisch Achchiq-chuchuk, etwa „scharf-süß“) ist ein einfacher Salat aus sehr dünn geschnittenen Tomaten und Zwiebeln, oft mit Chili und Kräutern. Er wird fast immer zu Plov serviert, weil seine Frische und Säure das fette Reisgericht ausgleichen. Am besten schmeckt er im Sommer mit sonnenreifen Tomaten aus den usbekischen Oasen.",
-  "urrezept": "Zwiebeln werden in hauchdünne Halbringe geschnitten, gesalzen und gewaschen, damit sie milder werden; dazu kommen dünne Tomatenscheiben, gehackte grüne Chili, Salz und Pfeffer und oft frisches Basilikum oder Koriander.",
-  "heute": "Manche geben Gurke oder Essig dazu; klassisch bleibt er ohne Öl.",
-  "echt_tipps": ["Zwiebeln hauchdünn schneiden, salzen, kneten und kurz abspülen – sie werden milder", "Nur reife, aromatische Tomaten", "Kein Öl – der Salat soll frisch und leicht sein", "Kurz vor dem Servieren anmachen"],
-  "beruehmte_versionen": [],
-  "zutaten": ["4|Stück|reife Tomaten", "1|Stück|große Zwiebel", "1|Stück|grüne Chili, fein gehackt", "1|TL|Salz", "0.5|TL|schwarzer Pfeffer", "1|Bund|Basilikum oder Koriandergrün, gehackt"],
-  "portionen": 4,
-  "schritte": [
-   "Zwiebel in hauchdünne Halbringe schneiden, mit einer Prise Salz kurz kneten, 5 Minuten ziehen lassen, kalt abspülen und gut abtropfen.",
-   "Tomaten halbieren und in sehr dünne Scheiben schneiden.",
-   "Tomaten, Zwiebeln und Chili mischen und mit Salz und Pfeffer würzen.",
-   "Mit Kräutern bestreuen und sofort zu Plov servieren."
-  ],
-  "zeit_min": 15, "schwierigkeit": "leicht",
-  "quellen": ["Uzbek cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Uzbek_cuisine"],
-  "weltberuehmt": false,
-  "weltberuehmt_grund": "Außerhalb Zentralasiens kaum bekannt."
- }
-],
-"weltberuehmt_vorhandene": []
+ "korrekturen": [
+  {
+   "gericht": "Plov (Reis mit Lamm und Karotten)",
+   "feld": "kurz",
+   "alt": "(kein Hinweis auf die deutschen und internationalen Namen)",
+   "neu": "Satz ergänzen: „Im Deutschen auch „Pilaw“, international „Pilaf“; die Familie reicht von der Türkei bis Indien.“",
+   "grund": "Namens-Beinote: Unter Pilaw/Pilaf kennen die meisten Menschen außerhalb Zentralasiens das Gericht.",
+   "quelle": "https://de.wikipedia.org/wiki/Pilaw"
+  }
+ ],
+ "neue_gerichte": [
+  {
+   "name": "Shurpa (Hammelsuppe mit großen Gemüsestücken)",
+   "original": "Shoʻrva / Shurpa",
+   "kurz": "Eine klare, kräftige Suppe aus fettem Hammelfleisch mit großen Stücken Karotten, Kartoffeln, Zwiebeln und Paprika, mit frischen Kräutern bestreut.",
+   "herkunft": "Shurpa (usbekisch Shoʻrva) gehört neben Plov, Lagman und Norin zu den wichtigsten Gerichten Usbekistans. Der Name ist mit dem persischen Wort für Suppe (Shorba) verwandt, und ähnliche Suppen gibt es vom Balkan bis nach Indien. Die usbekische Art ist eine klare Brühe aus großen, fetten Hammelstücken mit grob geschnittenem Gemüse, die lange und sanft köchelt; häufig gibt es sie nach Festen, an kalten Tagen oder als kräftigende Mahlzeit.",
+   "urrezept": "Hammelfleisch mit Knochen wird in kaltem Wasser aufgesetzt, sorgfältig abgeschäumt und langsam gekocht. Nach und nach kommen ganze oder grob geschnittene Zwiebeln, Karotten, Paprika, Tomaten und Kartoffeln dazu; gewürzt wird mit Salz, Kreuzkümmel und Pfeffer, zum Schluss mit Dill, Koriander und Basilikum.",
+   "heute": "Es gibt auch Varianten, bei denen Fleisch und Gemüse zuerst angebraten werden; mit Kichererbsen wird die Suppe besonders sättigend.",
+   "echt_tipps": [
+    "Fleisch in kaltem Wasser aufsetzen und gründlich abschäumen, dann bleibt die Brühe klar",
+    "Nur ganz sanft köcheln lassen",
+    "Gemüse in großen Stücken – es soll nicht zerfallen",
+    "Frische Kräuter erst in der Schale darüberstreuen"
+   ],
+   "beruehmte_versionen": [],
+   "zutaten": [
+    "1|kg|Hammel- oder Lammfleisch mit Knochen (Schulter, Rippe)",
+    "3|l|Wasser",
+    "2|Stück|Zwiebeln, geviertelt",
+    "3|Stück|Karotten, in großen Stücken",
+    "1|Stück|rote Paprika, in großen Stücken",
+    "2|Stück|Tomaten, geviertelt",
+    "4|Stück|Kartoffeln, halbiert",
+    "1|TL|Kreuzkümmel",
+    "1|TL|schwarzer Pfeffer",
+    "2.5|TL|Salz",
+    "1|Bund|Dill und Koriander, gehackt"
+   ],
+   "portionen": 6,
+   "schritte": [
+    "Fleisch mit kaltem Wasser aufsetzen, langsam erhitzen und den Schaum gründlich abschöpfen.",
+    "Zwiebeln zugeben und bei kleinster Hitze 90 Minuten sanft köcheln.",
+    "Karotten, Paprika und Tomaten zugeben und 20 Minuten weiterköcheln.",
+    "Kartoffeln, Kreuzkümmel, Pfeffer und Salz zugeben und 25 Minuten garen, bis die Kartoffeln weich sind.",
+    "Fleisch vom Knochen lösen, auf Schalen verteilen, mit Brühe und Gemüse auffüllen und mit Kräutern bestreuen. Dazu Fladenbrot."
+   ],
+   "zeit_min": 160,
+   "schwierigkeit": "leicht",
+   "quellen": [
+    "Uzbek cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Uzbek_cuisine",
+    "Chorba (Shurpa) – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Chorba"
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "In Zentralasien, dem Kaukasus und Russland bekannt, sonst kaum."
+  },
+  {
+   "name": "Somsa (Fleischtaschen aus dem Tandir)",
+   "original": "Somsa (сомса)",
+   "kurz": "Knusprige, blättrige Teigtaschen mit Lammfleisch und Zwiebeln, an die Wand des Lehmofens geklebt und gebacken – das Straßenessen von Taschkent bis Samarkand.",
+   "herkunft": "Somsa sind gebackene Teigtaschen, die in ganz Zentralasien verbreitet sind und in Usbekistan an fast jeder Ecke frisch aus dem Tandir, dem Lehmofen, verkauft werden. Gefüllt sind sie meist mit gewürfeltem Hammelfleisch, Zwiebeln und Fett, gewürzt mit Kreuzkümmel und Pfeffer; im Frühjahr gibt es Somsa mit Kräutern, im Herbst mit Kürbis. Der Name geht wie bei der indischen Samosa auf das persische Sanbosag zurück. Die Tadschiken nennen sie Sambusa.",
+   "urrezept": "Ein Teig aus Mehl, Wasser und Salz wird dünn ausgerollt, mit Fett bestrichen und aufgerollt, damit er blättrig wird; Scheiben davon werden zu Kreisen ausgerollt, mit Fleisch und Zwiebeln gefüllt, zu Dreiecken geformt und an die Ofenwand geklebt.",
+   "heute": "Zu Hause im Backofen, oft mit Blätterteig. Es gibt viele Formen, von kleinen Dreiecken bis zu großen runden Somsa.",
+   "echt_tipps": [
+    "Fleisch klein würfeln, nicht wolfen",
+    "Ebenso viel Zwiebel wie Fleisch",
+    "Mit Eigelb bestreichen und Schwarzkümmel oder Sesam darüberstreuen",
+    "Sehr heiß backen – wie im Tandir"
+   ],
+   "beruehmte_versionen": [],
+   "zutaten": [
+    "500|g|Weizenmehl",
+    "250|ml|Wasser",
+    "1|TL|Salz (Teig)",
+    "80|g|weiche Butter (zum Bestreichen des Teigs)",
+    "500|g|Lammschulter, in kleinen Würfeln",
+    "400|g|Zwiebeln, fein gewürfelt",
+    "1|TL|Kreuzkümmel",
+    "1|TL|schwarzer Pfeffer",
+    "1.5|TL|Salz (Füllung)",
+    "1|Stück|Eigelb",
+    "1|EL|Schwarzkümmel oder Sesam"
+   ],
+   "portionen": 6,
+   "schritte": [
+    "Mehl, Wasser und Salz zu einem festen Teig kneten und 30 Minuten ruhen lassen.",
+    "Teig sehr dünn zu einem großen Rechteck ausrollen, mit Butter bestreichen, fest aufrollen und 20 Minuten kalt stellen.",
+    "Fleisch, Zwiebeln, Kreuzkümmel, Pfeffer und Salz vermengen.",
+    "Backofen auf 230 °C vorheizen. Die Rolle in 12 Scheiben schneiden, jede mit der Schnittfläche nach oben zu einem Kreis von 12 cm ausrollen.",
+    "Füllung in die Mitte setzen, zu Dreiecken falten und gut verschließen. Mit der Naht nach unten aufs Blech setzen, mit Eigelb bestreichen und bestreuen.",
+    "25–30 Minuten goldbraun backen."
+   ],
+   "zeit_min": 90,
+   "schwierigkeit": "mittel",
+   "quellen": [
+    "Samsa (food) – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Samsa_(food)",
+    "Uzbek cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Uzbek_cuisine"
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "In Zentralasien, Russland und der Türkei bekannt, auf anderen Kontinenten kaum."
+  },
+  {
+   "name": "Dimlama (im eigenen Saft geschmortes Fleisch mit Gemüse)",
+   "original": "Dimlama",
+   "kurz": "Lamm, Zwiebeln, Kartoffeln, Karotten, Paprika, Tomaten und Kohl in Schichten im geschlossenen Kessel gegart – ganz ohne Wasser, nur im eigenen Saft.",
+   "herkunft": "Dimlama ist ein Schmorgericht der usbekischen Küche, das zu den klassischen Hauptgerichten neben Plov und Lagman zählt. Fleisch und Gemüse werden roh in Schichten in den Kasan, den gusseisernen Kessel, gelegt und bei kleiner Hitze unter einem schweren Deckel gegart, sodass sie im eigenen Saft schmoren. Gekocht wird es vor allem im Spätsommer und Herbst, wenn es reichlich Gemüse gibt, und gern auch im Freien über dem Feuer.",
+   "urrezept": "Fettes Hammelfleisch kommt mit etwas Fett unten in den Kessel, darüber Schichten aus Zwiebeln, Karotten, Kartoffeln, Paprika, Tomaten, Auberginen oder Quitten und zum Schluss Kohlblätter als Deckel; jede Schicht wird mit Salz, Kreuzkümmel und Pfeffer gewürzt, dann gart alles zugedeckt langsam.",
+   "heute": "Häufig mit Rindfleisch und im Schmortopf im Backofen; das Gemüse richtet sich nach der Jahreszeit.",
+   "echt_tipps": [
+    "Kein Wasser zugeben – das Gemüse gibt genug Saft",
+    "Jede Schicht einzeln würzen",
+    "Mit ganzen Kohlblättern abdecken, sie halten den Dampf im Topf",
+    "Den Deckel möglichst nicht öffnen"
+   ],
+   "beruehmte_versionen": [],
+   "zutaten": [
+    "800|g|Lammschulter oder Rindfleisch, in großen Würfeln",
+    "2|EL|Öl oder Lammfett",
+    "3|Stück|Zwiebeln, in Ringen",
+    "3|Stück|Karotten, in dicken Scheiben",
+    "5|Stück|Kartoffeln, halbiert",
+    "2|Stück|Paprika, in Streifen",
+    "3|Stück|Tomaten, in Scheiben",
+    "1|Stück|Aubergine, in Scheiben (nach Wunsch)",
+    "6|Stück|große Weißkohlblätter",
+    "1|Stück|Knoblauchknolle, ganz",
+    "2|TL|Kreuzkümmel",
+    "1|TL|schwarzer Pfeffer",
+    "2.5|TL|Salz",
+    "1|Bund|Dill und Koriander, gehackt"
+   ],
+   "portionen": 6,
+   "schritte": [
+    "Öl in einem schweren Schmortopf erhitzen und das Fleisch 5 Minuten rundum anbraten; mit Salz, Kreuzkümmel und Pfeffer würzen.",
+    "Zwiebeln über das Fleisch legen, dann Karotten, Kartoffeln, Paprika, Aubergine und Tomaten in Schichten darauf verteilen und jede Schicht leicht würzen.",
+    "Knoblauchknolle in die Mitte stecken und alles mit den Kohlblättern abdecken.",
+    "Deckel fest aufsetzen und bei kleinster Hitze 90 Minuten garen, ohne zu öffnen.",
+    "Kohlblätter abnehmen, Gemüse und Fleisch auf eine Platte heben, mit dem Saft begießen und mit Kräutern bestreuen."
+   ],
+   "zeit_min": 110,
+   "schwierigkeit": "leicht",
+   "quellen": [
+    "Uzbek cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Uzbek_cuisine",
+    "Dimlama – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Dimlama"
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "Außerhalb Zentralasiens und Russlands kaum bekannt."
+  }
+ ],
+ "weltberuehmt_vorhandene": []
 }

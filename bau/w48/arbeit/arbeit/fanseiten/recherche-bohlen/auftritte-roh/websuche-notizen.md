@@ -30,3 +30,7 @@
 - 1995: MDR DanceHouse Leipzig 1.10.1995 (setlist.fm/setlist/blue-system/1995/mdr-dancehouse-leipzig-germany-2b51b40e.html)
 - 1997: Kremlpalast Moskau 8.3.1997; 1998: Tallinn Eesti Näitused 21.3.1998 (setlist.fm/setlist/blue-system/1998/eesti-naitused-tallinn-estonia-43c7fbf7.html); Moskau 1998 (setlist.fm)
 - TV: Formel Eins München 7.4.1988 (setlist.fm); ZDF-Hitparade 15.6.1988 (setlist.fm/setlist/blue-system/1988/zdf-hitparade-berlin-germany-2b51b4e2.html); Ihr Einsatz bitte Berlin 21.2.1990; ZDF-Fernsehgarten 9.9.1990; Nimm dir Zeit 7.9.1991; Der große Preis 21.11.1991; Musik liegt in der Luft 15.2.1992; ARD-Wunschkonzert 7.5.1992; ZDF Länderjournal 14.5.1992
+## Fan-Listen (modern-talking.ru Forum "Концертография Blue System 1988-1998" p=268475; dieterbohlen2010.narod.ru/various/bs_live.htm) – nur Suchauszüge
+- 1990: nach UdSSR-Tour 7 Konzerte in der DDR (oocities.org/dieterbohlen_web/biography3.html); Leipziger Tanzhouse-Festival 29.06.1990 (narod) bzw. 21.07.1990 (Forum/oocities, 60.000); Magdeburg Freilichtbühne Kirschweg 21.07.1990 (narod); Kaunas 15.9.1990 (setlist); Berlin "Start ins Glück" 25.8.1990; Elf 99 25.8.1990
+- 1991: Knappensee 21.07.1991 (Forum)
+- 1993 "Backstreet Dreams"-Tour (Forum/narod): Cottbus 06.05.; Altenburg 19.05.; Dülmen 02.07.; Essen 09.07.; Castrop-Rauxel 18.09.; Lauchhammer 25.09.; Rostock 26.09.; Magdeburg 28.10.; Erfurt 29.10.; Berlin 30.10.; Leipzig 31.10.; Cottbus 03.11.; Wismar 05.11.; Freiberg 06.11.; dazu Bonn, Köln

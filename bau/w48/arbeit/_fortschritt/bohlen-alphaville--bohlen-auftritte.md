@@ -12,3 +12,4 @@ Ziel: $S/arbeit/fanseiten/recherche-bohlen/bohlen-auftritte.json
 - WebSearch-Funde: Cheri Cheri Lady Tour 2027 (Berlin 21.5., Oberhausen 22.5., München Circus Krone 26.5., Hamburg 28.5.?, Magdeburg 29.5.); 2026 Open Airs Nordhorn 15.8., Wiesmoor 21.8., Halle Peißnitzinsel 10.7., Bochum RuhrCongress 10.10.2026 (abgesagt?); MT setlist.fm St. Petersburg 23.10.2002, Berlin Wuhlheide 21.6.2003; BS concertarchives Sopot 19.8.1989.
 - 4. WebSearch-Rohfunde gesichert: auftritte-roh/websuche-notizen.md. Nächster: BS UdSSR 1989/90, MT 1987/2002/2003 Details, Staubelsbad-Suche, dann JSON bauen (werkzeug-auftritte/bau.py).
 - 5. BS-Ost/UdSSR-Funde in websuche-notizen.md ergänzt. Nächster: Staubelsbad weiter (Forum-Liste 1990/91/93/94), MT 1985-87 TV, dann bau.py
+- 6. 1990/91/93-Fanlisten in websuche-notizen.md. Nächster: Staubelsbad-Lautsuche, dann bau.py

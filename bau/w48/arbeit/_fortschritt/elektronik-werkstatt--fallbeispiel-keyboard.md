@@ -13,3 +13,4 @@ Rohnotizen: arbeit/elektronik/daten/fallbeispiele_roh/
 
 Nächster Schritt: 3 Kurzfälle recherchieren (Synth-Display z.B. Korg M1/Roland D-50, Kassettendeck ohne Ton, NES 72-Pin-Wackelkontakt), dann JSON-Baustein schreiben.
 Nächster Schritt: Baustein _bau/f1_fallbeispiele.py schreiben -> daten/fallbeispiele.json, mit python3 prüfen (Verweise auf reparatur.json-ids baeume/fehler/sicherheit).
+- Baustein-Plan: _bau/f0_quellen.py (Quellen) -> _f0.json; _bau/f1_hauptfall.py -> _f1.json; _bau/f2_kurzfaelle.py -> _f2.json; _bau/f9_zusammen.py -> fallbeispiele.json
