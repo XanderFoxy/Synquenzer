@@ -1,0 +1,270 @@
+{
+ "stand": "2026-11-29",
+ "auftrag": "Xander sucht eine illustrierte Ratgeber-Reihe aus seiner Kindheit: viele Bände, Anleitungen fürs praktische Leben (bauen, Erste Hilfe, von A nach B kommen), Figuren vereinfacht wie Vektor- oder Comicgrafik, Gefühl wie das Schlaue Buch vom Fähnlein Fieselschweif, Titel vielleicht mit „1000 Tricks“, „Wie geht das?“ oder „Was ist das?“.",
+ "grundlage": [
+  "daten/buecher-kiosk.json",
+  "daten/buecher-piktogramm.json",
+  "daten/buecher-wissensreihen.json"
+ ],
+ "ergebnis_kurz": "Kein Kandidat ist sicher. Neu bestätigt: Die Tick-Trick-Track-Reihe von Schneider hat mindestens vier Bände (1995 bis etwa 1999). Damit liegt sie jetzt vorn, weil es richtige Bücher sind. Danach kommen die Micky-Maus-Sammelreihe vom Kiosk (Karten im Ordner) und das Worst-Case-Handbuch, das die Strichmännchen-Menschen am besten trifft.",
+ "top": [
+  {
+   "rang": 1,
+   "reihe": "„Schlaue Tips und Tricks mit Tick, Trick & Track“ (Schneider-Buch), mindestens 4 Bände",
+   "verlag": "Egmont Schneider, München (Disney-Lizenz). Bd. 3 gezeichnet von Fernando Güell",
+   "jahre": "Bd. 1: 1995 (Händlerangabe), Bd. 2: 1997, Bd. 3: 1998 (Bibliothekskatalog), Bd. 4: Jahr nicht belegt (vermutlich um 1999)",
+   "baende_isbn": [
+    "Bd. 1: 978-3-505-10233-2",
+    "Bd. 2: 978-3-505-10458-9",
+    "Bd. 3: 978-3-505-10782-5",
+    "Bd. 4: 978-3-505-11191-4"
+   ],
+   "warum_das_es_sein_koennte": "Richtige Bücher, eine Reihe mit mehreren Bänden, Tipps und Tricks mit Tick, Trick und Track – also genau das Fähnlein-Fieselschweif-Gefühl. Die Zeit passt zur Kindheit in den 90ern. Laut Shoptext geht es um Natur, Technik und Handwerk (nicht am Buch geprüft).",
+   "was_nicht_passt": "Gezeichnet sind Disney-Enten, keine glatten „vektorisierten“ Menschen. Kein „1000“ im Titel. Eher Buchhandel oder Kaufhaus als Kiosk. Ob Erste Hilfe drin ist, ist nicht belegt.",
+   "coverseite_link": "https://www.booklooker.de/B%C3%BCcher/Walt-Disney+Schlaue-Tips-und-Tricks-mit-Tick-Trick-Track/isbn/9783505104589/a",
+   "gebraucht_suchlinks": [
+    {
+     "seite": "booklooker",
+     "url": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Schlaue+Tips+und+Tricks+Tick+Trick+Track"
+    },
+    {
+     "seite": "ZVAB",
+     "url": "https://www.zvab.com/servlet/SearchResults?kn=Schlaue+Tips+und+Tricks+Tick+Trick+Track"
+    },
+    {
+     "seite": "Kleinanzeigen",
+     "url": "https://www.kleinanzeigen.de/s-schlaue-tips-und-tricks-tick-trick-track/k0"
+    },
+    {
+     "seite": "Medimops",
+     "url": "https://www.medimops.de/produkte-C0/?fcIsSearch=1&searchparam=Schlaue+Tips+und+Tricks+Tick+Trick+Track"
+    }
+   ],
+   "quellen": [
+    {
+     "titel": "Deutsche Digitale Bibliothek: Bd. 3 (1998, 156 S., Ill. Fernando Güell)",
+     "url": "https://www.deutsche-digitale-bibliothek.de/item/5YY6WGFS3LP6HX4IIJOQIR34WUXEI2ER"
+    },
+    {
+     "titel": "Amazon.de: Bd. 2 (Übers. Andreas Kümmerle)",
+     "url": "https://www.amazon.de/Schlaue-Tipps-Tricks-Trick-Track/dp/3505104582"
+    },
+    {
+     "titel": "Amazon.de: Bd. 4",
+     "url": "https://www.amazon.de/-/en/Schlaue-Tips-Tricks-Trick-Track/dp/3505111910"
+    },
+    {
+     "titel": "AbeBooks: Bd. 1 (Egmont Schneider 1995)",
+     "url": "https://www.abebooks.com/9783505102332/Schlaue-Tipps-Tricks-Tick-Trick-3505102334/plp"
+    },
+    {
+     "titel": "booklooker: Bd. 2 (1997)",
+     "url": "https://www.booklooker.de/B%C3%BCcher/Walt-Disney+Schlaue-Tips-und-Tricks-mit-Tick-Trick-Track/isbn/9783505104589/a"
+    }
+   ],
+   "sicherheit": "Bände und ISBN aus Katalog- und Händlerangaben, Prüfziffern stimmen. Jahr von Bd. 1 könnte ein Platzhalter des Händlers sein, Bd. 4 ohne Jahr. Innenseiten nicht gesehen."
+  },
+  {
+   "rang": 2,
+   "reihe": "Micky-Maus-Magazin: Sammelreihe „Das schlaue Buch“ (Karten für einen Sammelordner)",
+   "verlag": "Egmont Ehapa (Beilage zur wöchentlichen Micky Maus)",
+   "jahre": "1. Serie Hefte 27/1994–24/1996, „Survival“ 24/1997–5/1998 (eigener Ordner), „Detektive – Das Handbuch“ 12–23/1998, „Das schlaue Buch 2000“ 12–28/2000, „Das neue schlaue Buch“ 18/2001–31/2001",
+   "warum_das_es_sein_koennte": "Lag am Kiosk im Micky-Maus-Heft, trägt direkt den Namen des Schlauen Buchs und lief über sieben Jahre in mehreren Serien, eine davon nur Survival. Leicht mitzunehmen – passt zu „immer geklaut“.",
+   "was_nicht_passt": "Es waren Karten bzw. Ausschneideseiten im Ordner, keine Bücher. Wie sie gezeichnet waren, steht in keiner gefundenen Quelle.",
+   "coverseite_link": "https://www.kleinanzeigen.de/s-micky-maus-schlaue-buch-sammelordner/k0",
+   "gebraucht_suchlinks": [
+    {
+     "seite": "booklooker",
+     "url": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Micky+Maus+schlaue+Buch+Sammelordner"
+    },
+    {
+     "seite": "ZVAB",
+     "url": "https://www.zvab.com/servlet/SearchResults?kn=Micky+Maus+schlaue+Buch+Sammelordner"
+    },
+    {
+     "seite": "Kleinanzeigen",
+     "url": "https://www.kleinanzeigen.de/s-micky-maus-schlaue-buch-sammelordner/k0"
+    },
+    {
+     "seite": "Medimops",
+     "url": "https://www.medimops.de/produkte-C0/?fcIsSearch=1&searchparam=Micky+Maus+schlaue+Buch+Sammelordner"
+    }
+   ],
+   "quellen": [
+    {
+     "titel": "Wikipedia: Micky Maus (Zeitschrift), Tabelle der Sammelkarten-Serien",
+     "url": "https://de.wikipedia.org/wiki/Micky_Maus_(Zeitschrift)#Sammelkarten"
+    },
+    {
+     "titel": "Wikipedia: Das Schlaue Buch",
+     "url": "https://de.wikipedia.org/wiki/Das_Schlaue_Buch"
+    }
+   ],
+   "sicherheit": "Serien und Heftnummern laut Wikipedia bestätigt. Zeichenstil und Themen der Karten nicht belegt."
+  },
+  {
+   "rang": 3,
+   "reihe": "Worst-Case-Szenario-Survival-Handbuch (Joshua Piven, David Borgenicht)",
+   "verlag": "Original Chronicle Books (USA), Zeichnungen Brenda Brown. Deutsch: Ullstein, Neuausgabe arsEdition 2020",
+   "jahre": "Original 1999. Deutsche Ullstein-Ausgabe um 2000/2002 (Jahr und ISBN widersprechen sich in den Vorrecherchen, nicht bestätigt). arsEdition 2020 (ISBN 978-3-8458-3334-7, 272 S.)",
+   "warum_das_es_sein_koennte": "Trifft die „vektorisierten“ Menschen am besten: schlichte, gesichtslose Figuren wie auf der Sicherheitskarte im Flugzeug, die Schritt für Schritt zeigen, was im Notfall zu tun ist. Viele Folgebände.",
+   "was_nicht_passt": "Für Erwachsene geschrieben, auf Deutsch erst ab etwa 2000 und nur wenige Bände, nicht vom Kiosk. Kein Bezug zu Tick, Trick und Track.",
+   "coverseite_link": "https://www.ebay.de/p/7042134240",
+   "gebraucht_suchlinks": [
+    {
+     "seite": "booklooker",
+     "url": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Worst-Case-Szenario+Survival+Handbuch"
+    },
+    {
+     "seite": "ZVAB",
+     "url": "https://www.zvab.com/servlet/SearchResults?kn=Worst-Case-Szenario+Survival+Handbuch"
+    },
+    {
+     "seite": "Kleinanzeigen",
+     "url": "https://www.kleinanzeigen.de/s-worst-case-szenario-survival-handbuch/k0"
+    },
+    {
+     "seite": "Medimops",
+     "url": "https://www.medimops.de/produkte-C0/?fcIsSearch=1&searchparam=Worst-Case-Szenario+Survival+Handbuch"
+    }
+   ],
+   "quellen": [
+    {
+     "titel": "Wikipedia (en): Worst-Case Scenario series",
+     "url": "https://en.wikipedia.org/wiki/Worst-Case_Scenario_series"
+    },
+    {
+     "titel": "LovelyBooks: deutscher Titel „Das Worst-Case-Szenario-Survival-Handbuch: Überleben in Extremsituationen“",
+     "url": "https://www.lovelybooks.de/autor/Joshua-Piven/Das-Worst-Case-Szenario-Survival-Handbuch-2319050674-w/"
+    },
+    {
+     "titel": "eBay-Produktseite arsEdition 2020",
+     "url": "https://www.ebay.de/p/7042134240"
+    }
+   ],
+   "sicherheit": "Reihe und Stil gut belegt. Die deutsche Erstausgabe (Jahr, ISBN) ist nicht bestätigt."
+  },
+  {
+   "rang": 4,
+   "reihe": "Unipart-Verlag: Bücher nach Art des Schlauen Buchs",
+   "verlag": "Unipart-Verlag",
+   "jahre": "um 1990",
+   "warum_das_es_sein_koennte": "Laut Wikipedia mehrere Bücher mit Survival-Tipps, kurzem Allgemeinwissen und Comic-Zeichnungen, ausdrücklich nach dem Vorbild des Schlauen Buchs – passt zu Inhalt und Zeit.",
+   "was_nicht_passt": "Im Netz fast nicht dokumentiert: nur ein Titel bekannt („Das geheime Buch für drinnen und draußen“, ISBN 978-3-8122-3173-2), kein Coverfoto gefunden, Vertrieb unbekannt.",
+   "coverseite_link": "https://www.zvab.com/servlet/SearchResults?kn=9783812231732",
+   "gebraucht_suchlinks": [
+    {
+     "seite": "booklooker",
+     "url": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Das+geheime+Buch+f%C3%BCr+drinnen+und+drau%C3%9Fen"
+    },
+    {
+     "seite": "ZVAB",
+     "url": "https://www.zvab.com/servlet/SearchResults?kn=Das+geheime+Buch+f%C3%BCr+drinnen+und+drau%C3%9Fen"
+    },
+    {
+     "seite": "Kleinanzeigen",
+     "url": "https://www.kleinanzeigen.de/s-das-geheime-buch-f%C3%BCr-drinnen-und-drau%C3%9Fen/k0"
+    },
+    {
+     "seite": "Medimops",
+     "url": "https://www.medimops.de/produkte-C0/?fcIsSearch=1&searchparam=Das+geheime+Buch+f%C3%BCr+drinnen+und+drau%C3%9Fen"
+    }
+   ],
+   "quellen": [
+    {
+     "titel": "Wikipedia: Das Schlaue Buch",
+     "url": "https://de.wikipedia.org/wiki/Das_Schlaue_Buch"
+    }
+   ],
+   "sicherheit": "Nur eine Quelle (Wikipedia). Gezielte Suche fand keinen weiteren Beleg."
+  },
+  {
+   "rang": 5,
+   "reihe": "Loewe-Kinderbücher mit „1000“ im Titel",
+   "verlag": "Loewe, Bindlach (Trickkiste auch als Ravensburger Lizenzausgabe)",
+   "jahre": "„Das Buch der 1000 Tricks und Rätsel“ (Nikolaus Lenz, 349 S.) vermutlich 1992 (Katalogtreffer, Titel dort nicht sichtbar). „Trickkiste: 1000 Langeweile-Killer-Tips“ ohne belegtes Jahr (alte Schreibung „Tips“, also vor etwa 2000)",
+   "warum_das_es_sein_koennte": "Einziger Treffer mit „1000“ im Titel und dicke Bücher voller Tricks – passt zur Erinnerung an „viele tausend Tricks“.",
+   "was_nicht_passt": "Eher Rätsel, Zaubertricks und Beschäftigung als Anleitungen fürs Leben oder Erste Hilfe. Zeichenstil nicht belegt, keine feste Reihe belegt.",
+   "coverseite_link": "https://www.ebay.de/p/1506190108",
+   "gebraucht_suchlinks": [
+    {
+     "seite": "booklooker",
+     "url": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Buch+der+1000+Tricks+und+R%C3%A4tsel"
+    },
+    {
+     "seite": "ZVAB",
+     "url": "https://www.zvab.com/servlet/SearchResults?kn=Buch+der+1000+Tricks+und+R%C3%A4tsel"
+    },
+    {
+     "seite": "Kleinanzeigen",
+     "url": "https://www.kleinanzeigen.de/s-buch-der-1000-tricks-und-r%C3%A4tsel/k0"
+    },
+    {
+     "seite": "Medimops",
+     "url": "https://www.medimops.de/produkte-C0/?fcIsSearch=1&searchparam=Buch+der+1000+Tricks+und+R%C3%A4tsel"
+    }
+   ],
+   "quellen": [
+    {
+     "titel": "Deutsche Digitale Bibliothek: Trickkiste – 1000 Langeweile-Killer-Tips",
+     "url": "https://www.deutsche-digitale-bibliothek.de/item/JOFLJLV6DSZOU7TKZHIGK65EVY6SC3Q7"
+    },
+    {
+     "titel": "eBay-Produktseite: Das Buch der 1000 Tricks und Rätsel",
+     "url": "https://www.ebay.de/p/1506190108"
+    }
+   ],
+   "isbn": [
+    "978-3-7855-2749-8 (1000 Tricks und Rätsel)",
+    "978-3-473-51819-7 (Trickkiste)"
+   ],
+   "sicherheit": "Titel und ISBN belegt, Jahr unsicher, Stil ungeprüft."
+  }
+ ],
+ "frage_an_xander": "Waren auf den Bildern die Enten Tick, Trick und Track – oder glatte, gesichtslose Menschen wie auf Hinweisschildern?",
+ "frage_trennt": "Enten: Rang 1 (Bücher) oder Rang 2 (Karten vom Kiosk). Menschen: Rang 3, 4 oder eine der weiteren Reihen. Danach als zweite Frage: Buch oder Karten im Ordner?",
+ "weitere": [
+  {
+   "reihe": "Benny Blu (Kinderleicht Wissen Verlag)",
+   "jahre": "ab 2004",
+   "kurz": "Billige Mini-Sachhefte, über 130 Titel, auch „Erste Hilfe“. Aber spät und eher für Kleinere; Kiosk nicht belegt."
+  },
+  {
+   "reihe": "„Ich kann alles! Das Handbuch für Jungs“ (Fischer, aus „The Boys' Book“, Zeichnungen Niki Catlow)",
+   "jahre": "2007",
+   "kurz": "Lauter Anleitungen mit einfachen Figuren, aber für eine Kindheit in den 90ern zu spät."
+  },
+  {
+   "reihe": "Tessloff „Wer?, Was?, Wann?, Wie?, Wo?“",
+   "jahre": "um 1995",
+   "kurz": "Titel ähnelt der Erinnerung, aber nur Fragen und Antworten, keine Anleitungen."
+  },
+  {
+   "reihe": "SAS Survival Handbook (Heyne)",
+   "jahre": "deutsch 1987",
+   "kurz": "Strichzeichnungen, Anleitungen und Erste Hilfe, aber für Erwachsene."
+  },
+  {
+   "reihe": "„Erste Hilfe für Kinder – Ein Hosentaschenbüchlein für den Notfall“ (Coppenrath)",
+   "jahre": "1990",
+   "kurz": "Kleines Bilderbuch zu 15 Notfällen; Einzeltitel, keine Reihe. ISBN 978-3-88547-656-6.",
+   "quelle": "https://diebuchsuche.de/buch-9783885476566.html"
+  },
+  {
+   "reihe": "Yps",
+   "jahre": "1975–2000",
+   "kurz": "Kiosk-Heft mit Gimmick und Comics, aber Heft statt Ratgeberbuch."
+  },
+  {
+   "reihe": "Das schlaue Buch – Die Geheimnisse des Fähnlein Fieselschweif (Egmont Comic Collection)",
+   "jahre": "2016",
+   "kurz": "Sammelband, zu spät für die Kindheit, gut als heutiger Ersatz. ISBN 978-3-7704-3869-3."
+  },
+  {
+   "reihe": "Dangerous Book for Boys (cbj)",
+   "jahre": "2007",
+   "kurz": "Anleitungsbuch im Retro-Stil, zu spät."
+  }
+ ],
+ "grenzen": "Die Kataloge der Nationalbibliothek und isbn.de waren aus dieser Sitzung nicht erreichbar, Angaben stammen aus Suchtreffern und Wikipedia. Innenseiten und Zeichenstile sind nicht selbst gesehen. Die Gebraucht-Links sind Suchanfragen, keine geprüften Angebote. Cover nur ansehen, nicht kopieren."
+}

@@ -156,9 +156,720 @@
       },
       {
        "k": "Deutsche Namen",
-       "v": "Liz hieß in älteren deutschen Übersetzungen „Bea“, Reba manchmal „Erna“, der Gauner Honest Harry heißt „Erwin Ehrlich“, Garfields Zierpuppe Stretch „Schnippi“."
+       "v": "Liz hieß in älteren deutschen Übersetzungen „Bea“, Reba manchmal „Erna“, der Gauner Honest Harry heißt „Erwin Ehrlich“, sein Gummi-Gockel Stretch „Schnippi“."
       }
      ]
+    }
+   ]
+  },
+  {
+   "id": "strips",
+   "titel": "Strips & Bilder",
+   "kurz": "Strip des Tages, Ur-Strips, Fotos",
+   "symbol": "zeitung",
+   "bloecke": [
+    {
+     "typ": "strip",
+     "id": "strips-1",
+     "q": [
+      6
+     ],
+     "titel": "Heute in der Zeitung",
+     "ueber": "Strip des Tages",
+     "text": "Jeden Tag erscheint ein neuer Garfield-Strip. Öffne den von heute, lass den Zufall einen aus fast 50 Jahren ziehen oder such deinen Geburtstag heraus.",
+     "hinweis": "Die Strips öffnen sich im offiziellen Archiv (GoComics). Die letzten 14 Tage sind dort frei, mit kostenlosem Konto 30 Tage; ältere Strips seit April 2025 nur mit Premium-Mitgliedschaft.",
+     "basis": "https://www.gocomics.com/garfield/",
+     "start": "1978-06-19"
+    },
+    {
+     "typ": "text",
+     "id": "strips-2",
+     "titel": "Garfield, wie ihn kaum jemand kennt",
+     "text": "Bevor Garfield 1978 in die großen Zeitungen kam, zeichnete Jim Davis ab dem 8. Januar 1976 einen Wochenstrip für die Lokalzeitung „Pendleton Times“ in Indiana – zuerst „Jon“ genannt, ab September 1977 „Garfield“. Diese frühen Strips erschienen ohne Copyright-Vermerk und sind deshalb in den USA gemeinfrei. Darum darf diese Seite sie zeigen: Hier siehst du Garfield, wie ihn kaum jemand kennt – noch dünner, noch auf vier Pfoten.",
+     "q": [
+      2,
+      1
+     ]
+    },
+    {
+     "typ": "streifen",
+     "id": "strips-3",
+     "titel": "Garfield vor Garfield: die Ur-Strips 1976–78",
+     "intro": "90 gemeinfreie Wochenstrips aus der Pendleton Times – blättern, Zufall ziehen, antippen zum Vergrößern.",
+     "quelle_text": "Zeichnung: Jim Davis · gemeinfrei (in den USA ohne Copyright-Vermerk erschienen)",
+     "eintraege": [
+      [
+       "1976-01-08",
+       "J",
+       "5/5d",
+       4856,
+       1506
+      ],
+      [
+       "1976-01-15",
+       "J",
+       "a/ab",
+       5067,
+       1550
+      ],
+      [
+       "1976-01-22",
+       "J",
+       "0/0f",
+       4842,
+       1476
+      ],
+      [
+       "1976-01-29",
+       "J",
+       "3/39",
+       4102,
+       1276
+      ],
+      [
+       "1976-02-05",
+       "J",
+       "8/86",
+       4233,
+       1321
+      ],
+      [
+       "1976-02-12",
+       "J",
+       "a/ac",
+       4042,
+       1261
+      ],
+      [
+       "1976-02-19",
+       "J",
+       "d/d3",
+       4165,
+       1289
+      ],
+      [
+       "1976-03-18",
+       "J",
+       "a/a7",
+       4932,
+       1518
+      ],
+      [
+       "1976-03-25",
+       "J",
+       "9/9a",
+       4904,
+       1506
+      ],
+      [
+       "1976-04-01",
+       "J",
+       "f/f4",
+       4882,
+       1513
+      ],
+      [
+       "1976-04-08",
+       "J",
+       "9/98",
+       4942,
+       1504
+      ],
+      [
+       "1976-04-15",
+       "J",
+       "b/b9",
+       4911,
+       1500
+      ],
+      [
+       "1976-04-22",
+       "J",
+       "0/08",
+       4949,
+       1528
+      ],
+      [
+       "1976-04-29",
+       "J",
+       "2/22",
+       4916,
+       1507
+      ],
+      [
+       "1976-05-06",
+       "J",
+       "4/4f",
+       4974,
+       1529
+      ],
+      [
+       "1976-05-13",
+       "J",
+       "c/cd",
+       4933,
+       1509
+      ],
+      [
+       "1976-05-20",
+       "J",
+       "7/74",
+       4928,
+       1507
+      ],
+      [
+       "1976-05-27",
+       "J",
+       "8/80",
+       4883,
+       1513
+      ],
+      [
+       "1976-06-03",
+       "J",
+       "f/f5",
+       4972,
+       1524
+      ],
+      [
+       "1976-06-10",
+       "J",
+       "9/90",
+       4927,
+       1515
+      ],
+      [
+       "1976-06-17",
+       "J",
+       "4/4c",
+       4937,
+       1510
+      ],
+      [
+       "1976-06-24",
+       "J",
+       "1/19",
+       4936,
+       1513
+      ],
+      [
+       "1976-07-01",
+       "J",
+       "a/aa",
+       4966,
+       1521
+      ],
+      [
+       "1976-07-08",
+       "J",
+       "f/f3",
+       4959,
+       1520
+      ],
+      [
+       "1976-07-15",
+       "J",
+       "3/37",
+       4213,
+       1291
+      ],
+      [
+       "1976-07-22",
+       "J",
+       "5/53",
+       4919,
+       1505
+      ],
+      [
+       "1976-07-29",
+       "J",
+       "b/bd",
+       4961,
+       1520
+      ],
+      [
+       "1976-08-05",
+       "J",
+       "3/32",
+       4886,
+       1496
+      ],
+      [
+       "1976-08-12",
+       "J",
+       "c/c2",
+       4887,
+       1500
+      ],
+      [
+       "1976-08-19",
+       "J",
+       "1/1e",
+       4858,
+       1486
+      ],
+      [
+       "1976-08-26",
+       "J",
+       "9/9c",
+       4895,
+       1505
+      ],
+      [
+       "1976-09-02",
+       "J",
+       "5/58",
+       4929,
+       1511
+      ],
+      [
+       "1976-09-16",
+       "J",
+       "e/e6",
+       5037,
+       1541
+      ],
+      [
+       "1976-09-23",
+       "J",
+       "c/ca",
+       5018,
+       1529
+      ],
+      [
+       "1976-09-30",
+       "J",
+       "3/32",
+       5168,
+       1579
+      ],
+      [
+       "1976-10-07",
+       "J",
+       "4/46",
+       5167,
+       1569
+      ],
+      [
+       "1976-10-14",
+       "J",
+       "a/a2",
+       5149,
+       1567
+      ],
+      [
+       "1976-10-21",
+       "J",
+       "c/c6",
+       5198,
+       1579
+      ],
+      [
+       "1976-11-25",
+       "J",
+       "5/54",
+       5040,
+       1561
+      ],
+      [
+       "1976-12-02",
+       "J",
+       "b/b5",
+       5083,
+       1569
+      ],
+      [
+       "1976-12-16",
+       "J",
+       "5/52",
+       5076,
+       1572
+      ],
+      [
+       "1976-12-23",
+       "J",
+       "3/3a",
+       5074,
+       1564
+      ],
+      [
+       "1976-12-30",
+       "J",
+       "2/2a",
+       5048,
+       1591
+      ],
+      [
+       "1977-01-06",
+       "J",
+       "e/e3",
+       4984,
+       1559
+      ],
+      [
+       "1977-01-13",
+       "J",
+       "0/0d",
+       5052,
+       1578
+      ],
+      [
+       "1977-01-27",
+       "J",
+       "f/f9",
+       5912,
+       1839
+      ],
+      [
+       "1977-02-03",
+       "J",
+       "f/f7",
+       5942,
+       1856
+      ],
+      [
+       "1977-02-10",
+       "J",
+       "f/f8",
+       4981,
+       1555
+      ],
+      [
+       "1977-02-17",
+       "J",
+       "1/15",
+       6172,
+       1899
+      ],
+      [
+       "1977-02-24",
+       "J",
+       "2/29",
+       5983,
+       1850
+      ],
+      [
+       "1977-03-03",
+       "J",
+       "f/f3",
+       4326,
+       1350
+      ],
+      [
+       "1977-03-10",
+       "J",
+       "1/1a",
+       6000,
+       1882
+      ],
+      [
+       "1977-03-17",
+       "J",
+       "f/f2",
+       5589,
+       1727
+      ],
+      [
+       "1977-03-24",
+       "J",
+       "2/24",
+       5871,
+       1813
+      ],
+      [
+       "1977-03-31",
+       "J",
+       "b/ba",
+       5073,
+       1571
+      ],
+      [
+       "1977-04-07",
+       "J",
+       "1/1c",
+       6178,
+       1911
+      ],
+      [
+       "1977-04-14",
+       "J",
+       "d/d2",
+       5004,
+       1570
+      ],
+      [
+       "1977-04-21",
+       "J",
+       "c/cd",
+       6106,
+       1898
+      ],
+      [
+       "1977-04-28",
+       "J",
+       "3/35",
+       6151,
+       1900
+      ],
+      [
+       "1977-05-05",
+       "J",
+       "5/5d",
+       5995,
+       1831
+      ],
+      [
+       "1977-05-12",
+       "J",
+       "d/d9",
+       5883,
+       1832
+      ],
+      [
+       "1977-05-26",
+       "J",
+       "4/40",
+       6213,
+       1923
+      ],
+      [
+       "1977-06-02",
+       "J",
+       "c/c3",
+       4975,
+       1543
+      ],
+      [
+       "1977-06-09",
+       "J",
+       "5/5f",
+       6219,
+       1923
+      ],
+      [
+       "1977-06-16",
+       "J",
+       "8/81",
+       6053,
+       1868
+      ],
+      [
+       "1977-06-23",
+       "J",
+       "3/3c",
+       5874,
+       1814
+      ],
+      [
+       "1977-06-30",
+       "J",
+       "8/8f",
+       5818,
+       1799
+      ],
+      [
+       "1977-07-07",
+       "J",
+       "0/02",
+       5041,
+       1566
+      ],
+      [
+       "1977-07-14",
+       "J",
+       "2/27",
+       5028,
+       1554
+      ],
+      [
+       "1977-07-28",
+       "J",
+       "3/3b",
+       6109,
+       1894
+      ],
+      [
+       "1977-08-04",
+       "J",
+       "4/4c",
+       6036,
+       1873
+      ],
+      [
+       "1977-08-11",
+       "J",
+       "6/62",
+       5076,
+       1579
+      ],
+      [
+       "1977-08-18",
+       "J",
+       "c/c8",
+       6098,
+       1874
+      ],
+      [
+       "1977-09-22",
+       "G",
+       "0/08",
+       5033,
+       1566
+      ],
+      [
+       "1977-09-29",
+       "G",
+       "4/40",
+       5040,
+       1572
+      ],
+      [
+       "1977-10-06",
+       "G",
+       "5/5e",
+       5071,
+       1568
+      ],
+      [
+       "1977-10-13",
+       "G",
+       "f/f5",
+       2088,
+       714
+      ],
+      [
+       "1977-10-20",
+       "G",
+       "b/bb",
+       5037,
+       1575
+      ],
+      [
+       "1977-10-27",
+       "G",
+       "9/99",
+       6039,
+       1857
+      ],
+      [
+       "1977-11-03",
+       "G",
+       "6/62",
+       5066,
+       1578
+      ],
+      [
+       "1977-11-10",
+       "G",
+       "c/c7",
+       5076,
+       1570
+      ],
+      [
+       "1977-11-17",
+       "G",
+       "6/6d",
+       5047,
+       1565
+      ],
+      [
+       "1977-11-24",
+       "G",
+       "d/d2",
+       5057,
+       1567
+      ],
+      [
+       "1977-12-01",
+       "G",
+       "1/1a",
+       5993,
+       1853
+      ],
+      [
+       "1977-12-15",
+       "G",
+       "4/45",
+       6162,
+       1908
+      ],
+      [
+       "1977-12-22",
+       "G",
+       "a/a2",
+       5033,
+       1563
+      ],
+      [
+       "1978-01-26",
+       "G",
+       "2/22",
+       4447,
+       1393
+      ],
+      [
+       "1978-02-02",
+       "G",
+       "7/71",
+       4463,
+       1392
+      ],
+      [
+       "1978-02-09",
+       "G",
+       "3/3b",
+       4444,
+       1402
+      ],
+      [
+       "1978-02-16",
+       "G",
+       "5/56",
+       4471,
+       1402
+      ]
+     ],
+     "q": [
+      7
+     ]
+    },
+    {
+     "typ": "bilder",
+     "id": "strips-4",
+     "titel": "Garfield in der echten Welt",
+     "bilder": [
+      "graffito-2018"
+     ]
+    },
+    {
+     "typ": "links",
+     "id": "strips-5",
+     "titel": "Die Figuren offiziell ansehen",
+     "links": [
+      {
+       "t": "Garfield – offizielle Figurenseite",
+       "u": "https://www.gocomics.com/garfield/characters-garfield"
+      },
+      {
+       "t": "Jon, Odie, Liz und die anderen – offizielle Figurenseite",
+       "u": "https://www.gocomics.com/extras/garfield-characters-jon-odie-liz"
+      },
+      {
+       "t": "Garfield im Wikipedia-Artikel (mit Bild)",
+       "u": "https://en.wikipedia.org/wiki/Garfield_(character)"
+      },
+      {
+       "t": "Alle Figuren in der Wikipedia-Liste",
+       "u": "https://en.wikipedia.org/wiki/List_of_Garfield_characters"
+      }
+     ]
+    },
+    {
+     "typ": "text",
+     "id": "strips-6",
+     "titel": "Warum hier keine neueren Comic-Bilder?",
+     "text": "Garfield-Zeichnungen, Filmbilder und Fotos von Garfield-Figuren sind urheberrechtlich geschützt. Diese Fanseite kopiert sie nicht, sondern zeigt nur, was frei verwendet werden darf (die gemeinfreien Strips von 1976–78 und freie Fotos), und verlinkt alles andere auf die offiziellen Seiten.",
+     "ton": "frage"
     }
    ]
   },
@@ -228,7 +939,7 @@
        "jahr": "1978",
        "q": [
         0,
-        6
+        8
        ]
       },
       {
@@ -237,7 +948,7 @@
        "text": "Tierärztin Liz Wilson (26. Juni) und das „süßeste Kätzchen der Welt“ Nermal (3. September) tauchen auf.",
        "jahr": "1979",
        "q": [
-        6
+        8
        ]
       },
       {
@@ -247,7 +958,7 @@
        "jahr": "1980",
        "q": [
         0,
-        6
+        8
        ]
       },
       {
@@ -256,7 +967,7 @@
        "text": "Nicht einmal drei Jahre nach dem Start läuft der Strip in 850 Zeitungen und hat über 15 Millionen Dollar an Merchandise umgesetzt. Davis gründet Paws, Inc., um Lizenzen und Produkte zu steuern.",
        "jahr": "1981",
        "q": [
-        7
+        9
        ]
       },
       {
@@ -266,7 +977,7 @@
        "jahr": "1982",
        "q": [
         0,
-        8
+        10
        ]
       },
       {
@@ -285,9 +996,9 @@
        "text": "Am 3. März startet Davis’ Bauernhof-Strip „U.S. Acres“ (deutsch „Orson’s Farm“) in damals beispiellosen 505 Zeitungen. Vom 25. August bis 28. September läuft die längste Garfield-Story: Garfield und Odie verlaufen sich. In Deutschland erscheint ab Ausgabe 9/86 ein Garfield-Monatsheft im Bavaria Comic Verlag.",
        "jahr": "1986",
        "q": [
-        9,
+        11,
         0,
-        10
+        12
        ]
       },
       {
@@ -296,7 +1007,7 @@
        "text": "Am 17. September startet die Samstagmorgen-Serie „Garfield and Friends“ auf CBS – sieben Staffeln, 121 Folgen, bis 10. Dezember 1994.",
        "jahr": "1988",
        "q": [
-        11
+        13
        ]
       },
       {
@@ -314,7 +1025,7 @@
        "text": "Das deutsche Garfield-Monatsheft wechselt ab Ausgabe 9/90 vom Bavaria Comic Verlag zu Ehapa.",
        "jahr": "1990",
        "q": [
-        10
+        12
        ]
       },
       {
@@ -323,8 +1034,8 @@
        "text": "Paws erwirbt von United Feature die Rechte an den Strips 1978–1993; der Vertrieb wechselt zu Universal Press Syndicate. In Deutschland erscheint mit Ausgabe 12/94 das letzte Ehapa-Heft.",
        "jahr": "1994",
        "q": [
-        7,
-        12
+        9,
+        14
        ]
       },
       {
@@ -342,7 +1053,7 @@
        "text": "Die prägende Stimme Garfields stirbt am 4. August 2001. Seine letzte Garfield-Rolle war das PC-Spiel „Garfield’s Mad About Cats“ (1999).",
        "jahr": "2001",
        "q": [
-        13
+        15
        ]
       },
       {
@@ -360,7 +1071,7 @@
        "text": "„Garfield: The Movie“ startet am 11. Juni in den USA (deutscher Kinostart 19. August, deutsche Stimme: Thomas Gottschalk). Garfield ist darin computeranimiert, der Rest echt gefilmt.",
        "jahr": "2004",
        "q": [
-        14
+        16
        ]
       },
       {
@@ -369,9 +1080,9 @@
        "text": "„A Tail of Two Kitties“ spielt in England (deutsche Stimme: Oliver Kalkofe). Im selben Jahr startet bei Egmont Ehapa die chronologische „Garfield Gesamtausgabe“; außerdem wird Jon im Strip endlich mit Liz ein Paar.",
        "jahr": "2006",
        "q": [
-        15,
-        16,
-        6
+        17,
+        18,
+        8
        ]
       },
       {
@@ -380,8 +1091,8 @@
        "text": "Der Ire Dan Walsh entfernt Garfield aus alten Strips – übrig bleibt ein einsamer Jon. Davis findet es gut, im Oktober erscheint sogar ein offizielles Buch. Am 22. Dezember startet in Frankreich die CGI-Serie „The Garfield Show“.",
        "jahr": "2008",
        "q": [
-        17,
-        18
+        19,
+        20
        ]
       },
       {
@@ -399,7 +1110,7 @@
        "text": "Das Kart-Rennspiel erscheint am 2. November und wird über Jahre zu einem Internet-Kultspiel.",
        "jahr": "2013",
        "q": [
-        19
+        21
        ]
       },
       {
@@ -408,7 +1119,7 @@
        "text": "Am 16. April erscheint Pixowls Handyspiel, in dem Jon Garfield auf einen Campingausflug mitnimmt, um ihn auf Diät zu setzen – und man genau das Gegenteil tut.",
        "jahr": "2015",
        "q": [
-        20
+        22
        ]
       },
       {
@@ -417,7 +1128,7 @@
        "text": "Freeze Tag bringt ein Ortungsspiel mit Kamera-Ansicht heraus: Man sucht draußen nach Garfield-Gegenständen (Nordamerika ab 13. Juni, Deutschland ab Juli). Später wird es aus den App-Stores genommen.",
        "jahr": "2017",
        "q": [
-        21
+        23
        ]
       },
       {
@@ -426,8 +1137,8 @@
        "text": "Zum Jubiläum erscheint unter anderem „Age Happens: Garfield Hits the Big 4-0“ mit Vorwort von Lin-Manuel Miranda; auf Deutsch bei Egmont „40 Jahre Garfield – Happy Birthday to me!“.",
        "jahr": "2018",
        "q": [
-        8,
-        22
+        10,
+        24
        ]
       },
       {
@@ -436,8 +1147,8 @@
        "text": "Am 6. August kündigt Viacom die Übernahme von Paws, Inc. an. Garfield gehört seitdem zur Nickelodeon-Familie. Im März lösen Strandreiniger in der Bretagne außerdem das Rätsel der angespülten Garfield-Telefone.",
        "jahr": "2019",
        "q": [
-        7,
-        23
+        9,
+        25
        ]
       },
       {
@@ -446,8 +1157,8 @@
        "text": "Der neue Animationsfilm (deutsch „Garfield – Eine extra Portion Abenteuer“) startet in Deutschland am 9. Mai, in den USA am 24. Mai. Chris Pratt spricht im Original, Hape Kerkeling auf Deutsch. Weltweit spielt der Film rund 257 Millionen Dollar ein.",
        "jahr": "2024",
        "q": [
-        24,
-        25
+        26,
+        27
        ]
       },
       {
@@ -456,9 +1167,9 @@
        "text": "Im Juli 2025 wird ein zweiter Animationsfilm mit Chris Pratt gemeldet. Seit 1. April 2025 sind auf GoComics nur noch die letzten zwei Wochen gratis; das ganze Archiv gibt es mit Premium-Abo. Am 10. September erscheint „Garfield Kart 2 – All You Can Drift“.",
        "jahr": "2025",
        "q": [
+        6,
         26,
-        24,
-        8
+        10
        ]
       },
       {
@@ -467,8 +1178,8 @@
        "text": "Am 24. September erscheint der 3D-Plattformer „Garfield: Escape from Monday“. Am 11. Dezember startet bei Paramount+ eine neue 2D-Zeichentrickserie mit Lamorne Morris als Garfield.",
        "jahr": "2026",
        "q": [
-        27,
-        28
+        28,
+        29
        ]
       }
      ]
@@ -488,9 +1199,9 @@
      "text": "Davis denkt sich die Gags aus und skizziert, ein kleines Team zeichnet, schreibt, tuscht und koloriert. Die Strips entstehen viele Monate im Voraus.",
      "ton": "frage",
      "q": [
-      29,
+      30,
       0,
-      30
+      31
      ]
     },
     {
@@ -518,7 +1229,7 @@
        "text": "1981 gegründet, zeitweise fast 50 Künstler und Lizenzverwalter, Sitz in Indiana (Muncie). 1994 kaufte Paws die alten Strip-Rechte zurück. 2019 Verkauf an Viacom; seitdem besteht Paws laut Wikipedia nur noch dem Namen nach als Einheit von Nickelodeon, die die Marken- und Urheberrechte hält.",
        "unter": "Studio und Lizenzfirma",
        "q": [
-        7
+        9
        ],
        "bilder": [
         "muncie-2020"
@@ -530,9 +1241,9 @@
        "text": "Laut Wikipedia machen Koth und Gary Barker seit den späten 1990ern den Großteil der Zeichenarbeit. Koth kommt laut einem Porträt von R. C. Harvey jeden Monat fast eine Woche zu Davis, um gemeinsam Gags für einen Monat Strips auszudenken; er liefert auch Bleistift-Rohskizzen. Im letzten Jahr von „U.S. Acres“ wurde er als Mitautor genannt und signierte mit.",
        "unter": "Langjähriger Assistent: Gags und Zeichnungen",
        "q": [
-        29,
+        30,
         0,
-        9
+        11
        ]
       },
       {
@@ -542,7 +1253,7 @@
        "unter": "Langjähriger Assistent: Reinzeichnung",
        "q": [
         0,
-        29
+        30
        ]
       },
       {
@@ -551,7 +1262,7 @@
        "text": "Nach R. C. Harveys älterem Produktionsbericht setzte er die Texte in die Sprechblasen. Ob das heute noch so ist, ist nicht belegt.",
        "unter": "Lettering (Schrift)",
        "q": [
-        29
+        30
        ]
       },
       {
@@ -560,7 +1271,7 @@
        "text": "Tuschte laut demselben Bericht die Strips mit einem feinen Haarpinsel (nicht verwandt mit Gary Barker). Heutiger Stand nicht belegt.",
        "unter": "Tusche",
        "q": [
-        29
+        30
        ]
       },
       {
@@ -569,9 +1280,9 @@
        "text": "Chefautor von „Garfield and Friends“, Mitautor und Produzent von „The Garfield Show“, schrieb die erste Geschichte der Boom!-Comichefte (2012). 2026 erscheint „Garfield Book One“ mit gesammelten Heften.",
        "unter": "Autor für Fernsehen und Comichefte",
        "q": [
-        11,
+        13,
         0,
-        31
+        32
        ],
        "bilder": [
         "evanier-2023"
@@ -583,7 +1294,7 @@
        "text": "Sprach Garfield von 1982 bis 2001 in allen zwölf TV-Specials und in „Garfield and Friends“. Vorher Mitschöpfer der „Bob Newhart Show“. Sein schläfrig-gedehnter Tonfall wurde von späteren Sprechern nachgeahmt.",
        "unter": "Die klassische Stimme",
        "q": [
-        13
+        15
        ],
        "bilder": [
         "music-1976"
@@ -607,7 +1318,7 @@
        "text": "Entwickelte mit Davis die stummfilmartige 2D-Kurzserie „Garfield Originals“ (France 3, 2019/2020).",
        "unter": "Mitschöpfer von Garfield Originals",
        "q": [
-        32
+        33
        ]
       },
       {
@@ -616,7 +1327,7 @@
        "text": "Technik-Manager aus Dublin; seine Tumblr-Seite (2008) zeigte Jon ohne Garfield und hatte zur Spitzenzeit rund 300.000 Aufrufe am Tag.",
        "unter": "Erfinder von Garfield Minus Garfield",
        "q": [
-        17
+        19
        ]
       }
      ]
@@ -681,7 +1392,9 @@
    "bloecke": [
     {
      "typ": "karten",
-     "id": "figuren-20",
+     "id": "figuren-43",
+     "intro": "Alle Figuren mit erstem Auftritt (Datum = Zeitungs-Strip) und Quelle. „So sieht … aus“ öffnet die offizielle Figurenseite oder den Strip des ersten Auftritts im offiziellen Archiv – die Zeichnungen sind geschützt und werden hier nicht kopiert. Ältere Strips zeigt das Archiv seit April 2025 nur mit Premium-Mitgliedschaft.",
+     "filter": "chips",
      "karten": [
       {
        "id": "figuren-1",
@@ -690,11 +1403,27 @@
        "unter": "Kater, orange-schwarz getigert",
        "chips": [
         {
+         "t": "Hauptfiguren"
+        },
+        {
          "t": "erster Auftritt 19.06.1978"
+        }
+       ],
+       "links": [
+        {
+         "t": "So sieht Garfield aus",
+         "u": "https://www.gocomics.com/garfield/characters-garfield"
+        },
+        {
+         "t": "Erster Auftritt im Archiv",
+         "u": "https://www.gocomics.com/garfield/1978/06/19"
         }
        ],
        "q": [
         1
+       ],
+       "bilder": [
+        "garfield-1976"
        ]
       },
       {
@@ -704,11 +1433,24 @@
        "unter": "Mensch",
        "chips": [
         {
+         "t": "Hauptfiguren"
+        },
+        {
          "t": "erster Auftritt 19.06.1978"
         }
        ],
+       "links": [
+        {
+         "t": "So sieht Jon aus",
+         "u": "https://www.gocomics.com/extras/garfield-characters-jon-odie-liz"
+        },
+        {
+         "t": "Erster Auftritt im Archiv",
+         "u": "https://www.gocomics.com/garfield/1978/06/19"
+        }
+       ],
        "q": [
-        6
+        8
        ]
       },
       {
@@ -718,94 +1460,280 @@
        "unter": "Hund, gelb mit braunen Ohren",
        "chips": [
         {
+         "t": "Hauptfiguren"
+        },
+        {
          "t": "erster Auftritt 08.08.1978"
         }
        ],
+       "links": [
+        {
+         "t": "So sieht Odie aus",
+         "u": "https://www.gocomics.com/extras/garfield-characters-jon-odie-liz"
+        },
+        {
+         "t": "Erster Auftritt im Archiv",
+         "u": "https://www.gocomics.com/garfield/1978/08/08"
+        }
+       ],
        "q": [
-        6,
+        8,
         0
        ]
       },
       {
        "id": "figuren-4",
-       "titel": "Lyman",
-       "text": "Jons Schulfreund und Mitbewohner, damit Jon jemanden zum Reden hat. Verschwand 1983 ohne Erklärung – Davis sagte später, er habe einfach zu wenig für ihn zu tun gehabt. Kurze Gastauftritte 1988, 2013 und 2024.",
-       "unter": "Mensch",
+       "titel": "Pooky",
+       "text": "Garfields Teddy, den er in einer Schublade gefunden hat – das Einzige, was er wirklich liebt, außer Essen. Laut deutscher Wikipedia gehörte der Teddy früher Jon; im Januar 1983 verlor Pooky kurz einen Arm, der wieder angenäht wurde.",
+       "unter": "Teddybär",
        "chips": [
         {
-         "t": "erster Auftritt 07.08.1978"
+         "t": "Hauptfiguren"
+        },
+        {
+         "t": "erster Auftritt 23.10.1978"
+        }
+       ],
+       "links": [
+        {
+         "t": "So sieht Pooky aus",
+         "u": "https://www.gocomics.com/extras/garfield-characters-jon-odie-liz"
+        },
+        {
+         "t": "Erster Auftritt im Archiv",
+         "u": "https://www.gocomics.com/garfield/1978/10/23"
         }
        ],
        "q": [
-        6,
+        8,
         3
        ]
       },
       {
        "id": "figuren-5",
-       "titel": "Pooky",
-       "text": "Garfields Teddy, den er in einer Schublade gefunden hat – das Einzige, was er wirklich liebt, außer Essen.",
-       "unter": "Teddybär",
-       "chips": [
-        {
-         "t": "erster Auftritt 23.10.1978"
-        }
-       ],
-       "q": [
-        6
-       ]
-      },
-      {
-       "id": "figuren-6",
        "titel": "Dr. Liz Wilson",
        "text": "Jahrzehntelang Jons unerreichbarer Schwarm, seit 2006 seine Freundin. In den Realfilmen gespielt von Jennifer Love Hewitt.",
        "unter": "Mensch, Tierärztin · deutsch: Liz (früher „Bea“)",
        "chips": [
         {
+         "t": "Hauptfiguren"
+        },
+        {
          "t": "erster Auftritt 26.06.1979"
         }
        ],
+       "links": [
+        {
+         "t": "So sieht Liz aus",
+         "u": "https://www.gocomics.com/extras/garfield-characters-jon-odie-liz"
+        },
+        {
+         "t": "Erster Auftritt im Archiv",
+         "u": "https://www.gocomics.com/garfield/1979/06/26"
+        }
+       ],
        "q": [
-        6
+        8
        ]
       },
       {
-       "id": "figuren-7",
+       "id": "figuren-6",
        "titel": "Nermal",
        "text": "Nennt sich selbst „das süßeste Kätzchen der Welt“ und treibt Garfield damit in den Wahnsinn. Running Gag: Garfield will ihn nach Abu Dhabi verschicken.",
        "unter": "Kätzchen, grau getigert",
        "chips": [
         {
+         "t": "Hauptfiguren"
+        },
+        {
          "t": "erster Auftritt 03.09.1979"
         }
        ],
+       "links": [
+        {
+         "t": "So sieht Nermal aus",
+         "u": "https://www.gocomics.com/extras/garfield-characters-jon-odie-liz"
+        },
+        {
+         "t": "Erster Auftritt im Archiv",
+         "u": "https://www.gocomics.com/garfield/1979/09/03"
+        }
+       ],
        "q": [
-        6
+        8
        ]
       },
       {
-       "id": "figuren-8",
+       "id": "figuren-7",
        "titel": "Arlene",
        "text": "Garfields Freundin mit Zahnlücke und Schlagfertigkeit. In „Garfield and Friends“ wurde sie durch eine Katze namens Penelope ersetzt.",
        "unter": "Katze, rosa",
        "chips": [
         {
+         "t": "Hauptfiguren"
+        },
+        {
          "t": "erster Auftritt 17.12.1980"
         }
        ],
+       "links": [
+        {
+         "t": "So sieht Arlene aus",
+         "u": "https://www.gocomics.com/extras/garfield-characters-jon-odie-liz"
+        },
+        {
+         "t": "Erster Auftritt im Archiv",
+         "u": "https://www.gocomics.com/garfield/1980/12/17"
+        }
+       ],
        "q": [
-        6,
-        33
+        8,
+        34
+       ]
+      },
+      {
+       "id": "figuren-8",
+       "titel": "Squeak",
+       "text": "Eine der vielen Mäuse, die in Jons Haus wohnen – Garfield selbst hat ihm den Namen gegeben. Statt sie zu jagen, ist Garfield mit den Mäusen befreundet: Er schützt sie vor Jon und anderen Katzen, sie helfen ihm bei seinen Plänen. In „Garfield und seine Freunde“ übernimmt die Maus Floyd diese Rolle, im Realfilm 2004 die Maus Louis; in „The Garfield Show“ ist Squeak selbst dabei (Stimme: Gregg Berger) und fährt auch in „Garfield Kart“ mit.",
+       "unter": "Maus",
+       "chips": [
+        {
+         "t": "Im Haus"
+        },
+        {
+         "t": "erster Auftritt 30.10.1984"
+        }
+       ],
+       "links": [
+        {
+         "t": "So sieht Squeak aus (Fan-Wiki)",
+         "u": "https://garfield.fandom.com/wiki/Special:Search?query=Squeak"
+        },
+        {
+         "t": "Erster Auftritt im Archiv",
+         "u": "https://www.gocomics.com/garfield/1984/10/30"
+        }
+       ],
+       "q": [
+        8,
+        21
        ]
       },
       {
        "id": "figuren-9",
+       "titel": "Herman Vermin",
+       "text": "Eine zweite Maus mit geringeltem Schwanz, die mit Squeak befreundet sein könnte, aber nie mit ihm zusammen auftaucht. Lädt Garfield zur Einweihungsfeier ihres Mauselochs ein und arbeitet angeblich als Modell für Plakate gegen Ungeziefer.",
+       "unter": "Maus",
+       "chips": [
+        {
+         "t": "Im Haus"
+        },
+        {
+         "t": "erster Auftritt 29.07.1998"
+        }
+       ],
+       "links": [
+        {
+         "t": "So sieht Herman Vermin aus (Fan-Wiki)",
+         "u": "https://garfield.fandom.com/wiki/Special:Search?query=Herman%20Vermin"
+        },
+        {
+         "t": "Erster Auftritt im Archiv",
+         "u": "https://www.gocomics.com/garfield/1998/07/29"
+        }
+       ],
+       "q": [
+        8
+       ]
+      },
+      {
+       "id": "figuren-10",
+       "titel": "Stretch",
+       "text": "Kein Lebewesen und keine Puppe, sondern ein Gummi-Gockel: Jon schenkte ihn Garfield zum sechsten Geburtstag (Strip vom 19. Juni 1984). Er ist in allen Strips vom 19. bis 23. Juni und vom 3. bis 8. September 1984 zu sehen, danach nur noch selten – zuletzt am 7. Juni 1998. In deutschen Ausgaben heißt er meist „Schnippi“.",
+       "unter": "Spielzeug: Gummi-Gockel · deutsch: Schnippi",
+       "chips": [
+        {
+         "t": "Im Haus"
+        },
+        {
+         "t": "erster Auftritt 19.06.1984"
+        }
+       ],
+       "links": [
+        {
+         "t": "So sieht Stretch aus (Fan-Wiki)",
+         "u": "https://garfield.fandom.com/wiki/Special:Search?query=Stretch"
+        },
+        {
+         "t": "Erster Auftritt im Archiv",
+         "u": "https://www.gocomics.com/garfield/1984/06/19"
+        }
+       ],
+       "q": [
+        3
+       ]
+      },
+      {
+       "id": "figuren-11",
+       "titel": "Die Spinnen",
+       "text": "Garfields liebste Gegner: Spinnen tauchen immer wieder auf und enden meist unter einer zusammengerollten Zeitung. Eine besonders zähe Spinne heißt Frank.",
+       "unter": "Spinnen · deutsch: die Spinnen",
+       "chips": [
+        {
+         "t": "Im Haus"
+        }
+       ],
+       "links": [
+        {
+         "t": "So sieht Die Spinnen aus (Fan-Wiki)",
+         "u": "https://garfield.fandom.com/wiki/Special:Search?query=Spiders"
+        }
+       ],
+       "q": [
+        3
+       ]
+      },
+      {
+       "id": "figuren-12",
+       "titel": "Die Waage",
+       "text": "Jons Waage zieht Garfield gern mit seinem Gewicht auf – und wird dafür regelmäßig zerstört. In frühen Strips druckte sie noch Zettel aus, später spricht sie.",
+       "unter": "sprechende Badezimmerwaage · deutsch: die Waage",
+       "chips": [
+        {
+         "t": "Im Haus"
+        }
+       ],
+       "links": [
+        {
+         "t": "So sieht Die Waage aus (Fan-Wiki)",
+         "u": "https://garfield.fandom.com/wiki/Special:Search?query=Scale"
+        }
+       ],
+       "q": [
+        3
+       ]
+      },
+      {
+       "id": "figuren-13",
        "titel": "Jons Eltern",
        "text": "Leben auf einer Farm – angelehnt an Davis’ eigene Kindheit. Mom kocht riesige Essen, wofür Garfield sie umarmt; Dad kam einmal mit dem Traktor in die Stadt.",
        "unter": "Menschen, Farmer · deutsch: Mom und Dad Arbuckle",
        "chips": [
         {
+         "t": "Familie Arbuckle"
+        },
+        {
          "t": "erster Auftritt 13.02.1980"
+        }
+       ],
+       "links": [
+        {
+         "t": "So sieht Jons Eltern aus (Fan-Wiki)",
+         "u": "https://garfield.fandom.com/wiki/Special:Search?query=Arbuckle"
+        },
+        {
+         "t": "Erster Auftritt im Archiv",
+         "u": "https://www.gocomics.com/garfield/1980/02/13"
         }
        ],
        "q": [
@@ -813,138 +1741,724 @@
        ]
       },
       {
-       "id": "figuren-10",
+       "id": "figuren-14",
        "titel": "Doc Boy",
        "text": "Jons jüngerer Bruder auf der Farm – benannt nach und angelehnt an Jim Davis’ eigenen jüngeren Bruder Dave „Doc Boy“ Davis.",
        "unter": "Mensch",
        "chips": [
         {
+         "t": "Familie Arbuckle"
+        },
+        {
          "t": "erster Auftritt 17.05.1983"
         }
        ],
-       "q": [
-        6
-       ]
-      },
-      {
-       "id": "figuren-11",
-       "titel": "Squeak und die Mäuse",
-       "text": "Garfield jagt Mäuse nicht, sondern verbündet sich mit ihnen. In der Serie ersetzt durch die Maus Floyd, im Film 2004 durch Louis.",
-       "unter": "Maus · deutsch: Squeak",
-       "chips": [
+       "links": [
         {
-         "t": "erster Auftritt 30.10.1984"
+         "t": "So sieht Doc Boy aus (Fan-Wiki)",
+         "u": "https://garfield.fandom.com/wiki/Special:Search?query=Doc%20Boy"
+        },
+        {
+         "t": "Erster Auftritt im Archiv",
+         "u": "https://www.gocomics.com/garfield/1983/05/17"
         }
        ],
        "q": [
-        6
+        8
        ]
       },
       {
-       "id": "figuren-12",
+       "id": "figuren-15",
+       "titel": "Grandma Arbuckle",
+       "text": "Jons Großmutter. In den Fernseh-Specials „Garfield’s Thanksgiving“ und „A Garfield Christmas“ spricht sie Pat Carroll.",
+       "unter": "Mensch · deutsch: Oma Arbuckle",
+       "chips": [
+        {
+         "t": "Familie Arbuckle"
+        },
+        {
+         "t": "erster Auftritt 25.01.1982"
+        }
+       ],
+       "links": [
+        {
+         "t": "So sieht Grandma Arbuckle aus (Fan-Wiki)",
+         "u": "https://garfield.fandom.com/wiki/Special:Search?query=Grandma%20Arbuckle"
+        },
+        {
+         "t": "Erster Auftritt im Archiv",
+         "u": "https://www.gocomics.com/garfield/1982/01/25"
+        }
+       ],
+       "q": [
+        8
+       ]
+      },
+      {
+       "id": "figuren-16",
+       "titel": "Aunt Gussie",
+       "text": "Eine Verwandte, die Jon und Garfield ab und zu besuchen. Sieht aus wie eine brave alte Dame, verdient sich aber zum Beispiel mit Slamdance-Unterricht etwas dazu – und ist zu Garfield gern gemein.",
+       "unter": "Mensch · deutsch: Tante Gussie",
+       "chips": [
+        {
+         "t": "Familie Arbuckle"
+        },
+        {
+         "t": "erster Auftritt 14.08.1981"
+        }
+       ],
+       "links": [
+        {
+         "t": "So sieht Aunt Gussie aus (Fan-Wiki)",
+         "u": "https://garfield.fandom.com/wiki/Special:Search?query=Aunt%20Gussie"
+        },
+        {
+         "t": "Erster Auftritt im Archiv",
+         "u": "https://www.gocomics.com/garfield/1981/08/14"
+        }
+       ],
+       "q": [
+        8
+       ]
+      },
+      {
+       "id": "figuren-17",
+       "titel": "Drusilla und Minerva",
+       "text": "Jons Nichten gibt es nur in „The Garfield Show“ und einigen Comic-Heften. Sie wollen immer „mit dem Kätzchen spielen“ und Garfield und Odie verkleiden – zu deren Leid.",
+       "unter": "Menschen, Jons Nichten",
+       "chips": [
+        {
+         "t": "Familie Arbuckle"
+        },
+        {
+         "t": "zuerst in „The Garfield Show“"
+        }
+       ],
+       "links": [
+        {
+         "t": "So sieht Drusilla und Minerva aus (Fan-Wiki)",
+         "u": "https://garfield.fandom.com/wiki/Special:Search?query=Drusilla%20and%20Minerva"
+        }
+       ],
+       "q": [
+        8
+       ]
+      },
+      {
+       "id": "figuren-18",
        "titel": "Garfields Mutter",
-       "text": "Taucht zuerst in den TV-Specials auf; im Strip trifft Garfield sie in einer Weihnachtsgeschichte 1984 wieder.",
+       "text": "Taucht zuerst in den Fernseh-Specials „Garfield on the Town“ und „Garfield: His 9 Lives“ auf. Im Strip ist sie ab Dezember 1984 zu sehen, in einer Geschichte, die das Special lose nacherzählt; danach nur noch in kurzen Gastauftritten.",
        "unter": "Katze",
        "chips": [
+        {
+         "t": "Garfields Familie"
+        },
         {
          "t": "erster Auftritt 11.12.1984"
         }
        ],
+       "links": [
+        {
+         "t": "So sieht Garfields Mutter aus (Fan-Wiki)",
+         "u": "https://garfield.fandom.com/wiki/Special:Search?query=Garfield%20mother"
+        },
+        {
+         "t": "Erster Auftritt im Archiv",
+         "u": "https://www.gocomics.com/garfield/1984/12/11"
+        }
+       ],
        "q": [
-        6
+        8
        ]
       },
       {
-       "id": "figuren-13",
+       "id": "figuren-19",
+       "titel": "Garfields Großvater",
+       "text": "Erster Strip-Auftritt am 10. November 1980. Im Special „Garfield on the Town“ lebt ein anders aussehender, ruppigerer Großvater bei Garfields Mutter. Ob beide derselbe Kater sind, bleibt offen.",
+       "unter": "Kater",
+       "chips": [
+        {
+         "t": "Garfields Familie"
+        },
+        {
+         "t": "erster Auftritt 10.11.1980"
+        }
+       ],
+       "links": [
+        {
+         "t": "So sieht Garfields Großvater aus (Fan-Wiki)",
+         "u": "https://garfield.fandom.com/wiki/Special:Search?query=Garfield%20grandfather"
+        },
+        {
+         "t": "Erster Auftritt im Archiv",
+         "u": "https://www.gocomics.com/garfield/1980/11/10"
+        }
+       ],
+       "q": [
+        8
+       ]
+      },
+      {
+       "id": "figuren-20",
        "titel": "Vic",
        "text": "Garfields abenteuerlustiger Vater – eine neue Figur des Films von 2024, gesprochen von Samuel L. Jackson.",
        "unter": "Kater",
        "chips": [
         {
+         "t": "Garfields Familie"
+        },
+        {
          "t": "erster Auftritt 2024 (Film)"
         }
        ],
+       "links": [
+        {
+         "t": "So sieht Vic aus (Fan-Wiki)",
+         "u": "https://garfield.fandom.com/wiki/Special:Search?query=Vic"
+        }
+       ],
        "q": [
-        6
+        8
        ]
       },
       {
-       "id": "figuren-14",
+       "id": "figuren-21",
+       "titel": "Ràoul",
+       "text": "Garfields Bruder, nur im Fernseh-Special „Garfield on the Town“ zu sehen; gesprochen von George Wendt.",
+       "unter": "Kater",
+       "chips": [
+        {
+         "t": "Garfields Familie"
+        },
+        {
+         "t": "zuerst in „Garfield on the Town“ (TV)"
+        }
+       ],
+       "links": [
+        {
+         "t": "So sieht Ràoul aus (Fan-Wiki)",
+         "u": "https://garfield.fandom.com/wiki/Special:Search?query=Raoul"
+        }
+       ],
+       "q": [
+        8
+       ]
+      },
+      {
+       "id": "figuren-22",
+       "titel": "Garfields Vorfahren",
+       "text": "Running Gag: Garfield erzählt von Ahnen wie Org, der ersten adoptierten Katze (Strip 7. August 1979), Rolo Polo, der beinahe mit Marco Polo gesegelt wäre (9. August 1979), dem Urgroßvater Oslo oder dem Piratenkapitän Orange Beard aus „Garfield und seine Freunde“.",
+       "unter": "Katzen aus Geschichte und Steinzeit",
+       "chips": [
+        {
+         "t": "Garfields Familie"
+        },
+        {
+         "t": "erster Auftritt 07.08.1979"
+        }
+       ],
+       "links": [
+        {
+         "t": "So sieht Garfields Vorfahren aus (Fan-Wiki)",
+         "u": "https://garfield.fandom.com/wiki/Special:Search?query=Garfield%20ancestors"
+        },
+        {
+         "t": "Erster Auftritt im Archiv",
+         "u": "https://www.gocomics.com/garfield/1979/08/07"
+        }
+       ],
+       "q": [
+        8
+       ]
+      },
+      {
+       "id": "figuren-23",
+       "titel": "Lyman",
+       "text": "Jons Schulfreund und Mitbewohner, damit Jon jemanden zum Reden hat. Verschwand 1983 ohne Erklärung – Davis sagte später, er habe einfach zu wenig für ihn zu tun gehabt. Kurze Gastauftritte 1988, 2013 und 2024.",
+       "unter": "Mensch",
+       "chips": [
+        {
+         "t": "Nachbarn & Stadt"
+        },
+        {
+         "t": "erster Auftritt 07.08.1978"
+        }
+       ],
+       "links": [
+        {
+         "t": "So sieht Lyman aus (Fan-Wiki)",
+         "u": "https://garfield.fandom.com/wiki/Special:Search?query=Lyman"
+        },
+        {
+         "t": "Erster Auftritt im Archiv",
+         "u": "https://www.gocomics.com/garfield/1978/08/07"
+        }
+       ],
+       "q": [
+        8,
+        3
+       ]
+      },
+      {
+       "id": "figuren-24",
        "titel": "Herman Post",
        "text": "Garfields Lieblings-Opfer beim Kratzen und Erschrecken. Den Namen bekam er erst in der Fernsehserie.",
        "unter": "Mensch · deutsch: der Postbote",
        "chips": [
         {
+         "t": "Nachbarn & Stadt"
+        },
+        {
          "t": "erster Auftritt 19.07.1978"
         }
        ],
+       "links": [
+        {
+         "t": "So sieht Herman Post aus (Fan-Wiki)",
+         "u": "https://garfield.fandom.com/wiki/Special:Search?query=Herman%20Post"
+        },
+        {
+         "t": "Erster Auftritt im Archiv",
+         "u": "https://www.gocomics.com/garfield/1978/07/19"
+        }
+       ],
        "q": [
-        6
+        8
        ]
       },
       {
-       "id": "figuren-15",
+       "id": "figuren-25",
        "titel": "Irma",
        "text": "Kellnerin und Chefin eines Diners mit legendär schlechtem Essen – eine der wenigen Freundinnen Jons.",
        "unter": "Mensch",
        "chips": [
         {
+         "t": "Nachbarn & Stadt"
+        },
+        {
          "t": "erster Auftritt 09.06.1979"
         }
        ],
+       "links": [
+        {
+         "t": "So sieht Irma aus (Fan-Wiki)",
+         "u": "https://garfield.fandom.com/wiki/Special:Search?query=Irma"
+        },
+        {
+         "t": "Erster Auftritt im Archiv",
+         "u": "https://www.gocomics.com/garfield/1979/06/09"
+        }
+       ],
        "q": [
-        6
+        8
        ]
       },
       {
-       "id": "figuren-16",
+       "id": "figuren-26",
        "titel": "Binky der Clown",
        "text": "Schrill, laut, unerträglich („Haaaallo Kinder!“). Erstmals im Halloween-Special 1985, in „Garfield und seine Freunde“ mit eigener Rubrik.",
        "unter": "Mensch, TV-Clown · deutsch: Binky",
        "chips": [
         {
-         "t": "erster Auftritt 1985-10-30 (TV), 1986-09-17 (Strip)"
+         "t": "Nachbarn & Stadt"
+        },
+        {
+         "t": "erster Auftritt 30.10.1985 (TV), 17.09.1986 (Strip)"
+        }
+       ],
+       "links": [
+        {
+         "t": "So sieht Binky der Clown aus (Fan-Wiki)",
+         "u": "https://garfield.fandom.com/wiki/Special:Search?query=Binky%20the%20Clown"
+        },
+        {
+         "t": "Erster Auftritt im Archiv",
+         "u": "https://www.gocomics.com/garfield/1986/09/17"
         }
        ],
        "q": [
-        6
+        8
        ]
       },
       {
-       "id": "figuren-17",
+       "id": "figuren-27",
        "titel": "Honest Harry",
        "text": "Ein Händler, der Jon immer wieder übers Ohr haut – nur Garfield und Odie durchschauen ihn. Heißt in der Fernsehserie Al G. Swindler.",
        "unter": "Mensch · deutsch: Erwin Ehrlich",
+       "chips": [
+        {
+         "t": "Nachbarn & Stadt"
+        }
+       ],
+       "links": [
+        {
+         "t": "So sieht Honest Harry aus (Fan-Wiki)",
+         "u": "https://garfield.fandom.com/wiki/Special:Search?query=Honest%20Harry"
+        }
+       ],
        "q": [
         3
        ]
       },
       {
-       "id": "figuren-18",
+       "id": "figuren-28",
+       "titel": "Hubert und Reba",
+       "text": "Ein älteres Ehepaar in Jons Nachbarschaft. Wegen Garfields Streichen halten sie Jon für verrückt. Im ersten Fernseh-Special „Here Comes Garfield“ ruft Hubert sogar den Tierfänger.",
+       "unter": "Menschen, Nachbarn · deutsch: Hubert und Hulda (Reba manchmal „Erna“)",
+       "chips": [
+        {
+         "t": "Nachbarn & Stadt"
+        }
+       ],
+       "links": [
+        {
+         "t": "So sieht Hubert und Reba aus (Fan-Wiki)",
+         "u": "https://garfield.fandom.com/wiki/Special:Search?query=Hubert%20and%20Reba"
+        }
+       ],
+       "q": [
+        8,
+        3
+       ]
+      },
+      {
+       "id": "figuren-29",
+       "titel": "Mrs. Feeny",
+       "text": "Die Nachbarin, deren Blumenbeete und kleiner Chihuahua ständig Garfields Opfer werden. Sie beschwert sich oft – zu sehen ist sie im Strip aber nie.",
+       "unter": "Mensch, Nachbarin",
+       "chips": [
+        {
+         "t": "Nachbarn & Stadt"
+        }
+       ],
+       "links": [
+        {
+         "t": "So sieht Mrs. Feeny aus (Fan-Wiki)",
+         "u": "https://garfield.fandom.com/wiki/Special:Search?query=Mrs.%20Feeny"
+        }
+       ],
+       "q": [
+        3
+       ]
+      },
+      {
+       "id": "figuren-30",
        "titel": "Der große böse Hund",
        "text": "Ein Wachhund aus der Nachbarschaft, mit dem Garfield ständig aneinandergerät. Im Film 2004 ein Dobermann namens Luca.",
        "unter": "Hund · deutsch: der große Hund",
        "chips": [
         {
+         "t": "Nachbarn & Stadt"
+        },
+        {
          "t": "erster Auftritt 12.09.1995"
         }
        ],
+       "links": [
+        {
+         "t": "So sieht Der große böse Hund aus (Fan-Wiki)",
+         "u": "https://garfield.fandom.com/wiki/Special:Search?query=Big%20Vicious%20Dog"
+        },
+        {
+         "t": "Erster Auftritt im Archiv",
+         "u": "https://www.gocomics.com/garfield/1995/09/12"
+        }
+       ],
        "q": [
-        6
+        8
        ]
       },
       {
-       "id": "figuren-19",
+       "id": "figuren-31",
+       "titel": "Kimmy",
+       "text": "Lernt Jon im Töpferkurs kennen und fragt ihn sogar selbst nach einem Date. Später kommt heraus, dass sie bei Wölfen aufgewachsen ist – sie kratzt sich mit dem Fuß am Rücken.",
+       "unter": "Mensch",
+       "chips": [
+        {
+         "t": "Nachbarn & Stadt"
+        },
+        {
+         "t": "erster Auftritt 23.11.1990"
+        }
+       ],
+       "links": [
+        {
+         "t": "So sieht Kimmy aus (Fan-Wiki)",
+         "u": "https://garfield.fandom.com/wiki/Special:Search?query=Kimmy"
+        },
+        {
+         "t": "Erster Auftritt im Archiv",
+         "u": "https://www.gocomics.com/garfield/1990/11/23"
+        }
+       ],
+       "q": [
+        8
+       ]
+      },
+      {
+       "id": "figuren-32",
        "titel": "Ellen",
        "text": "Jons Verabredung mit Gedächtnisverlust – bei genau diesem Date trifft er Liz, die daraufhin ihre Gefühle gesteht.",
        "unter": "Mensch",
        "chips": [
         {
+         "t": "Nachbarn & Stadt"
+        },
+        {
          "t": "erster Auftritt 20.07.2006"
         }
        ],
+       "links": [
+        {
+         "t": "So sieht Ellen aus (Fan-Wiki)",
+         "u": "https://garfield.fandom.com/wiki/Special:Search?query=Ellen"
+        },
+        {
+         "t": "Erster Auftritt im Archiv",
+         "u": "https://www.gocomics.com/garfield/2006/07/20"
+        }
+       ],
        "q": [
-        6
+        8
+       ]
+      },
+      {
+       "id": "figuren-33",
+       "titel": "Janice",
+       "text": "Eine Pudeldame, die an Odie vorbeigeht und nur „Urf“ sagt – Odie ist sofort verliebt. Wird manchmal als Odies Freundin bezeichnet.",
+       "unter": "Pudel",
+       "chips": [
+        {
+         "t": "Nachbarn & Stadt"
+        },
+        {
+         "t": "erster Auftritt 12.02.2011"
+        }
+       ],
+       "links": [
+        {
+         "t": "So sieht Janice aus (Fan-Wiki)",
+         "u": "https://garfield.fandom.com/wiki/Special:Search?query=Janice"
+        },
+        {
+         "t": "Erster Auftritt im Archiv",
+         "u": "https://www.gocomics.com/garfield/2011/02/12"
+        }
+       ],
+       "q": [
+        8
+       ]
+      },
+      {
+       "id": "figuren-34",
+       "titel": "Guido und Fluffy",
+       "text": "Zwei Kater, die Garfield im Tierheim kennenlernt (Guido am 25., Fluffy am 26. Januar 1981). Guido benutzt Garfield als Rammbock, um mit ihm durch die Wand auszubrechen.",
+       "unter": "Kater",
+       "chips": [
+        {
+         "t": "Nachbarn & Stadt"
+        },
+        {
+         "t": "erster Auftritt 25.01.1981"
+        }
+       ],
+       "links": [
+        {
+         "t": "So sieht Guido und Fluffy aus (Fan-Wiki)",
+         "u": "https://garfield.fandom.com/wiki/Special:Search?query=Guido%20Fluffy"
+        },
+        {
+         "t": "Erster Auftritt im Archiv",
+         "u": "https://www.gocomics.com/garfield/1981/01/25"
+        }
+       ],
+       "q": [
+        8
+       ]
+      },
+      {
+       "id": "figuren-35",
+       "titel": "Biff",
+       "text": "Garfields Praktikant, der für ihn arbeiten soll – aber viel zu nett ist: Selbst sein „böser Blick“ endet in einem Lächeln.",
+       "unter": "Kater, Praktikant",
+       "chips": [
+        {
+         "t": "Nachbarn & Stadt"
+        },
+        {
+         "t": "erster Auftritt 04.05.1998"
+        }
+       ],
+       "links": [
+        {
+         "t": "So sieht Biff aus (Fan-Wiki)",
+         "u": "https://garfield.fandom.com/wiki/Special:Search?query=Biff"
+        },
+        {
+         "t": "Erster Auftritt im Archiv",
+         "u": "https://www.gocomics.com/garfield/1998/05/04"
+        }
+       ],
+       "q": [
+        8
+       ]
+      },
+      {
+       "id": "figuren-36",
+       "titel": "Xan",
+       "text": "Besitzer des Cafés, in dem Jon und Garfield in neueren Strips oft sitzen. Macht sich gern indirekt über Jon lustig.",
+       "unter": "Mensch",
+       "chips": [
+        {
+         "t": "Nachbarn & Stadt"
+        }
+       ],
+       "links": [
+        {
+         "t": "So sieht Xan aus (Fan-Wiki)",
+         "u": "https://garfield.fandom.com/wiki/Special:Search?query=Xan"
+        }
+       ],
+       "q": [
+        3
+       ]
+      },
+      {
+       "id": "figuren-37",
+       "titel": "Floyd",
+       "text": "Garfields Maus-Freund in der Serie „Garfield und seine Freunde“ – er ersetzt dort Squeak. Gesprochen von Gregg Berger.",
+       "unter": "Maus",
+       "chips": [
+        {
+         "t": "Nur in TV & Film"
+        },
+        {
+         "t": "zuerst in „Garfield und seine Freunde“"
+        }
+       ],
+       "links": [
+        {
+         "t": "So sieht Floyd aus (Fan-Wiki)",
+         "u": "https://garfield.fandom.com/wiki/Special:Search?query=Floyd"
+        }
+       ],
+       "q": [
+        8
+       ]
+      },
+      {
+       "id": "figuren-38",
+       "titel": "Penelope",
+       "text": "Garfields Freundin in der Serie „Garfield und seine Freunde“; sie nimmt dort den Platz von Arlene ein.",
+       "unter": "Katze",
+       "chips": [
+        {
+         "t": "Nur in TV & Film"
+        },
+        {
+         "t": "zuerst in „Garfield und seine Freunde“"
+        }
+       ],
+       "links": [
+        {
+         "t": "So sieht Penelope aus (Fan-Wiki)",
+         "u": "https://garfield.fandom.com/wiki/Special:Search?query=Penelope"
+        }
+       ],
+       "q": [
+        34
+       ]
+      },
+      {
+       "id": "figuren-39",
+       "titel": "Die Buddy Bears",
+       "text": "Billy, Bobby und Bertie Buddy Bear singen in einer eigenen Fernsehshow innerhalb der Serie über Freundschaft und Höflichkeit – meist eher verstörend als lehrreich.",
+       "unter": "Bären · deutsch: die Buddy Bears",
+       "chips": [
+        {
+         "t": "Nur in TV & Film"
+        },
+        {
+         "t": "zuerst in „Garfield und seine Freunde“"
+        }
+       ],
+       "links": [
+        {
+         "t": "So sieht Die Buddy Bears aus (Fan-Wiki)",
+         "u": "https://garfield.fandom.com/wiki/Special:Search?query=Buddy%20Bears"
+        }
+       ],
+       "q": [
+        8
+       ]
+      },
+      {
+       "id": "figuren-40",
+       "titel": "Vito und Nunzio",
+       "text": "Vito Cappelletti führt in „The Garfield Show“ die Pizzeria, in der Garfield geboren wurde – darum liebt er italienisches Essen so. Nunzio ist Vitos Cousin, den alle für faul halten, der aber das Herz am rechten Fleck hat.",
+       "unter": "Menschen, Köche",
+       "chips": [
+        {
+         "t": "Nur in TV & Film"
+        },
+        {
+         "t": "zuerst in „The Garfield Show“"
+        }
+       ],
+       "links": [
+        {
+         "t": "So sieht Vito und Nunzio aus (Fan-Wiki)",
+         "u": "https://garfield.fandom.com/wiki/Special:Search?query=Vito%20Cappelletti"
+        }
+       ],
+       "q": [
+        8
+       ]
+      },
+      {
+       "id": "figuren-41",
+       "titel": "Louis",
+       "text": "Im Realfilm „Garfield – Der Film“ (2004) ist die Maus Louis Garfields Kumpel (Originalstimme: Nick Cannon).",
+       "unter": "Maus",
+       "chips": [
+        {
+         "t": "Nur in TV & Film"
+        },
+        {
+         "t": "zuerst in Film 2004"
+        }
+       ],
+       "links": [
+        {
+         "t": "So sieht Louis aus (Fan-Wiki)",
+         "u": "https://garfield.fandom.com/wiki/Special:Search?query=Louis%20mouse"
+        }
+       ],
+       "q": [
+        8
+       ]
+      },
+      {
+       "id": "figuren-42",
+       "titel": "Die Comic-Welt aus „Garfield Gets Real“",
+       "text": "Im Animationsfilm „Garfield Gets Real“ (deutsch „Garfield – Fett im Leben“) leben Comicfiguren in einer eigenen Studio-Welt: Billy Bear und Randy Rabbit, das Ehepaar Wally und Bonita Stegman, der Regisseur Charles mit Assistentin Betty und der Kater Shecky.",
+       "unter": "Figuren aus dem Animationsfilm · deutsch: u. a. Billy Bear, Randy Rabbit",
+       "chips": [
+        {
+         "t": "Nur in TV & Film"
+        },
+        {
+         "t": "erster Auftritt 2007 (Film)"
+        }
+       ],
+       "links": [
+        {
+         "t": "So sieht das aus aus (Fan-Wiki)",
+         "u": "https://garfield.fandom.com/wiki/Special:Search?query=Garfield%20Gets%20Real"
+        }
+       ],
+       "q": [
+        8
        ]
       }
      ]
@@ -987,7 +2501,7 @@
      "text": "Syndikate verkaufen Strips an Zeitungen. Garfield lief 1978–1994 über United Feature Syndicate, seit 1994 über Universal Press Syndicate (heute Andrews McMeel Syndication). 1994 kaufte Paws die Rechte an den Strips 1978–1993; die ursprünglichen Schwarz-Weiß-Tagesstrips und Original-Sonntagsseiten blieben bei United Feature, die neu kolorierten Fassungen gehören Paws.",
      "q": [
       0,
-      7
+      9
      ]
     },
     {
@@ -1046,7 +2560,7 @@
        "titel": "Nummerierte Sammelbände (Ballantine)",
        "text": "Seit „Garfield at Large“ (März 1980) erscheint etwa jedes halbe Jahr ein Band mit rund sechs Monaten Strips. Die Titel sind Wortspiele aufs Gewicht. Ab Band 37 größer und farbig.",
        "q": [
-        8
+        10
        ]
       },
       {
@@ -1062,7 +2576,7 @@
        "titel": "Garfield Classics",
        "text": "Seit 2001 erscheinen die ersten 36 Bände neu, größer und farbig.",
        "q": [
-        8
+        10
        ]
       },
       {
@@ -1070,7 +2584,7 @@
        "titel": "Fat Cat 3-Packs",
        "text": "Jeweils drei Sammelbände in einem dicken Buch.",
        "q": [
-        8
+        10
        ]
       },
       {
@@ -1078,7 +2592,7 @@
        "titel": "Treasuries",
        "text": "Zehn großformatige Bände mit den Sonntagsseiten, von 1984 bis 1999.",
        "q": [
-        8
+        10
        ]
       },
       {
@@ -1086,7 +2600,7 @@
        "titel": "Garfield Complete Works",
        "text": "Gebundene Gesamtausgabe mit Archivmaterial und Einleitung von Davis.",
        "q": [
-        8
+        10
        ]
       },
       {
@@ -1094,7 +2608,7 @@
        "titel": "Großbritannien: Ravette Pocket Books",
        "text": "Über 60 Bände im Hochformat – ausgerechnet die gestapelte Anordnung, die Davis eigentlich vermeiden wollte.",
        "q": [
-        8
+        10
        ]
       },
       {
@@ -1192,8 +2706,8 @@
        "text": "Monatsheft mit Strips von Jim Davis, oft mit Poster und Beilagen. Dazu kamen Sonderhefte.",
        "unter": "Bavaria Comic Verlag · Ausgabe 9/86 bis 8/90",
        "q": [
-        10,
-        12
+        12,
+        14
        ]
       },
       {
@@ -1202,8 +2716,8 @@
        "text": "Ehapa führte das Heft mit der Monatsnummerierung weiter (z. B. 11/90, 1/93). Die letzte Ausgabe trägt die Nummer 12/94.",
        "unter": "Ehapa Verlag (heute Egmont Ehapa Media) · Ausgabe 9/90 bis 12/94",
        "q": [
-        10,
-        12
+        12,
+        14
        ]
       },
       {
@@ -1212,7 +2726,7 @@
        "text": "Kurze Reihe von Sonderheften neben dem Monatsheft (laut Katalog vier Ausgaben).",
        "unter": "Bavaria · 1988–1990",
        "q": [
-        34
+        35
        ]
       },
       {
@@ -1221,7 +2735,7 @@
        "text": "Laut Katalog vier Alben parallel zum Heft.",
        "unter": "Ehapa · 1991–1994",
        "q": [
-        35
+        36
        ]
       }
      ]
@@ -1249,7 +2763,7 @@
        "unter": "Wolfgang Krüger Verlag · 1984–1999",
        "q": [
         3,
-        36
+        37
        ]
       },
       {
@@ -1267,8 +2781,8 @@
        "text": "Chronologische, gebundene Gesamtausgabe der Strips; Band 20 erschien im September 2019.",
        "unter": "Egmont Ehapa · seit 2006",
        "q": [
-        16,
-        37
+        18,
+        38
        ]
       },
       {
@@ -1277,7 +2791,7 @@
        "text": "Laut Katalog 32 Bände; Art der Reihe nicht näher geprüft.",
        "unter": "Carlsen · 1991–2008",
        "q": [
-        35
+        36
        ],
        "einordnung": {
         "t": "unsicher",
@@ -1290,7 +2804,7 @@
        "text": "Taschenbücher mit längeren Comic-Geschichten, gezeichnet u. a. von Gary Barker.",
        "unter": "Egmont · ab 2016",
        "q": [
-        38
+        39
        ],
        "einordnung": {
         "t": "nur über Händlerlisting belegt",
@@ -1303,10 +2817,10 @@
        "text": "Zum Beispiel „40 Jahre Garfield – Happy Birthday to me!“ (2018), „Garfield will Meer“ (Februar 2024), „Garfield in Leichter Sprache“ (Juli 2025, zusammen mit der Lebenshilfe) und „Lesefutter“ (Juli 2025, vollfarbige Geschichten).",
        "unter": "Egmont Comic Collection / Egmont VGS · 2018–2025",
        "q": [
-        22,
-        39,
+        24,
         40,
-        41
+        41,
+        42
        ]
       }
      ]
@@ -1335,8 +2849,8 @@
        "titel": "Garfield und seine Freunde",
        "text": "Die deutsche Fassung von „Garfield and Friends“; laut fernsehserien.de u. a. in Sendungen wie „Bim Bam Bino“ und „Trick 7“ zu sehen. Auf DVD gibt es in Deutschland die ersten 24 Folgen.",
        "q": [
-        33,
-        42
+        34,
+        43
        ]
       },
       {
@@ -1344,7 +2858,7 @@
        "titel": "Die Garfield Show",
        "text": "Läuft unter anderem auf KiKA (Termine 2026 belegt).",
        "q": [
-        43
+        44
        ]
       },
       {
@@ -1438,8 +2952,8 @@
        "unter": "1982–1991 · TV-Specials (je ca. 25 Minuten, CBS)",
        "q": [
         2,
-        44,
-        8
+        45,
+        10
        ]
       },
       {
@@ -1453,8 +2967,8 @@
         }
        ],
        "q": [
-        11,
-        33
+        13,
+        34
        ]
       },
       {
@@ -1468,9 +2982,9 @@
         }
        ],
        "q": [
-        14,
-        45,
-        46
+        16,
+        46,
+        47
        ],
        "bilder": [
         "murray-2014"
@@ -1487,7 +3001,7 @@
         }
        ],
        "q": [
-        15
+        17
        ]
       },
       {
@@ -1501,7 +3015,7 @@
         }
        ],
        "q": [
-        47,
+        48,
         3
        ]
       },
@@ -1534,7 +3048,7 @@
         }
        ],
        "q": [
-        18
+        20
        ],
        "bilder": [
         "welker-2016"
@@ -1546,7 +3060,7 @@
        "text": "Von Jim Davis und Philippe Vidal, inspiriert von Stummfilmen: fast nur Körperkomik, wieder klassisch gezeichnet. Lief auf France 3, später auch auf YouTube.",
        "unter": "2019–2020 · 2D-Kurzserie",
        "q": [
-        32
+        33
        ]
       },
       {
@@ -1560,8 +3074,8 @@
         }
        ],
        "q": [
-        24,
-        25
+        26,
+        27
        ],
        "bilder": [
         "pratt-2018"
@@ -1573,7 +3087,7 @@
        "text": "Produziert von Nickelodeon Animation. Garfield, Jon und Odie ziehen in eine Großstadt; neu sind u. a. ein Alligator aus der Kanalisation und ein geheimnisvoller Kioskbesitzer namens Paulie. Stimmen: Lamorne Morris (Garfield), Joe Brogie (Jon), Molly Bernard (Liz). Die erste voll gezeichnete Garfield-Serie seit „Garfield and Friends“.",
        "unter": "ab 11. Dezember 2026 · 2D-Zeichentrickserie, Paramount+",
        "q": [
-        27
+        28
        ],
        "bilder": [
         "morris-2022"
@@ -1605,173 +3119,202 @@
      "text": "Lizenzspiele haben fast immer einen befristeten Lizenzvertrag. Läuft er aus, darf das Spiel nicht mehr verkauft werden – oft verschwindet es dann aus den App-Stores. Dazu kommen Server-Kosten bei Online-Spielen und neue iOS-Versionen, auf denen alte Apps nicht mehr laufen. Bei Garfield kam 2019 der Verkauf von Paws an Viacom hinzu; Pixowl wurde 2018 von Animoca Brands gekauft, vor allem wegen des Blockchain-Spiels „The Sandbox“. Das ist eine allgemeine Einordnung: Für die einzelnen Garfield-Handyspiele gibt es keine offizielle Begründung.",
      "ton": "frage",
      "q": [
-      48,
-      7
+      49,
+      9,
+      10,
+      0
      ]
     },
     {
+     "typ": "text",
+     "id": "spiele-2",
+     "titel": "Sind wirklich alle Spiele dabei?",
+     "text": "Abgeglichen mit der Spieleliste der englischen Wikipedia (Artikel „Garfield merchandise“, Abschnitt Video games, Stand 29. November 2026) plus Handy-Spiele aus Store-Einträgen. 2025 erschien genau ein neues Garfield-Spiel: „Garfield Kart 2 – All You Can Drift“ (10. September 2025); 2026 folgte „Garfield: Escape from Monday“ (24. September 2026). Viele kleine Handy- und Browserspiele sind nicht einzeln aufgeführt.",
+     "ton": "hinweis",
+     "q": [
+      10
+     ]
+    },
+    {
+     "typ": "punkte",
+     "id": "spiele-3",
+     "titel": "Die neuesten Spiele",
+     "punkte": [
+      "24. September 2026 – „Garfield: Escape from Monday“ (PC, Switch, PS5, Xbox Series; OSome Studio / Microids)",
+      "10. September 2025 – „Garfield Kart 2 – All You Can Drift“ (PC, Switch, PS5, Xbox Series; Eden Games (Verlag Microids))"
+     ],
+     "stil": "haken"
+    },
+    {
      "typ": "karten",
-     "id": "spiele-21",
-     "titel": "Alle Spiele",
-     "filter": "plakette",
+     "id": "spiele-41",
+     "titel": "Alle 37 Spiele, neueste zuerst",
+     "filter": "jahrzehnt",
      "karten": [
       {
-       "id": "spiele-2",
-       "titel": "Garfield (Atari 2600)",
-       "text": "Das erste Garfield-Spiel – stand schon im Atari-Katalog von 1984, kam aber nie in den Handel: Nach dem Verkauf der Heimcomputer- und Konsolensparte fand der neue Besitzer Jack Tramiel die Lizenzgebühren in der damaligen Videospielkrise zu teuer. Das ROM des Prototyps wurde später laut Wikipedia mit Davis’ Segen veröffentlicht.",
-       "unter": "1984 · Atari 2600 · Atari",
-       "plakette": {
-        "t": "nie erschienen (Prototyp)",
-        "ton": "grau"
-       },
-       "f": "nie erschienen",
-       "q": [
-        8
-       ]
-      },
-      {
-       "id": "spiele-3",
-       "titel": "Create with Garfield",
-       "text": "Man konnte eigene Garfield-Comics zusammenstellen und ausdrucken.",
-       "unter": "1986 · Apple II, C64, PC · Ahead Designs",
-       "plakette": {
-        "t": "nur noch gebraucht/Archiv",
-        "ton": "gelb"
-       },
-       "f": "nur noch gebraucht",
-       "q": [
-        8
-       ]
-      },
-      {
        "id": "spiele-4",
-       "titel": "Garfield: Big Fat Hairy Deal",
-       "text": "Heimcomputer-Abenteuer: Garfield muss Arlene aus dem Tierheim befreien und läuft dafür durch Straßen, Gassen und Kanäle. Damals für große, schön animierte Figuren gelobt, aber eintönig.",
-       "unter": "1987 · Amiga, Atari ST, C64, ZX Spectrum, CPC · The Edge",
+       "titel": "Garfield: Escape from Monday",
+       "text": "3D-Hüpfspiel: Jon kocht nach dem Rezept des TV-Kochs „Chef Monday“ eine Spinat-Lasagne, Garfield fällt in Ohnmacht und landet in einem Albtraum voller Essen. 47 Level, Kostüme mit Spezialfähigkeiten. Kritiken gemischt: gute Steuerung, zu leicht.",
+       "unter": "2026 · PC, Switch, PS5, Xbox Series · OSome Studio / Microids",
        "plakette": {
-        "t": "nur noch gebraucht/Archiv",
-        "ton": "gelb"
+        "t": "erhältlich",
+        "ton": "gruen"
        },
-       "f": "nur noch gebraucht",
+       "mehr": "erhältlich seit 24. September 2026",
+       "chips": [
+        {
+         "t": "neu",
+         "ton": "akzent"
+        }
+       ],
+       "f": "2020er",
        "q": [
-        49
+        29
        ]
       },
       {
        "id": "spiele-5",
-       "titel": "A Week of Garfield",
-       "text": "Erschien nur in Japan, am 7. April 1989 – eine Rarität für Sammler.",
-       "unter": "1989 · Famicom (Japan) · Mars Corp. / Towa Chiki",
+       "titel": "Garfield Kart 2 – All You Can Drift",
+       "text": "Der dritte Kart-Teil (10. September 2025).",
+       "unter": "2025 · PC, Switch, PS5, Xbox Series · Eden Games (Verlag Microids)",
        "plakette": {
-        "t": "nur gebraucht (Import)",
-        "ton": "gelb"
+        "t": "erhältlich",
+        "ton": "gruen"
        },
-       "f": "nur noch gebraucht",
+       "chips": [
+        {
+         "t": "neu",
+         "ton": "akzent"
+        }
+       ],
+       "f": "2020er",
        "q": [
-        8
+        10
        ]
       },
       {
        "id": "spiele-6",
-       "titel": "Garfield: Winter’s Tail",
-       "text": "Nachfolger von „Big Fat Hairy Deal“ mit Wintersport-Abschnitten.",
-       "unter": "1989 · Amiga, Atari ST, C64, ZX Spectrum · Softek / The Edge",
+       "titel": "Garfield Pinball",
+       "text": "Ein Garfield-Flippertisch als Zusatz für „Pinball FX“ (16. Februar 2023); vorher schon 2021 in „Zen Pinball Party“.",
+       "unter": "2023 · PC, Switch, PS4/PS5, Xbox · Zen Studios",
        "plakette": {
-        "t": "nur noch gebraucht/Archiv",
-        "ton": "gelb"
+        "t": "erhältlich",
+        "ton": "gruen"
        },
-       "f": "nur noch gebraucht",
+       "mehr": "erhältlich (als Zusatztisch; Store-Stand nicht einzeln geprüft)",
+       "f": "2020er",
        "q": [
-        8
+        10
        ]
       },
       {
        "id": "spiele-7",
-       "titel": "Garfield: Caught in the Act",
-       "text": "Odie erschreckt Garfield, der Fernseher geht kaputt, aus den Resten entsteht das Elektro-Monster „Glitch“ und zieht Garfield in die TV-Welten. Angelehnt an das Buch „His 9 Lives“. Grafik und Animation gelobt, Steuerung und Schwierigkeit kritisiert.",
-       "unter": "1995 · Sega Mega Drive, Game Gear, Windows · Sega (Game Gear: Novotrade)",
+       "titel": "Nickelodeon All-Star Brawl 2",
+       "text": "Die Fortsetzung des Prügelspiels – Garfield ist wieder spielbar.",
+       "unter": "2023 · PC, Switch, PS4/PS5, Xbox",
        "plakette": {
-        "t": "nur noch gebraucht",
-        "ton": "gelb"
+        "t": "erhältlich",
+        "ton": "gruen"
        },
-       "f": "nur noch gebraucht",
+       "mehr": "erhältlich (Crossover-Spiel; Store-Stand nicht einzeln geprüft)",
+       "f": "2020er",
+       "q": [
+        0
+       ]
+      },
+      {
+       "id": "spiele-8",
+       "titel": "Garfield Lasagna Party",
+       "text": "Brettspiel-artiges Partyspiel mit Minispielen; oft mit großen Vorbildern verglichen, aber mit zu wenig Inhalt. OpenCritic-Durchschnitt 51.",
+       "unter": "2022 · PC, Switch, PS4/PS5, Xbox · Balio Studio / Microids",
+       "plakette": {
+        "t": "erhältlich",
+        "ton": "gruen"
+       },
+       "f": "2020er",
        "q": [
         50
        ]
       },
       {
-       "id": "spiele-8",
-       "titel": "Garfield’s Mad About Cats",
-       "text": "Die letzte Garfield-Rolle von Lorenzo Music.",
-       "unter": "1999 · PC, Mac · Paws",
-       "plakette": {
-        "t": "nur noch gebraucht",
-        "ton": "gelb"
-       },
-       "f": "nur noch gebraucht",
-       "q": [
-        8
-       ]
-      },
-      {
        "id": "spiele-9",
-       "titel": "Garfield: A Tail of Two Kitties (DS)",
-       "text": "Spiel zum zweiten Kinofilm; die DS-Fassung kam vom niederländischen Studio Two Tribes, die PS2/PC-Fassung von Asobo Studio.",
-       "unter": "2006 · Nintendo DS (PS2/PC von Asobo Studio) · Two Tribes",
+       "titel": "Nickelodeon Kart Racers 3: Slime Speedway",
+       "text": "Kart-Rennen mit Figuren des Senders – Garfield fährt mit.",
+       "unter": "2022 · PC, Switch, PS4/PS5, Xbox",
        "plakette": {
-        "t": "nur noch gebraucht",
-        "ton": "gelb"
+        "t": "erhältlich",
+        "ton": "gruen"
        },
-       "f": "nur noch gebraucht",
+       "mehr": "erhältlich (Crossover-Spiel; Store-Stand nicht einzeln geprüft)",
+       "f": "2020er",
        "q": [
-        8
+        10
        ]
       },
       {
        "id": "spiele-10",
-       "titel": "Garfield’s Nightmare",
-       "text": "Hüpfspiel durch 16 Albtraum-Level; laut IGN einfach, aber mit für den DS beeindruckender Grafik.",
-       "unter": "2007 · Nintendo DS · Shin’en Multimedia",
+       "titel": "Nickelodeon All-Star Brawl",
+       "text": "Garfield kam als kostenlose Zusatzfigur in das Prügelspiel – ein Zeichen, dass er seit 2019 zur Nickelodeon-Familie gehört.",
+       "unter": "2021 · PC, Switch, PS4/PS5, Xbox",
        "plakette": {
-        "t": "nur noch gebraucht",
-        "ton": "gelb"
+        "t": "erhältlich",
+        "ton": "gruen"
        },
-       "f": "nur noch gebraucht",
+       "f": "2020er",
        "q": [
-        51
+        10
        ]
       },
       {
        "id": "spiele-11",
-       "titel": "Garfield: Lasagna World Tour",
-       "text": "Weltreise auf der Suche nach Lasagne – gilt bei Kritikern als eines der schwächsten Garfield-Spiele (IGN 2,5/10).",
-       "unter": "2007 · PS2, PC · Eko Software",
+       "titel": "Garfield Kart – Furious Racing",
+       "text": "Überarbeiteter Nachfolger. Der Titel wurde selbst zum Meme; auf Steam „sehr positiv“ bewertet (rund 89 % positiv bei über 10.000 Bewertungen, Stand der Recherche).",
+       "unter": "2019 · PC, Switch, PS4, Xbox One · Artefacts Studio / Microids",
        "plakette": {
-        "t": "nur noch gebraucht",
-        "ton": "gelb"
+        "t": "erhältlich",
+        "ton": "gruen"
        },
-       "f": "nur noch gebraucht",
+       "mehr": "erhältlich (Steam, Konsolen-Stores)",
+       "f": "2010er",
        "q": [
+        10,
+        51,
         52
        ]
       },
       {
        "id": "spiele-12",
-       "titel": "Garfield Kart",
-       "text": "Kart-Rennen mit Garfield, Jon, Odie, Liz, Arlene, Nermal und Squeak. Von Kritikern verrissen, von Spielern mit Augenzwinkern geliebt – ein echtes Internet-Kultspiel.",
-       "unter": "2013 · PC, Mac, 3DS, iOS, Android · Artefacts Studio (Verlag Anuman/Microids)",
+       "titel": "Garfield GO",
+       "text": "Ortungsspiel mit Kamera-Ansicht: draußen Garfield-Gegenstände finden. Lizenzvertrag mit Paws im November 2016; Soft-Launch in Australien im April 2017, Nordamerika ab 13. Juni 2017, Deutschland und Großbritannien ab Juli 2017.",
+       "unter": "2017 · iOS, Android · Freeze Tag (mit Munzee)",
        "plakette": {
-        "t": "erhältlich",
-        "ton": "gruen"
+        "t": "aus dem Store entfernt",
+        "ton": "rot"
        },
-       "mehr": "Nachfolger „Furious Racing“ ist erhältlich; ob die Fassung von 2013 noch verkauft wird, nicht geprüft",
-       "f": "erhältlich",
+       "mehr": "Entfernt: Laut Hilfe-Center von Freeze Tag wurde die App aus den Stores genommen und kann nicht mehr geladen werden; wer sie hat, kann weiterspielen, aber es gibt keinen Support mehr. Einen Grund nennt der Entwickler nicht öffentlich.",
+       "f": "2010er",
        "q": [
-        19
+        53,
+        54,
+        23
        ]
       },
       {
        "id": "spiele-13",
+       "titel": "Garfield: My Big Fat Diet",
+       "text": "Weiteres Handyspiel rund um Garfields Gewicht – nicht von Pixowl.",
+       "unter": "um 2016 · iOS, Android · TabTale",
+       "plakette": {
+        "t": "unbekannt",
+        "ton": "grau"
+       },
+       "f": "2010er",
+       "q": [
+        55
+       ]
+      },
+      {
+       "id": "spiele-14",
        "titel": "Garfield: Survival of the Fattest",
        "text": "Das Spiel, in dem Garfield sich „im Urlaub“ dick frisst: Jon nimmt ihn als letzte Hoffnung auf eine Diät mit zum Campen – und man baut den Campingplatz so aus, dass Garfield trotzdem an sein Lieblingsessen kommt. Davis war an den Ideen beteiligt. Kritiker fanden es eher fad (Gamezebo 50/100), Fans mochten die Figuren.",
        "unter": "2015 · iPhone, iPad, später Android · Pixowl (mit Paws)",
@@ -1786,124 +3329,402 @@
          "ton": "akzent"
         }
        ],
-       "f": "keine Updates mehr",
+       "f": "2010er",
        "q": [
-        20,
-        53,
-        54,
-        55
-       ]
-      },
-      {
-       "id": "spiele-14",
-       "titel": "Garfield GO",
-       "text": "Ortungsspiel mit Kamera-Ansicht: draußen Garfield-Gegenstände finden. Lizenzvertrag mit Paws im November 2016; Soft-Launch in Australien im April 2017, Nordamerika ab 13. Juni 2017, Deutschland und Großbritannien ab Juli 2017.",
-       "unter": "2017 · iOS, Android · Freeze Tag (mit Munzee)",
-       "plakette": {
-        "t": "aus dem Store entfernt",
-        "ton": "rot"
-       },
-       "mehr": "Entfernt: Laut Hilfe-Center von Freeze Tag wurde die App aus den Stores genommen und kann nicht mehr geladen werden; wer sie hat, kann weiterspielen, aber es gibt keinen Support mehr. Einen Grund nennt der Entwickler nicht öffentlich.",
-       "f": "aus dem Store entfernt",
-       "q": [
+        22,
         56,
         57,
-        21
-       ]
-      },
-      {
-       "id": "spiele-15",
-       "titel": "Garfield: My Big Fat Diet",
-       "text": "Weiteres Handyspiel rund um Garfields Gewicht – nicht von Pixowl.",
-       "unter": "um 2016 · iOS, Android · TabTale",
-       "plakette": {
-        "t": "unbekannt",
-        "ton": "grau"
-       },
-       "f": "unbekannt",
-       "q": [
         58
        ]
       },
       {
-       "id": "spiele-16",
-       "titel": "Garfield Kart – Furious Racing",
-       "text": "Überarbeiteter Nachfolger. Der Titel wurde selbst zum Meme; auf Steam „sehr positiv“ bewertet (rund 89 % positiv bei über 10.000 Bewertungen, Stand der Recherche).",
-       "unter": "2019 · PC, Switch, PS4, Xbox One · Artefacts Studio / Microids",
+       "id": "spiele-15",
+       "titel": "Garfield Kart",
+       "text": "Kart-Rennen mit Garfield, Jon, Odie, Liz, Arlene, Nermal und Squeak. Von Kritikern verrissen, von Spielern mit Augenzwinkern geliebt – ein echtes Internet-Kultspiel.",
+       "unter": "2013 · PC, Mac, 3DS, iOS, Android · Artefacts Studio (Verlag Anuman/Microids)",
        "plakette": {
         "t": "erhältlich",
         "ton": "gruen"
        },
-       "mehr": "erhältlich (Steam, Konsolen-Stores)",
-       "f": "erhältlich",
+       "mehr": "Nachfolger „Furious Racing“ ist erhältlich; ob die Fassung von 2013 noch verkauft wird, nicht geprüft",
+       "f": "2010er",
        "q": [
-        8,
-        59,
-        60
+        21
+       ]
+      },
+      {
+       "id": "spiele-16",
+       "titel": "Garfield’s Wild Ride",
+       "text": "Ein Handy- und PC-Spiel von Bandai Namco.",
+       "unter": "2013 · iOS, Android, PC · Bandai Namco",
+       "plakette": {
+        "t": "unbekannt",
+        "ton": "grau"
+       },
+       "mehr": "unbekannt – nicht geprüft, ob noch in den Stores",
+       "f": "2010er",
+       "q": [
+        10
        ]
       },
       {
        "id": "spiele-17",
-       "titel": "Nickelodeon All-Star Brawl",
-       "text": "Garfield kam als kostenlose Zusatzfigur in das Prügelspiel – ein Zeichen, dass er seit 2019 zur Nickelodeon-Familie gehört.",
-       "unter": "2021 · PC, Switch, PS4/PS5, Xbox",
+       "titel": "The Garfield Show: Threat of the Space Lasagna",
+       "text": "Das Spiel zur Fernsehserie „The Garfield Show“ – mit einer Lasagne aus dem All.",
+       "unter": "2010 · Wii, PC · Eko (Verlag Zoo Games)",
        "plakette": {
-        "t": "erhältlich",
-        "ton": "gruen"
+        "t": "nur noch gebraucht/Archiv",
+        "ton": "gelb"
        },
-       "f": "erhältlich",
+       "f": "2010er",
        "q": [
-        8
+        10
        ]
       },
       {
        "id": "spiele-18",
-       "titel": "Garfield Lasagna Party",
-       "text": "Brettspiel-artiges Partyspiel mit Minispielen; oft mit großen Vorbildern verglichen, aber mit zu wenig Inhalt. OpenCritic-Durchschnitt 51.",
-       "unter": "2022 · PC, Switch, PS4/PS5, Xbox · Balio Studio / Microids",
+       "titel": "Garfield’s Fun Fest",
+       "text": "Das Spiel zum gleichnamigen Animationsfilm von 2008.",
+       "unter": "2008 · Nintendo DS · Black Lantern Studios (Verlag DSI Games)",
        "plakette": {
-        "t": "erhältlich",
-        "ton": "gruen"
+        "t": "nur noch gebraucht/Archiv",
+        "ton": "gelb"
        },
-       "f": "erhältlich",
+       "f": "2000er",
+       "q": [
+        10
+       ]
+      },
+      {
+       "id": "spiele-19",
+       "titel": "Garfield Gets Real",
+       "text": "Das Spiel zum Animationsfilm „Garfield Gets Real“; die geplante Wii-Fassung erschien nie.",
+       "unter": "2008 · Nintendo DS (Wii-Fassung abgesagt) · Gravity-i (Verlag Zoo Digital / DSI Games)",
+       "plakette": {
+        "t": "nur noch gebraucht/Archiv",
+        "ton": "gelb"
+       },
+       "f": "2000er",
+       "q": [
+        10
+       ]
+      },
+      {
+       "id": "spiele-20",
+       "titel": "Garfield’s Nightmare",
+       "text": "Hüpfspiel durch 16 Albtraum-Level; laut IGN einfach, aber mit für den DS beeindruckender Grafik.",
+       "unter": "2007 · Nintendo DS · Shin’en Multimedia",
+       "plakette": {
+        "t": "nur noch gebraucht",
+        "ton": "gelb"
+       },
+       "f": "2000er",
+       "q": [
+        59
+       ]
+      },
+      {
+       "id": "spiele-21",
+       "titel": "Garfield: Lasagna World Tour",
+       "text": "Weltreise auf der Suche nach Lasagne – gilt bei Kritikern als eines der schwächsten Garfield-Spiele (IGN 2,5/10).",
+       "unter": "2007 · PS2, PC · Eko Software",
+       "plakette": {
+        "t": "nur noch gebraucht",
+        "ton": "gelb"
+       },
+       "f": "2000er",
+       "q": [
+        60
+       ]
+      },
+      {
+       "id": "spiele-22",
+       "titel": "Garfield: A Tail of Two Kitties (DS)",
+       "text": "Spiel zum zweiten Kinofilm; die DS-Fassung kam vom niederländischen Studio Two Tribes, die PS2/PC-Fassung von Asobo Studio.",
+       "unter": "2006 · Nintendo DS (PS2/PC von Asobo Studio) · Two Tribes",
+       "plakette": {
+        "t": "nur noch gebraucht",
+        "ton": "gelb"
+       },
+       "f": "2000er",
+       "q": [
+        10
+       ]
+      },
+      {
+       "id": "spiele-23",
+       "titel": "Garfield and His Nine Lives",
+       "text": "Angelehnt an die neun Leben einer Katze; erschien im Mai 2006.",
+       "unter": "2006 · Game Boy Advance · Lucky Jump Games (Verlag The Game Factory)",
+       "plakette": {
+        "t": "nur noch gebraucht/Archiv",
+        "ton": "gelb"
+       },
+       "f": "2000er",
+       "q": [
+        10
+       ]
+      },
+      {
+       "id": "spiele-24",
+       "titel": "Garfield: Saving Arlene",
+       "text": "Garfield muss Arlene retten; erschien in Japan im April 2006, in Europa 2006.",
+       "unter": "2005 · PlayStation 2, PC · ECO Software (Verlag Titus / Hip Games)",
+       "plakette": {
+        "t": "nur noch gebraucht/Archiv",
+        "ton": "gelb"
+       },
+       "f": "2000er",
+       "q": [
+        10
+       ]
+      },
+      {
+       "id": "spiele-25",
+       "titel": "Garfield (zum Film)",
+       "text": "Das Spiel zum ersten Realfilm; in Europa am 19. November 2004, in Nordamerika erst im Mai 2005.",
+       "unter": "2004 · PlayStation 2, PC · The Code Monkeys (Verlag Hip Interactive)",
+       "plakette": {
+        "t": "nur noch gebraucht/Archiv",
+        "ton": "gelb"
+       },
+       "f": "2000er",
+       "q": [
+        10
+       ]
+      },
+      {
+       "id": "spiele-26",
+       "titel": "Garfield: The Search for Pooky",
+       "text": "Wie der Titel sagt: Garfield ist auf der Suche nach seinem Teddy Pooky.",
+       "unter": "2004 · Game Boy Advance · InterActive Vision (Verlag The Game Factory)",
+       "plakette": {
+        "t": "nur noch gebraucht/Archiv",
+        "ton": "gelb"
+       },
+       "f": "2000er",
+       "q": [
+        10
+       ]
+      },
+      {
+       "id": "spiele-27",
+       "titel": "Garfield’s Typing Pal",
+       "text": "Ein Tipp-Lernprogramm mit Garfield.",
+       "unter": "2003 · PC · De Marque",
+       "plakette": {
+        "t": "nur noch gebraucht/Archiv",
+        "ton": "gelb"
+       },
+       "f": "2000er",
+       "q": [
+        10
+       ]
+      },
+      {
+       "id": "spiele-28",
+       "titel": "Garfield’s Mad About Cats",
+       "text": "Die letzte Garfield-Rolle von Lorenzo Music.",
+       "unter": "1999 · PC, Mac · Paws",
+       "plakette": {
+        "t": "nur noch gebraucht",
+        "ton": "gelb"
+       },
+       "f": "1990er",
+       "q": [
+        10
+       ]
+      },
+      {
+       "id": "spiele-29",
+       "titel": "Comic Book Maker Featuring Garfield",
+       "text": "Ein Programm, mit dem man eigene Comics mit Garfield zusammenstellen kann.",
+       "unter": "1998 · PC, Mac · Paws (Verlag Brighter Child)",
+       "plakette": {
+        "t": "nur noch gebraucht/Archiv",
+        "ton": "gelb"
+       },
+       "f": "1990er",
+       "q": [
+        10
+       ]
+      },
+      {
+       "id": "spiele-30",
+       "titel": "Garfield: Caught in the Act",
+       "text": "Odie erschreckt Garfield, der Fernseher geht kaputt, aus den Resten entsteht das Elektro-Monster „Glitch“ und zieht Garfield in die TV-Welten. Angelehnt an das Buch „His 9 Lives“. Grafik und Animation gelobt, Steuerung und Schwierigkeit kritisiert.",
+       "unter": "1995 · Sega Mega Drive, Game Gear, Windows · Sega (Game Gear: Novotrade)",
+       "plakette": {
+        "t": "nur noch gebraucht",
+        "ton": "gelb"
+       },
+       "f": "1990er",
        "q": [
         61
        ]
       },
       {
-       "id": "spiele-19",
-       "titel": "Garfield Kart 2 – All You Can Drift",
-       "text": "Der dritte Kart-Teil (10. September 2025).",
-       "unter": "2025 · PC, Switch, PS5, Xbox Series · Eden Games (Verlag Microids)",
+       "id": "spiele-31",
+       "titel": "Garfield Labyrinth",
+       "text": "Erschien im September 1993 in Europa – ein Umbau eines Kemco-Spiels, das kurz vorher in Japan mit einer anderen Comicfigur herausgekommen war.",
+       "unter": "1993 · Game Boy · Kemco",
        "plakette": {
-        "t": "erhältlich",
-        "ton": "gruen"
+        "t": "nur noch gebraucht/Archiv",
+        "ton": "gelb"
        },
-       "f": "erhältlich",
+       "f": "1990er",
        "q": [
-        8
+        10
        ]
       },
       {
-       "id": "spiele-20",
-       "titel": "Garfield: Escape from Monday",
-       "text": "3D-Hüpfspiel: Jon kocht nach dem Rezept des TV-Kochs „Chef Monday“ eine Spinat-Lasagne, Garfield fällt in Ohnmacht und landet in einem Albtraum voller Essen. 47 Level, Kostüme mit Spezialfähigkeiten. Kritiken gemischt: gute Steuerung, zu leicht.",
-       "unter": "2026 · PC, Switch, PS5, Xbox Series · OSome Studio / Microids",
+       "id": "spiele-32",
+       "titel": "Garfield (LCD-Handheld)",
+       "text": "Eines der kleinen LCD-Taschenspiele mit fest eingebautem Spiel, wie sie Anfang der 90er überall verkauft wurden.",
+       "unter": "1991 · Tiger-Elektronik-Handheld · Konami",
        "plakette": {
-        "t": "erhältlich",
-        "ton": "gruen"
+        "t": "nur noch gebraucht/Archiv",
+        "ton": "gelb"
        },
-       "mehr": "erhältlich seit 24. September 2026",
-       "f": "erhältlich",
+       "f": "1990er",
        "q": [
-        28
+        10
+       ]
+      },
+      {
+       "id": "spiele-33",
+       "titel": "A Week of Garfield",
+       "text": "Erschien nur in Japan, am 7. April 1989 – eine Rarität für Sammler.",
+       "unter": "1989 · Famicom (Japan) · Mars Corp. / Towa Chiki",
+       "plakette": {
+        "t": "nur gebraucht (Import)",
+        "ton": "gelb"
+       },
+       "f": "1980er",
+       "q": [
+        10
+       ]
+      },
+      {
+       "id": "spiele-34",
+       "titel": "Garfield: Winter’s Tail",
+       "text": "Nachfolger von „Big Fat Hairy Deal“ mit Wintersport-Abschnitten.",
+       "unter": "1989 · Amiga, Atari ST, C64, ZX Spectrum · Softek / The Edge",
+       "plakette": {
+        "t": "nur noch gebraucht/Archiv",
+        "ton": "gelb"
+       },
+       "f": "1980er",
+       "q": [
+        10
+       ]
+      },
+      {
+       "id": "spiele-35",
+       "titel": "Garfield Trivia Game",
+       "text": "Ein Quizspiel rund um den Kater.",
+       "unter": "1989 · Apple II, PC · EIS, Inc. (Vertrieb Developmental Learning Materials)",
+       "plakette": {
+        "t": "nur noch gebraucht/Archiv",
+        "ton": "gelb"
+       },
+       "f": "1980er",
+       "q": [
+        10
+       ]
+      },
+      {
+       "id": "spiele-36",
+       "titel": "Garfield: Big Fat Hairy Deal",
+       "text": "Heimcomputer-Abenteuer: Garfield muss Arlene aus dem Tierheim befreien und läuft dafür durch Straßen, Gassen und Kanäle. Damals für große, schön animierte Figuren gelobt, aber eintönig.",
+       "unter": "1987 · Amiga, Atari ST, C64, ZX Spectrum, CPC · The Edge",
+       "plakette": {
+        "t": "nur noch gebraucht/Archiv",
+        "ton": "gelb"
+       },
+       "f": "1980er",
+       "q": [
+        62
+       ]
+      },
+      {
+       "id": "spiele-37",
+       "titel": "Create with Garfield",
+       "text": "Man konnte eigene Garfield-Comics zusammenstellen und ausdrucken.",
+       "unter": "1986 · Apple II, C64, PC · Ahead Designs",
+       "plakette": {
+        "t": "nur noch gebraucht/Archiv",
+        "ton": "gelb"
+       },
+       "f": "1980er",
+       "q": [
+        10
+       ]
+      },
+      {
+       "id": "spiele-38",
+       "titel": "Garfield, Eat Your Words",
+       "text": "Einer der allerersten Garfield-Titel für Heimcomputer, entwickelt und herausgegeben vom Verlag Random House.",
+       "unter": "1985 · Apple II · Random House",
+       "plakette": {
+        "t": "nur noch gebraucht/Archiv",
+        "ton": "gelb"
+       },
+       "f": "1980er",
+       "q": [
+        10
+       ]
+      },
+      {
+       "id": "spiele-39",
+       "titel": "Garfield Double Dares",
+       "text": "Zweiter früher Random-House-Titel aus demselben Jahr.",
+       "unter": "1985 · Apple II, C64 · Random House",
+       "plakette": {
+        "t": "nur noch gebraucht/Archiv",
+        "ton": "gelb"
+       },
+       "f": "1980er",
+       "q": [
+        10
+       ]
+      },
+      {
+       "id": "spiele-40",
+       "titel": "Garfield (Atari 2600)",
+       "text": "Das erste Garfield-Spiel – stand schon im Atari-Katalog von 1984, kam aber nie in den Handel: Nach dem Verkauf der Heimcomputer- und Konsolensparte fand der neue Besitzer Jack Tramiel die Lizenzgebühren in der damaligen Videospielkrise zu teuer. Das ROM des Prototyps wurde später laut Wikipedia mit Davis’ Segen veröffentlicht.",
+       "unter": "1984 · Atari 2600 · Atari",
+       "plakette": {
+        "t": "nie erschienen (Prototyp)",
+        "ton": "grau"
+       },
+       "f": "1980er",
+       "q": [
+        10
        ]
       }
      ]
     },
     {
      "typ": "punkte",
-     "id": "spiele-22",
+     "id": "spiele-42",
+     "titel": "Heute noch neu zu bekommen",
+     "punkte": [
+      "Garfield: Escape from Monday (2026)",
+      "Garfield Kart 2 – All You Can Drift (2025)",
+      "Garfield Pinball (2023)",
+      "Nickelodeon All-Star Brawl 2 (2023)",
+      "Garfield Lasagna Party (2022)",
+      "Nickelodeon Kart Racers 3: Slime Speedway (2022)",
+      "Nickelodeon All-Star Brawl (2021)",
+      "Garfield Kart – Furious Racing (2019)",
+      "Garfield Kart (2013)"
+     ],
+     "stil": "haken"
+    },
+    {
+     "typ": "punkte",
+     "id": "spiele-43",
      "titel": "Die Fan-Lieblinge",
      "punkte": [
       "Garfield Kart – Furious Racing (Spieler-Liebling, viel Kult)",
@@ -1915,7 +3736,7 @@
     },
     {
      "typ": "punkte",
-     "id": "spiele-23",
+     "id": "spiele-44",
      "titel": "Kurioses aus der Spielegeschichte",
      "punkte": [
       "Garfield (Atari 2600, nie erschienen)",
@@ -1925,7 +3746,7 @@
     },
     {
      "typ": "text",
-     "id": "spiele-24",
+     "id": "spiele-45",
      "text": "Eine offizielle Bestenliste gibt es nicht. Diese Auswahl stützt sich auf die oben verlinkten Kritiken und Spielerwertungen.",
      "ton": "unsicher"
     }
@@ -1956,7 +3777,7 @@
        "text": "Neun Leben Garfields in verschiedenen Stilen und Zeiten; 1988 als TV-Special verfilmt.",
        "unter": "1984 · Graphic Novel",
        "q": [
-        8
+        10
        ]
       },
       {
@@ -1974,7 +3795,7 @@
        "text": "Ein Koch- und Essensbuch im Garfield-Stil. Rezepte werden hier bewusst nicht wiedergegeben.",
        "unter": "2003 · Kochbuch",
        "q": [
-        8
+        10
        ]
       },
       {
@@ -1983,7 +3804,7 @@
        "text": "Zweites Garfield-Kochbuch.",
        "unter": "2013 · Kochbuch",
        "q": [
-        8
+        10
        ]
       },
       {
@@ -1992,7 +3813,7 @@
        "text": "Offizieller Zeichenkurs für Garfield und seine Freunde.",
        "unter": "2004 · Zeichenkurs",
        "q": [
-        8
+        10
        ]
       },
       {
@@ -2001,7 +3822,7 @@
        "text": "Offizielles Buch zu Dan Walshs Webcomic, mit den Originalen daneben und ein paar Versuchen von Davis selbst.",
        "unter": "2008 · Sonderband",
        "q": [
-        17
+        19
        ]
       },
       {
@@ -2010,7 +3831,7 @@
        "text": "Verworfene Strips und Ausschussware aus dem Studio.",
        "unter": "2010 · Sonderband",
        "q": [
-        8
+        10
        ]
       },
       {
@@ -2028,7 +3849,7 @@
        "text": "Alle Geburtstags-Strips seit 1978, Vorwort von Lin-Manuel Miranda.",
        "unter": "2018 · Jubiläumsbuch",
        "q": [
-        8
+        10
        ]
       },
       {
@@ -2037,7 +3858,7 @@
        "text": "Fünf Bände mit Garfield als Superheld; 2009 erschien ein gleichnamiger DVD-Film.",
        "unter": "1997–1999 · Kinderromane",
        "q": [
-        8
+        10
        ]
       },
       {
@@ -2046,7 +3867,7 @@
        "text": "Sammelt die Boom!-Comichefte (Autoren u. a. Mark Evanier und Scott Nickel); erster von vier Bänden.",
        "unter": "2026 · Comic-Sammelband (englisch)",
        "q": [
-        31
+        32
        ]
       },
       {
@@ -2088,9 +3909,9 @@
        },
        "q": [
         0,
-        62,
         63,
-        64
+        64,
+        65
        ]
       },
       {
@@ -2107,7 +3928,7 @@
         "ton": "gruen"
        },
        "q": [
-        17
+        19
        ]
       },
       {
@@ -2124,7 +3945,7 @@
         "ton": "gruen"
        },
        "q": [
-        65
+        66
        ]
       },
       {
@@ -2141,7 +3962,7 @@
         "ton": "gruen"
        },
        "q": [
-        66
+        67
        ]
       },
       {
@@ -2158,8 +3979,8 @@
         "ton": "gruen"
        },
        "q": [
-        67,
-        68
+        68,
+        69
        ]
       },
       {
@@ -2244,7 +4065,7 @@
         "ton": "gruen"
        },
        "q": [
-        6
+        8
        ]
       },
       {
@@ -2295,10 +4116,10 @@
         "ton": "gelb"
        },
        "q": [
-        69,
         70,
         71,
-        72
+        72,
+        73
        ]
       },
       {
@@ -2316,7 +4137,7 @@
        },
        "q": [
         4,
-        47
+        48
        ]
       },
       {
@@ -2333,7 +4154,7 @@
         "ton": "gruen"
        },
        "q": [
-        6
+        8
        ]
       },
       {
@@ -2350,8 +4171,8 @@
         "ton": "gruen"
        },
        "q": [
-        46,
-        45
+        47,
+        46
        ]
       },
       {
@@ -2402,10 +4223,10 @@
         "ton": "gelb"
        },
        "q": [
-        73,
         74,
         75,
-        76
+        76,
+        77
        ]
       }
      ]
@@ -2427,8 +4248,8 @@
        "titel": "Die Garfield-Telefone der Bretagne",
        "text": "Über 30 Jahre lang spülte das Meer an der bretonischen Küste orange Garfield-Telefone an. 2019 fanden Helfer der Strandreinigungsgruppe Ar Viltansou mit einem Hinweis eines Landwirts die Reste eines Schiffscontainers in einer Meereshöhle, die nur bei Ebbe erreichbar ist.",
        "q": [
-        23,
-        8
+        25,
+        10
        ]
       },
       {
@@ -2436,7 +4257,7 @@
        "titel": "Bleihaltige Sammeltassen",
        "text": "Die Garfield-Tassen einer Fast-Food-Aktion von 1987 sind beliebte Sammelstücke. 2019 wurde festgestellt, dass die Farbe Blei über dem Grenzwert und viel Cadmium enthält – zum Anschauen ja, zum Trinken besser nicht.",
        "q": [
-        8
+        10
        ]
       },
       {
@@ -2444,7 +4265,7 @@
        "titel": "Saugnapf-Garfields",
        "text": "Die Plüsch-Garfields mit Saugnäpfen („Stuck on You“) klebten in den 1980ern an unzähligen Autoscheiben – die Nachfrage war so groß, dass die Herstellung jahrelang nicht nachkam.",
        "q": [
-        8
+        10
        ]
       },
       {
@@ -2452,9 +4273,9 @@
        "titel": "Garfield-Statuen in Indiana",
        "text": "In Davis’ Heimat stehen rund ein Dutzend etwa 1,5 Meter hohe Garfield-Statuen, die Davis lizenzfrei zur Verfügung stellte – etwa ein „James Dean“-Garfield (2005) vor dem Museum in Fairmount, der Heimat des Schauspielers. Sie bilden den „Garfield Trail“.",
        "q": [
-        77,
         78,
-        79
+        79,
+        80
        ]
       },
       {
@@ -2470,7 +4291,7 @@
        "titel": "Freizeitpark-Maskottchen",
        "text": "Im Kennywood-Park bei Pittsburgh war Garfield Maskottchen; von 2004 bis 2020 gab es dort die Geisterbahn „Garfield’s Nightmare“, an der Davis mitwirkte.",
        "q": [
-        8
+        10
        ],
        "bilder": [
         "kennywood-2005"
@@ -2489,7 +4310,7 @@
        "titel": "Der Veteranentag-Ärger",
        "text": "Am 11. November 2010 erschien zufällig ein Strip über einen „Nationalen Tag der Dummheit“ – ausgerechnet am US-Veteranentag. Davis entschuldigte sich: Der Strip sei fast ein Jahr vorher entstanden.",
        "q": [
-        30
+        31
        ]
       },
       {
@@ -2497,7 +4318,7 @@
        "titel": "Original-Strips unterm Hammer",
        "text": "Ab 2019 versteigerte ein Auktionshaus Original-Strips aus über 30 Jahren, nachdem Paws verkleinert wurde. Laut Presse brachten Tagesstrips etwa 500–700 Dollar, Sonntagsseiten 1.500–3.000 Dollar.",
        "q": [
-        80
+        81
        ]
       },
       {
@@ -2521,7 +4342,7 @@
        "titel": "Garfield auf dem Windows-Desktop",
        "text": "Ein Zusatzpaket für Windows 98 enthielt ein Garfield-Desktopthema.",
        "q": [
-        8
+        10
        ]
       },
       {
@@ -2530,7 +4351,7 @@
        "text": "Garfield frisst fast alles – außer Rosinen (seit einem Strip vom 27. Oktober 1979 belegt) und Spinat.",
        "q": [
         1,
-        81
+        82
        ]
       },
       {
@@ -2538,7 +4359,7 @@
        "titel": "Davis und die Spiele",
        "text": "In einem Interview von 2015 erzählte Davis, er sei an den Ideen aller Garfield-Spiele beteiligt und spiele selbst gern Abenteuer wie „Zelda“.",
        "q": [
-        54
+        57
        ]
       }
      ]
@@ -2558,9 +4379,9 @@
      "text": "Echte Lizenzware trägt einen Rechtevermerk und den Namen des Herstellers. Bei Garfield ist das typischerweise ein Copyright-Zeichen mit Jahr und „Paws“ (etwa „© Paws“ bzw. „Paws, Incorporated“, oft mit dem Zusatz, dass GARFIELD eine Marke von Paws ist). Seit dem Verkauf 2019 kann zusätzlich ein Nickelodeon- oder Paramount-Hinweis auftauchen. Alte Strips der Jahre 1978–1993 tragen auch „United Feature Syndicate“.",
      "ton": "frage",
      "q": [
-      82,
       83,
-      7
+      84,
+      9
      ]
     },
     {
@@ -2584,8 +4405,8 @@
      ],
      "stil": "haken",
      "q": [
-      84,
-      85
+      85,
+      86
      ]
     },
     {
@@ -2604,7 +4425,7 @@
        "titel": "Dakin-Plüschfiguren (1980er)",
        "text": "Die klassischen Garfield-Plüschtiere der 1980er; mit Original-Anhänger und in ungewöhnlichen Posen begehrter.",
        "q": [
-        8
+        10
        ]
       },
       {
@@ -2612,7 +4433,7 @@
        "titel": "Saugnapf-Garfields „Stuck on You“",
        "text": "Der Kult der 1980er-Autoscheibe.",
        "q": [
-        8
+        10
        ]
       },
       {
@@ -2620,7 +4441,7 @@
        "titel": "Sammeltassen von 1987",
        "text": "Beliebt – aber laut Untersuchung von 2019 mit Blei und Cadmium in der Farbe. Nicht benutzen!",
        "q": [
-        8
+        10
        ]
       },
       {
@@ -2628,7 +4449,7 @@
        "titel": "Garfield-Telefon (Tyco)",
        "text": "Das bekannte Neuheiten-Telefon in Garfield-Form – genau diese Telefone spülte das Meer jahrzehntelang in der Bretagne an.",
        "q": [
-        8
+        10
        ]
       },
       {
@@ -2636,7 +4457,7 @@
        "titel": "Figuren und Weihnachtsdorf (Danbury Mint)",
        "text": "Kleine und große Sammelfiguren, Spieluhren und ein elfteiliges Weihnachtsdorf.",
        "q": [
-        8
+        10
        ]
       },
       {
@@ -2644,7 +4465,7 @@
        "titel": "Druckguss-Fahrzeuge",
        "text": "Garfield am Steuer verschiedener Fahrzeuge, von Ertl und Esci.",
        "q": [
-        8
+        10
        ]
       },
       {
@@ -2652,7 +4473,7 @@
        "titel": "A Week of Garfield (Famicom)",
        "text": "Nur in Japan erschienenes Videospiel von 1989.",
        "q": [
-        8
+        10
        ]
       },
       {
@@ -2660,7 +4481,7 @@
        "titel": "Deutsche Monatshefte 1986–1994",
        "text": "Bavaria- und Ehapa-Hefte, oft mit Poster – auf Kleinanzeigen- und Sammlerbörsen zu finden.",
        "q": [
-        10
+        12
        ]
       },
       {
@@ -2668,7 +4489,7 @@
        "titel": "Original-Zeichnungen",
        "text": "Echte Strip-Originale (Tusche über Blaustift auf Karton) tauchen bei großen Auktionshäusern auf.",
        "q": [
-        86
+        87
        ]
       }
      ]
@@ -2753,7 +4574,7 @@
        "text": "Paramount+ zeigt eine neue 2D-Serie von Nickelodeon Animation, mit Lamorne Morris als Garfield. Ob und wann sie in Deutschland läuft, ist noch nicht bekannt.",
        "unter": "ab 11. Dezember 2026",
        "q": [
-        27
+        28
        ]
       },
       {
@@ -2762,8 +4583,8 @@
        "text": "Im Juli 2025 wurde die Fortsetzung gemeldet: Chris Pratt spricht wieder und produziert mit, Mark Dindal führt wieder Regie, die Animation kommt erneut von DNEG. Ein Starttermin ist nicht offiziell; Angaben zu 2026 im Netz sind Spekulation.",
        "unter": "Termin offen",
        "q": [
-        24,
-        87
+        26,
+        88
        ]
       },
       {
@@ -2772,7 +4593,7 @@
        "text": "„Garfield Book One“ (Juli/August 2026) eröffnet eine Reihe von vier Bänden mit den Comicheft-Geschichten.",
        "unter": "2026",
        "q": [
-        31
+        32
        ]
       },
       {
@@ -2781,7 +4602,7 @@
        "text": "Der Strip erscheint weiter täglich über Andrews McMeel Syndication; Paws hält als Teil von Paramount die Rechte. Davis wird 2026 81 Jahre alt – wie lange er selbst noch schreibt, ist offen.",
        "unter": "laufend",
        "q": [
-        7
+        9
        ]
       },
       {
@@ -2830,7 +4651,7 @@
      "typ": "text",
      "id": "quellen-2",
      "titel": "Zu den Fotos",
-     "text": "Nur frei lizenzierte Fotos von Menschen und Orten. Comic-Zeichnungen, Filmplakate und Fotos von Garfield-Statuen oder -Ballons sind Abbildungen einer geschützten Figur und nicht frei (z. B. ist das Wikipedia-Foto der Feuerwehr-Statue nur als Zitat erlaubt) – dafür stattdessen Links. Bei CC-BY/CC-BY-SA Urheber und Lizenz sichtbar nennen. Lizenzangaben über die Wikipedia-API (imageinfo) abgefragt; upload.wikimedia.org war aus der Recherche-Umgebung nicht erreichbar, die Dateien wurden daher nicht heruntergeladen."
+     "text": "Gezeigt werden nur frei verwendbare Bilder von Wikimedia Commons: Fotos von Menschen und Orten (mit Urheber und Lizenz) sowie die gemeinfreien Strips „Jon“/„Garfield“ aus der Pendleton Times (1976–78, ohne Copyright-Vermerk veröffentlicht). Spätere Comic-Zeichnungen, Filmplakate und Fotos von Garfield-Statuen oder -Ballons sind Abbildungen einer geschützten Figur – dafür gibt es Links zum offiziellen Archiv. Die Bilder kommen beim ersten Ansehen von Wikimedia und sind danach auch offline da."
     },
     {
      "typ": "quellen",
@@ -2870,7 +4691,7 @@
    "ziel": "theorien/theorien-7"
   },
   {
-   "text": "Davis erzählte jahrzehntelang, sein Mücken-Strip habe damit geendet, dass Gnorm von einem riesigen Fuß zertreten wird. 2019 lud der Fan Quinton Kyle Hoover alte Ausgaben der Pendleton Times hoch: Der echte letzte Strip vom 25.",
+   "text": "Davis erzählte jahrzehntelang, sein Mücken-Strip habe damit geendet, dass Gnorm von einem riesigen Fuß zertreten wird. 2019 lud der Fan Quinton Kyle Hoover alte Ausgaben der Pendleton Times …",
    "ziel": "theorien/theorien-8"
   },
   {
@@ -2906,7 +4727,7 @@
    "ziel": "theorien/theorien-16"
   },
   {
-   "text": "Am 1. April 1997 tauschten Garfield und „Blondie“ im Rahmen eines großen Aprilscherz-Tauschs der Comic-Zeichner die Rollen. 2005 traten Garfield und Jon zum 75.",
+   "text": "Am 1. April 1997 tauschten Garfield und „Blondie“ im Rahmen eines großen Aprilscherz-Tauschs der Comic-Zeichner die Rollen. 2005 traten Garfield und Jon zum 75. Geburtstag von „Blondie“ in deren Strips auf.",
    "ziel": "theorien/theorien-17"
   },
   {
@@ -2966,7 +4787,7 @@
    "ziel": "kurioses/kurioses-12"
   },
   {
-   "text": "Garfield frisst fast alles – außer Rosinen (seit einem Strip vom 27.",
+   "text": "Garfield frisst fast alles – außer Rosinen (seit einem Strip vom 27. Oktober 1979 belegt) und Spinat.",
    "ziel": "kurioses/kurioses-13"
   },
   {
@@ -2982,15 +4803,15 @@
    "ziel": "zeitleiste/zeitleiste-4"
   },
   {
-   "text": "1979: Tierärztin Liz Wilson (26. Juni) und das „süßeste Kätzchen der Welt“ Nermal (3.",
+   "text": "1979: Tierärztin Liz Wilson (26. Juni) und das „süßeste Kätzchen der Welt“ Nermal (3. September) tauchen auf.",
    "ziel": "zeitleiste/zeitleiste-7"
   },
   {
-   "text": "1982: Der Strip erscheint in über 1.000 Zeitungen. „Here Comes Garfield“ läuft am 25.",
+   "text": "1982: Der Strip erscheint in über 1.000 Zeitungen. „Here Comes Garfield“ läuft am 25. Oktober auf CBS – mit Lorenzo Music als Garfields Stimme.",
    "ziel": "zeitleiste/zeitleiste-10"
   },
   {
-   "text": "1988: Am 17. September startet die Samstagmorgen-Serie „Garfield and Friends“ auf CBS – sieben Staffeln, 121 Folgen, bis 10.",
+   "text": "1988: Am 17. September startet die Samstagmorgen-Serie „Garfield and Friends“ auf CBS – sieben Staffeln, 121 Folgen, bis 10. Dezember 1994.",
    "ziel": "zeitleiste/zeitleiste-13"
   },
   {
@@ -3022,7 +4843,6 @@
   "davis-2011": {
    "id": "davis-2011",
    "src": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Jim_Davis_cropped.jpg",
-   "alt_src": null,
    "w": 209,
    "h": 339,
    "titel": "Jim Davis, Garfield-Zeichner (2011)",
@@ -3033,8 +4853,9 @@
   },
   "davis-2010": {
    "id": "davis-2010",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/James_R._Davis.jpg/500px-James_R._Davis.jpg",
-   "alt_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/James_R._Davis.jpg/500px-James_R._Davis.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/James_R._Davis.jpg/500px-James_R._Davis.jpg",
+   "alt_src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/James_R._Davis.jpg/500px-James_R._Davis.jpg",
+   "alt2": "https://upload.wikimedia.org/wikipedia/commons/8/87/James_R._Davis.jpg",
    "w": 500,
    "h": 664,
    "titel": "Jim Davis (2010)",
@@ -3045,44 +4866,41 @@
   },
   "davis-1967": {
    "id": "davis-1967",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Jim_davis_ball_state.jpg/500px-Jim_davis_ball_state.jpg",
-   "alt_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Jim_davis_ball_state.jpg/500px-Jim_davis_ball_state.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Jim_davis_ball_state.jpg/500px-Jim_davis_ball_state.jpg",
+   "alt_src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Jim_davis_ball_state.jpg/500px-Jim_davis_ball_state.jpg",
+   "alt2": "https://upload.wikimedia.org/wikipedia/commons/1/15/Jim_davis_ball_state.jpg",
    "w": 500,
    "h": 715,
    "titel": "Jim Davis im Jahrbuch der Ball State University (1967)",
    "urheber": "Ball State University",
    "lizenz": "gemeinfrei (Public domain)",
-   "lizenz_url": null,
    "seite": "https://commons.wikimedia.org/wiki/File:Jim_davis_ball_state.jpg"
   },
   "music-1976": {
    "id": "music-1976",
    "src": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Lorenzo_and_Henrietta_Music_%28cropped%29.jpg",
-   "alt_src": null,
    "w": 284,
    "h": 278,
    "titel": "Lorenzo Music, die klassische Garfield-Stimme, mit Henrietta Music (1976)",
    "urheber": "David Ouse (zenithcity.com)",
    "lizenz": "gemeinfrei (Public domain)",
-   "lizenz_url": null,
    "seite": "https://commons.wikimedia.org/wiki/File:Lorenzo_and_Henrietta_Music_(cropped).jpg"
   },
   "schulz-1956": {
    "id": "schulz-1956",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Charles_Schulz_NYWTS.jpg/500px-Charles_Schulz_NYWTS.jpg",
-   "alt_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Charles_Schulz_NYWTS.jpg/500px-Charles_Schulz_NYWTS.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Charles_Schulz_NYWTS.jpg/500px-Charles_Schulz_NYWTS.jpg",
+   "alt_src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Charles_Schulz_NYWTS.jpg/500px-Charles_Schulz_NYWTS.jpg",
    "w": 500,
    "h": 329,
    "titel": "Charles M. Schulz, Davis’ Ratgeber (1956)",
    "urheber": "Roger Higgins, World Telegram",
    "lizenz": "gemeinfrei (Public domain)",
-   "lizenz_url": null,
    "seite": "https://commons.wikimedia.org/wiki/File:Charles_Schulz_NYWTS.jpg"
   },
   "evanier-2023": {
    "id": "evanier-2023",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Mark_Evanier_by_Gage_Skidmore_2.jpg/500px-Mark_Evanier_by_Gage_Skidmore_2.jpg",
-   "alt_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Mark_Evanier_by_Gage_Skidmore_2.jpg/500px-Mark_Evanier_by_Gage_Skidmore_2.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Mark_Evanier_by_Gage_Skidmore_2.jpg/500px-Mark_Evanier_by_Gage_Skidmore_2.jpg",
+   "alt_src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Mark_Evanier_by_Gage_Skidmore_2.jpg/500px-Mark_Evanier_by_Gage_Skidmore_2.jpg",
    "w": 500,
    "h": 632,
    "titel": "Mark Evanier, Autor von Garfield and Friends (2023)",
@@ -3093,8 +4911,8 @@
   },
   "murray-2014": {
    "id": "murray-2014",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Bill_Murray_2014_Berlinale.jpg/500px-Bill_Murray_2014_Berlinale.jpg",
-   "alt_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Bill_Murray_2014_Berlinale.jpg/500px-Bill_Murray_2014_Berlinale.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Bill_Murray_2014_Berlinale.jpg/500px-Bill_Murray_2014_Berlinale.jpg",
+   "alt_src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Bill_Murray_2014_Berlinale.jpg/500px-Bill_Murray_2014_Berlinale.jpg",
    "w": 500,
    "h": 333,
    "titel": "Bill Murray, Garfield-Stimme der Filme 2004/2006 (Berlinale 2014)",
@@ -3105,8 +4923,8 @@
   },
   "pratt-2018": {
    "id": "pratt-2018",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Chris_Pratt_2018.jpg/500px-Chris_Pratt_2018.jpg",
-   "alt_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Chris_Pratt_2018.jpg/500px-Chris_Pratt_2018.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Chris_Pratt_2018.jpg/500px-Chris_Pratt_2018.jpg",
+   "alt_src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Chris_Pratt_2018.jpg/500px-Chris_Pratt_2018.jpg",
    "w": 500,
    "h": 750,
    "titel": "Chris Pratt, Garfield-Stimme 2024 (Tokio 2018)",
@@ -3117,8 +4935,8 @@
   },
   "welker-2016": {
    "id": "welker-2016",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Frank_Welker_Headshot_2016.jpg/500px-Frank_Welker_Headshot_2016.jpg",
-   "alt_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Frank_Welker_Headshot_2016.jpg/500px-Frank_Welker_Headshot_2016.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Frank_Welker_Headshot_2016.jpg/500px-Frank_Welker_Headshot_2016.jpg",
+   "alt_src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Frank_Welker_Headshot_2016.jpg/500px-Frank_Welker_Headshot_2016.jpg",
    "w": 500,
    "h": 750,
    "titel": "Frank Welker, Garfield-Stimme der Garfield Show (2016)",
@@ -3129,8 +4947,8 @@
   },
   "morris-2022": {
    "id": "morris-2022",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Lamorne_Morris_by_Gage_Skidmore_%28cropped%29.jpg/500px-Lamorne_Morris_by_Gage_Skidmore_%28cropped%29.jpg",
-   "alt_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Lamorne_Morris_by_Gage_Skidmore_%28cropped%29.jpg/500px-Lamorne_Morris_by_Gage_Skidmore_%28cropped%29.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Lamorne_Morris_by_Gage_Skidmore_%28cropped%29.jpg/500px-Lamorne_Morris_by_Gage_Skidmore_%28cropped%29.jpg",
+   "alt_src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Lamorne_Morris_by_Gage_Skidmore_%28cropped%29.jpg/500px-Lamorne_Morris_by_Gage_Skidmore_%28cropped%29.jpg",
    "w": 500,
    "h": 667,
    "titel": "Lamorne Morris, Garfield-Stimme der Serie 2026 (2022)",
@@ -3141,8 +4959,9 @@
   },
   "kerkeling-2025": {
    "id": "kerkeling-2025",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Hape_Kerkeling_2025.jpg/500px-Hape_Kerkeling_2025.jpg",
-   "alt_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Hape_Kerkeling_2025.jpg/500px-Hape_Kerkeling_2025.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Hape_Kerkeling_2025.jpg/500px-Hape_Kerkeling_2025.jpg",
+   "alt_src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Hape_Kerkeling_2025.jpg/500px-Hape_Kerkeling_2025.jpg",
+   "alt2": "https://upload.wikimedia.org/wikipedia/commons/8/88/Hape_Kerkeling_2025.jpg",
    "w": 500,
    "h": 863,
    "titel": "Hape Kerkeling, deutsche Garfield-Stimme (2025)",
@@ -3154,7 +4973,6 @@
   "gottschalk-2005": {
    "id": "gottschalk-2005",
    "src": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Thomas_Gottschalk.jpg",
-   "alt_src": null,
    "w": 320,
    "h": 768,
    "titel": "Thomas Gottschalk, deutsche Garfield-Stimme 2004 (2005)",
@@ -3165,8 +4983,8 @@
   },
   "fairmount-2016": {
    "id": "fairmount-2016",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Fairmount%2C_Indiana.jpg/500px-Fairmount%2C_Indiana.jpg",
-   "alt_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Fairmount%2C_Indiana.jpg/500px-Fairmount%2C_Indiana.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Fairmount%2C_Indiana.jpg/500px-Fairmount%2C_Indiana.jpg",
+   "alt_src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Fairmount%2C_Indiana.jpg/500px-Fairmount%2C_Indiana.jpg",
    "w": 500,
    "h": 333,
    "titel": "Fairmount, Indiana – hier wuchs Jim Davis auf (2016)",
@@ -3177,8 +4995,8 @@
   },
   "albany-2016": {
    "id": "albany-2016",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Albany%2C_Indiana.jpg/500px-Albany%2C_Indiana.jpg",
-   "alt_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Albany%2C_Indiana.jpg/500px-Albany%2C_Indiana.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Albany%2C_Indiana.jpg/500px-Albany%2C_Indiana.jpg",
+   "alt_src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Albany%2C_Indiana.jpg/500px-Albany%2C_Indiana.jpg",
    "w": 500,
    "h": 333,
    "titel": "Albany, Indiana – Davis’ Wohn- und Arbeitsort (2016)",
@@ -3189,8 +5007,9 @@
   },
   "muncie-2020": {
    "id": "muncie-2020",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Downtown_Muncie.jpg/500px-Downtown_Muncie.jpg",
-   "alt_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Downtown_Muncie.jpg/500px-Downtown_Muncie.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Downtown_Muncie.jpg/500px-Downtown_Muncie.jpg",
+   "alt_src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Downtown_Muncie.jpg/500px-Downtown_Muncie.jpg",
+   "alt2": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Downtown_Muncie.jpg",
    "w": 500,
    "h": 333,
    "titel": "Muncie, Indiana – Sitz von Paws, Inc. (2020)",
@@ -3201,15 +5020,42 @@
   },
   "kennywood-2005": {
    "id": "kennywood-2005",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/New_gates_to_Kennywood_%282005%29.jpg/500px-New_gates_to_Kennywood_%282005%29.jpg",
-   "alt_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/New_gates_to_Kennywood_%282005%29.jpg/500px-New_gates_to_Kennywood_%282005%29.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/New_gates_to_Kennywood_%282005%29.jpg/500px-New_gates_to_Kennywood_%282005%29.jpg",
+   "alt_src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/New_gates_to_Kennywood_%282005%29.jpg/500px-New_gates_to_Kennywood_%282005%29.jpg",
    "w": 500,
    "h": 375,
    "titel": "Eingang des Kennywood-Parks, wo Garfield Maskottchen war (2005)",
    "urheber": "Ski2007",
    "lizenz": "gemeinfrei (Public domain)",
-   "lizenz_url": null,
    "seite": "https://commons.wikimedia.org/wiki/File:New_gates_to_Kennywood_(2005).jpg"
+  },
+  "garfield-1976": {
+   "id": "garfield-1976",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/And_this_is_my_cat_Garfield%2C_first_panel_from_Jon_%281976-01-08%29.png/500px-And_this_is_my_cat_Garfield%2C_first_panel_from_Jon_%281976-01-08%29.png",
+   "alt_src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/And_this_is_my_cat_Garfield%2C_first_panel_from_Jon_%281976-01-08%29.png/500px-And_this_is_my_cat_Garfield%2C_first_panel_from_Jon_%281976-01-08%29.png",
+   "alt2": "https://upload.wikimedia.org/wikipedia/commons/8/8c/And_this_is_my_cat_Garfield%2C_first_panel_from_Jon_%281976-01-08%29.png",
+   "w": 500,
+   "h": 408,
+   "titel": "Garfields allererster Auftritt: „And this is my cat Garfield“ – erstes Bild des Strips „Jon“ vom 8. Januar 1976",
+   "urheber": "Jim Davis (Pendleton Times)",
+   "lizenz": "gemeinfrei (USA, ohne Copyright-Vermerk)",
+   "seite": "https://commons.wikimedia.org/wiki/File:And_this_is_my_cat_Garfield,_first_panel_from_Jon_(1976-01-08).png",
+   "form": "panel",
+   "wort": "Zeichnung",
+   "gross": "https://upload.wikimedia.org/wikipedia/commons/8/8c/And_this_is_my_cat_Garfield%2C_first_panel_from_Jon_%281976-01-08%29.png"
+  },
+  "graffito-2018": {
+   "id": "graffito-2018",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Sovereign_House_-_graffiti_-_geograph.org.uk_-_5854795.jpg/500px-Sovereign_House_-_graffiti_-_geograph.org.uk_-_5854795.jpg",
+   "alt_src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Sovereign_House_-_graffiti_-_geograph.org.uk_-_5854795.jpg/500px-Sovereign_House_-_graffiti_-_geograph.org.uk_-_5854795.jpg",
+   "alt2": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Sovereign_House_-_graffiti_-_geograph.org.uk_-_5854795.jpg",
+   "w": 500,
+   "h": 341,
+   "titel": "Garfield als Graffito an einer Hauswand in England (2018) – Fan-Kunst, nicht offiziell",
+   "urheber": "Evelyn Simak (Geograph)",
+   "lizenz": "CC BY-SA 2.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Sovereign_House_-_graffiti_-_geograph.org.uk_-_5854795.jpg"
   }
  },
  "quellen": [
@@ -3242,6 +5088,16 @@
    "t": "Wikipedia (en): Gnorm Gnat",
    "u": "https://en.wikipedia.org/wiki/Gnorm_Gnat",
    "art": "Lexikon"
+  },
+  {
+   "t": "Wikipedia (en): GoComics",
+   "u": "https://en.wikipedia.org/wiki/GoComics",
+   "art": "Lexikon"
+  },
+  {
+   "t": "commons.wikimedia.org",
+   "u": "https://commons.wikimedia.org/wiki/Category:Jon_(comic_strip)",
+   "art": ""
   },
   {
    "t": "Wikipedia (en): List of Garfield characters",
@@ -3341,11 +5197,6 @@
   {
    "t": "Wikipedia (de): Garfield – Eine extra Portion Abenteuer",
    "u": "https://de.wikipedia.org/wiki/Garfield_–_Eine_extra_Portion_Abenteuer",
-   "art": "Lexikon"
-  },
-  {
-   "t": "Wikipedia (en): GoComics",
-   "u": "https://en.wikipedia.org/wiki/GoComics",
    "art": "Lexikon"
   },
   {
@@ -3459,39 +5310,19 @@
    "art": "Hersteller/Verlag/Rechte"
   },
   {
-   "t": "Wikipedia (en): Garfield: Big Fat Hairy Deal",
-   "u": "https://en.wikipedia.org/wiki/Garfield:_Big_Fat_Hairy_Deal",
-   "art": "Lexikon"
-  },
-  {
-   "t": "Wikipedia (en): Garfield: Caught in the Act",
-   "u": "https://en.wikipedia.org/wiki/Garfield:_Caught_in_the_Act",
-   "art": "Lexikon"
-  },
-  {
-   "t": "Wikipedia (en): Garfield's Nightmare",
-   "u": "https://en.wikipedia.org/wiki/Garfield%27s_Nightmare",
-   "art": "Lexikon"
-  },
-  {
-   "t": "Wikipedia (en): Garfield: Lasagna World Tour",
-   "u": "https://en.wikipedia.org/wiki/Garfield:_Lasagna_World_Tour",
-   "art": "Lexikon"
-  },
-  {
-   "t": "gamezebo.com",
-   "u": "https://www.gamezebo.com/2015/04/16/garfield-survival-of-the-fattest-review-undercooked-lasagna/",
-   "art": "Presse/Artikel"
-  },
-  {
-   "t": "gamesbeat.com",
-   "u": "https://gamesbeat.com/garfield-creator-jim-davis-on-his-zelda-diet-and-mobile-feast/",
-   "art": "Presse/Artikel"
-  },
-  {
-   "t": "appgrooves.com",
-   "u": "https://appgrooves.com/ios/789677229/garfield-survival-of-the-fattest/pixowl-inc",
+   "t": "opencritic.com",
+   "u": "https://opencritic.com/game/14007/garfield-lasagna-party",
    "art": "Katalog/Händler/Datenbank"
+  },
+  {
+   "t": "store.steampowered.com",
+   "u": "https://store.steampowered.com/app/1085510",
+   "art": "Katalog/Händler/Datenbank"
+  },
+  {
+   "t": "knowyourmeme.com",
+   "u": "https://knowyourmeme.com/memes/subcultures/garfield-kart",
+   "art": "Fan-Seite"
   },
   {
    "t": "freezetag.zendesk.com",
@@ -3509,19 +5340,39 @@
    "art": "Katalog/Händler/Datenbank"
   },
   {
-   "t": "store.steampowered.com",
-   "u": "https://store.steampowered.com/app/1085510",
+   "t": "gamezebo.com",
+   "u": "https://www.gamezebo.com/2015/04/16/garfield-survival-of-the-fattest-review-undercooked-lasagna/",
+   "art": "Presse/Artikel"
+  },
+  {
+   "t": "gamesbeat.com",
+   "u": "https://gamesbeat.com/garfield-creator-jim-davis-on-his-zelda-diet-and-mobile-feast/",
+   "art": "Presse/Artikel"
+  },
+  {
+   "t": "appgrooves.com",
+   "u": "https://appgrooves.com/ios/789677229/garfield-survival-of-the-fattest/pixowl-inc",
    "art": "Katalog/Händler/Datenbank"
   },
   {
-   "t": "knowyourmeme.com",
-   "u": "https://knowyourmeme.com/memes/subcultures/garfield-kart",
-   "art": "Fan-Seite"
+   "t": "Wikipedia (en): Garfield's Nightmare",
+   "u": "https://en.wikipedia.org/wiki/Garfield%27s_Nightmare",
+   "art": "Lexikon"
   },
   {
-   "t": "opencritic.com",
-   "u": "https://opencritic.com/game/14007/garfield-lasagna-party",
-   "art": "Katalog/Händler/Datenbank"
+   "t": "Wikipedia (en): Garfield: Lasagna World Tour",
+   "u": "https://en.wikipedia.org/wiki/Garfield:_Lasagna_World_Tour",
+   "art": "Lexikon"
+  },
+  {
+   "t": "Wikipedia (en): Garfield: Caught in the Act",
+   "u": "https://en.wikipedia.org/wiki/Garfield:_Caught_in_the_Act",
+   "art": "Lexikon"
+  },
+  {
+   "t": "Wikipedia (en): Garfield: Big Fat Hairy Deal",
+   "u": "https://en.wikipedia.org/wiki/Garfield:_Big_Fat_Hairy_Deal",
+   "art": "Lexikon"
   },
   {
    "t": "boingboing.net",
@@ -3653,5 +5504,32 @@
    "u": "https://www.thewrap.com/garfield-the-movie-sequel-in-works-chris-pratt-returning",
    "art": "Presse/Artikel"
   }
- ]
+ ],
+ "strip": {
+  "titel": "Heute in der Zeitung",
+  "ueber": "Strip des Tages",
+  "text": "Jeden Tag erscheint ein neuer Garfield-Strip. Öffne den von heute, lass den Zufall einen aus fast 50 Jahren ziehen oder such deinen Geburtstag heraus.",
+  "hinweis": "Die Strips öffnen sich im offiziellen Archiv (GoComics). Die letzten 14 Tage sind dort frei, mit kostenlosem Konto 30 Tage; ältere Strips seit April 2025 nur mit Premium-Mitgliedschaft.",
+  "basis": "https://www.gocomics.com/garfield/",
+  "start": "1978-06-19",
+  "mehr": {
+   "t": "Mehr Strips & Ur-Strips von 1976",
+   "u": "#/b/strips"
+  },
+  "bild": {
+   "id": "garfield-1976",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/And_this_is_my_cat_Garfield%2C_first_panel_from_Jon_%281976-01-08%29.png/500px-And_this_is_my_cat_Garfield%2C_first_panel_from_Jon_%281976-01-08%29.png",
+   "alt_src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/And_this_is_my_cat_Garfield%2C_first_panel_from_Jon_%281976-01-08%29.png/500px-And_this_is_my_cat_Garfield%2C_first_panel_from_Jon_%281976-01-08%29.png",
+   "alt2": "https://upload.wikimedia.org/wikipedia/commons/8/8c/And_this_is_my_cat_Garfield%2C_first_panel_from_Jon_%281976-01-08%29.png",
+   "w": 500,
+   "h": 408,
+   "titel": "Garfields allererster Auftritt: „And this is my cat Garfield“ – erstes Bild des Strips „Jon“ vom 8. Januar 1976",
+   "urheber": "Jim Davis (Pendleton Times)",
+   "lizenz": "gemeinfrei (USA, ohne Copyright-Vermerk)",
+   "seite": "https://commons.wikimedia.org/wiki/File:And_this_is_my_cat_Garfield,_first_panel_from_Jon_(1976-01-08).png",
+   "form": "panel",
+   "wort": "Zeichnung",
+   "gross": "https://upload.wikimedia.org/wikipedia/commons/8/8c/And_this_is_my_cat_Garfield%2C_first_panel_from_Jon_%281976-01-08%29.png"
+  }
+ }
 }

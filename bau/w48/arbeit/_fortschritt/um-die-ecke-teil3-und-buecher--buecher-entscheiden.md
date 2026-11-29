@@ -3,3 +3,8 @@
 - [x] Schritt 1: beide JSON gelesen. Top 2 aus runde2: Worst-Case/Survival-Buch (Ullstein) 68 %, Micky-Maus-Sammelreihe 53 %.
 - WebSearch-Budget der Runde aufgebraucht (Limit 200, geteilt). Nur direkte Seitenabrufe (WebFetch) versuchen, keine Suchmaschinen-Umwege.
 - Naechster Schritt: WebFetch Wikipedia (en Worst-Case, de Micky Maus Sammelkarten), AbeBooks-Seite Grundband; dann vorbild-buecher.json per Skript werkzeug/buecher_entscheiden.py neu schreiben.
+- [x] Schritt 2: Nachpruefung. WebSearch gesperrt (Budget). WebFetch: nur Wikipedia erreichbar (abebooks.co.uk, deutsche-digitale-bibliothek.de, schweitzer-online.de: Host nicht freigegeben -> nicht weiter versucht).
+  Wikipedia en Worst-Case series: bestaetigt "The Complete Worst-Case Scenario Survival Handbook" + "Complete ... Man Skills"; nichts zu Farbe/Bindung/Format/deutsch. Brenda Brown nur fuer Book of Survival Questions.
+  Wikipedia de Micky Maus: Survival-Serie 24/1997-5/1998, eigener Sammelordner als Beilage, redaktionell begleitet; Serie 3 statt "ueblichen Pappkarten" Ausschneideseiten; kein Best-of.
+- Sicherung alte Datei: werkzeug/vorbild-buecher.vor-entscheiden.json
+- Naechster Schritt: werkzeug/buecher_entscheiden.py schreiben und ausfuehren.

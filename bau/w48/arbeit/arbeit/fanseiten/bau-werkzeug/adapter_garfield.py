@@ -261,3 +261,7 @@ def baue(roh, info):
             for k in b['bloecke'][0]['karten'][:31:3]:
                 S.wusst(k['jahr'] + ': ' + satz(k['text']), 'zeitleiste/' + k['id'])
     return S
+
+def auslassen(pfad, t):
+    # Erste Auftritte erscheinen mit deutschem Datum (19.06.1978 statt 1978-06-19) – Inhalt geht nicht verloren
+    return pfad.endswith('/erster_auftritt') and daten_de(t) != t
