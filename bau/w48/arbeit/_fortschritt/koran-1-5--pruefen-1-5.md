@@ -7,3 +7,4 @@ Arbeitsordner Prüfung: scratchpad/koran15/pruef/
 - [ ] 3 Bedienung (navigation-plan.md Wege, 3 Formate, Ladezeit)
 ## Nächster Schritt
 - Dateien lesen
+- (Neustart erkannt 2026-11-29: pruef/adam_rest.txt + elohim.txt waren schon Textauszüge; weiter mit Lesen + Prüfliste pruef/kernaussagen.md)

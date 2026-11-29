@@ -24,7 +24,7 @@ def normalisiere(F, thema):
             continue
         if re.match(r'^\d{4}-\d\d-\d\d$', t) and '%s.%s.%s' % (t[8:], t[5:7], t[:4]) in alles:
             continue
-        if t not in alles:
+        if t not in alles and json.dumps(t, ensure_ascii=False)[1:-1] not in alles:  # Texte mit " stehen im JSON maskiert (29.11.)
             fehlt.append((pfad, t[:90]))
     return norm, fehlt
 

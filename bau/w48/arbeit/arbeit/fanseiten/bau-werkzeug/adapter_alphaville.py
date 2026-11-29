@@ -21,6 +21,8 @@ def auslassen(pfad, text):
         return True          # Quellen-Namen stehen als Titel in der Quellenliste (mit Adresse)
     if re.search(r'/(kuenstler|art|status|wer)$', pfad) and len(text) < 40:
         return True          # kurze Schlüssel -> Filter, Etikett oder Zeile im Eintrag
+    if re.search(r'/titelliste\[\d+\]/anmerkung$', pfad) and text.startswith('Text: '):
+        return True          # doppelt: steht schon als Zeile „Text“ beim Titel
     if re.match(r'^\d{4}-\d\d$', text):
         return True          # Monatsangabe -> „Dezember 1981“
     return False

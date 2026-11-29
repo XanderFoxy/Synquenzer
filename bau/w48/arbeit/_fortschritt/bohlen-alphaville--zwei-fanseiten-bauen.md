@@ -24,6 +24,7 @@ Start: 29.11.2026 · Arbeitsordner: scratchpad/arbeit/fanseiten (F)
   ACHTUNG: themen/zeichne.py überschreibt alf-buehne.svg (vorbestehend) -> nicht laufen lassen bzw. danach aus _vorher-musik zurückholen (erledigt, Hinweis in zeichne.py)
 - (10) bohlen gebaut (baue.py . bohlen): 7 Bereiche, 1696 Einträge, ~820 KB (gz Daten ~80 KB); Screens ok, Karte ok. Koordinaten 83/84 (nur Burbank fehlt).
 - (11) musik_hilfe.marken_raus (TikTok/YouTube/setlist.fm/… in Fließtexten umschreiben), in adapter_bohlen eingebaut, FEHLT 0
+- (12) adapter_alphaville.py fertig (war schon geschrieben), normalisiere: FEHLT 0 (Fix in normalisiere.py: Texte mit " maskiert vergleichen; adapter: doppelte Anmerkung 'Text: …' ausgelassen)
 ## Nächster Schritt
-- adapter_alphaville.py schreiben (Struktur: steckbrief, zeitleiste, gold, diskografie, mitwirkungen, konzerte, quellen), bauen, ansehen
+- alphaville bauen (baue.py . alphaville), ansehen
 - danach alle 6 bauen, pruefe.js erweitern (bohlen/alphaville, 5 Lieder je Seite), Prüfbilder
