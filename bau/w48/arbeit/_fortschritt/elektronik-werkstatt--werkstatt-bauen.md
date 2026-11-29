@@ -36,3 +36,5 @@ Ordner App: arbeit/elektronik/app/  · Bau-Skripte: arbeit/elektronik/bau/ (nich
 - Nächster: test-update.cjs (SW-Update-Banner), sw-liste neu, Endlauf aller Tests, Bericht
 - bau/test-update.cjs: Update-Banner + „Jetzt laden“ 3/3 ok. Fixes: Reload nach Tipp auch in der Erst-Sitzung (gewollt-Flag), Banner auch wenn Update schon vor Listener lief, reg.update() bei Rückkehr in die App, Cache-Name = V + PRUEF (keine gemischten Fassungen)
 - Nächster: Endlauf (sw-liste, node --check, alle-uebungen, loeser, ansichten), Prüfbilder Sicher/Start ohne Pfeil, Bericht
+- ENDLAUF OK (13:5x UTC): node --check alle JS; Löser 69/69 Übungsteile „Geschafft“, 0 Notklicks; Ansichten 3 Viewports ohne Überlauf/Konsolenfehler; Quiz von null + Freischalten + Speichern nach Neuladen; Assistent 7 Bäume/90 Knoten; Offline ok; Update-Banner ok. sw.js PRUEF 9304f0127107771e, V ew-1.0.0
+- ABGESCHLOSSEN. Bericht an Hauptsitzung geschickt. Veröffentlichen macht die Hauptsitzung (Ordner app/ hochladen; bau/ nicht).
