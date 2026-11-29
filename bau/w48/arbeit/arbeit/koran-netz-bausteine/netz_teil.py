@@ -54,17 +54,17 @@ LEIT = OrderedDict([
 LEIT_VON = {k: g for g, (_, ks) in LEIT.items() for k in ks}
 
 
+LEIT_RANG = {g: i for i, g in enumerate(LEIT)}
+
+
 def leit_von_kat(kats):
-    """Leit-Art einer Notiz bzw. eines Verses: die Gruppe mit den meisten Kategorien; Gleichstand -> die zuerst genannte."""
-    z, erst = Counter(), {}
-    for i, k in enumerate(kats):
-        g = LEIT_VON.get(k)
-        if g:
-            z[g] += 1
-            erst.setdefault(g, i)
+    """Leit-Art einer Notiz bzw. eines Verses: die Gruppe mit den meisten Kategorien; bei Gleichstand gilt die
+    Reihenfolge von LEIT (Widerspruch, Wissenschaft, Psychologie, Geschichte, Gewalt, Ethik & Recht, Sprache) –
+    so wie Xander die kritischen Arten genannt hat."""
+    z = Counter(LEIT_VON[k] for k in kats if LEIT_VON.get(k))
     if not z:
         return ''
-    return min(z, key=lambda g: (-z[g], erst[g]))
+    return min(z, key=lambda g: (-z[g], LEIT_RANG[g]))
 
 
 def leit_sure(kz, basis):

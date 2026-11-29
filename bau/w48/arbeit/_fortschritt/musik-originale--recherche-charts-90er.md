@@ -12,3 +12,10 @@ Eigener Bauordner: scratchpad/arbeit/musik/charts90-mo-bau/
 
 ## Nächster Schritt
 - Kopie der Zwischenstände, Tabelle aus Infoboxen bauen
+- 03:33 kopie/ = Schnappschuss der Fremd-Zwischenstände (lieder_basis 201, de_art 117, en_art 112)
+- tabelle.py -> tabelle.json / tabelle_kurz.txt (Infobox-Auszug je Lied; dei/eni)
+- ergaenzung_uk_us.txt: 45 UK/US-Nr.-1 (90er) als Ergänzung
+- en_raten.txt (156 Titel) -> art/en_raten.json (batch_hole läuft im Hintergrund, Log art/en_raten.log)
+- WICHTIG Cover-Falle: bei vielen Liedern ist der verlinkte Artikel der des Originals (Without You, Killing Me Softly, Candle in the Wind, I Will Always Love You, Go West, Soleado, Hijo de la luna, Mambo No. 5, Nothing Compares 2 U, Tom's Diner, I Swear, Macarena, Con te partirò, Bailando, Flugzeuge im Bauch, Das Boot, Love Is All Around, Stand by Me, Please Don't Go, Can't Help Falling in Love, Knockin' on Heaven's Door, Living Next Door to Alice, Over the Rainbow) -> eigene Korrekturen in korrekturen.py
+## Nächster Schritt
+- korrekturen.py (Cover/Sonderfälle von Hand), dann Abgleich mit Fremd-Ergebnis bzw. eigener Bau

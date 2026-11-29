@@ -13,7 +13,7 @@
  * @typedef {{id:string,art:'entfernen'|'auffrischen',px:{x:number,y:number,b:number,h:number},rasterId:string,maskeId:string,verfahren:string,erstellt:number}} Flicken
  * @typedef {{zuschnitt:Rechteck,drehung:number,viertel:0|1|2|3,spiegelnH:boolean,spiegelnV:boolean}} Geometrie
  * @typedef {{quelle:string,modus:'plus'|'minus'|'schnitt',params:object,rasterId?:string}} MaskenTeil
- * @typedef {{id:string,teile:MaskenTeil[],weich:number,verfeinern:boolean,umkehren:boolean,rasterId?:string}} MaskenRef
+ * @typedef {{id:string,teile:MaskenTeil[],weich:number,verfeinern:boolean,umkehren:boolean,rasterId?:string,v?:2}} MaskenRef   v 2 = Masken-Liste (masken.js)
  * @typedef {{id:string,art:string,stufe:number,an:boolean,deckkraft:number,params:object,maske?:MaskenRef,flickenId?:string,name?:string}} Schritt
  * @typedef {{version:1,id:string,name:string,erstellt:number,geaendert:number,
  *   quelle:{b:number,h:number,farbraum:Farbraum,rasterId:string,mime:string,exif:object},
@@ -23,7 +23,7 @@
  * @typedef {{setze(params:object):void,zerstoere():void}} UIHandle
  */
 
-export const VERSION = '0.8.0';
+export const VERSION = '0.9.0';
 export const ARBEITS_KANTE = 2048;   // lange Seite Arbeitsbild (Vorschau, Masken)
 export const ANALYSE_KANTE = 1024;   // lange Seite Analysebild
 export const KACHEL = 1024;          // Export-Kachel ohne Rand

@@ -148,7 +148,7 @@ ers("""      ${chips ? `<div class="nl">${chips}</div>` : ''}
 
 # ---- Notiz-Karte: Leit-Art, getypte Querverweise, Netz-Knopf
 ers("""      <h3 id="blatt-titel">${esc(n.titel)}</h3>
-      ${(n.kat || []).length ? `<div class="katz">""", """      ${n.l ? `<div class="leit-band">${leitMarke(n.l, 'notiz')}<small>vorherrschende Art dieser Notiz</small>${legendeKnopf('Legende', 'lg-rahmen')}</div>` : ''}
+      ${(n.kat || []).length ? `<div class="katz">""", """      ${n.l ? `<div class="leit-band">${leitMarke(n.l, 'notiz')}<small>vorherrschende Art</small>${legendeKnopf('Legende', 'lg-rahmen')}</div>` : ''}
       <h3 id="blatt-titel">${esc(n.titel)}</h3>
       ${(n.kat || []).length ? `<div class="katz">""")
 ers("""<div class="qv">${n.qv.map((q) => `<button type="button" class="chip" data-act="qv" data-ref="${esc(q)}">${esc(refHuebsch(q))}</button>`).join('')}</div>""",

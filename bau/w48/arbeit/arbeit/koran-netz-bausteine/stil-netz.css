@@ -20,8 +20,10 @@ html[data-ui="ar"] .leit { font: 700 12.5px/1.2 var(--arab); letter-spacing: 0; 
 
 /* Surenkachel: Randstreifen + Etikett in der Zeile unter dem Namen */
 .sure-zeile[class*=" l-"] a { border-inline-start: 4px solid var(--lf); padding-inline-start: 10px; }
+.sure-meta { min-width: 0; gap: 8px; }
 .sure-meta .leit { padding: 3px 7px 3px 5px; }
-.sure-meta > span:not(.bar):not(.leit) { white-space: nowrap; }
+.sure-meta > span:not(.bar):not(.leit) { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; flex: 0 1 auto; }
+.sure-meta .bar { min-width: 30px; }
 /* Suchtreffer, Filter: Randstreifen */
 .eintrag[class*=" l-"] { border-inline-start: 4px solid var(--lf); padding-inline-start: 10px; }
 
@@ -50,7 +52,7 @@ html[data-ui="ar"] .legende-knopf { font: 650 13.5px/1.4 var(--arab); }
 .such-legende { margin: 2px 0 -8px; }
 .leit-band { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin: 0 0 2px; }
 .leit-band small { color: var(--ink3); font-size: 12.5px; }
-.leit-band .legende-knopf { margin-inline-start: auto; min-height: 36px; }
+.leit-band .legende-knopf { min-height: 36px; }
 
 /* Legende-Blatt */
 .legende-blatt section { padding: 6px 0 12px; border-bottom: 1px solid var(--line); }
@@ -142,6 +144,7 @@ html[data-ui="ar"] .nz-art { font: 700 12px/1.2 var(--arab); letter-spacing: 0; 
 .weg-kruemel { display: inline-flex; align-items: center; min-width: 0; overflow: hidden; opacity: .72; }
 .weg-kruemel button { font-size: 12.5px; padding: 0 6px !important; min-width: 44px; justify-content: center; }
 .weg-kruemel i { font-style: normal; opacity: .7; }
+.weg-kruemel:not([hidden]) { border-inline-end: 1px solid rgba(127, 127, 127, .4); margin-inline-end: 2px; }
 .weg-mehr { padding: 0 2px 0 8px; }
 .rueck .weg-zu { width: 44px; padding: 0 !important; justify-content: center; opacity: .75; border-inline-start: 1px solid rgba(127, 127, 127, .35) !important; border-radius: 0 999px 999px 0 !important; }
 .rueck .weg-zu svg { width: 16px; height: 16px; }

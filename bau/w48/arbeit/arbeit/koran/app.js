@@ -792,7 +792,7 @@
         ${statusHTML(n.status)}
         <button type="button" class="ikon-knopf zu" data-act="zu" aria-label="Schließen">${IK.zu}</button>
       </div>
-      ${n.l ? `<div class="leit-band">${leitMarke(n.l, 'notiz')}<small>vorherrschende Art dieser Notiz</small>${legendeKnopf('Legende', 'lg-rahmen')}</div>` : ''}
+      ${n.l ? `<div class="leit-band">${leitMarke(n.l, 'notiz')}<small>vorherrschende Art</small>${legendeKnopf('Legende', 'lg-rahmen')}</div>` : ''}
       <h3 id="blatt-titel">${esc(n.titel)}</h3>
       ${(n.kat || []).length ? `<div class="katz">${n.kat.map((k) => `<span>${dot(k)}${esc(KAT[k] ? KAT[k].n : k)}</span>`).join('')}</div>` : ''}
       ${versTxt ? `<blockquote class="verszitat"><small>Vers ${s}:${a} · eigene Übersetzung</small>${esc(versTxt)}</blockquote>` : ''}
@@ -1342,6 +1342,7 @@
     b: [['Erwähnt in', 'مذكورة في'], ['Erwähnt in Notizen bei …', 'مذكورة في تعليقات عند …']],
   };
   const netzT = (t, lang) => T(NETZ_TXT[t][lang][0], NETZ_TXT[t][lang][1]);
+  const refZeigen = (z) => (einst.arUI ? String(z).replace(/\d/g, (d) => ARZ[d]).replace(/-/g, '–') : refHuebsch(z));
 
   // Legende: Balken, Rahmen, Netz – erklärt in eigenen Worten
   function legendeBlatt(fokus) {
@@ -1371,7 +1372,7 @@
         <section id="lg-rahmen"><h4>Rahmen, Zeichen und Etikett</h4>
           <p>Suren, Verse, Notizen und Suchtreffer tragen einen farbigen Randstreifen, ein Zeichen und ein kurzes Etikett. Dafür sind die 14 Arten zu sieben Leit-Arten zusammengefasst:</p>
           <ul class="lg-leit">${leit}</ul>
-          <p><b>Notiz und Vers:</b> die Leit-Art, zu der die meisten ihrer Arten gehören (bei Gleichstand die zuerst genannte).</p>
+          <p><b>Notiz und Vers:</b> die Leit-Art, zu der die meisten ihrer Arten gehören. Bei Gleichstand gilt die Reihenfolge der Liste – Widerspruch zuerst.</p>
           <p><b>Sure:</b> was dort im Vergleich zum ganzen Koran am stärksten hervortritt – nicht einfach die häufigste Art (das wäre fast überall Geschichte), sondern die, die hier auffällig oft vorkommt. Bei wenigen Notizen zählt das vorsichtig.</p>
           <p>Eine Orientierung zum schnellen Finden – keine Wertung.</p>
         </section>
@@ -1403,6 +1404,13 @@
       if (!m.has(z)) m.set(z, []);
       m.get(z).push({ q: N.q[qi] || {}, satz: satz || '' });
     });
+    // „3:83-85“ und „3:85“ derselben Art: in die genauere Stelle zusammenführen; „Erwähnt in“ ohne schon genannte Ziele
+    const inBereich = (y, z) => { const [s, v] = refTeile(z); const bis = +(String(z).split('-')[1] || v); const [s2, v2] = refTeile(y); return s === s2 && v2 >= v && v2 <= bis; };
+    Object.values(art).forEach((m) => [...m.keys()].filter((z) => z.includes('-')).forEach((z) => {
+      const einzel = [...m.keys()].find((y) => y !== z && !y.includes('-') && inBereich(y, z));
+      if (einzel) { m.get(einzel).push(...m.get(z)); m.delete(z); }
+    }));
+    [...art.b.keys()].forEach((z) => { if (art.w.has(z) || art.a.has(z) || art.g.has(z)) art.b.delete(z); });
     // Gleiches Thema: alle anderen Stellen der Gruppen (Reihenfolge wie in der Gruppe, ohne Doppel)
     const eigen = `${SD.nr}:${a}`;
     const thema = [];
@@ -1418,11 +1426,11 @@
   function netzZeile(a) {
     const x = netzVers(a);
     if (!x) return '';
-    const chip = (z, t) => `<button type="button" class="nz-z nz-${t}" data-act="netz-sprung" data-z="${esc(z)}" data-von="${a}"><span>${einst.arUI ? esc(z.replace(/\d/g, (d) => ARZ[d])) : esc(refHuebsch(z))}</span></button>`;
+    const chip = (z, t) => `<button type="button" class="nz-z nz-${t}" data-act="netz-sprung" data-z="${esc(z)}" data-von="${a}"><span><bdi dir="ltr">${esc(refZeigen(z))}</bdi></span></button>`;
     const teil = (t, max) => {
       const zs = t === 't' ? x.thema : [...x.art[t].keys()];
       if (!zs.length) return '';
-      return `<span class="nz-gruppe"><span class="nz-art nz-${t}">${NETZ_IK[t]}<span>${netzT(t, 0)}</span></span>${zs.slice(0, max).map((z) => chip(z, t)).join('')}${zs.length > max ? `<button type="button" class="nz-z nz-plus" data-act="netz" data-a="${a}" data-f="nz-${t}" aria-label="${T(`${zs.length - max} weitere`, `${arabZahl(zs.length - max)} أخرى`)}"><span>+${zl(zs.length - max)}</span></button>` : ''}</span>`;
+      return `<span class="nz-gruppe"><span class="nz-art nz-${t}">${NETZ_IK[t]}<span>${netzT(t, 0)}</span></span>${zs.slice(0, max).map((z) => chip(z, t)).join('')}${zs.length > max ? `<button type="button" class="nz-z nz-plus" data-act="netz" data-a="${a}" data-f="nz-${t}" aria-label="${T(`${zs.length - max} weitere`, `${arabZahl(zs.length - max)} أخرى`)}"><span><bdi dir="ltr">+${zl(zs.length - max)}</bdi></span></button>` : ''}</span>`;
     };
     const stark = x.art.w.size + x.art.a.size;
     const gesamt = stark + x.art.g.size + x.art.b.size + x.thema.length;
@@ -1458,20 +1466,24 @@
     const quelle = (q) => {
       if (q.n) {
         const [s, v] = refTeile(q.r);
-        return `<div class="nz-quelle">${T('aus der Notiz', 'من التعليق')} <button type="button" class="nz-link" data-act="netz-sprung" data-h="#/s/${s}/${v}/${esc(q.n)}" data-von="${a}" data-blatt="1">„${esc(q.t)}“</button> <span class="nz-bei">${esc(refHuebsch(q.r))}</span> ${statusHTML(q.st)}</div>`;
+        return `<div class="nz-quelle">${T('aus der Notiz', 'من التعليق')} <button type="button" class="nz-link" data-act="netz-sprung" data-h="#/s/${s}/${v}/${esc(q.n)}" data-von="${a}" data-blatt="1">${esc(q.t)}</button> <span class="nz-bei">${esc(refHuebsch(q.r))}</span> ${statusHTML(q.st)}</div>`;
       }
-      if (q.d) return `<div class="nz-quelle">${T('aus dem Dossier', 'من الملف')} <button type="button" class="nz-link" data-act="netz-sprung" data-h="#/t/${esc(q.d)}/ab${q.i}" data-von="${a}" data-blatt="1">„${esc(q.t)}“</button> ${statusHTML(q.st)}</div>`;
+      if (q.d) return `<div class="nz-quelle">${T('aus dem Dossier', 'من الملف')} <button type="button" class="nz-link" data-act="netz-sprung" data-h="#/t/${esc(q.d)}/ab${q.i}" data-von="${a}" data-blatt="1">${esc(q.t)}</button> ${statusHTML(q.st)}</div>`;
       return '';
     };
     const karten = (t) => {
       const m = x ? x.art[t] : null;
       if (!m || !m.size) return '';
-      const li = [...m.entries()].map(([z, belege]) => {
+      // Ziele mit genau denselben Belegen (gleiche Notiz, gleicher Satz) stehen in einer Karte
+      const gruppen = new Map();
+      [...m.entries()].forEach(([z, belege]) => {
         const gesehen = new Set();
         const b = belege.filter(({ q, satz }) => { const k = (q.n || q.d + q.i) + '|' + satz; if (gesehen.has(k)) return false; gesehen.add(k); return true; });
-        return `<li class="nz-karte nz-${t}"><div class="nz-kopf">${sprung(z, t)}<small>${sname(z)}</small></div>
-          ${b.map(({ q, satz }) => `<div class="nz-beleg">${satz ? `<p class="nz-satz">${inline(satz)}</p>` : ''}${quelle(q)}${q.gg && t !== 'g' ? `<p class="nz-gegen"><b>${NETZ_IK.g}Gegenstimme in der Notiz:</b> ${inline(q.gg)}</p>` : ''}</div>`).join('')}</li>`;
-      }).join('');
+        const k = [...gesehen].sort().join('#');
+        if (gruppen.has(k)) gruppen.get(k).z.push(z); else gruppen.set(k, { z: [z], b });
+      });
+      const li = [...gruppen.values()].map(({ z: zs, b }) => `<li class="nz-karte nz-${t}"><div class="nz-kopf">${zs.map((z) => sprung(z, t)).join('')}<small>${[...new Set(zs.map(sname))].join(' · ')}</small></div>
+          ${b.map(({ q, satz }) => `<div class="nz-beleg">${satz ? `<p class="nz-satz">${inline(satz)}</p>` : ''}${quelle(q)}${q.gg && t !== 'g' ? `<p class="nz-gegen"><b>${NETZ_IK.g}Gegenstimme in der Notiz:</b> ${inline(q.gg)}</p>` : ''}</div>`).join('')}</li>`).join('');
       return `<h2 class="abschnitt-titel nz-titel nz-${t}" id="nz-${t}"${RTL()}>${NETZ_IK[t]}${netzT(t, 1)} <small>${zl(m.size)}</small></h2><ul class="nz-liste" lang="de" dir="ltr">${li}</ul>`;
     };
     const gruppen = x && x.gs.length ? `<h2 class="abschnitt-titel nz-titel nz-t" id="nz-t"${RTL()}>${NETZ_IK.t}${netzT('t', 1)} <small>${zl(x.gs.length)}</small></h2>
@@ -1546,8 +1558,8 @@
     rueckEl.hidden = !an;
     if (!an) return;
     const frueher = weg.slice(0, -1).slice(-3);
-    $('#rueck-knopf span').textContent = T('Zurück zu ', 'رجوع إلى ') + (einst.arUI ? String(top.label).replace(/\d/g, (d) => ARZ[d]) : top.label);
-    $('#weg-kruemel').innerHTML = (weg.length > 4 ? '<span class="weg-mehr">…</span>' : '') + frueher.map((e) => `<button type="button" data-act="weg-k" data-i="${e.i}" aria-label="${T('Zurück bis ', 'رجوع حتى ')}${esc(e.label)}">${esc(einst.arUI ? String(e.label).replace(/\d/g, (d) => ARZ[d]) : e.label)}</button><i aria-hidden="true">›</i>`).join('');
+    $('#rueck-knopf span').textContent = T('Zurück zu ', 'رجوع إلى ') + (/^\d+:\d+/.test(top.label) ? refZeigen(top.label) : top.label);
+    $('#weg-kruemel').innerHTML = (weg.length > 4 ? '<span class="weg-mehr">…</span>' : '') + frueher.map((e) => `<button type="button" data-act="weg-k" data-i="${e.i}" aria-label="${T('Zurück bis ', 'رجوع حتى ')}${esc(e.label)}"><bdi dir="ltr">${esc(refZeigen(e.label))}</bdi></button>`).join('<i aria-hidden="true">›</i>');
     $('#weg-kruemel').hidden = !frueher.length;
   }
   function wegZurueck(i) {
