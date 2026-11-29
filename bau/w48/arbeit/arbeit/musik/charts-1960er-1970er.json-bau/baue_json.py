@@ -134,7 +134,13 @@ for l in L:
         elif us_pl and l['us_jahr']: weitere[-1]['platz'] = us_pl
     if l['de_nr1'] and l['de_jahr'] and de_liste_url(l['de_jahr'][0]['jahr']) not in quellen: quellen.append(de_liste_url(l['de_jahr'][0]['jahr']))
     # ---- Veröffentlichung
-    kand_d = [x for x in [datum(en['released']) if en and en.get('released') else None, datum(de['veröffentlichung']) if de and de.get('veröffentlichung') else None] if x]
+    def single_datum(s):
+        # "13. Mai 1977 (Album) / 12. Juni 1977 (Single)" -> nur die Nicht-Album-Teile zählen für das Single-Datum
+        teile = [x for x in re.split(r'\s*/\s*|<br\s*/?>|\s\*', s or '') if x.strip()]
+        ohne = [x for x in teile if not re.search(r'(?i)album|LP\b', x)]
+        ds = [d for d in (datum(x) for x in (ohne if ohne and len(ohne) < len(teile) else [s])) if d]
+        return min(ds, key=lambda x: (x[0], x[1] or 13, x[2] or 32)) if ds else None
+    kand_d = [x for x in [single_datum(en['released']) if en and en.get('released') else None, single_datum(de['veröffentlichung']) if de and de.get('veröffentlichung') else None] if x]
     s_datum = min(kand_d, key=lambda x: (x[0], x[1] or 13, x[2] or 32)) if kand_d else None
     konflikt = None
     if s_datum and s_datum[0] > l['jahr_chart']:
