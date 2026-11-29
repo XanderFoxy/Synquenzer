@@ -135,3 +135,35 @@
   https://www.spektrum.de/kolumne/stahldraht-grillbuersten-die-unterschaetzte-gefahr-beim-bbq/2331691
   https://pubmed.ncbi.nlm.nih.gov/22451548/
   https://www.aarp.org/health/conditions-treatments/info-2024/are-wire-grill-brushes-dangerous.html
+## Duschkopf
+- Gefrierbeutel mit Lösung + Gummiband, Düsen eingetaucht; Handbrause geht ohne Abschrauben; Zitronensäure ca. 30–45 min; greift Alu/Zink, Marmor an; Gummi/Kunststoff -> nicht zu lang; Handschuhe
+  https://www.oekotest.de/bauen-wohnen/duschkopf-entkalken-so-funktioniert-der-gefrierbeutel-trick_12115_1.html
+  https://utopia.de/ratgeber/duschkopf-entkalken-die-besten-hausmittel-und-tipps/
+  https://toom.de/selbermachen/wohnen-haushalt/reinigung-pflege/duschkopf-entkalken/
+## Armaturen
+- Küchenpapier/Wattepads in Zitronensäure tränken, umwickeln, einige Stunden bis über Nacht (StZ); Kärcher: 1/2 EL in 100 ml warmem Wasser, 15 min; toom: 2–3 EL/1 l (~5 %), Dichtungen werden bei Dauereinsatz porös; Perlator abschrauben + einlegen
+  https://www.stuttgarter-zeitung.de/wissen/wasserhahn-entkalken-ohne-schrauben-mhsd-79215339.html
+  https://www.kaercher.com/de/home-garden/know-how/wasserhahn-entkalken.html
+  https://toom.de/selbermachen/bad-sanitaer/waschbecken-armaturen/wasserhahn-reinigen-und-entkalken/
+  https://utopia.de/ratgeber/wasserhahn-und-perlator-entkalken-so-funktionierts-mit-hausmitteln
+## Marmor/Naturstein
+- Säure (Essig, Zitrone, Zitronensäure) ätzt Marmor/Kalkstein -> matte Stellen, oft nur Schleifen; pH-neutral, Spülmittelwasser; keine Scheuermilch
+  https://utopia.de/ratgeber/marmor-reinigen-so-klappt-es-nachhaltig
+  https://www.herold.at/blog/marmor-reinigen-pflegen-flecken/
+  https://www.vienna.at/vorsicht-beim-putzen-hier-ist-essig-die-falsche-wahl/10258193
+## Urinstein
+- 3–4 EL Zitronensäure abends ins Becken, über Nacht; Öko-Test zitiert VZ: einfache saure Reiniger reichen; Wasserstand senken: keine Quelle (eigene Ableitung, markieren)
+  https://www.oekotest.de/bauen-wohnen/urinstein-entfernen-und-toilette-putzen-diese-hausmittel-helfen_11052_1.html
+  https://utopia.de/ratgeber/urinstein-entfernen-so-wird-deine-toilette-blitzblank/
+  https://www.dm.de/tipps-und-trends/haushaltstipps/putztipps/urinstein-entfernen-2393098
+## Fettfilter Dunstabzug
+- Öko-Test: Filter in Spüle/Eimer, 1 Päckchen Backpulver, kochendes Wasser, 30 min; Metallfilter meist spülmaschinenfest (Coolblue: 40 °C; andere 60 °C intensiv); Alu-Filter laut Coolblue nicht in Spülmaschine (Verfärbung); Neff: heißes Wasser + Spülmittel, sanft bürsten
+  https://www.oekotest.de/bauen-wohnen/Dunstabzugshaube-reinigen-So-wird-der-Filter-mit-Backpulver-sauber_12307_1.html
+  https://www.coolblue.de/beratung/filter-dunstabzugshaube-reinigen.html
+  https://www.neff-home.com/at/service/hilfe-unterstuetzung/dunstabzuege
+  https://utopia.de/ratgeber/dunstabzugshaube-reinigen-so-befreist-du-den-filter-von-fett/
+## Backofen Dampf
+- Hydrolyse (Neff Easy Clean): 0,4 l Wasser + 1–2 Tropfen Spülmittel auf Boden, ~65 °C Unterhitze, nur leichte Verschmutzung; Hausmittel: Schale Wasser (+Zitrone/Essigessenz) 120–150 °C, 45–60 min; danach Paste/Wischen
+  https://www.neff-home.com/de/neff-entdecken/produkt-design-highlights/funktionen-von-a-z/easy-clean-hydrolyse-backofen-reinigen
+  https://www.oekotest.de/essen-trinken/Backofen-reinigen-Hausmittel-sind-oft-wirkungsvoller-als-Chemie_600944_1.html
+  https://www.kaercher.com/ch/home-garden/know-how/backofen-reinigen.html

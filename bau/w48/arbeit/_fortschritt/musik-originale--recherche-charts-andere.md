@@ -36,3 +36,7 @@ Bauordner: scratchpad/arbeit/musik/charts-andere-bau/
 - texte/hg_C.txt (DE 2019-2026) + texte/hg_D.txt (US/International 2000-2026, Rockstar@2018/@2020) fertig -> ALLE Hintergrundtexte 2000-2026 da
 ## Nächster Schritt
 - Runde 2 abwarten, dann en Mario/Maroon5/Halsey/DaBaby + Alben holen; hand.json (Cover/Remix/Album-Korrekturen) + baue_json.py
+- Runde 2 fertig (art/en2.json, de2.json, en3.json = Ratetitel); waehle_raten.py -> hand_artikel.json (37 auto, Schluessel titel|interpret)
+- Runde 4 laeuft: art/en4.json + art/de4.json (4 neue US-Lieder, Ratetitel, ALLE Album-Artikel), Log art/hole4.log
+## Nächster Schritt
+- hand.json mit Cover/Remix/Original-Faellen + baue_json.py schreiben (waehrend Runde 4 laeuft)

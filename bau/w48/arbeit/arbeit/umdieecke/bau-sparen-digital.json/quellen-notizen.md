@@ -67,3 +67,7 @@
   https://stadt.muenchen.de/service/suche/sozialpas/ ; https://www.gegen-hartz.de/news/sozial-pass-viel-wert-bei-brgergeld-grundsicherung-und-sozialhilfe-wenn-man-den-ausweis-richtig-nutzt ; https://www.Ulm.de/-/media/ulm/so/downloads/soziale-verguenstigungen/20220721-bm2bsflyer-lobbycard--kinderbonuscardweb.pdf
 ## Studierende: Prime für Studierende/18–24: 4,49 €/Mon statt 8,99 (6 Mon gratis); Spotify Student 6,99 statt 12,99; YouTube/Apple Student widersprüchlich
   https://www.monsterdealz.de/magazin/amazon-prime-student ; https://www.mydealz.de/magazin/amazon-prime-student-so-gibt-es-12-monate-kostenlos-statt-6-71385 ; https://www.notebookcheck.com/Spotify-Premium-ist-in-Deutschland-jetzt-noch-teurer-als-angekuendigt.1089328.0.html
+## App-Store-Provision: Standard 30 %, 15 % für Entwickler < 1 Mio $ (Small Business Program seit 2020), Abos nach 1. Jahr 15 % (Adapty); EU-Sonderregeln 2026 (Newsroom Aug 2026)
+  https://www.apple.com/de/newsroom/2020/11/apple-announces-app-store-small-business-program/ ; https://www.macwelt.de/article/980474/apple-senkt-app-store-provision-kleine-entwickler-zahlen-nur-15-prozent.html ; https://adapty.io/de/blog/app-store-small-business-program/
+## Office gratis im Browser: Word/Excel/PowerPoint mit kostenlosem Konto, eingeschränkt, nur online, 5 GB Cloud; LibreOffice kostenlos (Kompatibilität nicht geprüft -> aus_wissen)
+  https://www.microsoft.com/de-de/microsoft-365/free-office-online-for-the-web ; https://www.pcwelt.de/article/1206617/microsoft-office-kostenlos.html ; https://de.libreoffice.org/

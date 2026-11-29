@@ -20,7 +20,7 @@ def datum(s):
     return None
 if __name__ == '__main__':
     out = {}
-    for f, sprache in [('art/alb_en.json', 'en'), ('art/alb_de.json', 'de')]:
+    for f, sprache in [('art/alb_en.json', 'en'), ('art/alb_en2.json', 'en'), ('art/alb_de.json', 'de'), ('art/alb_de2.json', 'de')]:
         if not os.path.exists(f): continue
         for k, v in json.load(open(f)).items():
             w = v['wikitext']

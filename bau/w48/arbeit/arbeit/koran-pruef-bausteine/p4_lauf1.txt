@@ -1,2 +1,171 @@
 
 == A Render-Treue (50 Verse, Mushaf-Schrift)
+   ok: Mushaf-Text im DOM Zeichen für Zeichen = Tanzil (50/50)
+
+== B RTL-Layout 428×926
+   ok: Start Suren: nichts ragt aus dem Bild (scroll 0px)
+   ok: Start Suren: Kopf ohne Überlappung
+   ok: Start Suren: Tippflächen ≥ 44 px
+   ok: Reiter juz: nichts ragt aus dem Bild (scroll 0px)
+   ok: Reiter juz: Kopf ohne Überlappung
+   ok: Reiter juz: Tippflächen ≥ 44 px
+   ok: Reiter hizb: nichts ragt aus dem Bild (scroll 0px)
+   ok: Reiter hizb: Kopf ohne Überlappung
+   ok: Reiter hizb: Tippflächen ≥ 44 px
+   ok: Reiter seite: nichts ragt aus dem Bild (scroll 0px)
+   ok: Reiter seite: Kopf ohne Überlappung
+   ok: Reiter seite: Tippflächen ≥ 44 px
+   ok: Seite ٦٠٤ Vorschau nennt الإخلاص (112:1): „صفحة ٦٠٤ تبدأ من الإخلاص ١“
+   ok: Seite ٦٠٤ öffnet 112:1
+   ok: Ortszeile 2:142: „آية ١٤٢ · جزء ٢ · حزب ٣ · ص ٢٢“
+   ok: Ortszeile 2:255: „آية ٢٥٥ · جزء ٣ · حزب ٥ · ص ٤٢“
+   ok: Sure 2:255: nichts ragt aus dem Bild (scroll 0px)
+   ok: Sure 2:255: Kopf ohne Überlappung
+   FEHLER: Sure 2:255: Tippflächen ≥ 44 px (15: input.vers-ein 115×42, button.chip 139×30, button.chip 140×30, button.chip 133×30, button.chip 116×30, button.chip 207×30)
+   ok: Ortszeile 18:1: „آية ١ · جزء ١٥ · حزب ٣٠ · ص ٢٩٣“
+   ok: Ortszeile 67:1: „آية ١ · جزء ٢٩ · حزب ٥٧ · ص ٥٦٢“
+   ok: Ortszeile 32:15: „آية ١٥ · جزء ٢١ · ربع حزب ٤٢ · ص ٤١٦“
+   ok: Sajda 32:15: Randmarke und ۩
+   ok: Sprungblatt: nichts ragt aus dem Bild (scroll 0px)
+   ok: Sprungblatt: Kopf ohne Überlappung
+   FEHLER: Sprungblatt: Tippflächen ≥ 44 px (8: input.vers-ein 115×42, button.chip 134×30, button.chip 131×30, button.chip 107×30, button.chip 199×30, button.chip 126×30)
+   ok: Sprungfeld „جزء لا يحب الله“ → #/s/4/148 (الجزء ٦ – يبدأ من النساء ١٤٨الجزء ٦ · صف)
+   ok: Sprungfeld „الجزء الثلاثون“ → #/s/78/1 (الجزء ٣٠ – يبدأ من النبإ ١الجزء ٣٠ · صفح)
+   ok: Sprungfeld „سورة تبارك“ → #/s/67/1 (سورة الملكالجزء ٢٩ · صفحة ٥٦٢)
+   ok: Sprungfeld „۲:۲۵۵“ → #/s/2/255 (البقرة ٢٥٥الجزء ٣ · صفحة ٤٢)
+   ok: Sprungfeld „يس ١٢“ → #/s/36/12 (يس ١٢الجزء ٢٢ · صفحة ٤٤٠)
+   ok: Themen: nichts ragt aus dem Bild (scroll 0px)
+   ok: Themen: Kopf ohne Überlappung
+   ok: Themen: Tippflächen ≥ 44 px
+   ok: Filter: nichts ragt aus dem Bild (scroll 0px)
+   ok: Filter: Kopf ohne Überlappung
+   ok: Filter: Tippflächen ≥ 44 px
+   ok: Fähnchen: nichts ragt aus dem Bild (scroll 0px)
+   ok: Fähnchen: Kopf ohne Überlappung
+   ok: Fähnchen: Tippflächen ≥ 44 px
+   ok: Suche: nichts ragt aus dem Bild (scroll 0px)
+   ok: Suche: Kopf ohne Überlappung
+   ok: Suche: Tippflächen ≥ 44 px
+   ok: Über: nichts ragt aus dem Bild (scroll 0px)
+   ok: Über: Kopf ohne Überlappung
+   FEHLER: Über: Tippflächen ≥ 44 px (15: a.chip 137×36, a.chip 141×36, a.chip 133×36, a.chip 108×36, a.chip 210×36, a.chip 128×36)
+   ok: Netz-Blatt: nichts ragt aus dem Bild (scroll 0px)
+   ok: Netz-Blatt: Kopf ohne Überlappung
+   FEHLER: Netz-Blatt: Tippflächen ≥ 44 px (30: input.vers-ein 115×42, button.chip 139×30, button.chip 140×30, button.chip 133×30, button.chip 116×30, button.chip 207×30)
+   ok: Legende: nichts ragt aus dem Bild (scroll 0px)
+   ok: Legende: Kopf ohne Überlappung
+   FEHLER: Legende: Tippflächen ≥ 44 px (29: input.vers-ein 115×42, button.chip 139×30, button.chip 140×30, button.chip 133×30, button.chip 116×30, button.chip 207×30)
+
+== B RTL-Layout 926×428
+   ok: Start Suren: nichts ragt aus dem Bild (scroll 0px)
+   ok: Start Suren: Kopf ohne Überlappung
+   ok: Start Suren: Tippflächen ≥ 44 px
+   ok: Reiter juz: nichts ragt aus dem Bild (scroll 0px)
+   ok: Reiter juz: Kopf ohne Überlappung
+   ok: Reiter juz: Tippflächen ≥ 44 px
+   ok: Reiter hizb: nichts ragt aus dem Bild (scroll 0px)
+   ok: Reiter hizb: Kopf ohne Überlappung
+   ok: Reiter hizb: Tippflächen ≥ 44 px
+   ok: Reiter seite: nichts ragt aus dem Bild (scroll 0px)
+   ok: Reiter seite: Kopf ohne Überlappung
+   ok: Reiter seite: Tippflächen ≥ 44 px
+   ok: Seite ٦٠٤ Vorschau nennt الإخلاص (112:1): „صفحة ٦٠٤ تبدأ من الإخلاص ١“
+   ok: Seite ٦٠٤ öffnet 112:1
+   ok: Ortszeile 2:142: „آية ١٤٢ · جزء ٢ · حزب ٣ · ص ٢٢“
+   ok: Ortszeile 2:255: „آية ٢٥٥ · جزء ٣ · حزب ٥ · ص ٤٢“
+   ok: Sure 2:255: nichts ragt aus dem Bild (scroll 0px)
+   ok: Sure 2:255: Kopf ohne Überlappung
+   FEHLER: Sure 2:255: Tippflächen ≥ 44 px (15: input.vers-ein 115×42, button.chip 139×30, button.chip 140×30, button.chip 133×30, button.chip 116×30, button.chip 207×30)
+   ok: Ortszeile 18:1: „آية ١ · جزء ١٥ · حزب ٣٠ · ص ٢٩٣“
+   ok: Ortszeile 67:1: „آية ١ · جزء ٢٩ · حزب ٥٧ · ص ٥٦٢“
+   ok: Ortszeile 32:15: „آية ١٥ · جزء ٢١ · ربع حزب ٤٢ · ص ٤١٦“
+   ok: Sajda 32:15: Randmarke und ۩
+   ok: Sprungblatt: nichts ragt aus dem Bild (scroll 0px)
+   ok: Sprungblatt: Kopf ohne Überlappung
+   FEHLER: Sprungblatt: Tippflächen ≥ 44 px (8: input.vers-ein 115×42, button.chip 134×30, button.chip 131×30, button.chip 107×30, button.chip 199×30, button.chip 126×30)
+   ok: Sprungfeld „جزء لا يحب الله“ → #/s/4/148 (الجزء ٦ – يبدأ من النساء ١٤٨الجزء ٦ · صف)
+   ok: Sprungfeld „الجزء الثلاثون“ → #/s/78/1 (الجزء ٣٠ – يبدأ من النبإ ١الجزء ٣٠ · صفح)
+   ok: Sprungfeld „سورة تبارك“ → #/s/67/1 (سورة الملكالجزء ٢٩ · صفحة ٥٦٢)
+   ok: Sprungfeld „۲:۲۵۵“ → #/s/2/255 (البقرة ٢٥٥الجزء ٣ · صفحة ٤٢)
+   ok: Sprungfeld „يس ١٢“ → #/s/36/12 (يس ١٢الجزء ٢٢ · صفحة ٤٤٠)
+   ok: Themen: nichts ragt aus dem Bild (scroll 0px)
+   ok: Themen: Kopf ohne Überlappung
+   ok: Themen: Tippflächen ≥ 44 px
+   ok: Filter: nichts ragt aus dem Bild (scroll 0px)
+   ok: Filter: Kopf ohne Überlappung
+   ok: Filter: Tippflächen ≥ 44 px
+   ok: Fähnchen: nichts ragt aus dem Bild (scroll 0px)
+   ok: Fähnchen: Kopf ohne Überlappung
+   ok: Fähnchen: Tippflächen ≥ 44 px
+   ok: Suche: nichts ragt aus dem Bild (scroll 0px)
+   ok: Suche: Kopf ohne Überlappung
+   ok: Suche: Tippflächen ≥ 44 px
+   ok: Über: nichts ragt aus dem Bild (scroll 0px)
+   ok: Über: Kopf ohne Überlappung
+   FEHLER: Über: Tippflächen ≥ 44 px (15: a.chip 137×36, a.chip 141×36, a.chip 133×36, a.chip 108×36, a.chip 210×36, a.chip 128×36)
+   ok: Netz-Blatt: nichts ragt aus dem Bild (scroll 0px)
+   ok: Netz-Blatt: Kopf ohne Überlappung
+   FEHLER: Netz-Blatt: Tippflächen ≥ 44 px (32: input.vers-ein 115×42, button.chip 139×30, button.chip 140×30, button.chip 133×30, button.chip 116×30, button.chip 207×30)
+   ok: Legende: nichts ragt aus dem Bild (scroll 0px)
+   ok: Legende: Kopf ohne Überlappung
+   FEHLER: Legende: Tippflächen ≥ 44 px (29: input.vers-ein 115×42, button.chip 139×30, button.chip 140×30, button.chip 133×30, button.chip 116×30, button.chip 207×30)
+
+== B RTL-Layout 760×1000
+   ok: Start Suren: nichts ragt aus dem Bild (scroll 0px)
+   ok: Start Suren: Kopf ohne Überlappung
+   ok: Start Suren: Tippflächen ≥ 44 px
+   ok: Reiter juz: nichts ragt aus dem Bild (scroll 0px)
+   ok: Reiter juz: Kopf ohne Überlappung
+   ok: Reiter juz: Tippflächen ≥ 44 px
+   ok: Reiter hizb: nichts ragt aus dem Bild (scroll 0px)
+   ok: Reiter hizb: Kopf ohne Überlappung
+   ok: Reiter hizb: Tippflächen ≥ 44 px
+   ok: Reiter seite: nichts ragt aus dem Bild (scroll 0px)
+   ok: Reiter seite: Kopf ohne Überlappung
+   ok: Reiter seite: Tippflächen ≥ 44 px
+   ok: Seite ٦٠٤ Vorschau nennt الإخلاص (112:1): „صفحة ٦٠٤ تبدأ من الإخلاص ١“
+   ok: Seite ٦٠٤ öffnet 112:1
+   ok: Ortszeile 2:142: „آية ١٤٢ · جزء ٢ · حزب ٣ · ص ٢٢“
+   ok: Ortszeile 2:255: „آية ٢٥٥ · جزء ٣ · حزب ٥ · ص ٤٢“
+   ok: Sure 2:255: nichts ragt aus dem Bild (scroll 0px)
+   ok: Sure 2:255: Kopf ohne Überlappung
+   FEHLER: Sure 2:255: Tippflächen ≥ 44 px (15: input.vers-ein 115×42, button.chip 139×30, button.chip 140×30, button.chip 133×30, button.chip 116×30, button.chip 207×30)
+   ok: Ortszeile 18:1: „آية ١ · جزء ١٥ · حزب ٣٠ · ص ٢٩٣“
+   ok: Ortszeile 67:1: „آية ١ · جزء ٢٩ · حزب ٥٧ · ص ٥٦٢“
+   ok: Ortszeile 32:15: „آية ١٥ · جزء ٢١ · ربع حزب ٤٢ · ص ٤١٦“
+   ok: Sajda 32:15: Randmarke und ۩
+   ok: Sprungblatt: nichts ragt aus dem Bild (scroll 0px)
+   ok: Sprungblatt: Kopf ohne Überlappung
+   FEHLER: Sprungblatt: Tippflächen ≥ 44 px (8: input.vers-ein 115×42, button.chip 134×30, button.chip 131×30, button.chip 107×30, button.chip 199×30, button.chip 126×30)
+   ok: Sprungfeld „جزء لا يحب الله“ → #/s/4/148 (الجزء ٦ – يبدأ من النساء ١٤٨الجزء ٦ · صف)
+   ok: Sprungfeld „الجزء الثلاثون“ → #/s/78/1 (الجزء ٣٠ – يبدأ من النبإ ١الجزء ٣٠ · صفح)
+   ok: Sprungfeld „سورة تبارك“ → #/s/67/1 (سورة الملكالجزء ٢٩ · صفحة ٥٦٢)
+   ok: Sprungfeld „۲:۲۵۵“ → #/s/2/255 (البقرة ٢٥٥الجزء ٣ · صفحة ٤٢)
+   ok: Sprungfeld „يس ١٢“ → #/s/36/12 (يس ١٢الجزء ٢٢ · صفحة ٤٤٠)
+   ok: Themen: nichts ragt aus dem Bild (scroll 0px)
+   ok: Themen: Kopf ohne Überlappung
+   ok: Themen: Tippflächen ≥ 44 px
+   ok: Filter: nichts ragt aus dem Bild (scroll 0px)
+   ok: Filter: Kopf ohne Überlappung
+   ok: Filter: Tippflächen ≥ 44 px
+   ok: Fähnchen: nichts ragt aus dem Bild (scroll 0px)
+   ok: Fähnchen: Kopf ohne Überlappung
+   ok: Fähnchen: Tippflächen ≥ 44 px
+   ok: Suche: nichts ragt aus dem Bild (scroll 0px)
+   ok: Suche: Kopf ohne Überlappung
+   ok: Suche: Tippflächen ≥ 44 px
+   ok: Über: nichts ragt aus dem Bild (scroll 0px)
+   ok: Über: Kopf ohne Überlappung
+   FEHLER: Über: Tippflächen ≥ 44 px (15: a.chip 137×36, a.chip 141×36, a.chip 133×36, a.chip 108×36, a.chip 210×36, a.chip 128×36)
+   ok: Netz-Blatt: nichts ragt aus dem Bild (scroll 0px)
+   ok: Netz-Blatt: Kopf ohne Überlappung
+   FEHLER: Netz-Blatt: Tippflächen ≥ 44 px (37: input.vers-ein 115×42, button.chip 139×30, button.chip 140×30, button.chip 133×30, button.chip 116×30, button.chip 207×30)
+   ok: Legende: nichts ragt aus dem Bild (scroll 0px)
+   ok: Legende: Kopf ohne Überlappung
+   FEHLER: Legende: Tippflächen ≥ 44 px (29: input.vers-ein 115×42, button.chip 139×30, button.chip 140×30, button.chip 133×30, button.chip 116×30, button.chip 207×30)
+
+== E Netz 428×926 deutsch
+   ok: Sprung 1: 2:62 → 2:111-113 landet oben (6px), Leiste „Zurück zu 2:62“
+   ok: Rückweg-Leiste nennt 2:62
+   ok: Sprung 2: 2:111 → 2:62 landet oben (6px), Leiste „Zurück zu 2:111“
+   ok: Rückweg-Leiste nennt 2:111

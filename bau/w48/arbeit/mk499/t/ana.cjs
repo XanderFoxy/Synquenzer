@@ -53,7 +53,7 @@ const A=await SYNQUENZER.mkRender(mkS(n),ev,{sec:1.2});MKOWN.setUse(false);await
 const a=hx(A.l,f/MKTAB.r(n)),b=hx(B.l,f/MKTAB.r(n)),top=Math.max(...b);for(let k=0;k<a.length;k++)if(b[k]>top-40)mx=Math.max(mx,Math.abs(a[k]-b[k]));}
 out[n]={diffDb:+mx.toFixed(2)};}
 out.scale={};for(const n of[5,61,3]){const L=[];for(let note=36;note<=84;note++){const ev=[[0,'on',note,.8],[.6,'off',note]];const A=await SYNQUENZER.mkRender(mkS(n),ev,{sec:.6});let e=0;for(let i=9600;i<24000;i++)e+=A.l[i]*A.l[i];L.push(10*Math.log10(e/14400));}
-let mj=0;for(let i=1;i<L.length;i++)mj=Math.max(mj,Math.abs(L[i]-L[i-1]));out.scale[n]=+mj.toFixed(2);}
+let mj=0;for(let i=1;i<L.length;i++)mj=Math.max(mj,Math.abs(L[i]-L[i-1]));out.scale[n]=+mj.toFixed(2);out['L'+n]=L.map(v=>+v.toFixed(1)).join(' ');}
 const info=SYNQUENZER.mkInfo();out.waves=info.waves;out.own=info.own;return out;});
 console.log('Klang eigen vs Platzhalter:',JSON.stringify(snd));
 ok(snd[5].diffDb<=.5&&snd[61].diffDb<=.5&&snd[3].diffDb<=.5,'Klang mit eigener Tabelle = bekannte Welle (Teiltöne ≥ −40 dB; C2/C3/C5, bei den Hz-festen Wellen 61–64 nur auf den Oktav-Tönen): größte Abw. W5 '+snd[5].diffDb+' · W61 '+snd[61].diffDb+' · W3 '+snd[3].diffDb+' dB');

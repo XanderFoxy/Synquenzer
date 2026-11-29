@@ -61,8 +61,10 @@ for l in L:
         quellen.append(de_liste_url(int(erst[:4]) if erst >= '1960' else 1960))
         if int(erst[:4]) < 1960: quellen.append(de_liste_url(1959))
     elif l['de_jahr']:
-        j = l['de_jahr'][0]; dc = f.get('de_charts') or {}
-        pl = dc.get('platz') or (f.get('en_charts') or {}).get('DE')
+        j = l['de_jahr'][0]; dc = (f.get('de_charts') or {}) if de else {}
+        dk0 = DISK.get(k, {})
+        pl = dc.get('platz') or (f.get('en_charts') or {}).get('DE') or dk0.get('de_platz')
+        if not dc and dk0.get('de_dauer'): dc = {'dauer': dk0['de_dauer']}
         wo = int(dc['dauer']) if dc.get('dauer') and re.fullmatch(r'\d+', dc['dauer']) else None
         chart = dict(land='DE', platz=pl, wochen=wo, liste='Jahreshitparade (Musikmarkt' + (', ab Sept. 1977 Media Control' if j['jahr'] >= 1977 else '') + ')', jahresplatz=j['platz'], jahr=j['jahr'])
         if dc.get('dauer') and not wo: chart['dauer'] = dc['dauer'].replace('Mt.', 'Monate')
