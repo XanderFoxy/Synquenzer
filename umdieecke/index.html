@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Um die Ecke – das Handbuch der Abkürzungen</title>
+<meta name="description" content="Das Handbuch der Abkürzungen: dasselbe Ergebnis mit weniger Geld und weniger Zeit – ehrlich, mit Quellen und Grenzen.">
+<meta name="theme-color" content="#f2e8d2">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Um die Ecke">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="preload" href="daten/start.json" as="fetch" crossorigin>
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<header class="kopf">
+  <div class="kopf-zeile">
+    <a class="marke" href="#/" aria-label="Um die Ecke – zur Übersicht">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="2" y="2" width="60" height="60" rx="14" fill="#b9472a"/><path d="M14 50h22V16" fill="none" stroke="#fcf8ee" stroke-width="3" stroke-dasharray="1 6" stroke-linecap="round"/><path d="M14 50C26 44 32 34 36 18" fill="none" stroke="#fcf8ee" stroke-width="5" stroke-linecap="round"/><path d="m29 21 7-6 4 8" fill="none" stroke="#fcf8ee" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span><b>Um die Ecke</b><small>Das Handbuch der Abkürzungen</small></span>
+    </a>
+    <a class="kn" href="#/suche" aria-label="Suchen und filtern"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5.5 5.5"/></svg><span>Suche</span></a>
+    <a class="kn" href="#/merk" aria-label="Merkliste"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg><span class="zahl" id="merkzahl" hidden>0</span></a>
+  </div>
+  <nav class="reiter" id="reiter" aria-label="Kapitel"></nav>
+</header>
+<main id="inhalt"><div class="lade" role="status"><p>Wird aufgeschlagen …</p></div></main>
+<footer class="appfuss">
+  <a class="spende" href="https://paypal.me/XanderFox" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h13v4a6 6 0 0 1-6 6H10a6 6 0 0 1-6-6z"/><path d="M17 11h1.5a2.5 2.5 0 0 1 0 5H16.5M8 3.5c-.8 1 .8 2 0 3.2M12 3.5c-.8 1 .8 2 0 3.2"/></svg><span>Hat dir ein Kniff Geld gespart? Gib einen Kaffee aus.</span></a>
+</footer>
+<noscript><p style="padding:16px">Dieses Handbuch braucht JavaScript.</p></noscript>
+<script src="motive.js" defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>
