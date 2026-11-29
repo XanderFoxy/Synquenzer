@@ -17,6 +17,8 @@ Snack 34-35: kino-popcorn, cookies-gefrierfach
 - teil3.json fertig (7 Kniffe: 15-21 doener-sossen..pancakes)
 - teil4.json fertig (7 Kniffe: 22-28 instant..bubble-tea)
 - teil5.json fertig (7 Kniffe: 29-35 eiskaffee..cookies)
-## Nächster Schritt
-- Restsuchen erledigt
-- dann Bausteine bau-lieblinge/teil1.py..teil5.py (je 7 Kniffe) -> teilN.json, dann zusammenfügen
+- ZUSAMMENGEFÜGT: arbeit/umdieecke/daten/lieblinge.json (35 Kniffe, 111 KB, JSON gültig, Prüfskript bau-lieblinge/zusammen.py: Felder/IDs/Marken/Emoji/Affiliate ok)
+- beste_wahl: eierwaffel-blaseneisen, smash-burger, kino-popcorn
+- 3 Kniffe ohne Quelle (beleg aus_wissen): eis-mit-keksstuecken, wrap-falttrick, tortilla-pizza
+## Status
+FERTIG. Nur noch Bericht an Hauptsitzung.

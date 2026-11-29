@@ -12,3 +12,9 @@
 - Anna Karenina: Hans Moser (Reclam 1920) https://projekt-gutenberg.org/authors/lew-tolstoi/books/anna-karenina-erster-band ; PG dt. Bd1 https://www.gutenberg.org/ebooks/44956 Bd2 44957
 - Madame Bovary: Arthur Schurig (Insel) https://projekt-gutenberg.org/authors/gustave-flaubert/books/madame-bovary ; PG 15711
 ## Plan Geheimtipps: Gilgamesch, Njáls saga, Calderón Leben ein Traum, Enzensberger Museum d. mod. Poesie, Tristram Shandy, Middlemarch, Oblomow, Svevo Zeno, Pedro Páramo, Lu Xun Ah Q, Soseki Kokoro, Kalidasa Shakuntala, Mariama Bâ, Tayeb Salih, Samjatin Wir, Le Guin Erdsee, Jansson Mumins
+## Ausgaben (belegt)
+- Odyssee: Voß = klassische Versübers., bis heute nicht überholt, frei bei PG-DE; Schadewaldt Prosa nah am Griech.; Steinmann 2007 umstritten. https://www.perlentaucher.de/buch/homer/odyssee.html
+- Dante: Köhler (Reclam 2010-, Prosa, zweisprachig, FAZ lobt) vs Flasch (S. Fischer 2011, Prosa, kommentiert). https://www.perlentaucher.de/buch/dante-alighieri/la-commedia-die-goettliche-komoedie-band-1.html ; https://www.freitag.de/autoren/michael-jaeger/missklang-in-heiligen-sphaeren
+- Don Quijote: Susanne Lange (Hanser 2008; dtv 2016 TB 1488 S., ISBN 978-3-423-14469-8, 20 €); Voß-Preis 2009. https://www.dtv.de/product/b501495f17764ff489311b7378f6fc7b/pdf-download (dtv)
+- Madame Bovary: Elisabeth Edl (Hanser 2012; dtv 2014 TB 768 S., ISBN 978-3-423-14343-1, 18 €). https://www.perlentaucher.de/buch/gustave-flaubert/madame-bovary-roman-2012.html
+- Anna Karenina: Rosemarie Tietze (Hanser 2009; dtv 2011 TB 1296 S., ISBN 978-3-423-13995-3, 20 €). https://www.perlentaucher.de/buch/leo-n-tolstoi/anna-karenina-roman-in-acht-teilen-2009.html

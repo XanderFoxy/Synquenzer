@@ -22,3 +22,5 @@ Datenstruktur analysieren
 - nächster: Playwright-Prüfung (bau-werkzeug/pruefe.js), Feinschliff
 - [x] bau-werkzeug/pruefe.js läuft (Server: python3 -m http.server 8765 im Fanseiten-Ordner; node pruefe.js http://127.0.0.1:8765/ prueffotos). Stand 03:50: ALLES OK (alle 3 Themen, 3 Formate, Offline ok)
 - nächster: Prüfbilder ansehen, Optik-Feinschliff, PNG-Icons verkleinern
+- [x] Feinschliff 04:0x: breite Bühnen-SVGs (viewBox 800, xMaxYMid slice) für quer, Tigerstreifen neu, Icons per ImageMagick verkleinert (4–29 KB), Jahrzehnt-Knöpfe "70er", 80er "68 Serien", Spiel-Status als Plakette + Filtergruppe f
+- nächster: hole_bilder.py (für Hauptsitzung), LIESMICH.md (Baukasten-Anleitung), Abschlussprüfung

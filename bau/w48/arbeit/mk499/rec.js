@@ -228,7 +228,7 @@ if(Q.open){if(o.tab)tabTo(o.tab);return true;}
 try{if(EL.menu&&EL.menu.classList.contains('open'))closeMenu();}catch(e){}
 try{closePop();}catch(e){}
 css();Q.open=true;Q.tab=o.tab||(micAvail()?'rec':'dat');
-quiet(true);
+quiet();
 const d=el('div','');d.id='mkRec';d.setAttribute('role','dialog');d.setAttribute('aria-label','Eigene Speicherwellen');document.body.appendChild(d);
 build(d);
 const fin=()=>{Q.k=Math.min(NS,Math.max(1,Q.k));render();};
@@ -236,13 +236,7 @@ const fin=()=>{Q.k=Math.min(NS,Math.max(1,Q.k));render();};
 persist();
 return true;
 }
-function quiet(on){
-try{
-if(on){if(typeof R_playing==='function'?R_playing():window.R&&window.Q.playing){}}
-}catch(e){}
-if(on){try{if(typeof window.SYNQUENZER!=='undefined'&&typeof stop==='function'&&typeof Q==='object'){}}catch(e){}
-try{if(typeof isPlaying==='function'?isPlaying():false){}}catch(e){}}
-}
+function quiet(){try{if(R.playing)stop();}catch(e){logErr(e);}try{panic();}catch(e){}outCut();}
 function close(){
 if(!Q.open)return;
 if(Q.rec)recStop(false);
@@ -256,10 +250,10 @@ const c=AU.ctx,M=AU.M;if(!c||!M||!M.ceil||Q.outOff)return;
 try{M.ceil.disconnect(c.destination);Q.outOff={M,c};}catch(e){Q.outOff=false;}
 }
 function outBack(){const o=Q.outOff;Q.outOff=false;if(!o||!o.M)return;try{if(AU.M===o.M&&AU.ctx===o.c)o.M.ceil.connect(o.c.destination);}catch(e){logErr(e);}}
-function tabTo(t){Q.tab=t;render();}
+function tabTo(t){if(t==='rec'&&!micAvail())t='dat';Q.tab=t;render();}
 function build(d){
 const H=el('div','mkr-h','<b>Eigene Speicherwellen</b><span class="mkr-own"></span>'),x=el('button','mkr-x rb','✕');x.setAttribute('aria-label','Schließen');on(x,'click',close);H.appendChild(x);
-const tabs=el('div','mkr-tabs');for(const[t,l]of[['rec','Aufnehmen'],['dat','Dateien'],['ber','Bericht']]){const b=el('button','',l);b.dataset.t=t;on(b,'click',()=>tabTo(t));tabs.appendChild(b);}
+const tabs=el('div','mkr-tabs');for(const[t,l]of[['rec','Aufnehmen'],['dat','Dateien'],['ber','Bericht']]){if(t==='rec'&&!micAvail())continue;const b=el('button','',l);b.dataset.t=t;on(b,'click',()=>tabTo(t));tabs.appendChild(b);}
 const B=el('div','mkr-b');
 // Aufnehmen
 const pr=el('section','mkr-p');pr.dataset.p='rec';
@@ -274,9 +268,7 @@ on(bPrev,'click',()=>goStep(Q.k-1));on(bNext,'click',()=>goStep(Q.k+1));on(bRec,
 sR.append(bPrev,bRec,bNext);cS.append(sN,sT,sL,sS,sR);
 const cL=el('div','mkr-c mkr-wide','<h4>Alle 67 Schritte</h4>'),list=el('div','mkr-list');cL.appendChild(list);
 for(let k=1;k<=NS;k++){const b=el('button','',k===1?'P':k===2?'S':k===NS?'∅':String(k-2));b.dataset.k=k;b.setAttribute('aria-label','Schritt '+k+' '+stepTxt(k).t);on(b,'click',()=>goStep(k));list.appendChild(b);}
-const nomic=el('div','mkr-c mkr-wide','<p>Aufnehmen geht nur, wenn die App direkt im Browser-Fenster offen ist (nicht eingebettet in einer anderen App). Hier geht der Weg über <b>Dateien</b>.</p>');nomic.hidden=micAvail();
-const colA=el('div',''),colB=el('div','');
-if(micAvail())colA.append(cIn,cM);colA.appendChild(nomic);colB.append(cS);pr.append(colA,colB,cL);
+const colA=el('div',''),colB=el('div','');colA.append(cIn,cM);colB.append(cS);pr.append(colA,colB,cL);
 // Dateien
 const pd=el('section','mkr-p');pd.dataset.p='dat';
 const cD=el('div','mkr-c','<h4>Ersatzweg: Dateien</h4><p>WAV oder AIFF aus „Dateien“. Namen: <b>test</b>, <b>ref-saege</b>, <b>sw-01</b> … <b>sw-64</b> (oder je 8 Wellen <b>sw-01-08</b> … <b>sw-57-64</b> mit ≥ 3 s Stille dazwischen), <b>stille</b>. Zuerst die Testdatei prüfen.</p>');
@@ -286,7 +278,7 @@ on(bTest,'click',()=>{inT.value='';inT.click();});on(bFiles,'click',()=>{inF.val
 on(inT,'change',()=>filesIn(inT.files,true));on(inF,'change',()=>filesIn(inF.files,false));on(bAna,'click',()=>filesRun());on(bStop,'click',()=>{if(Q.busy)Q.busy.cancel=true;});
 rD.append(bTest,bFiles,bAna,bStop,inT,inF);
 const tRes=el('div','mkr-s'),bar=el('div','mkr-bar','<i></i>'),bT=el('div','mkr-small'),fl=el('div','mkr-fl');
-cD.append(rD,tRes,bar,bT,fl);pd.appendChild(cD);
+cD.append(rD,tRes,bar,bT,fl);if(!micAvail())pd.appendChild(el('div','mkr-c','<p>Aufnehmen geht nur, wenn die App direkt im Browser-Fenster offen ist (nicht eingebettet in einer anderen App). Hier geht nur der Weg über Dateien.</p>'));pd.appendChild(cD);
 // Bericht
 const pb=el('section','mkr-p');pb.dataset.p='ber';
 const cB=el('div','mkr-c','<h4>Güte je Welle</h4>'),bSum=el('p',''),rp=el('div','mkr-rp'),bLeg=el('p','mkr-small','r = Wiederholung nach r Notenperioden (gelb: anders als bisher) · Pegel = Abstand zur bisherigen Nachzeichnung · Teiltöne 1–16: mittlere und größte Abweichung der Form · Bänder: größte Abweichung in den Oktav-Bändern bis Teilton 16 · Abstand = Rauschabstand zur Stille-Aufnahme · ●●●●●●● = Oktaven C1 … C7'),bSto=el('p','mkr-small');
@@ -339,7 +331,7 @@ sm.persist().then(v=>{Q.persist=v?'ja – der Browser hebt die Daten dauerhaft a
 async function micOn(){
 if(!micAvail()||Q.mic||Q.micP)return;
 Q.err=null;Q.gum++;const c=ensureAudio();try{const p=c.resume();if(p&&p.catch)p.catch(()=>{});}catch(e){}
-if(R_playing())try{stop();}catch(e){}try{panic();}catch(e){}outCut();
+quiet();
 Q.back=[...MICTAP.users];for(const u_ of Q.back)try{micTapPut(u_);}catch(e){}
 try{micSess('play-and-record');}catch(e){}
 const C={echoCancellation:false,noiseSuppression:false,autoGainControl:false,channelCount:2};
@@ -369,8 +361,6 @@ const m=Q.mic;Q.mic=null;if(m){try{m.cap.port&&m.cap.port.postMessage({stop:1});
 restore();if(Q.open)render();
 }
 function restore(){const b=Q.back;Q.back=[];for(const u_ of b)try{micTapGet(u_);}catch(e){}if(b.length)try{mkInRoute();}catch(e){}}
-function R_playing(){try{return!!(typeof window!=='undefined'&&typeof R0()!=='undefined'&&R0().playing);}catch(e){return false;}}
-function R0(){return Function('return typeof R!=="undefined"?Q:undefined')();}
 function block(m){
 if(!m||!m.a)return;const a=m.a,b=m.b||m.a;let pa=0,pb=0,ea=0,eb=0;
 for(let i=0;i<a.length;i++){const x=a[i],y=b[i];ea+=x*x;eb+=y*y;if(x>pa)pa=x;else if(-x>pa)pa=-x;if(y>pb)pb=y;else if(-y>pb)pb=-y;}
