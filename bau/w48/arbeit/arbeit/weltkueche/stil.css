@@ -511,3 +511,106 @@ em.vorsicht { font-style: normal; border-bottom: 2px dotted var(--safran); }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
+
+/* ---------- Fassung 7: Favoriten, weltberühmt, Länderseite ---------- */
+/* Favoriten oben rechts: auf der Startseite mit Wort, sonst nur das Herz */
+.merk-knopf svg { color: var(--akzent); }
+.merk-wort { display: none; font-weight: 700; font-size: 14.5px; }
+.kopf.auf-start .merk-knopf { width: auto; padding: 0 15px 0 11px; border-radius: 22px; gap: 6px; display: inline-flex; align-items: center; }
+.kopf.auf-start .merk-wort { display: inline; }
+@media (max-width: 359px) { .kopf.auf-start .merk-wort { display: none; } .kopf.auf-start .merk-knopf { width: 44px; padding: 0; justify-content: center; } }
+
+/* Herz auf jeder Gerichtkarte */
+.herz {
+  position: absolute; top: 6px; right: 6px; z-index: 1; width: 44px; height: 44px; border: 0; border-radius: 50%;
+  background: transparent; display: grid; place-items: center; color: var(--text2);
+}
+.herz::before { content: ""; position: absolute; inset: 5px; border-radius: 50%; background: var(--karte); box-shadow: var(--schatten); z-index: -1; }
+.herz svg { width: 22px; height: 22px; stroke-width: 1.9; transition: transform .2s cubic-bezier(.3, 1.6, .5, 1); }
+.herz[aria-pressed="true"] { color: var(--akzent); }
+.herz[aria-pressed="true"] svg { fill: currentColor; transform: scale(1.1); }
+.herz:active svg { transform: scale(.82); }
+.mit-herz { display: flex; align-items: center; gap: 8px; }
+.mit-herz .zeile { flex: 1; min-width: 0; }
+.zeile-herz { position: relative; top: auto; right: auto; flex: none; }
+.zeile-herz::before { background: var(--grund2); box-shadow: none; }
+.herz-weg { color: var(--akzent); }
+.herz-weg svg { width: 21px; height: 21px; fill: currentColor; }
+
+/* Plakette „weltberühmt“ (gezeichnet) */
+.plakette {
+  display: inline-flex; align-items: center; gap: 3px; padding: 2px 8px 2px 5px; border-radius: 10px;
+  background: var(--safran); color: #3a2a1e; font-size: 11px; font-weight: 800; letter-spacing: .4px; text-transform: uppercase; line-height: 1.5;
+}
+.plakette svg, .abzeichen.welt svg, .welt-band svg { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 1.8; }
+.abz-reihe { display: flex; flex-wrap: wrap; gap: 6px; }
+.welt-chip { border-color: var(--safran); }
+.welt-chip svg { width: 19px; height: 19px; color: var(--akzent-dunkel); stroke-width: 1.8; }
+.welt-chip[aria-pressed="true"] { background: var(--safran); border-color: var(--safran); color: #3a2a1e; }
+.welt-chip[aria-pressed="true"] svg { color: #3a2a1e; }
+.welt-chip[aria-pressed="true"] small { color: #5a4330; }
+.welt-info { display: flex; gap: 10px; align-items: flex-start; margin: 14px var(--rand-r) 0 var(--rand); padding: 12px 14px; background: var(--safran-hell); border-radius: 16px; font-size: 14px; line-height: 1.45; }
+.welt-info svg { width: 22px; height: 22px; color: var(--akzent-dunkel); }
+.welt-grund { display: flex; gap: 8px; align-items: flex-start; margin: 10px 0 0; padding: 10px 12px; background: var(--safran-hell); border-radius: 12px; font-size: 14.5px; line-height: 1.5; }
+.welt-grund svg { width: 20px; height: 20px; color: var(--akzent-dunkel); margin-top: 1px; }
+.g-tab .stern { fill: none; stroke: currentColor; stroke-width: 2; }
+.g-tab.alle { background: var(--grund2); border-color: transparent; font-weight: 700; }
+.g-tab.alle svg { width: 17px; height: 17px; color: var(--kf); }
+
+/* Gerichtkarten */
+.gk-raster { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); gap: 10px; padding: 0 var(--rand-r) 8px var(--rand); }
+.l-block .gk-raster { padding: 0; }
+.gk { position: relative; background: var(--karte); border: 1px solid var(--linie); border-radius: var(--rund); box-shadow: var(--schatten); transition: transform .12s ease; }
+.gk:active { transform: scale(.985); }
+.gk-link { display: flex; gap: 12px; align-items: flex-start; height: 100%; padding: 12px 50px 13px 12px; text-decoration: none; color: var(--text); border-radius: inherit; }
+.gk-link .sym { margin: 0; }
+.gk-text { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.gk-land { font-size: 12px; font-weight: 700; color: var(--kf); text-transform: uppercase; letter-spacing: .5px; }
+.gk-text b { font: 700 17px/1.22 var(--serif); }
+.gk-unter { color: var(--text2); font-size: 13px; line-height: 1.3; }
+.gk-kurz { margin-top: 2px; color: var(--text2); font-size: 13.5px; line-height: 1.4; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.gk-kurz:empty { display: none; }
+.gk-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin-top: 6px; font-size: 12.5px; font-weight: 600; color: var(--text2); }
+.gk-zeit, .gk-stufe { display: inline-flex; align-items: center; gap: 4px; }
+.gk-zeit svg { width: 15px; height: 15px; color: var(--kf); }
+/* groß: das Gericht des Landes */
+.gk.gross { background: var(--kg); border-color: transparent; }
+.gk.gross .gk-link { flex-direction: column; gap: 12px; padding: 18px 58px 18px 18px; }
+.sym.gross { width: 64px; height: 64px; border-radius: 20px; background: var(--karte); box-shadow: var(--schatten); }
+.sym.gross svg { width: 38px; height: 38px; stroke-width: 1.5; }
+.gk.gross .gk-text b { font-size: clamp(24px, 6.4vw, 32px); line-height: 1.12; letter-spacing: -.2px; }
+.gk.gross .gk-unter { font-size: 15px; }
+.gk.gross .gk-kurz { -webkit-line-clamp: 4; font-size: 15.5px; line-height: 1.5; color: var(--text); }
+.gk.gross .gk-meta { font-size: 13.5px; }
+.gk.gross .herz { top: 12px; right: 12px; }
+.gk-los { align-self: flex-start; display: inline-flex; align-items: center; gap: 4px; margin-top: 12px; min-height: 44px; padding: 0 16px; border-radius: 14px; background: var(--akzent); color: var(--auf-akzent); font-weight: 700; font-size: 15px; }
+.gk-los svg { width: 18px; height: 18px; }
+@media (min-width: 640px) { .gk.gross .gk-link { flex-direction: row; gap: 18px; } }
+
+/* Länderseite */
+.ansicht-land { padding-bottom: calc(28px + env(safe-area-inset-bottom)); }
+.l-held { padding: 6px var(--rand-r) 0 var(--rand); }
+.l-kontinent { margin: 0; font-size: 12.5px; font-weight: 800; color: var(--kf); text-transform: uppercase; letter-spacing: .7px; }
+.l-held h1 { margin: 2px 0 0; font: 700 clamp(28px, 7.6vw, 40px)/1.1 var(--serif); letter-spacing: -.3px; outline: none; }
+.l-zahl { margin: 4px 0 0; color: var(--text2); font-size: 14px; font-weight: 600; }
+.l-block { padding: 0 var(--rand-r) 0 var(--rand); margin-top: 18px; }
+.l-titel { margin: 0 0 10px; display: flex; align-items: center; gap: 8px; font: 700 20px/1.2 var(--serif); }
+.l-titel::before { content: ""; width: 6px; height: 20px; border-radius: 3px; background: var(--kf); flex: none; }
+.l-verweis { margin: 10px 2px 0; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; color: var(--text2); font-size: 14.5px; }
+.l-verweis .knopf { min-height: 44px; padding: 0 14px; font-size: 14.5px; }
+.warum { margin-top: 12px; background: var(--karte); border: 1px solid var(--linie); border-radius: 16px; padding: 0 16px; }
+.warum summary { min-height: 48px; display: flex; align-items: center; gap: 8px; font-weight: 700; cursor: pointer; list-style: none; }
+.warum summary::-webkit-details-marker { display: none; }
+.warum summary svg { width: 20px; height: 20px; color: var(--kf); }
+.warum summary::after { content: ""; margin-left: auto; width: 9px; height: 9px; border-right: 2px solid var(--text2); border-bottom: 2px solid var(--text2); transform: translateY(-2px) rotate(45deg); transition: transform .2s ease; }
+.warum[open] summary::after { transform: translateY(2px) rotate(-135deg); }
+.warum p { margin: 0 0 10px; font-size: 15px; line-height: 1.55; }
+
+/* Highlights und Zufall mit Herz */
+.hl-wrap { position: relative; flex: none; display: flex; }
+.hl-wrap .highlight { padding-bottom: 48px; }
+.hl-herz { top: auto; bottom: 6px; right: 6px; }
+.zufall-karte { position: relative; }
+.zufall-karte .herz { top: 8px; right: 8px; }
+.zufall-karte .plakette { margin-top: 6px; }
+@media (prefers-reduced-motion: reduce) { .herz svg, .warum summary::after { transition: none; } }

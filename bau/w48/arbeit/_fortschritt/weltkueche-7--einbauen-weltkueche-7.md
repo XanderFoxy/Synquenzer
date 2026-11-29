@@ -17,3 +17,4 @@ Start: 2026-11-29
 - Plan B3 (app.js) steht: Routen #/l/<iso>, #/favoriten (+Alias #/merkliste); Favoriten-Speicher wk.favoriten (+ Spiegel wk.merkliste für Tests/Zurückwechseln); Chip „Weltberühmt“ (S.welt) zeigt Gerichtkarten je Kontinent; Karten .gk mit Herz [data-fav]; kurz.json lazy (ladeKurz), Beinoten aus Anführungszeichen in der Suche (Punkte 5/4); Länderseite: l-held, „Das Gericht des Landes“ (refKarte), Verweis, details „Warum dieses Gericht?“ aus l-<iso>.json, „Mehr aus <Dativ>“.
 - [x] B3a/B3b angewendet (werkzeug-wk7/patch_app_1.py, patch_app_2.py; app.js Fassung 6 gesichert: werkzeug-wk7/app.vor7.js)
 - [x] B3c angewendet (patch_app_3.py): Länderseite, Gericht-Abzeichen, Zufall, Ereignisse, Fuß
+- [x] B4 index.html (patch_html.py) + B5 stil.css (Block 'Fassung 7' angehängt; Sicherung werkzeug-wk7/stil.vor7.css, index.vor7.html). Nächster Schritt: erster Playwright-Blick, dann Tests anpassen

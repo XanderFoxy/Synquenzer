@@ -80,23 +80,26 @@ function spZustand() {
   if (!spStand || spStand.prueft) return { z: 'prueft', text: 'Wird geprüft …' };
   if (spStand.fehler) return { z: 'fehler', text: spStand.fehler };
   const n = SYNC.length, g = spGesichert().length;
-  if (!n) return { z: 'teil', text: 'Noch keine App angeschlossen' };
+  if (!n) return { z: 'bereit', text: 'Eingerichtet – noch keine App angeschlossen' };
   return g === n ? { z: 'ok', text: n === 1 ? 'Die App ist gesichert' : `Alle ${n} Apps gesichert` } : { z: 'teil', text: `${g} von ${n} Apps gesichert` };
 }
-function spNeuZeichnen() {
+function spKnopf() {
   const s = spZustand(), k = $('#sp-knopf'), z = $('#sp-zeile');
   if (k) {
     k.querySelector('.sp-punkt').className = 'sp-punkt ' + s.z;
     k.setAttribute('aria-label', `Speicher-Code: ${s.text}`); k.title = s.text;
   }
   if (z) z.hidden = !!spCode || !SYNC.length;
+}
+function spNeuZeichnen() {
+  spKnopf();
   if (document.querySelector('#inhalt .kachel')) zeichne(); // Links der Kacheln mit/ohne #sync
   if (dlg.open && ausHash() && ausHash().art === 'speicher') blattSpeicher();
 }
 
 function blattSpeicher() {
   const s = spZustand();
-  bKopf.innerHTML = `${mini({ farbe: 262, ikon: 'wolke' })}<div class="b-titel"><h2 id="blatt-titel">Dein Speicher-Code</h2><div class="b-plak"><span class="ver${s.z === 'ok' ? ' neu' : s.z === 'aus' ? ' alt' : ''}">${esc(s.z === 'aus' ? 'nicht eingerichtet' : s.z === 'prueft' ? 'wird geprüft' : s.z === 'ok' ? 'gesichert' : s.z === 'fehler' ? 'Fehler' : 'eingerichtet')}</span></div></div>${zuKnopf}`;
+  bKopf.innerHTML = `${mini({ farbe: 262, ikon: 'wolke' })}<div class="b-titel"><h2 id="blatt-titel">Dein Speicher-Code</h2><div class="b-plak"><span class="ver${s.z === 'ok' ? ' neu' : s.z === 'aus' || s.z === 'bereit' ? ' alt' : ''}">${esc(s.z === 'aus' ? 'nicht eingerichtet' : s.z === 'prueft' ? 'wird geprüft' : s.z === 'ok' ? 'gesichert' : s.z === 'fehler' ? 'Fehler' : 'eingerichtet')}</span></div></div>${zuKnopf}`;
   dlg.style.cssText = '--h:262;--l:' + hellFuer(262) + '%';
   bInhalt.innerHTML = spCode ? spMitCode(s) : spOhneCode();
 }
@@ -181,3 +184,5 @@ bInhalt.addEventListener('submit', async e => {
 // Anderer Tab hat den Code geändert
 addEventListener('storage', e => { if (e.key === SP_K) { spCode = spNorm(e.newValue); spStand = null; spNeuZeichnen(); if (spCode) spPruefe(); } });
 $('#sp-knopf').addEventListener('click', () => { geh('speicher'); if (spCode && !spLaeuft && (!spStand || spStand.fehler || Date.now() - (spStand.zeit || 0) > 60000)) spPruefe(); });
+spKnopf();
+if (spCode) spaeterSp(() => spPruefe());

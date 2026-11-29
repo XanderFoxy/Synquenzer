@@ -5,6 +5,8 @@
 .sp-punkt { position: absolute; right: 5px; top: 6px; width: 11px; height: 11px; border-radius: 50%; border: 2px solid var(--fl); background: var(--tx2); }
 .sp-punkt.ok { background: var(--neu); }
 .sp-punkt.teil { background: var(--bra-akz); }
+.sp-punkt.bereit { background: var(--akz); }
+.sp-punkt.fehler { background: var(--bra-akz); }
 .sp-punkt.aus { background: transparent; border-color: transparent; }
 .sp-punkt.prueft { animation: sp-puls 1s ease-in-out infinite alternate; }
 @keyframes sp-puls { to { opacity: .3; } }
@@ -59,7 +61,8 @@
 .sp-stand > span { flex: none; width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; background: var(--alt-bg); color: var(--tx2); }
 .sp-stand > span svg { width: 24px; height: 24px; stroke-width: 2.6; }
 .sp-stand.ok > span { background: var(--neu-bg); color: var(--neu); }
-.sp-stand.teil > span { background: var(--bra-bg); color: var(--bra-akz); }
+.sp-stand.teil > span, .sp-stand.fehler > span { background: var(--bra-bg); color: var(--bra-akz); }
+.sp-stand.bereit > span { background: color-mix(in srgb, var(--akz) 16%, var(--fl)); color: var(--akz); }
 .sp-stand.prueft > span svg { animation: sp-dreh 1s linear infinite; }
 @keyframes sp-dreh { to { transform: rotate(360deg); } }
 .sp-stand div { flex: 1; min-width: 0; }
