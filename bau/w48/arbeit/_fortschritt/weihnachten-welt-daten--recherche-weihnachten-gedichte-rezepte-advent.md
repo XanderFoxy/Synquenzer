@@ -28,3 +28,4 @@ Rezepte schreiben (rezepte_bau.py -> rezepte.json), eigene Worte.
 - Eggnog: Wort 1775 (Boucher), evtl. aus Posset. Gingerbread men: Hof Elisabeth I. Buche: 1879 erstmals erwaehnt. Lussekatt: 13.12., S-Form julgalt. Roscon: 6.1.
 - Rezepte-Baustein: bau/rezepte_bau.py -> rezepte.json (22 Stueck geplant inkl. Butterplaetzchen)
 - Rezepte Teil 1 (9 Gebaeck) fertig: bau/rezepte_teil1.json. Naechst: rezepte_teil2.py (Getraenke, Essen, international)
+- Rezepte Teil 2 (14) fertig: bau/rezepte_teil2.json. Naechst: advent.py (24 Tuerchen)
