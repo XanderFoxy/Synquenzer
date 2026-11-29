@@ -94,3 +94,4 @@ DANACH (Phase C, wenn die laufenden App-Läufe fertig sind, damit nichts kollidi
 - Laufend: Hits2 wf_c7943a15, WK7 wf_7e8e94a6, Autark wf_acfb99ee, Buchreihe wf_95a30dd9, Bildwerk1.0 wf_393ba585, Synq4.99.1 wf_3475a19a, kaufen wf_035afa09.
 - Danach: microKORG-Panel (Synq), Welle 2 (Fast-Food, Fotoschule, Cloud-Client, WK-Fotos).
 - 13:35 Buchsuche fertig (wf_95a30dd9): So geht das! 19/20 + Tchibo-Ausgabe So macht man das! 2010. Cover-Bilder an Xander gesendet, Frage offen.
+- 13:50 Fanseiten (iTunes-Kauf, keine Querverweise) 1f66df9d + Autark 1.0.1 a05ca570 (neues CF-Projekt autark-musik, sparse-checkout autark ergänzt). deploy-sicher läuft. Staupitzbad: kein Beleg gefunden, nicht eingetragen.

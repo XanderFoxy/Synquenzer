@@ -1,10 +1,12 @@
-// Bildwerk 1.0 – harte Tonwert-Grenze über ALLE Schritte zusammen (rein: kein DOM, keine GPU; Browser und Node).
+// Bildwerk 1.0 – harte Tonwert-Grenze über ALLE Schritte zusammen (rein: kein DOM, keine GPU; Browser und Node; nur typen.js).
 // Idee: Nach jeder Änderung rechnet die App ein kleines Probebild der ganzen Kette und vergleicht es mit dem Ausgangsbild.
 // Brennen Lichter aus, saufen Tiefen ab oder kippen Tonwerte (hell/dunkel vertauscht), wird die letzte Änderung so weit
 // zurückgenommen, dass alles hält („Grenze erreicht“). Die Grenzwerte sind eigene Startwerte (an gezeichneten Testbildern
 // gemessen, PLAN-1-0.md 1.2) und an echten Fotos zu prüfen.
 
 /** Grenzwerte. Flächen in % des Bildes, Umkehr in ‰ der Nachbarpaare, Zeichnung = Streuung nachher/vorher in 8×8-Blöcken. */
+import { STANDARD, REGLER_STANDARD } from './typen.js';
+
 export const GRENZE = Object.freeze({
   clipNeuProzent: 0.02,     // neu geclippte Pixel (ein Kanal ≥ 254 bzw. Luma ≤ 1)
   neuHellProzent: 0.8,      // neue Fläche mit Luma ≥ 245 („gleißend“) – Probebild 256 px unterschätzt kleine Lichter etwas
@@ -109,14 +111,23 @@ export function zwischen(a, c, t) {
   if (a && c && typeof a === 'object' && typeof c === 'object') { const o = {}; for (const k of Object.keys(c)) o[k] = k in a ? zwischen(a[k], c[k], t) : c[k]; return o; }
   return c;
 }
+/** Neutrale Werte neuer Regler-Schritte (Zahlen mit Standard → Standard, sonst bleibt der Wert, z. B. Temperatur). */
+const NEUTRAL = { regler: () => REGLER_STANDARD, lokal: () => ({ regler: REGLER_STANDARD }), bereich: () => STANDARD.bereich };
+function neutralVon(v, std) {
+  if (typeof v === 'number') return typeof std === 'number' ? std : v;
+  if (v && typeof v === 'object' && !Array.isArray(v)) { const o = {}; for (const k of Object.keys(v)) o[k] = neutralVon(v[k], std?.[k]); return o; }
+  return v;
+}
 /**
- * Schritte „zwischen“ zwei Zuständen: gleiche Schritte (gleiche id) bekommen Zwischenwerte ihrer Zahlen, neue Schritte die
+ * Schritte „zwischen“ zwei Zuständen: gleiche Schritte (gleiche id) bekommen Zwischenwerte ihrer Zahlen; neue Regler/Masken/
+ * Bereiche Zwischenwerte ab ihren neutralen Werten (der Regler zeigt dann den echten, begrenzten Wert), andere neue Schritte die
  * Deckkraft t. alt/neu: Schritt-Listen. → neue Liste (alt bleibt unverändert).
  */
 export function zwischenSchritte(alt, neu, t) {
   const m = new Map((alt || []).map((s) => [s.id, s]));
   return (neu || []).map((s) => {
-    const a = m.get(s.id);
+    let a = m.get(s.id);
+    if (!a && NEUTRAL[s.art]) a = { ...s, params: neutralVon(s.params || {}, NEUTRAL[s.art]()) };
     if (!a) return { ...s, deckkraft: (s.deckkraft ?? 1) * t };
     if (JSON.stringify(a) === JSON.stringify(s)) return s;
     return { ...s, params: zwischen(a.params || {}, s.params || {}, t), deckkraft: zwischen(a.deckkraft ?? 1, s.deckkraft ?? 1, t) };

@@ -51,7 +51,7 @@
     var h = '<svg class="baum" width="' + L.W + '" height="' + L.H + '" style="width:' + L.W + 'px;height:' + L.H + 'px" viewBox="0 0 ' + L.W + ' ' + L.H + '" role="group" aria-label="Stammbaum der Stile, von links (alt) nach rechts (neu)">';
     L.spuren.forEach(function (sp, i) {
       h += '<rect x="0" y="' + sp.top + '" width="' + L.W + '" height="' + sp.h + '" fill="' + sp.farbe + '" opacity="' + (i % 2 ? '.05' : '.09') + '"/>';
-      for (var x = 8; x < L.W - 200; x += 760) h += '<text class="b-spur" x="' + x + '" y="' + (sp.top + 17) + '" fill="' + sp.farbe + '">' + esc(sp.name) + '</text>';
+      for (var x = 8; x < L.W - 200; x += 420) h += '<text class="b-spur" x="' + x + '" y="' + (sp.top + 17) + '" fill="' + sp.farbe + '">' + esc(sp.name) + '</text>';
     });
     for (var j = 1890; j <= 2020; j += 10) {
       if (j < 1950 && j % 20) continue;
@@ -104,8 +104,6 @@
         rahmen.scrollLeft = Math.max(0, n.x - rahmen.clientWidth / 2 + n.w / 2);
         var oben = rahmen.getBoundingClientRect().top + window.pageYOffset + n.y - window.innerHeight / 2;
         window.scrollTo(0, Math.max(0, oben));
-      } else {
-        rahmen.scrollLeft = Math.max(0, xJahr(1946) - 8);
       }
     }).catch(function () { fehler('Stil-Stammbaum', '#/', 'Der Stammbaum ist'); });
   }

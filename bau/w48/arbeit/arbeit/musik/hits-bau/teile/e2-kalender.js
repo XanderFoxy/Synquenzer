@@ -82,8 +82,8 @@
     var li = listeVon(dat, land, x.ab);
     var q = quelleVon(dat, land, x);
     h += '<div class="kal-fuss">' + notiz.map(function (n) { return '<p class="hinweis-klein">' + esc(n) + '</p>'; }).join('') +
-      '<p class="hinweis-klein">' + (li ? esc(LISTE_NAME[li] || li) + '. ' : '') + (land === 'de' && !arch ? 'Für Listen vor 1977 ist kein Link zum offiziellen Archiv belegt. ' : '') +
-      (q ? aussen(q, 'Quelle', 'quelle-link') : '') + '</p></div>';
+      '<p class="hinweis-klein">' + (li ? esc(LISTE_NAME[li] || li) + '. ' : '') + (land === 'de' && !arch ? 'Für Listen vor 1977 ist kein Link zum offiziellen Archiv belegt.' : '') + '</p>' +
+      (q ? aussen(q, 'Quelle: Liste der Nummer-eins-Hits ' + x.ab.slice(0, 4) + ' ' + icon('pfeil'), 'quelle-link') : '') + '</div>';
     return h + '</article>';
   }
   function kalLeer(land, titel, satz, knopf) {

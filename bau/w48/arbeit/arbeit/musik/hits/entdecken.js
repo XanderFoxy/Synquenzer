@@ -197,8 +197,8 @@
     var li = listeVon(dat, land, x.ab);
     var q = quelleVon(dat, land, x);
     h += '<div class="kal-fuss">' + notiz.map(function (n) { return '<p class="hinweis-klein">' + esc(n) + '</p>'; }).join('') +
-      '<p class="hinweis-klein">' + (li ? esc(LISTE_NAME[li] || li) + '. ' : '') + (land === 'de' && !arch ? 'Für Listen vor 1977 ist kein Link zum offiziellen Archiv belegt. ' : '') +
-      (q ? aussen(q, 'Quelle', 'quelle-link') : '') + '</p></div>';
+      '<p class="hinweis-klein">' + (li ? esc(LISTE_NAME[li] || li) + '. ' : '') + (land === 'de' && !arch ? 'Für Listen vor 1977 ist kein Link zum offiziellen Archiv belegt.' : '') + '</p>' +
+      (q ? aussen(q, 'Quelle: Liste der Nummer-eins-Hits ' + x.ab.slice(0, 4) + ' ' + icon('pfeil'), 'quelle-link') : '') + '</div>';
     return h + '</article>';
   }
   function kalLeer(land, titel, satz, knopf) {
@@ -346,12 +346,12 @@
         }).join('') + '</div></div><div class="wrap jb-liste">';
       jzs.forEach(function (z) {
         h += '<h3 class="jb-jz kopf-schrift" id="jb-' + z + '"><span class="farbe f' + Math.max(1960, z) + '"></span>' + JZ_NAME[z] + '</h3>';
-        jahre.filter(function (j) { return jzVon(j) === z; }).reverse().forEach(function (j) {
+        jahre.filter(function (j) { return jzVon(j) === z; }).forEach(function (j) {
           var x = J.j[j];
           var zeile2 = x[0] ? esc(x[1]) + ' · Jahreshit' : (j < 1954 ? 'vor der ersten deutschen Hitparade' : (j >= 2026 ? 'Jahreswertung noch nicht erschienen' : 'Jahreshit nicht erfasst'));
           var zahlen = [];
           if (x[2]) zahlen.push(x[2] + '× neu auf Platz 1');
-          if (x[3]) zahlen.push(x[3] + ' neue Interpreten');
+          if (x[3]) zahlen.push(x[3] === 1 ? '1 neuer Interpret' : x[3] + ' neue Interpreten');
           if (x[4]) zahlen.push(x[4] + ' Lieder im Archiv');
           if (j < 1954) zahlen.push('Nummer eins in USA und Großbritannien');
           h += '<a class="jb-zeile" href="#/jahr/' + j + '"><b class="jb-jahr kopf-schrift">' + j + '</b><span class="jb-mitte"><b>' + (x[0] ? '„' + esc(x[0]) + '“' : '') + '</b><span>' + zeile2 + '</span><small>' + esc(zahlen.join(' · ')) + '</small></span>' + icon('pfeil') + '</a>';
@@ -445,7 +445,7 @@
     });
     // Neue Interpreten
     if (E.neu && E.neu.length) {
-      h += '<h3 class="jb-titel">' + icon('person') + 'Neu dabei: ' + E.neu.length + ' Interpreten</h3><p class="hinweis-klein">Ihr erster Hit in den deutschen Charts' +
+      h += '<h3 class="jb-titel">' + icon('person') + 'Neu dabei: ' + (E.neu.length === 1 ? '1 Interpret' : E.neu.length + ' Interpreten') + '</h3><p class="hinweis-klein">Ihr erster Hit in den deutschen Charts' +
         (E.neu.some(function (x) { return !x[3]; }) ? ' (mit Stern: erster Hit im Archiv, ein deutscher Chartplatz ist nicht belegt)' : '') + '.</p><div class="jb-neu">' +
         E.neu.map(function (x) {
           return '<a class="jb-neu-k" href="#/k/' + esc(x[0]) + '"><b>' + esc(x[1]) + (x[3] ? '' : ' *') + '</b><small>' + (x[2] ? '„' + esc(x[2]) + '“' : '') + '</small></a>';
@@ -668,7 +668,7 @@
     var h = '<svg class="baum" width="' + L.W + '" height="' + L.H + '" style="width:' + L.W + 'px;height:' + L.H + 'px" viewBox="0 0 ' + L.W + ' ' + L.H + '" role="group" aria-label="Stammbaum der Stile, von links (alt) nach rechts (neu)">';
     L.spuren.forEach(function (sp, i) {
       h += '<rect x="0" y="' + sp.top + '" width="' + L.W + '" height="' + sp.h + '" fill="' + sp.farbe + '" opacity="' + (i % 2 ? '.05' : '.09') + '"/>';
-      for (var x = 8; x < L.W - 200; x += 760) h += '<text class="b-spur" x="' + x + '" y="' + (sp.top + 17) + '" fill="' + sp.farbe + '">' + esc(sp.name) + '</text>';
+      for (var x = 8; x < L.W - 200; x += 420) h += '<text class="b-spur" x="' + x + '" y="' + (sp.top + 17) + '" fill="' + sp.farbe + '">' + esc(sp.name) + '</text>';
     });
     for (var j = 1890; j <= 2020; j += 10) {
       if (j < 1950 && j % 20) continue;
@@ -721,8 +721,6 @@
         rahmen.scrollLeft = Math.max(0, n.x - rahmen.clientWidth / 2 + n.w / 2);
         var oben = rahmen.getBoundingClientRect().top + window.pageYOffset + n.y - window.innerHeight / 2;
         window.scrollTo(0, Math.max(0, oben));
-      } else {
-        rahmen.scrollLeft = Math.max(0, xJahr(1946) - 8);
       }
     }).catch(function () { fehler('Stil-Stammbaum', '#/', 'Der Stammbaum ist'); });
   }

@@ -352,6 +352,9 @@ SYMBOL_FEST = {
 
 # Gleicher Name, aber bewusst zweimal: verschiedene Gerichte (Harisa-Brei / Harissa-Paste, Mantı / Mänti)
 # oder die eigene Landesfassung (Gallo pinto mit schwarzen Bohnen in Costa Rica, mit roten in Nicaragua).
+# „Unbedingt probieren“ auf der Startseite (Kurztext steht dafür schon im Index)
+HIGHLIGHTS = ['es-tarta-de-queso-de-la-vina', 'us-chili-con-carne', 'eg-kushari']
+
 DOPPELT_ERLAUBT = {'harisa', 'manti', 'gallo pinto'}
 
 SYMBOLE = ['suppe', 'eintopf', 'reis', 'nudeln', 'teigtasche', 'fladen', 'brot', 'grill', 'fisch', 'fleisch', 'wurst',
@@ -433,7 +436,8 @@ def main():
             fehler.append(f'{iso}: unbekannter Kontinent {l["kontinent"]}')
 
     index_laender = []
-    pro_kontinent = {kid: {} for kid, _, _ in KONTINENTE}
+    pro_land = {}          # Fassung 7: je Land eine Datei (vorher je Kontinent, bis 770 KB)
+    kurztexte = {}         # Kurztexte (mit Namens-Beinoten) für Suche und Karten – eigene Datei, lädt nach dem Start
     ids = set()
     zaehl_sym = {}
     for iso, l in sorted(laender.items(), key=lambda x: falten(x[1]['land'])):
@@ -452,12 +456,15 @@ def main():
             ids.add(gid)
             sym = symbol(g)
             zaehl_sym[sym] = zaehl_sym.get(sym, 0) + 1
-            kurz = {'id': gid, 'n': g['name'], 'o': g['original'], 'u': g['kurz'], 'y': sym,
+            kurztexte[gid] = g['kurz']
+            kurz = {'id': gid, 'n': g['name'], 'o': g['original'], 'y': sym,
                     't': g['zeit_min'], 's': {'leicht': 1, 'mittel': 2, 'anspruchsvoll': 3, 'schwer': 3}.get(g['schwierigkeit'], 2)}
             if g.get('referenz'):
                 kurz['r'] = 1
             if g.get('weltberuehmt'):
                 kurz['w'] = 1
+            if gid in HIGHLIGHTS:
+                kurz['u'] = g['kurz']
             g['_id'] = gid
             gl.append(kurz)
             voll = {k: g[k] for k in PFLICHT}
@@ -467,9 +474,21 @@ def main():
             for k in ('referenz', 'weltberuehmt', 'weltberuehmt_grund'):
                 if g.get(k):
                     voll[k] = g[k]
-            pro_kontinent[kid][gid] = voll
+            pro_land.setdefault(iso, {})[gid] = voll
         eintrag['g'] = gl
         index_laender.append(eintrag)
+    # Länder-Infos: warum dieses Referenzgericht (mit Quellen), ggf. Verweis aufs Nachbarland
+    land_info = {}
+    for iso, l in laender.items():
+        info = {k: v for k, v in (l.get('ref') or {}).items() if v}
+        if l.get('verweis'):
+            ziel = l['verweis']['ziel']
+            info['verweis'] = {'id': ziel['_id'], 'iso': l['verweis']['iso'], 'land': laender[l['verweis']['iso']]['land']}
+            next(e for e in index_laender if e['i'] == iso)['v'] = ziel['_id']
+        land_info[iso] = info
+    fehlend = [h for h in HIGHLIGHTS if h not in ids]
+    if fehlend:
+        fehler.append(f'Highlight fehlt: {fehlend}')
 
     if fehler:
         print('FEHLER:')
@@ -483,20 +502,24 @@ def main():
     kont = []
     for kid, name, _ in KONTINENTE:
         anz_l = sum(1 for e in index_laender if e['k'] == kid or kid in e.get('a', []))
-        anz_g = len(pro_kontinent[kid])
         kont.append({'id': kid, 'name': name, 'laender': anz_l})
-        with open(os.path.join(APP, f'k-{kid}.json'), 'w', encoding='utf-8') as f:
-            json.dump(pro_kontinent[kid], f, ensure_ascii=False, separators=(',', ':'))
-    index = {'fassung': FASSUNG, 'stand': STAND, 'kontinente': kont, 'laender': index_laender}
+    daten_l = []
+    for iso in sorted(pro_land):
+        d = f'daten/app/l-{iso.lower()}.json'
+        daten_l.append(d)
+        with open(os.path.join(WURZEL, d), 'w', encoding='utf-8') as f:
+            json.dump({'land': land_info.get(iso, {}), 'g': pro_land[iso]}, f, ensure_ascii=False, separators=(',', ':'))
+    with open(os.path.join(APP, 'kurz.json'), 'w', encoding='utf-8') as f:
+        json.dump(kurztexte, f, ensure_ascii=False, separators=(',', ':'))
+    index = {'fassung': FASSUNG, 'stand': STAND, 'kontinente': kont, 'hl': HIGHLIGHTS, 'laender': index_laender}
     with open(os.path.join(APP, 'index.json'), 'w', encoding='utf-8') as f:
         json.dump(index, f, ensure_ascii=False, separators=(',', ':'))
 
     # Service Worker: Version + Dateiliste
     schale = ['index.html', 'stil.css', 'app.js', 'manifest.webmanifest', 'icon.svg', 'icon-180.png', 'icon-192.png',
-              'icon-512.png', 'daten/app/index.json']
-    daten_k = [f'daten/app/k-{kid}.json' for kid, _, _ in KONTINENTE]
+              'icon-512.png', 'daten/app/index.json', 'daten/app/kurz.json']
     h = hashlib.sha256()
-    for d in schale + daten_k:
+    for d in schale + daten_l:
         p = os.path.join(WURZEL, d)
         if os.path.exists(p):
             h.update(d.encode())
@@ -506,7 +529,6 @@ def main():
     sw = open(swp, encoding='utf-8').read()
     sw = re.sub(r"const VERSION = '[^']*';", f"const VERSION = '{version}';", sw)
     sw = re.sub(r"const SCHALE = \[[^\]]*\];", 'const SCHALE = [' + ', '.join(["'./'"] + [f"'./{d}'" for d in schale]) + '];', sw)
-    sw = re.sub(r"const DATEN = \[[^\]]*\];", 'const DATEN = [' + ', '.join(f"'./{d}'" for d in daten_k) + '];', sw)
     open(swp, 'w', encoding='utf-8').write(sw)
     # Fassung auch in der App anzeigen
     ap = os.path.join(WURZEL, 'app.js')
@@ -519,8 +541,13 @@ def main():
     print(f'{len(index_laender)} Länder, {gerichte} Gerichte, Version {version}')
     print('doppelt geführte Länder zusammengeführt:', ', '.join(i for i, v in herkunft_datei.items() if len(v) > 1))
     print('Symbole:', dict(sorted(zaehl_sym.items(), key=lambda x: -x[1])))
-    for d in ['daten/app/index.json'] + daten_k:
+    for d in ['daten/app/index.json', 'daten/app/kurz.json']:
         print(f'  {d}: {os.path.getsize(os.path.join(WURZEL, d)) // 1024} KB')
+    gr = sorted((os.path.getsize(os.path.join(WURZEL, d)), d) for d in daten_l)
+    print(f'  {len(daten_l)} Länder-Dateien daten/app/l-*.json: {gr[0][0] // 1024}–{gr[-1][0] // 1024} KB (größte {gr[-1][1]})')
+    print('Ergänzungen:', {k: (len(v) if isinstance(v, list) else v) for k, v in bericht.items()})
+    for w in bericht['weggelassen']:
+        print('   bewusst nicht angewendet:', w)
     if '--liste' in sys.argv:
         for e in index_laender:
             for g in e['g']:
