@@ -14,4 +14,6 @@ Start: 2026-11-29
 - [x] teil2.json (7 Eridu/Uruk, 8 Henotheismus, 9 Götterbilder, 10 Jenseits, 11 Achsenzeit, 12 Klassiker) fertig
 - [x] teil3.json (13 Ibn Khaldun, 14 Kognitiv, 15 Big Gods, 16 fitra, 17 Inschriften, 18 Dschahiliya) fertig
 - [x] teil4.json (19 Schwein, 20 Blutrache, 21 Sklaverei, 22 Frauen, 23 Wissen, 24 Bilanz) fertig
-Nächster Schritt: meta.json (key, titel, kurz, thesen_xander, tabellen, korrekturen), dann bauen.py -> dossiers-neu/vorgeschichte_weltbilder.json
+- [x] meta.json + bauen.py -> dossiers-neu/vorgeschichte_weltbilder.json (24 Abschnitte, 4 Thesen, 5 Tabellen, 8 Korrekturen, ~96 KB), JSON geprüft (Verse, Status, Spalten)
+- [x] Neues Dossier wissen_der_antike.json (anderer Agent) entdeckt: Abschnitt 23 umgeschrieben auf Leberschau/Opfer/Mumien, These „Menschen von innen gesehen“ gestrichen (Dublette)
+Nächster Schritt: Abschlussbericht an Aufrufer
