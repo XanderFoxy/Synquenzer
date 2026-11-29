@@ -30,3 +30,7 @@ Stand: Start 29.11.2026
 - Icons: hits-bau/icon-voll.svg + hits-bau/icons.js (Playwright rendert PNGs), danach PIL-Quantisierung
 ## Naechster Schritt
 - Playwright-Test hits-bau/test.js (428x926, 926x428, 760x1000), Fotos ansehen, Fehler beheben
+## Schritt 4: Test erster Lauf 0 Fehler (hits-bau/test.js, Ergebnis hits-bau/test-ergebnis.txt, Fotos hits-bau/fotos/)
+- Server: cd hits && python3 -m http.server 8765 --bind 127.0.0.1 ; Test: NODE_PATH=$(npm root -g) node hits-bau/test.js 8765
+## Naechster Schritt
+- Fotos ansehen, Optik nachbessern
