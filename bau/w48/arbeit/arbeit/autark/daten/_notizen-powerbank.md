@@ -39,3 +39,10 @@
   https://the-gadgeteer.com/2024/11/26/anker-solix-c300-dc-portable-power-station-review/ ; https://service.ankersolix.com/product-description/a08J1000000Y7GcIAK
 ## EcoFlow RIVER 3: 245 Wh (gemessen ~210 Wh), AC 300 W (X-Boost 600), Kfz 12,6 V/10 A 126 W, USB-C 1× 5/9/12/15 V 3 A + 20 V 5 A (100 W), 2× USB-A 12 W, 3,55 kg.
   https://www.storagereview.com/review/ecoflow-river-3-review ; https://www.bhphotovideo.com/c/product/1857994-REG/ecoflow_efriver3_us_river_3_portable_power.html
+## Einstecken 2. Gerät / Abbruch
+- GL.iNet-Forum: Router rebootet, sobald anderes Gerät an Powerbank -> kurzer Abbruch durch Neuverhandlung. https://forum.gl-inet.com/t/slate-7-reboots-power-drop-when-anything-else-plugged-into-powerbank/66782
+- Lumentac (Hersteller-FAQ): 1. Port schaltet ab, wenn 2. Gerät dazu; 1–2 min warten. https://lumentac.freshdesk.com/support/solutions/articles/5000892491-troubleshooting-charging-multiple-devices-with-the-nb20000-nb10000-gen3-power-bank
+- mikrocontroller.net: Ausgang einige Sekunden weg, wenn Powerbank selbst geladen wird (Pass-Through). https://www.mikrocontroller.net/topic/555060
+- Anker DE-Blog: Abschaltautomatik bei Kleinstlast, Kleinstrom-Modus. https://www.anker.com/de/blogs/powerbanks/powerbank-abschaltautomatik-umgehen
+- UGREEN DE: Leistung wird auf aktive Ausgänge verteilt. https://de.ugreen.com/blogs/power-bank/powerbank-faqs-ihr-vollstandiger-leitfaden-zur-fehlerbehebung
+=> Regel: ALLE Geräte vor dem Auftritt einstecken, dann einschalten; während des Spielens nichts an-/abstecken; Handy nicht an dieselbe Bank.

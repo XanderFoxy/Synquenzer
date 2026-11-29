@@ -1,0 +1,39 @@
+{
+"land": "Vereinigte Arabische Emirate", "iso2": "AE",
+"referenz": {
+ "name_des_gerichts": "Harees (Weizen-Fleisch-Brei)",
+ "schon_vorhanden": false,
+ "warum": "Für die Emirate werden in den Übersichten Harees und Shuwa als Nationalgerichte genannt. Harees, ein lange gekochter und geschlagener Brei aus Weizen und Fleisch, wird am Golf besonders im Ramadan gegessen und wurde 2023 als „Harees: Wissen, Fertigkeiten und Bräuche“ von der UNESCO als immaterielles Kulturerbe anerkannt, mit den Emiraten unter den Antragsländern. In der Sammlung war Harees bei den Emiraten nur im Text erwähnt, als Gericht fehlte es. Ehrlich zum Streit: Machboos ist im Alltag häufiger, Shuwa steht bei Oman.",
+ "quelle": ["National dish – Wikipedia (englisch), Eintrag United Arab Emirates: harees, shuwa|https://en.wikipedia.org/wiki/National_dish", "Harees – Wikipedia (englisch), UNESCO 2023|https://en.wikipedia.org/wiki/Harees", "UNESCO: Harees dish, know-how, skills and practices|https://ich.unesco.org/en/RL/harees-dish-know-how-skills-and-practices-01744"]
+},
+"korrekturen": [
+ {"gericht": "Tharid (Brot in Lamm-Gemüse-Eintopf)", "feld": "herkunft", "alt": "„… den die UNESCO 2023 auf gemeinsamen Antrag der Emirate, Omans und Saudi-Arabiens als immaterielles Kulturerbe anerkannte.“", "neu": "Länderliste prüfen: Die englische Wikipedia führt beim UNESCO-Eintrag Harees (Nr. 01744) sieben Länder – Katar, Oman, Jemen, Saudi-Arabien, Bahrain, Emirate und Kuwait. Ob das eine spätere Erweiterung ist, ließ sich hier nicht prüfen (UNESCO-Seite nicht erreichbar). Bis zur Klärung neutral formulieren: „… den die UNESCO 2023 als gemeinsames Kulturerbe mehrerer Länder der Arabischen Halbinsel anerkannte, darunter die Emirate.“", "grund": "Widerspruch zwischen vorhandenem Text und Quelle; unsicher, darum neutrale Formulierung statt einer festen Länderliste.", "quelle": "https://en.wikipedia.org/wiki/Harees"}
+],
+"neue_gerichte": [
+ {
+  "name": "Harees (Weizen-Fleisch-Brei)",
+  "original": "Harīs (هريس)",
+  "kurz": "Geschälter Weizen und Lamm oder Huhn, stundenlang gekocht und zu einem glatten, zähen Brei geschlagen, mit zerlassenem Ghee obenauf – das Ramadan-Essen der Emirate.",
+  "herkunft": "Harees gehört zu den ältesten belegten Gerichten der arabischen Küche: Es steht schon im Kochbuch des Ibn Sayyar al-Warraq aus dem 10. Jahrhundert und im Bagdader Kochbuch des 13. Jahrhunderts. Der Name kommt von einem arabischen Wort für Zerdrücken. Am Golf wird Harees vor allem im Ramadan gegessen; im Irak, im Libanon und in Bahrain kochen es Schiiten zum Aschura-Tag, in Armenien gehört es zu Ostern. Verwandte Gerichte sind die armenische Harissa, das pakistanische Haleem und das saudische Jareesh.",
+  "urrezept": "Geschälte, eingeweichte Weizenkörner werden mit Fleisch, Salz und Wasser viele Stunden gekocht, bis Weizen und Fleisch zerfallen; dann wird die Masse mit einem schweren Holzstößel zu einem glatten Brei geschlagen und mit Ghee übergossen.",
+  "heute": "Viele kochen im Schnellkochtopf und schlagen mit dem Handrührgerät; manche würzen mit Zimt oder Kardamom.",
+  "echt_tipps": ["Geschälten Weizen über Nacht einweichen", "Sehr lange und sanft kochen, bis alles zerfällt", "Kräftig schlagen, bis der Brei Fäden zieht", "Mit reichlich zerlassenem Ghee und nach Wunsch Zimt servieren"],
+  "beruehmte_versionen": [],
+  "zutaten": ["400|g|geschälter Weizen (Harees-Weizen)", "800|g|Lammschulter mit Knochen oder Hähnchenschenkel", "2.5|l|Wasser", "1|Stück|Zimtstange", "3|Stück|Kardamomkapseln", "2|TL|Salz", "80|g|Ghee", "1|TL|Zimt, gemahlen (nach Wunsch)"],
+  "portionen": 6,
+  "schritte": [
+   "Weizen waschen und über Nacht in reichlich Wasser einweichen; abgießen.",
+   "Fleisch mit Wasser aufkochen, abschäumen, Zimtstange und Kardamom zugeben und 1 Stunde köcheln.",
+   "Weizen und Salz zugeben und zugedeckt bei kleiner Hitze 3–4 Stunden kochen, häufig umrühren und bei Bedarf heißes Wasser nachgießen, bis Weizen und Fleisch ganz weich sind.",
+   "Knochen, Zimtstange und Kardamom herausnehmen.",
+   "Die Masse mit einem kräftigen Holzlöffel oder kurz mit dem Handrührgerät schlagen, bis ein glatter, zäher Brei entsteht.",
+   "In Schalen füllen, mit zerlassenem Ghee übergießen und nach Wunsch mit Zimt bestreuen."
+  ],
+  "zeit_min": 300, "schwierigkeit": "mittel",
+  "quellen": ["Harees – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Harees", "Emirati cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Emirati_cuisine"],
+  "weltberuehmt": false,
+  "weltberuehmt_grund": "Am Golf, in Armenien und in Südasien (als Haleem) verbreitet, sonst kaum bekannt."
+ }
+],
+"weltberuehmt_vorhandene": []
+}

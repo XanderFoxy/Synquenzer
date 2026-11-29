@@ -17,3 +17,5 @@ Ziel-Datei: arbeit/fastfood/daten/dessert-getraenke.json (+ quellen-notizen.md a
 - 00-meta-quellen.json, 01-grundlagen.json, 10-eis.json (Eisbecher+Sorten, Tüte, Sundae K/S), 20-shakes.json (V/E/S), 30-gebaeck.json (Apfeltasche, 3 Muffins), 40-kaffee.json (Cappu, LM, Flat White, Iced Latte, Frappé, Gewürz-Latte), 50-limo.json (Fizzer Drachenfrucht, Fizzer Sauerkirsch, Energizer Waldmeister, Refresher Erdbeer-Melone, Zapf-Cola)
 - Schema je Produkt: id, kategorie, generischer_name, vorbild, vorbild_status, was_es_ausmacht, offizielle_zutaten_hinweise[{fakt,land,stand,quelle,gewissheit}], rezept{portionen,zutaten[{menge,einheit,zutat,hinweis}],schritte,zeit_min,zeit_aktiv_min,kosten_ca_eur,kosten_hinweis,geraete,variante_ohne_eismaschine}, geheimtipps[{tipp,konsens,gegenstimme,quellen}], quellen[ids], sicherheit[]
 - [x] bausteine/00-meta-quellen.json (54 Quellen, EFSA/BfR-URLs geprüft)
+- [x] bausteine/01-grundlagen.json (Softeis-Mix, ohne Eismaschine, Shake-Mix, Bindemittel, Kälte)
+- Nächster: 10-eis.json

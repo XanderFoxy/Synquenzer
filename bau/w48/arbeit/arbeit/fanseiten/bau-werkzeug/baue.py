@@ -1,6 +1,7 @@
 # Fanseiten-Baukasten: baut aus daten/<thema>.json + themen/<thema>.json + kern/ einen fertigen Ordner <thema>/.
 # Aufruf: python3 -I bau-werkzeug/baue.py <fanseiten-ordner> [thema ...]   (ohne Thema: alle in themen/)
-KURZ = {'garfield': 'https://garfield-lexikon.pages.dev/', 'alf': 'https://alf-lexikon.pages.dev/', 'achtziger': 'https://80er-serien.pages.dev/', 'bimbambino': 'https://bim-bam-bino.pages.dev/'}
+KURZ = {'garfield': 'https://garfield-lexikon.pages.dev/', 'alf': 'https://alf-lexikon.pages.dev/', 'achtziger': 'https://80er-serien.pages.dev/', 'bimbambino': 'https://bim-bam-bino.pages.dev/',
+        'bohlen': 'https://bohlen-archiv.pages.dev/', 'alphaville': 'https://alphaville-archiv.pages.dev/'}
 import json, os, sys, shutil, hashlib, subprocess, re, html
 HIER = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HIER)
@@ -25,7 +26,7 @@ def walk_refs(x, qs, bs):
 def anzahl(b):
     n = 0
     for k in b['bloecke']:
-        n += len(k.get('karten', [])) + len(k.get('zeilen', [])) + len(k.get('schritte', [])) + len(k.get('punkte', [])) + len(k.get('serien', []))
+        n += len(k.get('karten', [])) + len(k.get('zeilen', [])) + len(k.get('schritte', [])) + len(k.get('punkte', [])) + len(k.get('serien', [])) + len(k.get('posten', []))  # posten = Katalog (29.11.)
     return n
 
 def baue(F, thema, alle_themen):
@@ -148,7 +149,7 @@ def baue(F, thema, alle_themen):
 if __name__ == '__main__':
     F = os.path.abspath(sys.argv[1])
     alle = sorted(f[:-5] for f in os.listdir(os.path.join(F, 'themen')) if f.endswith('.json'))
-    reihe = ['garfield', 'alf', 'achtziger', 'bimbambino']
+    reihe = ['garfield', 'alf', 'achtziger', 'bimbambino', 'bohlen', 'alphaville']
     alle = [t for t in reihe if t in alle] + [t for t in alle if t not in reihe]
     for t in (sys.argv[2:] or alle):
         baue(F, t, alle)

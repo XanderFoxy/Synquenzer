@@ -191,6 +191,8 @@
   }
 
   // ------------------------------------------------------------ Verlauf (eigener Stapel für den Zurück-Knopf)
+  // Die App stellt die Leseposition selbst wieder her (Scroll-Merker je Ort) – der Browser soll nicht dazwischenfunken.
+  try { if ('scrollRestoration' in history) history.scrollRestoration = 'manual'; } catch (e) { /* egal */ }
   let stapel = [];
   try { stapel = JSON.parse(sessionStorage.getItem('koran.stapel') || '[]'); } catch (e) { stapel = []; }
   let ersetzenNaechste = false;
@@ -217,6 +219,20 @@
     if (/^#\/t\//.test(h) || /^#\/themen\//.test(h)) return '#/themen';
     if (/^#\/filter\//.test(h)) return '#/filter';
     return '#/';
+  }
+  // Kurzer Name eines Ortes (für „Zurück zu …“)
+  const KURZ_T = {};
+  function ortName(h) {
+    const m = /^#\/([^/]*)\/?([^/]*)\/?([^/]*)/.exec(h || '#/') || [];
+    const [, a, b, c] = m;
+    if (!a) return T('Start', 'البداية');
+    if (a === 's') return b ? T(`Sure ${b}${c ? ':' + c : ''}`, `سورة ${arName(+b)}`) : '';
+    if (a === 't') return KURZ_T[b] || 'Thema';
+    if (a === 'themen') return ({ thesen: 'Thesen', index: 'Themen A–Z', quer: 'Überschneidungen' })[b] || T('Themen', 'المواضيع');
+    if (a === 'filter') return b && KAT[b] ? 'Filter: ' + KAT[b].n : T('Filter', 'التصفية');
+    if (a === 'suche') return T('Suche', 'البحث');
+    if (a === 'fahnen') return T('Fähnchen', 'علاماتي');
+    return '';
   }
 
   // „Zurück zu 2:256“ nach einem Sprung (Notiz-Karte, Querverweis, Netz) – der Weg steht in wegSprung()/wegPruefen()
@@ -249,7 +265,12 @@
   let kopfOrtA = 0;
   function kopfOrt(a) {
     const el = $('#kopf-ort');
-    if (!el || !ORT || !SD || !a || a === kopfOrtA) return;
+    if (!el || !SD || !a || a === kopfOrtA) return;
+    if (!ORT || !ortZeigen()) {   // einfache Ansicht: nur „Vers 12 von 286“ (orient.js wird dafür nicht geladen)
+      kopfOrtA = a;
+      el.textContent = T(`Vers ${a} von ${SD.n}`, `آية ${arabZahl(a)} من ${arabZahl(SD.n)}`);
+      return;
+    }
     const l = ORT.lage(SD.nr, a);
     if (!l) return;
     kopfOrtA = a;
@@ -290,7 +311,7 @@
   let aktuellerHash = '';
   function seite(html, cls = '') {
     // Arabische Bedienung: Themen, Filter und Thesen gibt es nur auf Deutsch – das steht oben, ehrlich und kurz
-    const nurDe = einst.arUI && ['themen', 'thema', 'filter', 'thesen'].includes(ansicht.typ)
+    const nurDe = einst.arUI && ['themen', 'thema', 'filter', 'thesen', 'index', 'quer'].includes(ansicht.typ)
       ? '<p class="nur-de" dir="rtl" lang="ar">هذا القسم متوفر باللغة الألمانية فقط.</p>' : '';
     main.innerHTML = `<div class="seite ${cls}">${nurDe}${html}</div>`;
   }
@@ -329,6 +350,8 @@
       if (!a) await zeigeStart(t);
       else if (a === 's') await zeigeSure(t, +b, c ? parseInt(c, 10) : 0, d || '', ohneScroll);
       else if (a === 'themen' && b === 'thesen') await zeigeThesen(t);
+      else if (a === 'themen' && b === 'index') await zeigeIndex(t);
+      else if (a === 'themen' && b === 'quer') await zeigeQuer(t);
       else if (a === 'themen') await zeigeThemen(t);
       else if (a === 't') await zeigeThema(t, b, c);
       else if (a === 'filter') await zeigeFilter(t, b);
@@ -343,10 +366,13 @@
     }
     if (t !== token) return;
     if (ansicht.typ !== 'sure') {
-      const y = istZurueck ? scrollMerk.get(h) : 0;
-      window.scrollTo(0, y || 0);
+      // zurück: genau an die gemerkte Stelle; sonst im Dossier an den Abschnitt aus dem Link (#/t/schwein/ab3), sonst oben
+      const y = istZurueck ? scrollMerk.get(h) : null;
+      if (y == null && ansicht.typ === 'thema' && ansicht.anker && document.getElementById(ansicht.anker)) sprungZu(ansicht.anker);
+      else window.scrollTo(0, y || 0);
     }
     aktuellerHash = h;
+    if (ansicht.typ === 'thema') { dosAkt = null; dossierOrt(); }
     // zurück an der Stelle, von der aus man aus dem Netz gesprungen ist: Netz-Blatt wieder auf
     if (zurueckAuf && zurueckAuf.blatt === 'netz' && ansicht.typ === 'sure' && SD && SD.nr === zurueckAuf.s && !/\/n\d+$/.test(h)) netzBlatt(zurueckAuf.a);
   }

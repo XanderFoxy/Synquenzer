@@ -165,6 +165,8 @@ def wusstest_aufbereiten(norm, warn=print):
         for blk in b['bloecke']:
             for k in blk.get('karten', []) + blk.get('serien', []):
                 eintrag[b['id'] + '/' + str(k.get('id'))] = k
+            for k in blk.get('posten', []):  # Katalog-Einträge (29.11.): t/j -> titel/jahr
+                eintrag[b['id'] + '/' + str(k.get('id'))] = {'titel': k.get('t'), 'jahr': str(k['j']) if k.get('j') else None, 'q': k.get('q'), 'text': k.get('x')}
     ersatz = []
     neu = []
     for w in norm.get('wusstest', []):
