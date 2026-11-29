@@ -563,7 +563,7 @@ void main(){ vec4 p = E(); vec3 c = max(p.rgb, 0.0); float l = F(Lt);
   lfKarte: KOPF + `uniform sampler2D k2; uniform sampler2D k3; uniform sampler2D kj; uniform vec3 s; uniform int mitJ;
 void main(){ float l = E().r; float b2 = B(k2, s.x, l), b3 = B(k3, s.y, b2);
   // Halo-Bremse: ā nahe 1 = harte Kante im Fenster (Gesichtszüge bleiben darunter) → Bänder dort leiser, kein Saum, kein Schein
-  float br = (1.0 - 0.85*smoothstep(0.72, 0.95, K(k2, s.x).r))*(1.0 - 0.85*smoothstep(0.72, 0.95, K(k3, s.y).r));
+  float br = (1.0 - 0.8*smoothstep(0.88, 0.99, K(k2, s.x).r))*(1.0 - 0.8*smoothstep(0.88, 0.99, K(k3, s.y).r));
   vec2 ab = K(kj, s.z).rg; float mo = mitJ == 1 ? clamp(ab.x*l + ab.y, 0.0, 1.0) : 0.5;
   aus = vec4(b2, b3, br, mo); }`,
   lichtform: KOPF + `uniform sampler2D Lt; uniform sampler2D k1; uniform sampler2D lf; uniform sampler2D mk; uniform sampler2D haut; uniform sampler2D mm;
@@ -581,7 +581,7 @@ void main(){ vec4 p = E(); vec3 c = max(p.rgb, 0.0); float l = F(Lt);
   Hs *= 1.0 - smoothstep(0.06, 0.14, span);          // Haare, Stoff, Wimpern: kräftige feine Struktur = keine Haut
   vec4 q4 = mitLf == 1 ? F4(lf) : vec4(l, l, 1.0, Mo); float b2 = q4.r, b3 = q4.g, br = q4.b, mL = smoothstep(0.15, 0.85, mitLf == 1 ? clamp(mix(q4.a, Mo, 0.1), 0.0, 1.0) : Mo);
   if (zeige == 1){ aus = vec4(ansicht(c, mL, vec3(0.96, 0.68, 0.22)), 1.0); return; }
-  vec2 ab = K(k1, s1).rg; float b1 = ab.x*l + ab.y, a1 = 1.0 - 0.6*smoothstep(0.7, 0.98, ab.x);
+  vec2 ab = K(k1, s1).rg; float b1 = ab.x*l + ab.y, a1 = 1.0 - 0.6*smoothstep(0.88, 0.99, ab.x);
   // 1) Licht: Motiv-Mitten auf, Umgebung und Ränder ab (Lichter/Himmel geschont), Gegenlicht: Motiv-Tiefen auf (wie ein Aufheller)
   float auf = smoothstep(0.10, 0.42, b3)*(1.0 - smoothstep(0.72, 0.93, b3)), hiS = 1.0 - 0.6*smoothstep(0.80, 0.97, b3);
   float evx = st*(ev.x*mL*auf - ev.y*(1.0 - mL)*hiS - ev.z*vr*vr*(1.0 - 0.6*mL)*hiS + fuell*mL*(1.0 - smoothstep(0.30, 0.62, b3)));

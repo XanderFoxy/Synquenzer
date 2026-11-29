@@ -19,3 +19,5 @@ Vorlage: steckbriefe-bau/ (bis 1979, fertig, Skripte s1..s6) und steckbriefe80-b
 ## Nächster Schritt
 - nach s2: titel_hand.json für Lücken, dann s3, dann s4_baue.py (eigene Fassung nach Vorlage steckbriefe-bau/s4_baue.py)
 - (Fortsetzung nach Neustart) s2 FERTIG: titel.json 411 (406 de, 377 en). liste.txt = Name|erster Archivtitel. Falsche en-Treffer erkannt (ATC, Christian, Kasimir1441, Spadafora/Dee/Octavian, T-Low) -> titel_hand.json
+- titel_hand.json + p1_titel_hand.py angewandt; s3_fakten.py läuft im Hintergrund (s3.log/s3.err) -> fakten.json
+- Texte (Format wie steckbriefe80-bau/texte: name | art | früher als | erste Veröff. | vorher | Durchbruch) kommen nach texte/t01..t08.txt
