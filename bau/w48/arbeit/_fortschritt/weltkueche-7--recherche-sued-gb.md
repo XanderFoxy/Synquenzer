@@ -16,9 +16,11 @@ Quellen gelesen: daten/europa_west_sued.json (IT, SM, MT, ES, PT, GR, CY), daten
 
 ## Erledigt
 - IT fertig: daten/neu/bau-sued-gb.json/IT.json (6 neu: Tagliatelle ragù, Lasagne, Risotto milanese, Trofie pesto, Tiramisù, Arancine; 0 Korrekturen; Referenz Pizza)
+- ES fertig: ES.json (5 neu: Gazpacho, Pulpo, Cocido, Croquetas, Churros; 3 Korrekturen Käsekuchen name/kurz/herkunft-NYT; Referenz Paella, Streit Tortilla)
+- Hinweis: Netz erlaubt nur en/de.wikipedia per curl; es/it-Wiki und viele Seiten blockiert -> nur geprüfte URLs (de/en-Wiki, Suchtreffer) verwenden
 
 ## Nächster Schritt
-ES schreiben (Korrektur Käsekuchen-Name/kurz/NYT), dann PT, GR, CY, MT, SM, GB, IE.
+PT, dann GR, CY, MT, SM, GB, IE.
 
 ## Zwischenstand 1 (Web-Prüfung)
 - Käsekuchen: en.wikipedia Basque cheesecake: Namen euskal gazta-tarta / tarta de queso vasca / tarta de queso de La Viña; intern. Basque (burnt) cheesecake, San Sebastián cheesecake; 1988 Santiago Rivera; "burnt" lokal selten; NYT: Trendvorschau 2021. Deutsch: meist "Baskischer Käsekuchen" / "San Sebastian Cheesecake" (lecker.de, berliner-kurier), "gebrannter" selten.
