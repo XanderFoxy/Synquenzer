@@ -28,3 +28,5 @@ Bau: /tmp/claude-0/-home-user-Deutsch-Mit-Xander/9f6e2ea9-5438-5564-bb39-64bc754
 - s2: Name muss im Artikelkopf stehen (Cover-Originale wie Tom Jones bei Peter Alexander abgelehnt); s2b_pruefe_titel.py listet Verdächtige
 - s3: en-Infobox person + musical artist zusammengeführt (birth_place, years_active)
 - s4: späte Chart-Rückkehrer (Weihnachtslieder, Anmerkung mit 20xx) nicht als erster Hit; aktiv_seit-Näherung aus frühester Single; Länder vereinheitlicht
+- s4: Jahreshitparade-Einträge ohne Höchstplatz zählen als DE-Erfolg (jahreshitparade_platz), Texte angepasst (patch11.py)
+- Stand 06:40 UTC: s2 bei S..., danach Ablauf: s2b_pruefe_titel.py -> Verdächtige zurücksetzen -> s2 erneut -> s3 -> s4 -> s6 -> hand.json -> s5
