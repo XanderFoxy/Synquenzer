@@ -28,3 +28,8 @@ Vorlage: steckbriefe-bau/ (bis 1979, fertig, Skripte s1..s6) und steckbriefe80-b
 - titel_hand: Bastille (Band), Finch en=None; s3 neu gelaufen
 - s4 verbessert (Anmerkung Charteinstieg, Archiv-Vorrang, Stil-Split, Herkunft-Klammern, unsicher ohne DE-Chart); Lauf 2: geprüft 397
 - s4: Stil/Herkunft bereinigt (Lauf 4: geprüft 405, aus_wissen 6). Nächster Schritt: Gast-Kennzeichnung, Text-Check Nr.-1-Aussagen gegen Daten
+- Gast-Filter, Hinweise aktualisiert, s5_textcheck.py (Nr.-1-Aussagen ok), s6_pruefe.py: 411, 0 Fehler, JSON ok -> daten/kuenstler-ab-2000.json (670 KB)
+## FERTIG (29.11.)
+- Ergebnis: arbeit/musik/daten/kuenstler-ab-2000.json (411 Interpreten, 405 geprüft, 6 aus_wissen, 45 mit Einstiegsdatum, 4 ohne DE-Chartbeleg, 52 schon vor 2000 erfolgreich, 127 offizielle Videolinks), JSON mit python3 geprüft (s6_pruefe.py: 0 Fehler)
+- Bau neu: s4_baue.py (+ fix.json, hilfen80.py, texte/t01-t07.txt), s5_textcheck.py, s6_pruefe.py
+- Offen: Einstiegsdaten nur, wo de-Wikipedia sie nennt; einige erste Hits nur mit Erscheinungsjahr (jahr_art); El Profesor ohne Herkunft

@@ -1,0 +1,79 @@
+{
+  "stand": "2026-11-29",
+  "suchweg": "Suche über Cover, Titelmuster und Beispielinhalte per WebSearch. Gelesen und nicht wiederholt: foren.json und kataloge.json (Parallellauf, Hauptfund „So geht das!“/Moewig).",
+  "ergebnis_kurz": "Keine neue Reihe gefunden, die besser passt als „So geht das!“ (Moewig 2008–2013, Show Me How). Bei keinem Treffer ist ein Kachel-Cover belegt, weil keine Coverbilder abrufbar waren. Neu, aber schwächer: „1000 Dinge selbst gebaut“ (Urania, DDR, 11. Aufl. 1984) als einziger Titel mit genau „1000 Dinge“ und Anleitungen, dazu „Tausend Tips und Tricks“ (Gondrom 1989).",
+  "kandidaten": [
+    {
+      "reihe": "So geht das! (Moewig) = Show Me How – nur Cover-Prüfung, Grunddaten siehe foren.json/kataloge.json",
+      "verlag": "Moewig (Edel); Original Collins Design / Harper Design, Weldon Owen",
+      "jahre": "2008–2013 (deutsch)",
+      "beispieltitel": "So geht das! Das ultimative Anleitungsbuch – 500 Dinge und wie man sie macht",
+      "isbn": "978-3-86803-216-1",
+      "cover_kacheln": "nicht belegt: Keine Rezension beschreibt das Cover, Coverbilder (Amazon, Open Library) und makezine.com sind gesperrt",
+      "inhalt_belegt": "„Fast nur Bilder“, Infografiken Schritt für Schritt, Flexibroschur (bookbot: flexi-binding), 23 cm, 320 S. Dosentelefon, Feuer, Nähen oder Toilette im Inhalt NICHT belegt. Ein deutscher Survival-Band („Show Me How to Survive“) wurde wieder nicht gefunden.",
+      "passt": "Gleicher Obertitel, Flexibroschur, quadratisch, Bilder statt Text, „500 Dinge“",
+      "passt_nicht": "Ab 2008; Bilder gezeichnet (Piktogramme), keine Fotos von echten Menschen; Cover nicht geprüft",
+      "cover_suchlink": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=So+geht+das+ultimative+Anleitungsbuch",
+      "belege": [
+        "https://parkablogs.com/content/book-review-show-me-how-500-things-you-should-know-instructions-life-everyday-exotic",
+        "https://bookbot.com/g/579409",
+        "https://search.icpl.org/Record/1323855",
+        "https://www.lesejury.de/autor/buecher/so-geht-das/9783868032161"
+      ]
+    },
+    {
+      "reihe": "1000 Dinge selbst gebaut – ein Buch für Heimwerker",
+      "verlag": "Urania-Verlag, Leipzig/Jena/Berlin (DDR)",
+      "jahre": "1984 (11., neu bearbeitete Auflage, 236.–280. Tausend), Erstausgabe früher",
+      "beispieltitel": "1000 Dinge selbst gebaut",
+      "isbn": "nicht belegt",
+      "cover_kacheln": "nicht belegt",
+      "inhalt_belegt": "424 S., zahlreiche, zum Teil farbige Abbildungen (DDB)",
+      "passt": "Einziger Fund mit genau „1000 Dinge“ im Titel; Anleitungen mit vielen Bildern; dick; hohe Auflage, also weit verbreitet",
+      "passt_nicht": "Ein Einzelband, keine Themenbände; Heimwerken statt Feuer, Toilette oder Nähen; 1984 und DDR; Bindung unbekannt",
+      "cover_suchlink": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=1000+Dinge+selbst+gebaut",
+      "belege": [
+        "https://www.deutsche-digitale-bibliothek.de/item/TP3WKUXJYIF7XU3SENZDR2IYYSEYYTN3?lang=en"
+      ]
+    },
+    {
+      "reihe": "Tausend Tips und Tricks für Familie, Haushalt und Beruf",
+      "verlag": "Gondrom",
+      "jahre": "1989",
+      "beispieltitel": "1000 Tips & Tricks für Familie, Haushalt und Beruf",
+      "isbn": "3-8112-0654-0",
+      "cover_kacheln": "nicht belegt",
+      "inhalt_belegt": "Laut Antiquariatsangebot Hardcover",
+      "passt": "„1000“ im Titel, gesammelte Tipps, richtige Zeit",
+      "passt_nicht": "Hardcover; Haushalt und Beruf statt Basteln oder Überleben; keine Reihe belegt; Bildanteil unbekannt",
+      "cover_suchlink": "https://www.booklooker.de/B%C3%BCcher/Angebote/isbn=3811206540",
+      "belege": [
+        "https://www.abebooks.co.uk/9783811206540/1000-Tips-Tricks-Familie-Haushalt-3811206540/plp"
+      ]
+    },
+    {
+      "reihe": "Alles, was ein Mann können muss (Oliver Kuhn)",
+      "verlag": "Knaur",
+      "jahre": "2013 (Taschenbuch); frühere Ausgabe nicht belegt",
+      "beispieltitel": "Alles, was ein Mann können muss",
+      "isbn": "nicht geprüft",
+      "cover_kacheln": "nicht belegt",
+      "inhalt_belegt": "Illustrationen von Gisela Rüger; Themen von Notfall-Techniken und Herzmassage bis Jagen und Kochen (eBay-Auszug)",
+      "passt": "Gesammeltes Wissen fürs Leben, bebildert, für Erwachsene",
+      "passt_nicht": "Zu spät; Einzelband; Bildanteil und Format nicht belegt",
+      "cover_suchlink": "https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Alles+was+ein+Mann+k%C3%B6nnen+muss",
+      "belege": [
+        "https://www.ebay.de/p/165774087"
+      ]
+    }
+  ],
+  "ohne_treffer_gesucht": [
+    "Dosentelefon + Feuer ohne Feuerzeug/Streichhölzer + Toilette/Latrine (mehrere Fassungen): kein Buch, das alle Themen zusammen hat",
+    "„1000 Dinge“-Buchreihe mit Themenbänden: nur Zeichen- und Suchbücher (Pautner/Bassermann 2018, 1000-Dinge-Suchspaßbuch)",
+    "„Gewusst wie“, „Clever“/„Pfiffig“, „Das große Buch der Tipps und Tricks“, Bassermann „Schritt für Schritt“, Falken-Raster-Cover: nichts Passendes",
+    "Reader's Digest „How to Do Just About Anything“: keine deutsche Ausgabe belegt (eBay-Titel nur Übersetzung des Verkäufers)",
+    "„Handbook of Forgotten Skills“ und „Unbored“: nur auf Englisch",
+    "Weldon Owen / Outdoor Life Survival-Handbücher auf Deutsch: nicht gefunden"
+  ],
+  "grenzen": "WebFetch gesperrt für lovelybooks.de, bookbot.de und makezine.com; curl erreicht weder eBay, ZVAB, booklooker, DNB, Open Library noch die Amazon-Coverbilder. Deshalb wurde kein Cover selbst gesehen, und „Kacheln“ ist bei keinem Treffer belegt."
+}

@@ -181,12 +181,18 @@ function listeText(plan, strom) {
 }
 
 export async function zeige(el) {
-  const gs = setupGeraete();
+  const echt = setupGeraete();
+  const beispiel = !echt.length;
+  // Ohne Setup: neutrales Beispiel nur für den Ton-Weg (keine erfundenen Stromdaten)
+  const gs = beispiel ? [
+    { id: 'bsp-pult', art: 'mischpult', modell: 'Mischpult' },
+    { id: 'bsp-gesang', art: 'gesangseffekt', modell: 'Gesangs-Effekt' },
+    { id: 'bsp-synth', art: 'synthesizer', modell: 'Synthesizer' },
+  ] : echt;
   let boxD = null;
   if (Z.box) { try { const b = await lade('boxen'); boxD = b.geraete.find((x) => x.id === Z.box) || null; } catch { /* ohne Box */ } }
   const plan = tonPlan(gs, boxD);
-  const strom = stromPlan(gs, boxD);
-  const beispiel = !gs.length;
+  const strom = beispiel ? [] : stromPlan(gs, boxD);
   el.innerHTML = `<h2>Signalweg</h2>
     <p class="unter">${beispiel ? 'Beispiel – mit Geräten im Setup zeichnet die App deinen Aufbau.' : 'Dein Aufbau: Ton und Strom getrennt, Kabelarten an den Linien.'}</p>
     ${plan.mischer.length > 1 ? `<div class="karte"><h4 style="margin-top:0">Hauptmischpult</h4><div class="chips">${plan.mischer.map((g) => `<button type="button" class="chip" data-haupt="${esc(g.id)}" aria-pressed="${plan.haupt === g}">${esc(g.modell)}</button>`).join('')}</div>

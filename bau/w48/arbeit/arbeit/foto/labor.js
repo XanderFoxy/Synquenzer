@@ -1076,7 +1076,7 @@ export function tonPruefung(vor, nach) {
 const modul = (name, stufe, arten, aktiv, rendere, rand, braucht = []) => ({ name, stufe, arten, aktiv, rendere, rand, braucht });
 /** StufenModul[] für gl.js (registriereStufen). */
 export const STUFEN = Object.freeze([
-  modul('labor-mehrband', STUFE.DETAILS, [ART.MEHRBAND], (s, probe) => { const r = mbStufen(MB(s), zeigtProbe(probe, s) ? 1 : 0); return r.n > 0 || r.mit5; }, rendereMehrband, randMehrband, ['haut', 'gesichter']),
+  modul('labor-mehrband', STUFE.DETAILS, [ART.MEHRBAND], (s, probe) => { const r = mbStufen(MB(s), zeigtProbe(probe, s) ? 1 : 0); return r.n > 0 || r.mit5 || r.mitI; }, rendereMehrband, randMehrband, ['haut', 'gesichter']),
   modul('labor-plastik', STUFE.PLASTIK, [ART.PLASTIK], (s, probe) => plAktiv(PL(s)) || zeigtProbe(probe, s), renderePlastik, randPlastik, ['haut', 'gesichter']),
   modul('labor-bereich', STUFE.BEREICH, [ART.BEREICH], (s, probe) => Array.isArray(s.params?.ziel) && (beKorr(BE(s)) || zeigtProbe(probe, s)), rendereBereich, randBereich),
   modul('labor-haarfarbe', STUFE.HAARFARBE, [ART.HAARFARBE], (s, probe) => !!s.maske && (zahl(HF(s).staerke, 80) > 0 || zeigtProbe(probe, s)), rendereHaar, () => 0),

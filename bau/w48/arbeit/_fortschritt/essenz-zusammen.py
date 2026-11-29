@@ -84,7 +84,7 @@ for bid in ids:
 # fehlende Nicht-Ab-18-Bereiche?
 alle = sorted(os.path.splitext(f)[0] for f in os.listdir(DATEN) if f.endswith('.json') and not f.startswith('_'))
 for bid in alle:
-    if bid.startswith('ab18') or 'erotik' in bid or bid == 'buecher-index':
+    if bid.startswith('ab18') or 'erotik' in bid or bid in ('buecher-index', 'filme-horror'):  # filme-horror wird beim Bau an filme-doku angehängt
         continue
     if bid not in wahl:
         fehler.append(f'{bid}: Bereich ohne Essenz')
