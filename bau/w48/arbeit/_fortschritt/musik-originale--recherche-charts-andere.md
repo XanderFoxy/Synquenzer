@@ -43,3 +43,6 @@ Bauordner: scratchpad/arbeit/musik/charts-andere-bau/
 - hand.py fertig: 81 Handkorrekturen je nr (Cover/Remix/Vorlage, Album, Art), alle Titel geprueft
 ## Nächster Schritt
 - baue_json.py schreiben (60er/70er aus teil6070.json + 2000-2026 aus tabelle.json + texte/hg_*.txt + hand.py), nach Runde 4 laufen lassen
+- baue_json.py fertig + Probelauf OK: daten/charts-andere.json (679 Lieder: 278 aus 60er/70er + 401 neu), pruef.json = Auffaelligkeiten
+## Nächster Schritt
+- nach Runde 4 (Albumjahre, 4 US-Artikel): tabelle.py + baue_json.py neu, Albumjahre pruefen, JSON-Pruefung, Bericht

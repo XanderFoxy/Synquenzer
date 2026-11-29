@@ -15,9 +15,10 @@ TX = {}
 for fn in sorted(glob.glob('texte/hg_[A-Z].txt')):
     for z in open(fn, encoding='utf-8'):
         if '|' in z:
-            k, v = z.rstrip('\n').split('|', 1); TX[k.strip()] = v.strip()
+            k, v = z.rstrip('\n').split('|', 1); TX[k.strip().replace('’', "'")] = v.strip()
 def text_fuer(r):
-    return TX.get(f"{r['titel']}@{r['jahr']}") or TX.get(r['titel'])
+    t = r['titel'].replace('’', "'")
+    return TX.get(f"{t}@{r['jahr']}") or TX.get(t)
 def such(term):
     term = term.replace('’', "'").replace('…', ' ').replace('‘', "'")
     return 'https://music.apple.com/de/search?term=' + urllib.parse.quote(re.sub(r'\s+', ' ', term).strip())
