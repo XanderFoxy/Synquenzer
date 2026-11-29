@@ -1,0 +1,45 @@
+{
+"land": "Mosambik", "iso2": "MZ",
+"referenz": {
+ "name_des_gerichts": "Maniokblätter in Kokos-Erdnuss-Sauce",
+ "schon_vorhanden": true,
+ "warum": "Die Wikipedia-Liste der Nationalgerichte führt für Mosambik kein Gericht. Der Artikel ‚Mozambican cuisine‘ nennt Matapa eines der bekanntesten Gerichte des Landes; als ‚eines der Nationalgerichte‘ bezeichnet er außerdem das Curry (caril), das deshalb neu dazukommt. International am bekanntesten ist Piri-Piri-Hähnchen, dessen Herkunft aber umstritten ist.",
+ "q": ["Mozambican cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Mozambican_cuisine"]
+},
+"korrekturen": [],
+"weltberuehmt_vorhandene": [],
+"neue_gerichte": [
+{
+ "name": "Garnelen-Curry mit Kokosmilch",
+ "original": "Caril de camarão",
+ "kurz": "Garnelen in einer Sauce aus Tomaten, Zwiebeln, Knoblauch, Kokosmilch und Currygewürz, mit Piri-Piri geschärft und mit Reis gegessen – Mosambiks Küstenklassiker.",
+ "herkunft": "Laut Wikipedia gilt ‚Caril‘ (Curry) als eines der Nationalgerichte Mosambiks. Gemeint ist eine lose Familie von Gerichten aus Garnelen, Fisch, Fleisch oder Gemüse in Sauce, die nicht unbedingt Currypulver enthalten muss. Der Einfluss kam über den Handel im Indischen Ozean und aus Goa, das wie Mosambik portugiesische Kolonie war; Goa brachte die Verbindung von Curry und Kokos mit. Im Süden wird das Curry oft mit gemahlenen Erdnüssen gebunden.",
+ "urrezept": "Aus Tomaten, Zwiebeln, Knoblauch und Piri-Piri wird in Öl ein Refogado (Grundansatz) geschmort, mit Currygewürz und Kokosmilch aufgegossen; die Garnelen garen darin nur kurz.",
+ "heute": "In Maputo und an der ganzen Küste, mit großen Garnelen aus dem Indischen Ozean; dazu Reis oder Xima (Maisbrei).",
+ "echt_tipps": ["Garnelen mit Schale garen gibt mehr Geschmack", "Refogado lange schmoren, bis die Tomaten zerfallen", "Garnelen erst ganz am Ende zugeben – 4 Minuten reichen", "Mit Piri-Piri-Sauce und Limette servieren"],
+ "bv": [],
+ "z": ["800|g|große Garnelen (roh)", "1|Stk|Zitrone", "1|TL|Salz", "3|EL|Öl", "2|Stk|Zwiebeln", "4|Zehen|Knoblauch", "4|Stk|Tomaten", "1|EL|Currypulver", "1|Stk|Piri-Piri- oder Vogelaugenchili", "400|ml|Kokosmilch", "1|Bund|Koriander", "300|g|Reis"],
+ "portionen": 4,
+ "schritte": ["Garnelen mit Zitronensaft und Salz mischen und kühl stellen.", "Zwiebeln und Knoblauch hacken und im Öl 6 Minuten weich dünsten.", "Gehackte Tomaten, Currypulver und Chili zugeben und 10–15 Minuten zu einer dicken Sauce (refogado) schmoren.", "Kokosmilch angießen und 5 Minuten köcheln.", "Garnelen zugeben und 4–5 Minuten garen, bis sie rosa sind; abschmecken.", "Mit gehacktem Koriander bestreuen und mit Reis servieren."],
+ "zeit_min": 45, "schwierigkeit": "leicht",
+ "q": ["Mozambican cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Mozambican_cuisine"],
+ "wb": false, "wbg": "Curry ist weltbekannt, die mosambikanische Fassung aber außerhalb des südlichen Afrikas und Portugals kaum."
+},
+{
+ "name": "Piri-Piri-Hähnchen",
+ "original": "Frango à piri-piri (Frango grelhado piri-piri)",
+ "kurz": "Hähnchen, aufgeschnitten und flach in einer Marinade aus scharfen Piri-Piri-Chilis, Knoblauch, Zitrone und Öl gegrillt – das scharfe Grillhuhn, das von Mosambik und Angola aus die Welt eroberte.",
+ "herkunft": "Piri-Piri ist eine kleine, sehr scharfe Chili; das Wort stammt laut Wikipedia aus dem Ronga, einer Sprache Südmosambiks, wo die Portugiesen die Sorte aus der Malagueta-Chili entwickelten. Wo die Sauce zuerst gemischt wurde, lässt sich nach Wikipedia nicht sicher sagen – nur, dass sie innerhalb des portugiesischen Kolonialreichs entstand; Angola und Mosambik gelten beide als Heimat des gegrillten Hähnchens. Von Portugal und dem südlichen Afrika aus verbreitete es sich weltweit, besonders über eine südafrikanische Restaurantkette in Großbritannien und vielen anderen Ländern.",
+ "urrezept": "Ein Hähnchen wird am Rücken aufgeschnitten, flach gedrückt und mit einer Paste aus zerstoßenen Piri-Piri-Chilis, Knoblauch, Zitronensaft, Salz und Öl mariniert, dann über Holzkohle gegrillt und dabei immer wieder mit Marinade bestrichen.",
+ "heute": "An Grillständen in Maputo und Luanda, in Portugal (vor allem an der Algarve) und weltweit in Restaurants und als Fertigsauce im Supermarkt.",
+ "echt_tipps": ["Hähnchen flach aufschneiden (Spatchcock), dann gart es gleichmäßig", "Mindestens 4 Stunden marinieren", "Über mäßiger Glut grillen und oft bestreichen", "Restliche Marinade aufkochen und als Sauce dazu reichen"],
+ "bv": ["Algarve (Portugal)|Region, in der Frango piri-piri seit Jahrzehnten ein beliebtes Grillgericht ist."],
+ "z": ["1|Stk|Hähnchen (ca. 1,4 kg)", "6|Stk|frische rote Piri-Piri- oder Vogelaugenchilis", "6|Zehen|Knoblauch", "2|Stk|Zitronen", "80|ml|Olivenöl", "1|EL|Paprikapulver", "1|TL|Salz", "2|Blatt|Lorbeer", "1|EL|Weißweinessig"],
+ "portionen": 4,
+ "schritte": ["Hähnchen mit einer Geflügelschere am Rücken aufschneiden, flach drücken und die Haut mehrmals einritzen.", "Chilis, Knoblauch, Saft der Zitronen, Öl, Paprika, Salz, zerkrümelte Lorbeerblätter und Essig fein pürieren.", "Die Hälfte der Paste rundum einreiben, zugedeckt mindestens 4 Stunden, besser über Nacht, kühl marinieren.", "Grill vorbereiten (mittlere Glut). Hähnchen mit der Hautseite nach oben auflegen und 40–50 Minuten grillen, dabei oft wenden und mit Marinade bestreichen, bis der Saft klar ist.", "Restliche Paste in einem kleinen Topf 2 Minuten aufkochen und als Sauce zum zerteilten Hähnchen reichen."],
+ "zeit_min": 75, "schwierigkeit": "mittel",
+ "q": ["Piri piri – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Piri_piri", "Angolan cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Angolan_cuisine"],
+ "wb": true, "wbg": "Unter dem Namen Piri-Piri/Peri-Peri auf mehreren Kontinenten bekannt; in vielen Ländern in Ketten- und Grillrestaurants (nicht nur in Lokalen mit Landesküche) und als Fertigsauce im Supermarkt erhältlich."
+}
+]
+}

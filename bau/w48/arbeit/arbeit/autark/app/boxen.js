@@ -33,7 +33,7 @@ function passtFilter(b, i) {
   if (f.xlr && !i.xlr) return false;
   if (f.laut === 'strasse' && !(i.strasse === 'reicht' || i.strasse === 'reicht_aber')) return false;
   if (f.laut === 'knapp' && i.strasse === 'nicht') return false;
-  if (f.preis && f.preis < 1200 && (!i.preis || i.preis[0] > f.preis)) return false;
+  if (f.preis && (!i.preis || i.preis[0] > f.preis)) return false;
   return true;
 }
 

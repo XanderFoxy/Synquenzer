@@ -325,7 +325,8 @@ def baue(r, info):
         f += jahrzehnt(x['jahr']) + chart_tags(c)
         ma = x.get('mitautoren')
         mitautoren = (', '.join(ma) if ma else 'laut Quelle allein von Bohlen') if ma is not None else None
-        plak = {'t': 'nicht einzeln geprüft', 'ton': 'gelb'} if x.get('sicherheit') == 'aus_wissen' else None
+        plak = ({'t': 'nicht einzeln geprüft', 'ton': 'gelb'} if x.get('sicherheit') == 'aus_wissen' else
+                {'t': 'unsicher', 'ton': 'gelb'} if x.get('sicherheit') == 'unsicher' else None)  # 29.11. Prüfung
         d = zeilen(('Bohlens Rolle', ', '.join(rollen)), ('Mitautoren', mitautoren), ('Art', typ if not alb else x.get('albumtyp')),
                    ('Album', x.get('album')), ('Umfang', x.get('umfang') and 'Bohlen-Anteil: ' + x['umfang']),
                    ('Charts DE', charts_text(c, cd.get('wochen'))), ('Hinweis', x.get('hinweis')))

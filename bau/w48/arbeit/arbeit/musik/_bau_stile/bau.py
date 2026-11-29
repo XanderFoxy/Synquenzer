@@ -136,7 +136,7 @@ ausgabe = {
     'bereich': 'Stammbaum der Popmusik-Stile (etwa 1895 bis 2026)',
     'stand': '2026-11-29',
     'hinweise': [
-        'Eigene Kurzbeschreibungen; keine Texte von anderen Seiten übernommen. Die Quellen sind Wikipedia-Artikel zum Weiterlesen.',
+        'Eigene Kurzbeschreibungen; keine Texte von anderen Seiten übernommen. Die Quellen sind Wikipedia-Artikel zum Weiterlesen (Titel am 29.11.2026 über die Wikipedia-Schnittstelle auf Existenz geprüft).',
         'Stile haben fließende Grenzen. Jahr und Ort von „entstanden“ sind Näherungen für den Zeitpunkt, an dem der Stil als eigene Richtung erkennbar wurde; Vorläufer können älter sein.',
         'wurzeln = Stile, aus denen ein Stil hervorging; weiterentwicklung = Stile, die ihn als Wurzel nennen (automatisch als Umkehrung berechnet, daher immer konsistent).',
         'jahr bei wegbereiter und typische_hits = Erscheinungsjahr des Liedes. Steht das Lied auch in einer der Chart-Dateien, verweisen chart_id, chart_datei, chart_land und chart_jahr (Jahr des Chart-Eintrags) darauf.',
