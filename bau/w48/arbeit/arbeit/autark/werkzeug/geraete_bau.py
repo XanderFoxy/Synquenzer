@@ -76,7 +76,7 @@ out = {
     "felder": {
         "polaritaet": "mitte_plus | mitte_minus | usb (USB-Buchse, keine Hohlbuchse) | intern (Netzteil im Gerät, Netzkabel) | null (nicht belegt)",
         "polaritaet_sicherheit": "sicher | wahrscheinlich | unsicher; Begründung in polaritaet_beleg",
-        "usb_versorgbar": "ja (direkt USB) | mit_pd_trigger (USB-C-PD-Ladegerät + Trigger-Kabel) | mit_step_up (auch USB-A-Step-up reicht) | nein; Weg in usb_weg",
+        "usb_versorgbar": "ja (direkt per USB) | mit_pd_trigger (empfohlen: USB-C-PD-Ladegerät mit passender Stufe + Trigger-Kabel; ein Step-up nur, wo usb_weg ihn als Notlösung nennt) | mit_step_up (ein Step-up-Kabel an USB-A genügt) | nein (nicht per USB); genauer Weg in usb_weg",
         "spannung_v / strom_a / leistung_w": "Netzteil-Nennwerte bzw. Verbrauch laut Quelle; null = nicht belegt",
         "bild": "nur frei lizenzierte Bilder (über en.wikipedia.org/w/api.php geprüft), sonst null",
     },

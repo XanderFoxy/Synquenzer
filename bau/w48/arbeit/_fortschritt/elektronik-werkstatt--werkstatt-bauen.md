@@ -27,3 +27,6 @@ Ordner App: arbeit/elektronik/app/  · Bau-Skripte: arbeit/elektronik/bau/ (nich
 - Test-Bausteine: bau/test-gemein.cjs (Server, Fehler, Tippflächen), bau/test-alle-uebungen.cjs (alle 64 Übungsteile rendern: OK, keine Fehler; Prüfbericht bau/pruef/alle-uebungen.txt)
 - Fix: Chip-Pins Tippfläche größer (sp bis 42/46, volle Höhe)
 - Nächster: bau/test.cjs (Ansichten 3 Viewports, Lektion 1 + Quiz, Löser je Engine, Assistent alle Bäume, offline)
+- bau/test-loeser.cjs: löst ALLE 64 Übungsteile bis „Geschafft“ (Labor: kreis+ohm gezielt, Rest Regler/Knöpfe bewegt) -> alles OK
+- Fixes: CSS .ring traf auch Widerstands-Ringe (jetzt svg.ring); unsichtbares „Sicherung defekt“-Schild fing Tipps auf Ω ab (pointer-events none für .glow/.pk/.sich/text); Multimeter hochkant kleiner (31vh)
+- Nächster: Fallback-dispatch-Zähler im Löser, test-ansichten.cjs (3 Viewports, Bilder, Tippflächen), Assistent alle Bäume, offline

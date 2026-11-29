@@ -46,7 +46,7 @@
     "Symbol neben der Buchse oder auf dem Original-Netzteil: Zeigt der Punkt in der Mitte zum „+“, ist die Mitte plus; zeigt er zum „−“, ist sie minus.",
     "Multimeter auf „DC 20 V“ stellen, Kabel ans Ladegerät stecken, rote Spitze in das Loch des Steckers, schwarze außen an die Hülse.",
     "Zeigt es +9 V/+12 V: Mitte plus. Zeigt es −9 V/−12 V: Mitte minus.",
-    "Effektpedale (Boss, Zoom, EHX, TC-Helicon) sind fast immer Mitte −, viele Synthesizer (Korg volca, Arturia, Yamaha reface) Mitte + – trotzdem jedes Mal prüfen.",
+    "Effektpedale und Gesangseffekte sind fast immer Mitte −, viele kleine Synthesizer und Keyboards Mitte + – trotzdem jedes Mal prüfen.",
     "Steht nirgends etwas: als „unsicher“ behandeln und messen.",
     "Bei Kabeln mit USB-C-Trigger zeigt das Multimeter erst etwas, wenn das Kabel an einem PD-Ladegerät steckt."
    ],
@@ -60,8 +60,8 @@
     "5,5 x 2,1 mm: am häufigsten (Pedale, viele Synths).",
     "5,5 x 2,5 mm: sieht gleich aus, aber ein 2,1er-Stecker wackelt darin; ein 2,5er-Stecker passt nicht in eine 2,1er-Buchse.",
     "3,5 x 1,35 mm: kleine Geräte.",
-    "4,8 x 1,7 mm: laut Händler beim Korg-Netzteil KA-350 (volca, minilogue).",
-    "Federnde myVolts-Tips passen in 2,1 und 2,5 mm.",
+    "4,8 x 1,7 mm: laut Händler bei einigen 9-V-Synth-Netzteilen – vorher nachmessen.",
+    "Manche Wechsel-Tips mit federndem Innenkontakt passen in 2,1 und 2,5 mm.",
     "Stecker-Adapter ändern nur die Größe, nie Spannung oder Polarität."
    ],
    "quelle": "Händlerangaben (Thomann zum KA-350 und PSU-3c)"
@@ -74,7 +74,7 @@
     "Für ein 12-V-Kabel muss „12V“ dort stehen – viele Geräte haben nur 5/9/15/20 V.",
     "Ein Bereich wie „PPS 3,3–11 V“ ersetzt die feste 12-V-Stufe nicht.",
     "9 V hat fast jedes USB-C-Ladegerät ab 18–20 W.",
-    "Die Ampere hinter der Stufe müssen zum Gerät passen (z. B. EssenceFM 12 V ≥ 2 A, RØDECaster 15 V ≥ 2 A).",
+    "Die Ampere hinter der Stufe müssen zum Gerät passen (z. B. 12-V-Synth mit 2 A: „12V⎓3A“ reicht; Podcast-Mischpult mit 15 V / 2 A: „15V⎓3A“ reicht).",
     "Bei Mehrport-Geräten gelten die Werte oft nur für einen Port allein."
    ],
    "quelle": "eigene Kabel-Prüfung (28.11.2026)"
@@ -124,9 +124,9 @@
    "titel": "USB-Bus-Strom: die einfachste Lösung",
    "kurz": "Geräte mit „USB bus power“ laufen direkt an jeder Powerbank oder jedem USB-Ladegerät mit 5 V.",
    "punkte": [
-    "Den nötigen Strom beachten: 0,5 A (Roland Boutique, AIRA Compact) bis 1,8 A (GAIA 2).",
+    "Den nötigen Strom beachten: kleine Geräte brauchen oft 0,5 A, größere Synths mit USB-Strom bis knapp 2 A.",
     "Ein iPhone liefert nur wenig Strom: Mischpulte und Interfaces brauchen am iPhone oft eine eigene Stromquelle (z. B. USB-C-Hub mit Ladeanschluss).",
-    "Manche Geräte (z. B. GAIA 2) gehen nur an USB-C, nicht an USB-A."
+    "Manche Geräte laufen nur an USB-C mit genug Strom, nicht an einem alten USB-A-Port."
    ],
    "quelle": "Herstellerangaben Roland/Yamaha"
   },
@@ -152,7 +152,7 @@
     "Erst Stromkabel ans Gerät, dann an die Quelle; Lautstärke vorher runter.",
     "Heiße Kabel oder Wandler sofort abziehen – sie sind überlastet.",
     "Powerbanks nicht in praller Sonne oder im heißen Auto lassen; aufgeblähte Akkus nicht mehr benutzen.",
-    "Original-Netzteile behalten: Herstellergarantie gilt oft nur mit ihnen (z. B. Kodamo)."
+    "Original-Netzteile behalten: Bei manchen Herstellern gilt die Garantie nur mit ihnen."
    ],
    "quelle": "allgemein bekannt; Kodamo-Handbuch (Garantie)"
   }

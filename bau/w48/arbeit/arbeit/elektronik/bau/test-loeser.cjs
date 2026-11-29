@@ -6,9 +6,10 @@ const klick = async (p, sel, opt = {}) => {
   const l = p.locator(sel).first();
   await l.waitFor({ state: 'visible', timeout: opt.timeout ?? 3000 });
   await l.evaluate((e) => e.scrollIntoView({ block: 'center' }));
-  try { await l.click({ timeout: 1500 }); } catch (e) { if (opt.streng) throw e; await l.dispatchEvent('click'); return 'dispatch'; }
+  try { await l.click({ timeout: 1500 }); } catch (e) { if (opt.streng) throw e; NOT.push(sel + ' :: ' + (String(e.message).match(/<[^\n]*intercepts pointer events/) || ['?'])[0].slice(0, 160)); await l.dispatchEvent('click'); return 'dispatch'; }
   return 'ok';
 };
+const NOT = [];
 const da = async (p, sel) => (await p.locator(sel).count()) > 0;
 
 const LOESER = {
@@ -125,6 +126,7 @@ async function labor(p, t) {
           if (t.e === 'labor') info = await labor(p, t);
           else await LOESER[t.e](p, t);
           if (t.e !== 'labor' || /gezielt/.test(info)) await p.waitForSelector('#ub .geschafft', { timeout: 3000 });
+          if (NOT.length) { bericht.push('  NOTKLICK: ' + NOT.join(' || ')); NOT.length = 0; }
           bericht.push(`OK   ${l.nr} ${l.id} T${k + 1} ${t.e}${t.preset ? ':' + t.preset : ''} ${info}`);
         } catch (e) {
           bericht.push(`FAIL ${l.nr} ${l.id} T${k + 1} ${t.e}${t.preset ? ':' + t.preset : ''} ${info} ${String(e.message).split('\n')[0]}`);

@@ -15,3 +15,4 @@ Nächster Schritt: produkte.json bauen (werkzeug/produkte_bau.py); Bilder laufen
 - 13:05 Interne Dateiverweise in Quellen ersetzt (geraete/produkte), wissen.json 12 Einträge (neu: welcher_weg). Wartet nur noch auf Bilder.
 - 13:12 Bilder: Wikipedia-API drosselt die IP stark (429 fast immer). Alter Lauf beendet; Plan-Stichwörter verschärft (falsche Treffer wie Circuit Mono Station, Generationen). Neues Skript werkzeug/bilder2.py: 50 Titel je Anfrage, Zwischenspeichern nach jeder Runde.
 - werkzeug/pruefen.py geschrieben (Aufbau, Pflichtgeräte, ASINs, Links, Querverweise). bilder2 läuft (Log roh/bilder2_log.txt), 9 Bilder schon in roh/bilder.json.
+- wissen.json markenneutral gemacht (Marken nur noch in quelle). Bauen: python3 -I werkzeug/{geraete_bau.py daten | produkte_bau.py daten/produkte.json | wissen_bau.py daten/wissen.json}; prüfen: werkzeug/pruefen.py daten -> OK. Offen: nur Bilder (bilder2 läuft), danach geraete_bau + pruefen erneut.

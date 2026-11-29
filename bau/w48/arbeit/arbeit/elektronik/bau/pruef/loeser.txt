@@ -1,12 +1,73 @@
+OK   1 sicherheit-zuerst T1 platine 
+OK   2 stromkreis T1 labor:kreis gezielt
+OK   3 spannung T1 sortieren 
+OK   3 spannung T2 karten 
+OK   4 strom T1 labor:strom bewegt regler=1 knoepfe=3
+OK   5 widerstand T1 labor:draht bewegt regler=2 knoepfe=3
 OK   6 ohmsches-gesetz T1 labor:ohm gezielt lampe=1.00
 OK   6 ohmsches-gesetz T2 rechnen 
+OK   7 leistung T1 labor:leistung bewegt regler=2 knoepfe=3
+OK   8 reihenschaltung T1 labor:reihe bewegt regler=0 knoepfe=8
+OK   9 parallelschaltung T1 labor:parallel bewegt regler=4 knoepfe=5
+OK   10 spannungsteiler T1 labor:teiler bewegt regler=1 knoepfe=0
+OK   10 spannungsteiler T2 rechnen 
+OK   11 kurzschluss-unterbrechung T1 messen 
+OK   12 gleich-wechselstrom T1 labor:acdc bewegt regler=1 knoepfe=2
+OK   12 gleich-wechselstrom T2 karten 
 OK   13 widerstand-farbcode T1 farbcode 
+OK   14 smd-codes T1 karten 
+OK   15 kondensator T1 labor:rc bewegt regler=2 knoepfe=2
+OK   15 kondensator T2 karten 
+OK   16 elko-polung T1 labor:elko bewegt regler=0 knoepfe=2
+OK   16 elko-polung T2 karten 
+OK   17 diode T1 multimeter 
+OK   18 led T1 labor:led bewegt regler=1 knoepfe=10
+OK   19 transistor T1 labor:transistor bewegt regler=1 knoepfe=2
+OK   19 transistor T2 karten 
+OK   20 spannungsregler T1 labor:linreg bewegt regler=2 knoepfe=0
 OK   21 ic T1 chip 
 OK   21 ic T2 karten 
-FAIL 30 multimeter-kennenlernen T1 multimeter  locator.click: Timeout 1500ms exceeded.
+OK   22 quarz T1 labor:quarz bewegt regler=0 knoepfe=2
+OK   23 spule T1 labor:spule bewegt regler=0 knoepfe=2
+OK   24 trafo T1 labor:trafo bewegt regler=2 knoepfe=2
+OK   25 sicherung T1 karten 
+OK   25 sicherung T2 karten 
+OK   26 relais T1 labor:relais bewegt regler=0 knoepfe=2
+OK   27 schalter-taster-poti T1 labor:taste bewegt regler=0 knoepfe=5
+OK   27 schalter-taster-poti T2 karten 
+OK   28 schaltplan-lesen T1 paare 
+OK   28 schaltplan-lesen T2 paare 
+OK   28 schaltplan-lesen T3 netz 
+OK   29 serviceunterlagen-datenblatt T1 karten 
+OK   29 serviceunterlagen-datenblatt T2 paare 
+OK   30 multimeter-kennenlernen T1 multimeter 
+OK   31 spannung-messen T1 multimeter 
+OK   32 widerstand-durchgang-diodentest T1 messen 
+OK   32 widerstand-durchgang-diodentest T2 karten 
+OK   33 strom-messen T1 multimeter 
+OK   34 esd-schutz T1 platine 
+OK   35 arbeitsplatz-werkzeug T1 paare 
+OK   35 arbeitsplatz-werkzeug T2 sortieren 
+OK   36 loeten T1 loeten 
+OK   37 entloeten T1 sortieren 
+OK   37 entloeten T2 karten 
 OK   38 platinen-leiterbahnen T1 messen 
 OK   38 platinen-leiterbahnen T2 sortieren 
-Gespeichert: 6 Lektionen mit Eintrag, Abzeichen: sicher,ring
+OK   39 flachbandkabel-folienleiter T1 sortieren 
+OK   39 flachbandkabel-folienleiter T2 karten 
+OK   40 steckverbinder-kontakte T1 paare 
+OK   40 steckverbinder-kontakte T2 sortieren 
+OK   41 netzteile-verstehen T1 karten 
+OK   41 netzteile-verstehen T2 platine 
+OK   42 fehlersuche-systematisch T1 fall 
+OK   43 alterungsfehler T1 platine 
+OK   44 displays-verstehen T1 karten 
+OK   45 ersatzteile-finden T1 karten 
+OK   45 ersatzteile-finden T2 karten 
+OK   46 nachbauen-emulieren T1 baum 
+OK   47 reparatur-abschliessen T1 karten 
+OK   47 reparatur-abschliessen T2 labor:labornetzteil bewegt regler=1 knoepfe=1
+Gespeichert: 47 Lektionen mit Eintrag, Abzeichen: sicher,ring,loet,jagd
 
 FEHLER:
 [loeser] console.warning: Service Worker registration blocked by Playwright

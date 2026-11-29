@@ -553,6 +553,52 @@ void main(){ vec4 p = E(); vec3 c = max(p.rgb, 0.0); float l = F(Lt);
   float wm = 1.0 - pow(abs(2.0*ee - 1.0), 2.0), wh = smoothstep(0.78, 0.97, ee);
   q.yz *= max(1.0 + st*kF.w*(0.22*wm*(1.0 - smoothstep(0.08, 0.22, C))*(1.0 - 0.6*Hs) - 0.16*wh - (modus > 0 ? 0.22*(1.0 - Mo) : 0.0)), 0.0);
   aus = vec4(gamutOk(q, max(max(c.r, max(c.g, c.b)), KGR)), p.a); }`,
+  // ---------------- 7) Licht formen (1.0): Abwedeln und Nachbelichten auf einen Tipp – Licht folgt dem Motiv (kantengeführte
+  // Motiv-Maske), Formen und Struktur aus kantenerhaltenden Basen im BILDMASSSTAB (in Vorschau und Export gleich sichtbar),
+  // feine Details mit Halo-Klemme, Haut ruhig und etwas entsättigt, Haare/Stoff vom Hautschutz ausgenommen.
+  // Karte (einmal je Bild): Eingang (I, p, I², I·p) für den geführten Filter der Motiv-Maske (Führung = Helligkeit)
+  lfJ0: KOPF + `uniform sampler2D mk; void main(){ float I = E().r, p = M(mk); aus = vec4(I, p, I*I, I*p); }`,
+  lfJ2: KOPF + `uniform float eps; void main(){ vec4 m = E(); float v = max(m.b - m.r*m.r, 0.0), a = (m.a - m.r*m.g)/(v + eps); a = clamp(a, -40.0, 40.0); aus = vec4(a, m.g - a*m.r, 0.0, 1.0); }`,
+  // r = Basis 1,2 % (Struktur/Form), g = Basis 4 % (Licht), b = Halo-Bremse, a = Motiv-Maske kantengeführt
+  lfKarte: KOPF + `uniform sampler2D k2; uniform sampler2D k3; uniform sampler2D kj; uniform vec3 s; uniform int mitJ;
+void main(){ float l = E().r; float b2 = B(k2, s.x, l), b3 = B(k3, s.y, b2); float br = (1.0 - 0.6*smoothstep(0.7, 0.98, K(k2, s.x).r))*(1.0 - 0.5*smoothstep(0.7, 0.98, K(k3, s.y).r));
+  vec2 ab = K(kj, s.z).rg; float mo = mitJ == 1 ? clamp(ab.x*l + ab.y, 0.0, 1.0) : 0.5;
+  aus = vec4(b2, b3, br, mo); }`,
+  lichtform: KOPF + `uniform sampler2D Lt; uniform sampler2D k1; uniform sampler2D lf; uniform sampler2D mk; uniform sampler2D haut; uniform sampler2D mm;
+uniform int mitMk; uniform int mitHaut; uniform int mitLf; uniform int zeige;
+uniform float st; uniform float s1; uniform vec3 ev; uniform vec3 gD; uniform vec2 tau; uniform float satt; uniform float fuell; uniform float kurve; uniform float pv;
+uniform vec4 reg; uniform float seiten;
+void main(){ vec4 p = E(); vec3 c = max(p.rgb, 0.0); float l = F(Lt);
+  vec2 g = reg.xy + uv*reg.zw, d = (g - 0.5)*vec2(seiten, 1.0)/max(seiten, 1.0)*2.0; float vr = smoothstep(0.45, 1.15, length(d)/1.41421);
+  float Mo, Ak, Hs;
+  if (mitMk == 1){ vec4 m4 = texture(mk, uv); Mo = m4.r; Ak = m4.g; Hs = m4.b; }
+  else { vec2 dm = (g - vec2(0.5, 0.45))*vec2(seiten, 1.0)/max(seiten, 1.0)*2.0; Mo = 1.0 - smoothstep(0.15, 0.95, length(dm)); Ak = 0.0; Hs = 0.8*hautTon(c); }
+  if (mitHaut == 1) Hs = max(Hs, M(haut));
+  vec2 mn = F4(mm).rg; float span = max(mn.y - mn.x, 0.0);
+  { vec3 oh = zuOk(c); float Ch = length(oh.yz), hh = degrees(atan(oh.z, oh.y)); Hs *= smoothstep(0.012, 0.03, Ch)*smoothstep(8.0, 25.0, hh)*(1.0 - smoothstep(90.0, 110.0, hh)); }
+  Hs *= 1.0 - smoothstep(0.06, 0.14, span);          // Haare, Stoff, Wimpern: kräftige feine Struktur = keine Haut
+  vec4 q4 = mitLf == 1 ? F4(lf) : vec4(l, l, 1.0, Mo); float b2 = q4.r, b3 = q4.g, br = q4.b, mL = mitLf == 1 ? clamp(mix(q4.a, Mo, 0.25), 0.0, 1.0) : Mo;
+  if (zeige == 1){ aus = vec4(ansicht(c, mL, vec3(0.96, 0.68, 0.22)), 1.0); return; }
+  vec2 ab = K(k1, s1).rg; float b1 = ab.x*l + ab.y, a1 = 1.0 - 0.6*smoothstep(0.7, 0.98, ab.x);
+  // 1) Licht: Motiv-Mitten auf, Umgebung und Ränder ab (Lichter/Himmel geschont), Gegenlicht: Motiv-Tiefen auf (wie ein Aufheller)
+  float auf = smoothstep(0.10, 0.42, b3)*(1.0 - smoothstep(0.72, 0.93, b3)), hiS = 1.0 - 0.6*smoothstep(0.80, 0.97, b3);
+  float evx = st*(ev.x*mL*auf - ev.y*(1.0 - mL)*hiS - ev.z*vr*vr*(1.0 - 0.6*mL)*hiS + fuell*mL*(1.0 - smoothstep(0.30, 0.62, b3)));
+  float eL = kod1(lin1(l)*exp2(evx)), rr = clamp(eL/max(l, 0.02), 0.35, 1.6);
+  // 2) Formen und Struktur aus den kantenerhaltenden Basen: Lichtseite heller, Schattenseite tiefer (Haut: weich, aber geformt)
+  float wM = mix(0.6, 1.0, clamp(Mo, 0.0, 1.0));
+  float dF = (b2 - b3)*br, dS = (b1 - b2)*br*a1;
+  float e = eL + rr*st*wM*(gD.z*dF*(1.0 - 0.2*Hs) + gD.y*dS*(1.0 - 0.35*Hs));
+  // 3) feine Details (unter 0,35 % der kurzen Seite): entkernt unter der Rauschschwelle, Überschwinger auf das örtliche Min/Max
+  float dD = kern(l - b1, tau.x)*(1.0 + 0.6*Ak)*(1.0 - 0.8*Hs);
+  float dk = 0.002 + 0.08*span*(1.0 - 0.95*smoothstep(0.15, 0.45, span));
+  e += rr*(clamp(l + st*wM*gD.x*dD, mn.x - dk, mn.y + dk) - l);
+  // 4) sanfte S-Kurve (Tiefe, kein HDR-Look)
+  float ec = clamp(e, 0.0, 1.0), sk = 2.0*ec*(1.0 - ec)*(ec - pv); if (sk < 0.0) sk *= smoothstep(0.02, 0.16, ec); e += kurve*st*sk*(1.0 - 0.5*Hs);
+  // 5) Tonwert-Wächter (weich, monoton), dann Farbe: Helligkeit skaliert RGB, entsättigt (Haut etwas mehr, Lichter neutraler)
+  float e2 = toene(l, e), Y = max(dot(c, LW), 1e-7);
+  vec3 o = c*(lin1(e2)/Y), q = zuOk(o); float wh = smoothstep(0.80, 0.97, clamp(e2, 0.0, 1.0));
+  q.yz *= max(1.0 - st*(satt*(1.0 + 0.5*Hs) + 0.12*wh), 0.0);
+  aus = vec4(gamutOk(q, max(max(c.r, max(c.g, c.b)), KGR)), p.a); }`,
 };
 export const SHADER = Object.freeze(Object.fromEntries(Object.entries(FS).map(([k, v]) => ['labor-' + k, v])));
 const prog = (ctx, n) => ctx.programm('labor-' + n, FS[n]);
