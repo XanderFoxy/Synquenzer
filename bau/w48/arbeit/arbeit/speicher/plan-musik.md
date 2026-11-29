@@ -209,3 +209,90 @@ Laufender Scan geht beim Neuladen verloren (heute schon so – wäre ein eigener
 - Übernahme: `dbTun('readonly', s => s.getAll())` einmal hochladen.
 
 **Aufwand**: klein (≈ 0,5 Tag).
+
+---
+
+## 5. The Wall (`push/the-wall`: Ablage `index.html`, `werkstatt2/`, `werkstatt3/`, statische Ordner `projekt12/`, `gesang-vokale/`)
+
+`index.html` (Ablage) speichert nichts; `projekt12/` und `gesang-vokale/` sind feste Dateien auf dem Server
+(MP3/WAV, bis 70 MB) – keine Nutzerdaten, ziehen mit der Seite um.
+
+**Speicherorte**
+
+| Seite | Ort | Schlüssel / Store | Inhalt | Größe | Schreibrate |
+|---|---|---|---|---|---|
+| Werkstatt 2 | localStorage | `tw-gesang-werkstatt-2` | {v:1, `zg` (eigene Zieh-/Zuordnungs-Änderungen an Silben/Tönen), `hist`/`redo` (je bis 80 Schritte), `notiz`, `gesendet`, `ansicht`} | 10–300 KB | entprellt 400 ms nach jeder Bearbeitung (`sichernSpaeter`, Z. ≈ 298) |
+| Werkstatt 3 | IndexedDB `werkstatt3-verlauf` v1 | `meta` (keyPath `id`): Versionen ohne Audio (Name, Nr., Noten, Anker, Spitzen, Bericht, Einstellungen, Silben) | 20–200 KB je Version | je Bearbeitung (`sichern(v)`, verlauf.js:90) |
+| | | `audio` (Schlüssel = Versions-ID): **Float32-Audio jeder Version** (Original, Gereinigt, Auto-Durchlauf, jeder manuelle Zug), max. 20 Versionen (`MAX`) | **≈ 11 MB je Minute** (48 kHz, mono, 32 bit) → eine 4-Minuten-Spur ≈ 45 MB je Version, voll ≈ 0,9 GB | je Bearbeitung |
+| | | `zustand` (`vorne`) | welche Version vorne liegt | Bytes | bei jedem Wechsel |
+| | localStorage | `w3-einst` | BPM, Taktart, Versatz, Raster, Skala, Grundton, Stärken, Reinigungs-Schalter | < 1 KB | bei Einstellungsänderung |
+| | | `w3-thema` | Farbthema | Bytes | selten |
+| | | `ton-post-code` | **Zugangscode der Ton-Post** (gemeinsam mit `ton-post/`, gleicher Ursprung) | Bytes | einmal |
+| | Cache API | `synq-g9-asr-v1` | Sprachmodell (Whisper base), **gemeinsam mit dem Synquenzer** | ≈ 95 MB (WASM) / ≈ 125 MB (WebGPU) | einmalig |
+| | Supabase (schon da) | Edge-Functions `ton-ticket`/`ton-fertig`, Bucket `ton-eingang` (senden.js:24) | Gesang privat an Claude senden, in 16-MiB-Teilen, fortsetzbar | – | auf Tipp |
+| | Datei-Ausgabe | Download (io.js:277) | WAV/Export | – | auf Tipp |
+
+**Unverzichtbar**: Werkstatt 2 `zg` + `notiz` (+ `hist`); Werkstatt 3 die Versions-Metadaten (`meta`) und
+mindestens Audio von „Original“ und der vordersten/neuesten Version; `w3-einst`. Verzichtbar: Zwischen-Versionen-
+Audio (aus Original + Metadaten nicht immer exakt nachrechenbar → ehrlich als „nur auf diesem Gerät“ kennzeichnen
+oder wahlweise hochladen), Thema, Modell-Cache.
+
+**Gefahren**
+- **Riesige Float32-Blobs** (bis ≈ 1 GB) – niemals in eine Tabelle; in Storage nur ausgewählte Versionen, vorher in
+  16-bit oder verlustfrei komprimieren (halbiert die Größe). Upload nur auf Wunsch/WLAN.
+- **Fester Ursprung im Code**: senden.js:24 `HERKUNFT = 'https://xanderfoxy.github.io'` – die Edge-Functions
+  `ton-ticket`/`ton-fertig` lassen per CORS nur diese Seite zu → unter pages.dev geht „An Claude senden“ kaputt, bis
+  die Function die neue Adresse erlaubt.
+- **Gemeinsam genutzte Daten zerfallen**: `ton-post-code` (mit Ton-Post) und der Modell-Cache (mit Synquenzer)
+  funktionieren nur, solange beide auf demselben Ursprung liegen. Getrennte pages.dev-Adressen = Code neu eingeben
+  und **das Modell ein zweites Mal laden (≈ 95 MB)**. Der Code ist ein Geheimnis → nicht im Klartext in die
+  allgemeine Tabelle, sondern im Konto (eigene Zeile nur für den Besitzer lesbar) oder weiterhin nur lokal.
+- Werkstatt 2 schreibt alle 400 ms den ganzen Stand (mit 80 Rückgängig-Schritten) → für die Cloud ohne `hist`/`redo`
+  oder stark entprellt (5 s + beim Verlassen).
+
+**Einhängepunkte**
+- Werkstatt 2: `sichern()` (index.html Z. ≈ 293) → Cloud; Laden-Block Z. ≈ 283 (vor dem ersten Zeichnen
+  Cloud-Stand holen; neuerer gewinnt – Feld `mt` fehlt noch, muss dazu).
+- Werkstatt 3: `verlauf.js` ist der Engpass – `sichern(v)` (Z. 90), `zustandSichern()` (Z. 103),
+  `entfernenGespeichert()` (Z. 107), `leeren()`, `wiederherstellen()` (Z. 243, aufgerufen ui.js:1136).
+  Einstellungen: `einstSichern()` (ui.js:22). Code: `codeMerken`/`codeVergessen` (senden.js).
+- Übernahme: `tw-gesang-werkstatt-2` und `w3-einst` hochladen; `meta.getAll()` hochladen; Audio nur „Original“ +
+  vorderste Version (Rest auf Wunsch).
+
+**Aufwand**: Werkstatt 2 klein (≈ 2 h). Werkstatt 3 Metadaten/Einstellungen klein, Audio mittel–groß (≈ 1–1,5 Tage,
+gleicher Datei-Baustein wie Synquenzer/Gesangstrainer). CORS-Freigabe der Ton-Post-Functions: klein, aber Pflicht.
+
+---
+
+## Übergreifend: was für alle fünf gilt
+
+1. **Zwei Arten Daten**: (a) kleine JSON-Stände (Einstellungen, Fortschritt, Projekte, Stücke) → eine Tabelle
+   `app_stand(owner, app, schluessel, wert jsonb, mt, geraet)` mit Zeilenschutz (nur Besitzer); (b) große Dateien
+   (Takes, eigene Lieder-Audios, Werkstatt-Versionen) → Datei-Speicher (Supabase Storage, privater Bucket je
+   Nutzer, signierte Uploads wie bei der Ton-Post – der Weg existiert schon: `ton-ticket` mit 16-MiB-Teilen).
+   **Platz ehrlich prüfen**: Der kostenlose Supabase-Tarif hat 1 GB Datei-Speicher und 500 MB Datenbank; die
+   Werkstatt-3-Versionen allein können das sprengen. Für Audio größer planen (Pro-Tarif oder Cloudflare R2) –
+   Entscheidung für Xander.
+2. **Anmeldung**: Der Synquenzer hat schon Konto + E-Mail/Passwort (Supabase Auth). Alle Apps sollten dasselbe Konto
+   nutzen (ein Login für alle). Achtung: Auf getrennten pages.dev-Ursprüngen teilt sich der Browser die Anmeldung
+   NICHT – jede App braucht einmal ihr eigenes Anmelden (oder eine gemeinsame Anmeldeseite mit Weitergabe).
+3. **Reihenfolge für den Umzug** (damit nichts verloren geht): (1) Cloud-Speicher in die Apps auf der ALTEN Adresse
+   einbauen, (2) Nutzer meldet sich dort an, alte lokale Daten werden einmal hochgeladen, Anzeige „alles gesichert“,
+   (3) erst dann umleiten. Auf der alten Adresse die lokalen Daten NICHT löschen (Rückfall).
+4. **Feste Adressen im Code**, die beim Umzug brechen: Synquenzer `CLOUD.origin`/`CLOUD.path` + SW-Scope; Werkstatt 3
+   `HERKUNFT` + CORS der Edge-Functions `ton-ticket`/`ton-fertig` (auch die Ton-Post selbst); Supabase-Auth Site-URL/
+   Redirects. Mischpult-`senden.js` (REST-RPC) ist ursprungsunabhängig.
+5. **Gemeinsamer Ursprung heute** (`xanderfoxy.github.io`): Mischpult `localStorage.clear()` löscht heute fremde
+   Schlüssel mit; Modell-Cache und Ton-Post-Code werden heute geteilt – nach der Trennung nicht mehr.
+6. **Schreib-Takt für die Cloud**: lokal sofort wie bisher, Cloud entprellt 2–5 s, sofort bei `pagehide`/
+   `visibilitychange=hidden` (Synquenzer-Muster mit Outbox und Rückoff übernehmen).
+7. **Ehrliche Texte** anpassen: Mischpult („Alles bleibt auf deinem Gerät“), Gesangstrainer (Kommentar/Hinweise),
+   Werkstatt 3 („nur auf diesem Gerät“).
+
+| App | wichtigste Schlüssel/Stores | typische Größe | Aufwand |
+|---|---|---|---|
+| Synquenzer | IDB `synquenzer` (`kv`: project, proj:*, lib; `audio`: Takes), `synq-stimme-v1`, `sq-vd3mo-*`, Abspann-Logo | JSON bis 2 MB/Song, Takes 5,8 MB/min | Cloud für Projekte existiert → nur Adresse freischalten (klein); Takes groß (2–3 Tage) |
+| Mischpult | IDB `mischpult` (songs, alben, einstellungen), LS `mp-haken:*` | 10–60 KB je Song, kein Audio | klein (0,5 Tag) |
+| Gesangstrainer | IDB `gesangstrainer` (lieder, audio), LS `gt.*` (11 Schlüssel) | JSON < 300 KB, Audio 3–60 MB je Lied | mittel (1 Tag) |
+| Klavier | IDB `klavier-lernhilfe` (stuecke) | 5–500 KB je Stück | klein (0,5 Tag) |
+| The Wall | LS `tw-gesang-werkstatt-2`, `w3-einst`, IDB `werkstatt3-verlauf` (meta, audio, zustand) | JSON < 300 KB, Audio bis 45 MB je Version (≈ 0,9 GB voll) | W2 klein; W3 Audio mittel–groß (1–1,5 Tage) |

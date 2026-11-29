@@ -221,7 +221,7 @@ function teilHaut(c, p) {
   // 3) Wachsen
   let drin = new Uint8Array(n); const stapel = new Int32Array(n); let sp = 0;
   const start = (i) => { if (!drin[i] && darf[i] > 0.12 && !sperre(i)) { drin[i] = 1; stapel[sp++] = i; } };
-  const wachse = (grenzeRegion = null) => {
+  const wachse = (grenzeRegion = null, streng = 1) => {
     while (sp) {
       const i = stapel[--sp], x = i % b, y = (i / b) | 0;
       for (const j of [x > 0 ? i - 1 : -1, x < b - 1 ? i + 1 : -1, y > 0 ? i - b : -1, y < h - 1 ? i + b : -1]) {
@@ -229,7 +229,7 @@ function teilHaut(c, p) {
         if (grenzeRegion && !grenzeRegion(j)) continue;
         if (Math.abs(qa[j] - qa[i]) + Math.abs(qb[j] - qb[i]) > kante) continue;
         if (Math.min(L[i], L[j]) < 0.42 * Math.max(L[i], L[j])) continue;   // harter Helligkeits-Sprung in einem Pixel (Haaransatz), weicher Schatten geht durch
-        if (md(j) > grenze(j) || sperre(j)) continue;
+        if (md(j) > grenze(j) * streng || sperre(j)) continue;
         drin[j] = 1; stapel[sp++] = j;
       }
     }
@@ -257,7 +257,7 @@ function teilHaut(c, p) {
     const imKoerper = (j) => { const x = j % b, y = (j / b) | 0; return y > oben && y < unten && Math.abs(x - fcx) < 4.5 * fh; };
     const vorher = drin; drin = Uint8Array.from(vorher); sp = 0; const sicher = T * 0.5;
     for (let i = 0; i < n; i++) if (!drin[i] && L[i] > 0.08 && md(i) < sicher && imKoerper(i)) start(i);
-    wachse(imKoerper);
+    wachse(imKoerper, 0.7);   // strenger als am Gesicht: Holz/Sand im Schatten neben dem Arm hat fast dieselben Farbverhältnisse
     // Stücke zählen: zu groß (mehr als 5 Gesichter) oder lang am Bildrand → weg
     const lab2 = new Int32Array(n), st = new Int32Array(n); let nr2 = 0;
     for (let i0 = 0; i0 < n; i0++) { if (!drin[i0] || vorher[i0] || lab2[i0]) continue; nr2++; let s = 0, a = 0, rand = 0; st[s++] = i0; lab2[i0] = nr2; const liste = [];

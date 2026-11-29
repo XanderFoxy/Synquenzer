@@ -11,3 +11,6 @@
 - teil2.py fertig (ernaehrung, fitness-krafttraining, geld-finanzen, gewohnheiten-selbstmanagement, erste-hilfe). Nächster: teil3.py (survival, heimwerken, garten, erziehung)
 - teil3.py fertig (survival-notfallvorsorge, heimwerken-reparieren, garten, erziehung). Nächster: teil4.py (musiktheorie, instrument-lernen, gesang, musikproduktion, fotografie, gestaltung-design, zeichnen) + bau.py
 - teil4.py fertig (musiktheorie, instrument-lernen, gesang, musikproduktion-mischen-mastering, fotografie, gestaltung-design, zeichnen). Nächster: bau.py + JSON-Prüfung
+- bau.py fertig, JSON geschrieben + geprüft (python3 json.tool ok; 20 Kategorien, ~160 KB, 10 Bilder mit Commons-Lizenz, 6 gemeinfreie Einträge; alle 86 Wikipedia-Quellen-URLs liefern 200).
+- FERTIG 29.11.: arbeit/gral/daten/buecher-praxis.json. Bausteine: arbeit/gral/notizen/praxis/ (funde.md, bilder-lizenzen.txt, hilfe.py, teil1-4.py, bau.py, holen.sh, kurz.py, wp/ Rohtexte)
+- Offen (neu_pruefen je Kategorie): Preise, deutsche Ausgaben (McGee, Nosrat, Rippetoe, Clear, Allen, Burkeman, Edwards, Norman), Geheimtipps 'aus Wissen' (Weber, Husler, Senior, Williams); Links zu gutenberg/imslp/wikisource/archive nur aus Wikipedia (Netz gesperrt).

@@ -107,7 +107,7 @@ function warte(ms) { return new Promise((r) => setTimeout(r, ms)); }
       await page.fill('#such-ein', 'Göbekli Tepe');
       await page.waitForSelector('#such-erg .such-thema[href^="#/t/vorgeschichte_weltbilder"]', { timeout: 8000 });
       pruef((await page.$$('#such-erg .such-thema')).length > 0, 'Suche „Göbekli Tepe“ findet das Dossier „Religion vor den Religionen“');
-      await page.click('#such-erg .such-thema[href^="#/t/vorgeschichte_weltbilder"] >> nth=0');
+      await page.click('#such-erg .such-thema[href^="#/t/vorgeschichte_weltbilder/ab"] >> nth=0');
       await page.waitForSelector('.thema-kopf');
       pruef(/^#\/t\/vorgeschichte_weltbilder\/ab\d+$/.test(await page.evaluate(() => location.hash)) && (await page.$$('.block')).length > 10, 'Themen-Treffer öffnet den Abschnitt im Dossier');
 

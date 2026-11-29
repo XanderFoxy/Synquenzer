@@ -13,3 +13,16 @@
 ## hochskalieren
 - Upscayl: Win/Mac/Linux, AGPL, lokal, kein Konto, kein Wasserzeichen, braucht Vulkan-GPU; Version 2.15 (Dez 2025); Upscayl Cloud kostenpflichtig
 - Browser: upscale.media (kein Login, Limits widersprüchlich 1500px/3000px), upsampler.com (kein Konto, GPU-Minuten), imgupscaler (Wasserzeichen widersprüchlich)
+## video-schneiden
+- DaVinci Resolve 20 free: gleiche Bildverarbeitung wie Studio, Ausgabe bis UHD, 1 GPU (Blackmagic readme); Download-Formular mit "Download only"-Option (Blog, nicht amtlich); Studio 295 $
+- Shotcut: Open Source seit 2011, kein Konto, kein Wasserzeichen (atomisystems review 2026: 6.5/10, altmodisch)
+- iMovie: Mac/iOS gratis, kein Wasserzeichen; Clipchamp: Browser/Windows, MS-Konto, 1080p ohne Wasserzeichen
+- CapCut: Wasserzeichen wenn Pro-Elemente/Vorlagen-Abspann; Pro-Preis 10-20 $/Monat; 2026 Umstrukturierung (bigvu)
+- Geheimtipp-Idee LosslessCut (aus_wissen)
+## video-ki
+- Google Flow: 50 Credits/Tag gratis (support.google.com/flow/answer/16526234), Veo 3.1 Lite 10 Credits/Clip (4-8 s) => ~5 Clips/Tag; Veo 3.1 Fast/Quality werden 05.12.2026 abgeschaltet -> Omni Flash 1.2 / Veo 3.1 Lite; Google-Konto
+- Kling: 66 Credits/Tag (genra dev.to, atlascloud), ~10 Credits/5-s-Clip => ~6 Clips, Wasserzeichen (aus_wissen)
+- Hailuo: einmaliges Startguthaben, verfällt nach 3 Tagen, Wasserzeichen; PixVerse: 60 Start + 30/Tag, 540p, Wasserzeichen; Runway: 125 einmalig
+- Grok Imagine: seit März 2026 nur für Abonnenten (latestly, piunikaweb 2026/03/19)
+- Meta AI Vibes: seit Nov 2025 in Europa in Meta-AI-App (about.fb.com/de/news/2025/11/vibes-kommt-nach-europa/), Gratis-Umfang nicht belegt
+- Wan 2.2: Open Source, HF Space (TI2V-5B) ZeroGPU; Upsampler: ohne Registrierung (LTX, Wan 2.2) – Herstellerangabe

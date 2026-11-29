@@ -13,3 +13,5 @@ Nächster Schritt: Gesangstrainer (push/gesangstrainer/js/speicher.js)
 - [x] Gesangstrainer -> Abschnitt 3 (speicher.js ein Engpass; Audio-Blobs in IDB)
 - [x] Klavier -> Abschnitt 4 (nur IDB klavier-lernhilfe/stuecke)
 Nächster Schritt: The Wall (werkstatt2 SPEICHER, werkstatt3 verlauf.js/ui.js/senden.js), dann Schluss-Abschnitt
+- [x] The Wall -> Abschnitt 5, Übergreifend-Abschnitt + Tabelle
+FERTIG: plan-musik.md komplett. Nur noch Antwort an Hauptsitzung.
