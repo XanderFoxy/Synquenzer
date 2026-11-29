@@ -31,4 +31,5 @@ Arbeitsordner: scratchpad/arbeit/foto/  · Tests: scratchpad/bw-test/masken/
 - [x] Version 0.9.0, sw.js v12 (+masken.js, maskenui.js), README Abschnitt 0.9; app.tippHinweis (Verlauf/Kreis-Hinweis); Vorlage Himmel kräftiger
 - [x] Playwright masken-ui-test: 428x926 / 926x428 / 760x1000 ALLES OK (Fix: teure Teile beim Sichern auch aus dem Cache zurückgeben → opts.sichern)
       Lange Aufgaben ~270 ms = Software-GL-Rendern (Grundlinie ohne Masken 70–130 ms je Bild), JS-Aufrufe < 40 ms
+- [x] oberflaeche-test 72/72 OK (Prüfpunkt Auswahl → Masken-Kacheln angepasst); Fixes: Haut ohne Modell = Gesichter+Tipp (Tipp Arm: 0,63/0), Pinsel „Fertig“ → Anpassen, Kante verfeinern nur Farbe/Helligkeit
 Nächster Schritt: alte Proben laufen im Hintergrund (Logs bw-test/masken/ober09.log, labor09.log, kunst09.log) → auswerten, dann Bericht

@@ -35,3 +35,9 @@ Arbeitsordner: arbeit/koran/ (Stand 1.2, SW koran-1.2-08635766). Bausteine: arbe
   bau.py OK, SW koran-1.3-94404fff. Nächster Schritt: alle drei Tests erneut + Fotos ansehen.
 - Runde 3: Gegenstimme nur zeigen, wenn die Notiz an einem Ende der Verknüpfung steht; Präfix „Gegenstimme:“ entfernt. SW koran-1.3-15f1ac69.
   Alle drei Tests (test.cjs, test-arabisch.cjs, test-netz.cjs): Alles ok (428×926, 926×428, 760×1000).
+
+## FERTIG (Fassung 1.3, SW koran-1.3-15f1ac69)
+- Prüfungen: node --check app.js/sw.js/orient.js/Tests ok; bau.py OK + Privatsphäre ✓ + Netz-Prüfung ✓; test.cjs, test-arabisch.cjs, test-netz.cjs: Alles ok
+  (428×926, 926×428, 760×1000, keine Konsolenfehler, kein waagerechtes Scrollen, Tippflächen ≥ 44 px). Probe: Netz kommt 1,5 s später -> Zielvers verschiebt sich 0 px. Dunkelmodus angesehen.
+- Größen: app.js gz 33,2 -> 42,9 KB, stil.css gz 11,3 -> 13,7 KB; Netz je Sure gz Median 2 KB, max 32 KB (Sure 2), nur mit der Sure geladen.
+- Nächster Schritt: Bericht per SubagentHandback (Hauptsitzung veröffentlicht)
