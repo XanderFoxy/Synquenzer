@@ -39,3 +39,16 @@
 - TTSMaker: 20.000 Zeichen/Woche gratis, manche Stimmen unbegrenzt, kommerziell erlaubt, ohne Login
 - ElevenLabs Free: 10.000 Credits/Monat (~10 min), nicht kommerziell + Namensnennung (offizielle billing docs)
 - Chatterbox Multilingual (Resemble AI, MIT, 23 Sprachen inkl. Deutsch, Stimmklon aus 10 s), seit Aug 2026 kommerziell eingestellt, bleibt Open-Source-Archiv; V3 HF Space
+## musik-ki
+- Suno: seit 03.09.2026 Download-Grenzen: Free 7 Downloads insgesamt (lebenslang), Pro 20/Monat, Premier 60/Monat; Free nur privat/nicht kommerziell; früher 50 Credits/Tag (aktuell nicht bestätigt); v6 Modelle mit WMG/BMG/Believe; Wasserzeichen/Fingerprint vorbehalten (MBW "5 things to know")
+- Gemini Lyria 3: 30-s-Songs gratis ab 18 (deeplearning.ai batch); ProducerAI in Google Labs seit Feb 2026 (blog.google), free+paid; laut mubert seit 29.07.2026 "Google Flow Music" Lyria 3.5 (unbestätigt)
+- ACE-Step 1.5 (Jan 2026, ACE Studio+StepFun), Open Source, 8 GB VRAM, lokal (arxiv 2602.00744)
+- Udio: Downloads nach UMG-Einigung Okt 2025 abgeschaltet (aus_wissen)
+## stems
+- vocalremover.org: gratis, kein Konto, 4 Stems (Gesang, Musik, Bass, Drums) MP3/WAV, Dateigrößen-Grenze (10 MB?), Qualität mittel
+- Moises Free: 5 Uploads/Monat, je bis 5 min, nur 2 oder 4 Stems (help.moises.ai)
+- MVSEP: Warteschlange, BS-Roformer 6-Stem Standard für Erstnutzer (mvsep.com/news/64); Konto optional?
+- UVR5: MIT, Win/Mac/Linux lokal, v5.6, GTX 1060 6GB; UVR 6 angekündigt Okt 2026 (Stork, unbestätigt)
+## audio-reinigen
+- Adobe Podcast Enhance Speech free: 30 min/Datei, 500 MB, 1 h/Tag (podcast.adobe.com/en/plans); Premium ab 30.08.2026 nicht mehr einzeln -> Firefly Pro
+- Auphonic Free: 2 h/Monat, Jingle im Ergebnis (auphonic.com/pricing)

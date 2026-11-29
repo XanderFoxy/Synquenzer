@@ -1,0 +1,117 @@
+/* Weihnachtszeit – Klaviernoten (lädt mit noten.js erst beim Öffnen von „Lieder → Klaviernoten“) */
+.nt-kopf { display: flex; align-items: center; gap: 14px; padding: 14px 16px; border-radius: 20px; background: linear-gradient(135deg, rgba(122, 29, 35, .38), rgba(13, 26, 56, .82) 62%); border: 1px solid var(--karte-rand); }
+.nt-klaviatur { flex: none; width: 104px; height: auto; filter: drop-shadow(0 6px 12px rgba(0, 0, 0, .35)); }
+.nt-kopf p { margin: 0; font-size: 15px; color: var(--text); }
+.nt-teile { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.nt-teil { display: flex; align-items: center; gap: 10px; min-height: 64px; padding: 10px 12px; border-radius: 18px; text-decoration: none; color: var(--text); background: var(--karte); border: 1px solid var(--karte-rand); transition: transform .15s; }
+.nt-teil:active { transform: scale(.98); }
+.nt-teil strong { display: block; font-size: 15.5px; line-height: 1.2; }
+.nt-teil small { display: block; font-size: 12.5px; color: var(--text-leise); line-height: 1.3; margin-top: 2px; }
+.nt-teil-sym { flex: none; width: 38px; height: 38px; border-radius: 50%; display: grid; place-items: center; color: var(--gold-hell); background: rgba(230, 190, 108, .12); border: 1px solid var(--karte-rand); }
+.nt-teil-sym svg { width: 18px; height: 18px; }
+.nt-teil.aktiv { background: linear-gradient(145deg, var(--gold-hell), var(--gold) 55%, var(--gold-tief)); color: #351a05; border-color: rgba(247, 226, 166, .7); box-shadow: 0 8px 20px rgba(0, 0, 0, .3); }
+.nt-teil.aktiv small { color: #5a3a12; }
+.nt-teil.aktiv .nt-teil-sym { background: rgba(53, 26, 5, .12); color: #4a2608; border-color: rgba(53, 26, 5, .25); }
+.nt-werkzeug { display: grid; gap: 8px; }
+.nt-liste .abschnitt-titel:first-child { margin-top: 4px; }
+.nt-raster { grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 10px; }
+.nt-karte { display: flex; align-items: center; gap: 12px; overflow: hidden; padding: 14px 12px 14px 14px; transition: transform .15s; }
+.nt-karte::before { content: ''; position: absolute; inset: 0; background: radial-gradient(90% 120% at 0% 0%, var(--k), transparent 60%); opacity: .18; pointer-events: none; }
+.nt-karte:active { transform: scale(.985); }
+.nt-karte > * { position: relative; }
+.nt-symbol { flex: none; width: 50px; height: 50px; border-radius: 50%; display: grid; place-items: center; color: #fff8e6; background: var(--k); box-shadow: inset 0 -5px 12px rgba(0, 0, 0, .25), 0 5px 14px rgba(0, 0, 0, .3); }
+.nt-symbol svg { width: 26px; height: 26px; }
+.nt-symbol.nt-jahr { font-family: var(--zier); font-weight: 700; font-size: 14px; letter-spacing: .02em; }
+.nt-inhalt { flex: 1; min-width: 0; }
+.nt-inhalt h3 { margin: 0; }
+.nt-inhalt p { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; font-size: 13.5px !important; }
+.nt-pfeil { flex: none; width: 18px; height: 18px; color: var(--gold); opacity: .8; }
+.nt-marke { display: inline-flex; align-items: center; gap: 4px; font-weight: 700; color: #9fe0b8; }
+.nt-marke.leise { color: var(--text-leise); font-weight: 600; }
+/* Schwierigkeit: drei Balken */
+.nt-stufe { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 700; padding: 2px 9px 2px 7px; border-radius: 999px; border: 1px solid; }
+.nt-balken3 { display: inline-flex; align-items: flex-end; gap: 2px; height: 11px; }
+.nt-balken3 i { display: block; width: 3px; border-radius: 1px; background: currentColor; opacity: .3; }
+.nt-balken3 i:nth-child(1) { height: 5px; } .nt-balken3 i:nth-child(2) { height: 8px; } .nt-balken3 i:nth-child(3) { height: 11px; }
+.nt-balken3 i.voll { opacity: 1; }
+.nt-stufe.st-1 { color: #9fe0b8; background: rgba(80, 170, 120, .14); border-color: rgba(80, 170, 120, .4); }
+.nt-stufe.st-2 { color: #f3c97a; background: rgba(230, 170, 60, .13); border-color: rgba(230, 170, 60, .4); }
+.nt-stufe.st-3 { color: #ffb3ad; background: rgba(200, 57, 58, .16); border-color: rgba(200, 57, 58, .45); }
+
+/* Detail */
+.nt-info { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 2px; }
+.nt-von { margin: 8px 2px 0; font-size: 15px; }
+.nt-von small { display: block; color: var(--text-leise); font-size: 13.5px; }
+.nt-texter { margin: -2px 0 6px; color: var(--text-leise); font-size: 14px; }
+.nt-spieler { display: grid; gap: 10px; margin-top: 12px; }
+.nt-leiste { position: sticky; top: calc(var(--sa-o) + 8px); z-index: 5; display: flex; align-items: center; gap: 10px; padding: 8px 10px 8px 8px; border-radius: 999px;
+  background: rgba(8, 16, 40, .95); border: 1px solid var(--karte-rand); box-shadow: 0 10px 24px rgba(0, 0, 0, .4); }
+.nt-play { flex: none; width: 52px; height: 52px; border-radius: 50%; display: grid; place-items: center; cursor: pointer; border: 0; color: #351a05;
+  background: linear-gradient(145deg, var(--gold-hell), var(--gold) 55%, var(--gold-tief)); box-shadow: 0 4px 14px rgba(230, 190, 108, .35); transition: transform .15s; }
+.nt-play svg { width: 24px; height: 24px; }
+.nt-play:active { transform: scale(.94); }
+.nt-play.laeuft { background: linear-gradient(145deg, #f08a83, var(--rot-hell) 55%, var(--rot)); color: #fff; box-shadow: 0 4px 14px rgba(200, 57, 58, .4); }
+.nt-play[disabled] { opacity: .45; }
+.nt-stand { flex: 1; min-width: 0; display: grid; gap: 6px; }
+.nt-stand strong { font-size: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.nt-fort { display: block; height: 5px; border-radius: 3px; background: rgba(255, 255, 255, .12); overflow: hidden; }
+.nt-fort i { display: block; height: 100%; background: linear-gradient(90deg, var(--gold-tief), var(--gold-hell)); transform-origin: 0 50%; transform: scaleX(0); }
+.nt-tempo { flex: none; display: flex; gap: 2px; padding: 3px; border-radius: 999px; background: rgba(255, 255, 255, .06); border: 1px solid var(--linie); }
+.nt-tempo button { min-width: 44px; min-height: 44px; padding: 0 6px; border: 0; border-radius: 999px; background: transparent; color: var(--text-leise); font-weight: 700; font-size: 12.5px; cursor: pointer; }
+.nt-tempo button[aria-pressed="true"] { background: rgba(230, 190, 108, .22); color: var(--gold-hell); }
+.nt-spieler .chips { margin: 0; }
+.nt-laden { margin-top: 0; }
+
+/* Notenblatt: helles Papier, dunkle Tinte */
+.nt-blatt { background: #fbf5e6; background-image: radial-gradient(120% 80% at 50% 0%, #fffaf0, #f6eedb); border-radius: 16px; padding: 8px 4px 4px; min-height: 120px;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, .35), inset 0 0 0 1px rgba(181, 132, 58, .25); overflow: hidden; color: #1c1915; }
+.nt-blatt .laden, .nt-blatt .leer { color: #6b6257; }
+.nb-svg { display: block; max-width: 100%; height: auto; cursor: pointer; -webkit-user-select: none; user-select: none; }
+.nb-tinte { fill: #1c1915; stroke: none; }
+.nb-linie, .nb-hilfs, .nb-hals, .nb-takt-strich, .nb-strich, .nb-trenn { fill: none; stroke: #1c1915; }
+.nb-linie { stroke-width: .9; stroke: #5d554b; }
+.nb-hilfs { stroke-width: 1.1; }
+.nb-hals { stroke-width: 1.25; }
+.nb-takt-strich { stroke-width: 1.1; }
+.nb-trenn { stroke-width: 1; }
+.nb-strich { stroke-linecap: round; stroke-linejoin: round; }
+.nb-loch { fill: #fbf5e6; }
+.nb-takt { font: 700 19px Georgia, 'Times New Roman', serif; text-anchor: middle; }
+.nb-silbe { font-family: var(--text-schrift); font-size: 12.5px; text-anchor: middle; }
+.nb-nr { font: italic 10px Georgia, serif; fill: #7a7064; }
+.nb-kopf.an { fill: #b3262c; }
+.nb-cursor { fill: rgba(230, 190, 108, .34); }
+
+/* Erstdrucke und Arrangements */
+.nt-drucke, .nt-arr { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.nt-druck, .nt-arr-zeile { display: flex; align-items: center; gap: 12px; min-height: 56px; padding: 10px 12px; border-radius: 14px; text-decoration: none; color: var(--text); background: rgba(255, 255, 255, .04); border: 1px solid var(--linie); transition: transform .15s; }
+.nt-druck:active, .nt-arr-zeile:active { transform: scale(.985); }
+.nt-druck-text, .nt-arr-text { flex: 1; min-width: 0; display: grid; gap: 2px; }
+.nt-druck-text strong, .nt-arr-text strong { font-size: 14.5px; line-height: 1.35; font-weight: 600; }
+.nt-druck-text small, .nt-arr-text small { color: var(--text-leise); font-size: 12.5px; }
+.nt-lizenz { display: inline-flex; align-items: center; gap: 5px; justify-self: start; margin-top: 3px; font-size: 12px; line-height: 1.35; padding: 2px 8px; border-radius: 10px; color: var(--text-leise); background: rgba(255, 255, 255, .05); border: 1px solid var(--linie); }
+.nt-lizenz.geprueft { color: #9fe0b8; background: rgba(80, 170, 120, .12); border-color: rgba(80, 170, 120, .35); }
+.nt-lizenz .nt-schloss { width: 12px; height: 12px; flex: none; }
+.nt-link { flex: none; width: 18px; height: 18px; color: var(--gold); }
+.nt-arr-zeile .nt-stufe { flex: none; }
+.kauf-rang svg { width: 16px; height: 16px; }
+
+/* Schutz-Hinweis */
+.nt-schutz { display: flex; gap: 12px; align-items: flex-start; margin-top: 10px; padding: 14px; border-radius: 16px; background: rgba(230, 170, 60, .1); border: 1px solid rgba(230, 170, 60, .4); }
+.nt-schutz > .nt-schloss { flex: none; width: 30px; height: 30px; color: #f3c97a; margin-top: 2px; }
+.nt-schutz strong { display: block; color: #f6d690; font-size: 15.5px; }
+.nt-schutz p { margin: 4px 0 0; font-size: 14.5px; }
+.nt-schutz.frei { background: rgba(80, 170, 120, .1); border-color: rgba(80, 170, 120, .4); }
+.nt-schutz.frei > .nt-schloss { color: #9fe0b8; }
+.nt-schutz.frei strong { color: #b9ecc9; }
+.nt-rechnung summary { display: inline-flex; align-items: center; min-height: 44px; cursor: pointer; color: var(--gold-hell); font-weight: 700; font-size: 14px; }
+.nt-rechnung p { margin: 0; color: var(--text-leise); font-size: 13.5px; }
+
+@media (orientation: landscape) and (max-height: 560px) {
+  .nt-kopf { padding: 10px 14px; }
+  .nt-klaviatur { width: 84px; }
+  .nt-teil { min-height: 56px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .nt-teil, .nt-karte, .nt-play, .nt-druck, .nt-arr-zeile { transition: none; }
+}
