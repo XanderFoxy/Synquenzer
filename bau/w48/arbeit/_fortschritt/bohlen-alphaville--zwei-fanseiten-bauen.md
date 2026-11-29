@@ -27,6 +27,7 @@ Start: 29.11.2026 · Arbeitsordner: scratchpad/arbeit/fanseiten (F)
 - (12) adapter_alphaville.py fertig (war schon geschrieben), normalisiere: FEHLT 0 (Fix in normalisiere.py: Texte mit " maskiert vergleichen; adapter: doppelte Anmerkung 'Text: …' ausgelassen)
 - (13) alphaville gebaut (380 Einträge, 412 KB), Screens Start/Disko/Konzerte ok. Server: python3 -m http.server 8765 --bind 127.0.0.1 im Ordner F
 - (14) musik_hilfe.LESER/fuer_leser: Recherche-Umgebungs-Notizen ('aus dieser Umgebung nicht erreichbar', 'Schwester-Recherche', 'Suchindex') in Lesersprache; über MARKE auch in auslassen; beide FEHLT 0
+- (15) Screens alphaville 428/926/760 ok (F/_schau.js = Prüfbilder mit JSON-Schritten). Fixes: songtext_link-Text (LESER), sortkey nur-Jahr -> 'JJJJ-99' (ans Jahresende), Quellenart 'Offizielle Website'. alphaville+bohlen neu gebaut.
 ## Nächster Schritt
-- alphaville neu bauen, weitere Screens (Karte, offener Eintrag, quer, falt), dann pruefe.js erweitern + alle 6 bauen
+- pruefe.js erweitern (bohlen/alphaville: 5 Lieder Suche, Merken im Katalog, Katalog-Filter), alle 6 bauen + prüfen
 - danach alle 6 bauen, pruefe.js erweitern (bohlen/alphaville, 5 Lieder je Seite), Prüfbilder
