@@ -1,6 +1,6 @@
 # Fortschritt: Heiliger Gral – Mode individuell
 Ziel: arbeit/gral/daten/mode-individuell.json
-- [ ] Bohlen-Outfits (belegt)
+- [x] Bohlen-Outfits (belegt) -> notizen/mode-recherche.md
 - [ ] Sci-Fi/Avantgarde-Lederjacken
 - [ ] Kunstleder/vegan
 - [ ] Wendejacken

@@ -146,8 +146,10 @@ async function lauf(browser, name, vp) {
   let autoOk = 0, haltOk = false, doppelOk = true;
   for (let i = 0; i < 10; i++) {
     await page.waitForTimeout(480);   // Sperre gegen Doppeltipp nach neuer Frage
-    await page.locator('.antwort').nth(i % 4).tap();
-    await page.locator('.antwort').nth((i + 1) % 4).tap();   // zweiter Tipp direkt danach darf nichts ändern
+    const b1 = await page.locator('.antwort').nth(i % 4).boundingBox();
+    const b2 = await page.locator('.antwort').nth((i + 1) % 4).boundingBox();
+    await page.touchscreen.tap(b1.x + b1.width / 2, b1.y + b1.height / 2);
+    await page.touchscreen.tap(b2.x + b2.width / 2, b2.y + b2.height / 2);   // zweiter Tipp direkt danach darf nichts ändern
     await page.waitForSelector('.erklaerung');
     if (i === 0) { await page.waitForTimeout(300); await page.screenshot({ path: path.join(BILDER, `${name}-6-quiz.png`) }); }
     const gew = await page.locator('.antwort.gewaehlt').count();

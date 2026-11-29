@@ -1,0 +1,3557 @@
+{
+ "meta": {
+  "thema": "Bim Bam Bino",
+  "stand": "2026-11-29",
+  "sprache": "de",
+  "quellenlage": "Direkt gelesen wurden die Wikipedia-Artikel (de/en) über die Wikipedia-Schnittstelle. fernsehserien.de, wunschliste.de, YouTube, tvtropes und Fanseiten waren aus dieser Arbeitsumgebung nicht direkt abrufbar; ihre Angaben stammen aus Suchmaschinen-Auszügen dieser Seiten und sind entsprechend markiert (vertrauen: 'mittel' oder 'fan'). Vor dem Veröffentlichen sollten die mit 'unsicher' markierten Punkte auf den verlinkten Seiten selbst nachgesehen werden.",
+  "vertrauen_stufen": {
+   "hoch": "Wikipedia-Artikel mit konkreter Angabe, direkt gelesen",
+   "mittel": "Datenbank-Seite (fernsehserien.de, wunschliste.de, JustWatch), nur über Suchauszug gesehen",
+   "fan": "Fan-Kommentar, Forum oder Fanseite – Erinnerung von Zuschauern, nicht amtlich",
+   "unsicher": "Quellen widersprechen sich oder Angabe nur einmal gefunden"
+  },
+  "hinweis_marken": "Sender-, Anbieter- und Produktnamen stehen hier als Daten (für Belege). Ob sie in der Oberfläche erscheinen, entscheidet der Bau (Grundregel: keine Marken-/Produktnamen in der App-Oberfläche) – für Anbieter gibt es deshalb jeweils auch eine neutrale Beschreibung."
+ },
+ "steckbrief": {
+  "titel": "Bim Bam Bino",
+  "alternativtitel": {
+   "wert": "Guten Morgen, Bino",
+   "hinweis": "so bei wunschliste.de neben dem Haupttitel geführt; wofür genau der Titel stand, ist nicht belegt",
+   "quelle": [
+    "ws_bbb"
+   ],
+   "vertrauen": "unsicher"
+  },
+  "art": "Tägliches Kinderprogramm: eine Puppen-Moderation mit der Maus Bino als Rahmen, dazwischen Zeichentrick- und Anime-Serien, anfangs auch Basteln, Kochtipps und Themensendungen",
+  "land": "Deutschland",
+  "laufzeit": {
+   "von": "1988-01-16",
+   "bis": "1998-03-29",
+   "quelle": [
+    "wp_bbb",
+    "fs_bbb"
+   ]
+  },
+  "sender": [
+   {
+    "name": "Tele 5 (das erste Tele 5, 1988–1992)",
+    "von": "1988-01-16",
+    "bis": "1992-12-31",
+    "quelle": [
+     "wp_bbb",
+     "fs_bbb"
+    ]
+   },
+   {
+    "name": "Der Kabelkanal",
+    "von": "1993-01-16",
+    "bis": "1994-12-23",
+    "hinweis": "Der Kabelkanal wurde am 24.12.1994 in Kabel 1 umbenannt.",
+    "quelle": [
+     "wp_bbb",
+     "wp_kabeleins"
+    ]
+   },
+   {
+    "name": "Kabel 1",
+    "von": "1994-12-24",
+    "bis": "1998-03-29",
+    "quelle": [
+     "wp_bbb",
+     "wp_kabeleins",
+     "fs_bbb"
+    ]
+   }
+  ],
+  "hauptfigur": {
+   "name": "Bino",
+   "was": "Maus, Klappmaulpuppe (Mund bewegt sich mit der Hand des Puppenspielers)",
+   "quelle": [
+    "wp_bbb"
+   ]
+  },
+  "weitere_figur": {
+   "name": "Lucy",
+   "was": "Katze, Puppe; kam später dazu. Den Namen wählten Zuschauer in einer Umfrage – angelehnt an die damals laufende Serie 'Lucy in Australien'.",
+   "quelle": [
+    "wp_bbb"
+   ]
+  },
+  "laenge": {
+   "anfang": "etwa 60 Minuten",
+   "spaeter": "mehrere Stunden täglich (bis 1992 ca. 4–5 Stunden, vor- und nachmittags)",
+   "quelle": [
+    "wp_bbb",
+    "fs_bbb"
+   ]
+  },
+  "nachleben": "2006 liefen Bino-Sendungen (Sa/So je 45 Minuten, ohne Zeichentrick) bei einem deutschsprachigen Bezahlsender in den USA, der in Deutschland nicht zu empfangen war.",
+  "nachleben_quelle": [
+   "wp_bbb"
+  ],
+  "datenbanken": [
+   {
+    "name": "fernsehserien.de",
+    "url": "https://www.fernsehserien.de/bim-bam-bino"
+   },
+   {
+    "name": "wunschliste.de",
+    "url": "https://www.wunschliste.de/serie/bim-bam-bino"
+   },
+   {
+    "name": "IMDb",
+    "url": "https://www.imdb.com/title/tt0459678/"
+   }
+  ]
+ },
+ "zeitleiste": [
+  {
+   "jahr": "1988",
+   "datum": "1988-01-11",
+   "titel": "Tele 5 geht auf Sendung",
+   "text": "Der Münchner Privatsender Tele 5 startet und löst den Musiksender musicbox ab. Gesellschafter: Tele München Gruppe (45 %), Silvio Berlusconi (45 %), musicbox-Gründer Wolfgang Fischer (10 %).",
+   "quelle": [
+    "wp_tele5",
+    "cinesg"
+   ]
+  },
+  {
+   "jahr": "1988",
+   "datum": "1988-01-16",
+   "titel": "Erste Sendung",
+   "text": "Bim Bam Bino startet an einem Samstag – zunächst rund eine Stunde lang, mit Bino, Kochtipps und Basteln.",
+   "quelle": [
+    "wp_bbb",
+    "fs_bbb"
+   ]
+  },
+  {
+   "jahr": "1988",
+   "datum": "1988-01-25",
+   "titel": "He-Man kommt",
+   "text": "'He-Man – Tal der Macht' läuft ab jetzt (unter dem englischen Originaltitel, neu synchronisiert) im Rahmen der täglichen Sendung – bis zum 29.11.1992.",
+   "quelle": [
+    "wp_heman"
+   ]
+  },
+  {
+   "jahr": "1988–1989",
+   "titel": "Die ersten Moderatoren",
+   "text": "Jürgen Blaschke moderiert 1988–1989 zusammen mit Wolfgang Binder.",
+   "quelle": [
+    "wp_blaschke",
+    "wp_binder"
+   ]
+  },
+  {
+   "jahr": "1988",
+   "datum": "1988-11",
+   "titel": "Erster Anime",
+   "text": "'Chuck, der schlaue Biber' gilt als erste japanische Zeichentrickserie im Tele-5-Programm (Fanseite: Nov. 1988 – Jan. 1989 bei Bim Bam Bino).",
+   "quelle": [
+    "tsubassa",
+    "wp_tele5_liste"
+   ],
+   "vertrauen": "fan"
+  },
+  {
+   "jahr": "1989",
+   "titel": "Gundis Zámbó kommt zu Tele 5",
+   "text": "Gundis Zámbó wird 1989 fest als Moderatorin angestellt und präsentiert Bim Bam Bino – wird zum bekanntesten menschlichen Gesicht der Sendung. Die Jahresangaben schwanken je nach Quelle (1988, 1989 oder 1990 als Beginn).",
+   "quelle": [
+    "wp_zambo",
+    "imdb_bbb",
+    "fs_bbb"
+   ],
+   "vertrauen": "unsicher"
+  },
+  {
+   "jahr": "1989",
+   "datum": "1989-07-20",
+   "titel": "Saber Rider startet",
+   "text": "Nach einem ausgefallenen Termin am 09.07. läuft 'Saber Rider und die Starsheriffs' zum ersten Mal im deutschen Fernsehen.",
+   "quelle": [
+    "yuma_ea",
+    "wp_saber"
+   ]
+  },
+  {
+   "jahr": "1989",
+   "datum": "1989-10-16",
+   "titel": "Neuer Sendeplatz",
+   "text": "Programmreform: Bim Bam Bino rückt auf 16:30 Uhr, wird bald auf zwei Stunden bis 18:30 Uhr verlängert und morgens um 7:00 Uhr wiederholt; der eigene 20-Uhr-Zeichentrickblock entfällt.",
+   "quelle": [
+    "yuma_rek"
+   ],
+   "vertrauen": "fan"
+  },
+  {
+   "jahr": "1990–1992",
+   "titel": "Die große Zeit",
+   "text": "Die Sendung wächst zum größten Teil des Tele-5-Programms; am Ende läuft sie ungefähr von 9 Uhr bis 18 oder 19 Uhr. Laut englischer Wikipedia war sie der erste große Kinder-Programmblock im deutschen Fernsehen, der die ganze Woche lief.",
+   "quelle": [
+    "enwp_tele5",
+    "fs_bbb"
+   ]
+  },
+  {
+   "jahr": "1992",
+   "datum": "1992-09",
+   "titel": "Besuch von Benjamin Blümchen",
+   "text": "Hörspielfolge 72 'Benjamin Blümchen und Bino' erscheint: Der Elefant ist Gast in der Sendung und freundet sich mit der Maus an.",
+   "quelle": [
+    "wp_bbb"
+   ]
+  },
+  {
+   "jahr": "1992",
+   "datum": "1992-12-31",
+   "titel": "Tele 5 hört auf",
+   "text": "Leo Kirch hatte den Sender 1992 gekauft; am 01.01.1993 wird aus Tele 5 der Sportsender DSF. Das alte Bim Bam Bino endet mit Tele 5.",
+   "quelle": [
+    "wp_tele5",
+    "enwp_tele5"
+   ]
+  },
+  {
+   "jahr": "1993",
+   "datum": "1993-01-16",
+   "titel": "Neustart im Kabelkanal",
+   "text": "Der Kabelkanal übernimmt Bim Bam Bino fast unverändert. Fans berichten, dass bis März 1993 vor allem ältere Tele-5-Folgen liefen und ab April 1993 neue Folgen mit veränderten Stimmen.",
+   "quelle": [
+    "wp_bbb",
+    "fs_special_tele5",
+    "df_forum"
+   ]
+  },
+  {
+   "jahr": "1993",
+   "titel": "Neuer Puppenspieler",
+   "text": "Albert Frische übernimmt die Rolle des Bino von Siegfried Böhmke. Böhmke geht zum neuen RTL-II-Kinderblock 'Vampy' (ab Sept. 1993), wo laut Fernsehlexikon im Wesentlichen das frühere Bino-Team arbeitet.",
+   "quelle": [
+    "wp_bbb",
+    "fs_bbb_cast",
+    "fs_vampy",
+    "fs_special_tele5"
+   ]
+  },
+  {
+   "jahr": "1993",
+   "datum": "1993-08",
+   "titel": "Neues Studio, neue Moderatorin",
+   "text": "Erst im August 1993 wird das Studio stark umgebaut. Sonja Zietlow übernimmt die Moderation (Fan-Quellen nennen den 04.08.1993). Wie die neue Kulisse aussah, beschreiben Quellen unterschiedlich ('eine Art Keller' bzw. 'Café').",
+   "quelle": [
+    "wp_bbb",
+    "wp_zietlow",
+    "df_forum",
+    "ws_bbb"
+   ],
+   "vertrauen": "unsicher"
+  },
+  {
+   "jahr": "1994",
+   "datum": "1994-12-24",
+   "titel": "Aus Kabelkanal wird Kabel 1",
+   "text": "Der Sender bekommt seinen neuen Namen; Bim Bam Bino läuft weiter.",
+   "quelle": [
+    "wp_kabeleins"
+   ]
+  },
+  {
+   "jahr": "1995",
+   "titel": "Alexa Hennig von Lange moderiert",
+   "text": "Die spätere Schriftstellerin moderiert ab 1995 Bim Bam Bino bei Kabel 1 in München.",
+   "quelle": [
+    "wp_hennig"
+   ]
+  },
+  {
+   "jahr": "1996",
+   "datum": "1996-02-03",
+   "titel": "Volldampf voraus!",
+   "text": "Die Seefahrer-Zeichentrickserie 'Volldampf voraus!' (Kanada/Frankreich 1995) hat Deutschlandpremiere bei Kabel 1 – eine der späten Bino-Serien.",
+   "quelle": [
+    "fs_volldampf",
+    "wp_bbb"
+   ],
+   "vertrauen": "mittel"
+  },
+  {
+   "jahr": "1998",
+   "datum": "1998-03-29",
+   "titel": "Letzte Sendung",
+   "text": "Nach gut zehn Jahren endet Bim Bam Bino bei Kabel 1.",
+   "quelle": [
+    "wp_bbb",
+    "fs_bbb"
+   ]
+  },
+  {
+   "jahr": "2006",
+   "titel": "Bino in Amerika",
+   "text": "Bino-Sendungen laufen am Wochenende je 45 Minuten (ohne Zeichentrick) bei einem deutschsprachigen Bezahlsender in den USA.",
+   "quelle": [
+    "wp_bbb"
+   ]
+  },
+  {
+   "jahr": "2009",
+   "datum": "2009-08-12",
+   "titel": "'Bino is back'?",
+   "text": "Ein Video mit Bino taucht auf YouTube auf und weckt Hoffnung auf ein Comeback. Es kam tatsächlich von offizieller Seite – war aber nur eine Einladung zu einem Treffen früherer Mitarbeiter.",
+   "quelle": [
+    "wp_bbb",
+    "ws_comeback"
+   ]
+  }
+ ],
+ "macher": {
+  "sender_und_besitzer": {
+   "text": "Die Sendung entstand beim Münchner Privatsender Tele 5; frühere Tele-5-Redakteure wechselten 1993 zum RTL-II-Block Vampy. Am alten Tele 5 waren die Tele München Gruppe von Herbert Kloiber (45 %), Silvio Berlusconi (45 %) und Wolfgang Fischer (10 %, später gehalten durch die CLT) beteiligt. Programmchef von musicbox und Tele 5 war Jochen Kröhne.",
+   "quelle": [
+    "wp_tele5",
+    "enwp_tele5",
+    "wp_koenigin",
+    "fs_special_tele5"
+   ],
+   "offen": "Eine eigene Produktionsfirma der Sendung (Name, Studio-Ort) wurde in keiner zugänglichen Quelle gefunden – bitte nicht erfinden. Für die Kabel-1-Zeit ist München als Ort belegt (Alexa Hennig von Lange: 'bei Kabel 1 in München')."
+  },
+  "puppenspieler": [
+   {
+    "name": "Siegfried „Siggi“ Böhmke",
+    "rolle": "Bino (Spiel und Stimme)",
+    "zeit": "1988–1993",
+    "mehr": "Münchner Puppenspieler (geb. 1947), spielte schon mit zwölf im Münchner Marionettentheater, lernte bei Jim Henson in London und spielte in der deutschen Fassung der Fraggles die Figuren Gobo und Onkel Matt. Seit 2000 Intendant des Münchner Marionettentheaters. Nach Bino spielte er 'Vampy' bei RTL II.",
+    "quelle": [
+     "wp_bbb",
+     "wp_boehmke",
+     "fs_bbb_cast",
+     "fs_vampy"
+    ]
+   },
+   {
+    "name": "Albert Frische",
+    "rolle": "Bino",
+    "zeit": "1993–1998",
+    "quelle": [
+     "wp_bbb",
+     "fs_bbb_cast"
+    ]
+   },
+   {
+    "name": "Eva Richter",
+    "rolle": "Lucy",
+    "zeit": "1988–1993",
+    "hinweis": "Zeitraum laut fernsehserien.de; die Hörspiele nennen 'E. Richter' als Lucy",
+    "quelle": [
+     "fs_bbb_cast"
+    ],
+    "vertrauen": "mittel"
+   }
+  ],
+  "moderation": [
+   {
+    "name": "Jürgen Blaschke",
+    "zeit": "1988–1989",
+    "sender": "Tele 5",
+    "quelle": [
+     "wp_blaschke"
+    ]
+   },
+   {
+    "name": "Wolfgang Binder",
+    "zeit": "späte 1980er",
+    "sender": "Tele 5",
+    "quelle": [
+     "wp_binder",
+     "wp_blaschke"
+    ]
+   },
+   {
+    "name": "Gundis Zámbó",
+    "zeit": "bis 1992/93 (Beginn je nach Quelle 1988, 1989 oder 1990)",
+    "sender": "Tele 5; laut Fan-Quellen bis zur Ablösung durch Sonja Zietlow im Sommer 1993 auch noch im Kabelkanal",
+    "quelle": [
+     "wp_zambo",
+     "imdb_bbb",
+     "fs_bbb"
+    ],
+    "vertrauen": "unsicher"
+   },
+   {
+    "name": "Sonja Zietlow",
+    "zeit": "ab Sommer 1993",
+    "sender": "Kabelkanal",
+    "hinweis": "eine ihrer ersten Fernseharbeiten",
+    "quelle": [
+     "wp_zietlow",
+     "diwop",
+     "df_forum"
+    ]
+   },
+   {
+    "name": "Alexa Hennig von Lange",
+    "zeit": "ab 1995",
+    "sender": "Kabel 1 (München)",
+    "quelle": [
+     "wp_hennig"
+    ]
+   }
+  ],
+  "mitwirkende_frueh": [
+   {
+    "name": "Gerda Aurich",
+    "rolle": "Kochtipps für Kinder",
+    "quelle": [
+     "wp_bbb"
+    ]
+   },
+   {
+    "name": "Tante Menne",
+    "rolle": "Basteln",
+    "quelle": [
+     "wp_bbb"
+    ]
+   }
+  ],
+  "hoerspiele": {
+   "text": "Zwölf eigene Bino-Hörspielkassetten, Autor Klaus-P. Weigand. Laut Hörspiel-Seiten erschienen sie beim Kassetten-Label KIOSK des Berliner Verlags Hör + Lies; Bino sprach Siegfried Böhmke, Lucy E. Richter.",
+   "vertrauen": "mittel",
+   "titel": [
+    "Die geniale Käseformel",
+    "Bino Pirato",
+    "Die verspielte Mitternacht",
+    "Die Wüstenprinzessin",
+    "Die Inselforscher",
+    "Die Geister sind weg",
+    "Abenteuer im Perlensee",
+    "Verzauberte Bilder",
+    "Detektivbüro Bino und Partner",
+    "Detektivbüro Bino und Partner Teil 2",
+    "Die Reise zum Sandmann",
+    "Der Gouda auf dem Meeresboden"
+   ],
+   "quelle": [
+    "wp_bbb",
+    "audiodramas",
+    "hoerspielbaer"
+   ]
+  },
+  "danach": {
+   "text": "Laut englischer Wikipedia und Fernsehlexikon machte das alte Bino-Team bei RTL II mit 'Vampy' (1993–2001) weiter – wieder eine Puppe als Ansager zwischen Zeichentrickserien. Viele Tele-5-Serien liefen danach im Kabel-1-Bino oder bei Vampy.",
+   "quelle": [
+    "enwp_tele5",
+    "fs_vampy",
+    "fs_special_tele5"
+   ]
+  }
+ },
+ "sendeplatz": {
+  "sender": "Tele 5 (1988–1992), danach Kabelkanal/Kabel 1 (1993–1998)",
+  "zeiten_je_jahr": [
+   {
+    "jahr": "1988",
+    "zeit": "Start am Sa 16.01.1988; rund eine Stunde. Genaue Uhrzeit nicht belegt.",
+    "quelle": [
+     "wp_bbb",
+     "fs_bbb"
+    ]
+   },
+   {
+    "jahr": "1989 (bis 15.10.)",
+    "zeit": "Montag bis Sonntag ca. 14:00–14:55 Uhr; dazu ein eigener 'Cartoons'-Block um 20:00 Uhr.",
+    "quelle": [
+     "yuma_ea",
+     "yuma_rek"
+    ],
+    "vertrauen": "fan",
+    "hinweis": "Rekonstruktion einer Saber-Rider-Fanseite aus Programmzeitschriften und alten Videoaufnahmen"
+   },
+   {
+    "jahr": "1989 (ab 16.10.)",
+    "zeit": "ab 16:30 Uhr, bald verlängert bis 18:30 Uhr; Wiederholung täglich 7:00 Uhr; 20-Uhr-Block entfällt.",
+    "quelle": [
+     "yuma_rek"
+    ],
+    "vertrauen": "fan"
+   },
+   {
+    "jahr": "1990–1992",
+    "zeit": "wächst auf ca. 4–5 Stunden täglich, vor- und nachmittags; zuletzt etwa 9 Uhr bis 18/19 Uhr (mit Unterbrechungen). Laut Fan-Forum wechselnde Anfangszeiten.",
+    "quelle": [
+     "fs_bbb",
+     "enwp_tele5",
+     "fs_bbb_community"
+    ],
+    "vertrauen": "mittel"
+   },
+   {
+    "jahr": "1993–1998",
+    "zeit": "Kabelkanal/Kabel 1, Sendezeiten im Einzelnen nicht belegt. Beispiel aus der Spätzeit: 'Volldampf voraus!' lief 1996 Sa/So vormittags und 1998 samstags 12:30 Uhr.",
+    "quelle": [
+     "fs_volldampf"
+    ],
+    "vertrauen": "mittel"
+   }
+  ],
+  "laenge": "anfangs etwa 60 Minuten, am Ende mehrere Stunden pro Tag",
+  "laenge_quelle": [
+   "wp_bbb",
+   "fs_bbb"
+  ],
+  "ablauf_einer_sendung": {
+   "text": "Bino (und später Lucy) moderierten mit einem menschlichen Partner aus dem Studio und kündigten die Serien an; zwischen den Folgen gab es kurze Studio-Szenen. Anfangs gab es Kochtipps (Gerda Aurich), Basteln (Tante Menne), Themensendungen (z. B. über Dian Fosseys Berggorillas zum Film 'Gorillas im Nebel'), Bastelshows und Sommerfeste; Kinder kamen als Studiogäste und gestalteten viel mit. Später wurde daraus vor allem ein langer Zeichentrickblock.",
+   "quelle": [
+    "wp_bbb",
+    "enwp_tele5",
+    "fs_special_tele5"
+   ],
+   "fan_detail": {
+    "text": "Ein Fan im Forum erinnert sich: morgens und nachmittags liefen jeweils zwei ganze Folgen und eine halbe als Lückenfüller (bis etwa 1995).",
+    "quelle": [
+     "fs_bbb_community"
+    ],
+    "vertrauen": "fan"
+   }
+  }
+ },
+ "serien": [
+  {
+   "id": "raccoons",
+   "titel_de": "Die Raccoons",
+   "titel_original": "The Raccoons",
+   "land": "Kanada",
+   "jahre": "4 Specials 1980–1984, Serie 1985–1991 (Kanada), in den USA bis 1992",
+   "folgen_staffeln": "60 Folgen in 5 Staffeln + 4 Specials",
+   "wann_bei_bimbambino": {
+    "sender": "Tele 5",
+    "zeitraum": "Der Serienartikel nennt 1987–1992 'im Rahmen von Bim Bam Bino', die Tele-5-Sendeliste nur 1990. Da Tele 5 und Bim Bam Bino erst 1988 starteten, ist 1987 nicht möglich.",
+    "wochentag_uhrzeit": "nicht belegt",
+    "vertrauen": "unsicher"
+   },
+   "worum_es_geht": "Der Waschbär Bert und das Ehepaar Ralph und Melissa leben im Immergrünen Wald und machen dort eine kleine Zeitung. Damit stellen sie sich dem rosa Erdferkel Cyril Sneer entgegen, der für Geld den Wald ausbeuten will. Heimlich hilft ihnen Cyrils Sohn Cedric, Berts bester Freund. Mit der Zeit wird Cyril gutmütiger, und ein Krokodil-Geschäftsmann wird zum neuen Gegenspieler.",
+   "hintergrund": {
+    "studio": "Hinton Animation Studios (Kanada)",
+    "macher": "Erfinder und Produzent Kevin Gillis; künstlerische Leitung Gillis und Paul Schibli",
+    "deutsche_stimmen": "Thomas Schüler (Bert, Mr. Knox), Sven Dahlem (Ralph, Cedric), Traudel Sperber (Melissa, Lisa), Klaus Dittmann (Cyril Sneer, Erzähler)",
+    "musik": "New-Wave-Musik von Kevin Gillis u. a.; Sängerin Lisa Lougheed, Abspannlied 'Run With Us'"
+   },
+   "heute_sehen_kaufen": {
+    "dvd": "Deutsche Komplettbox seit September 2009 (8 DVDs, alle 60 Folgen, nur deutscher Ton); DVD mit den 4 Specials seit November 2013",
+    "stream": "Für Deutschland kein Anbieter gefunden (JustWatch führt nur eine Seite für Österreich, Anbieter im Auszug nicht genannt).",
+    "neutral": "auf DVD erhältlich; Stream in Deutschland nicht belegt",
+    "stand": "Suche 29.11.2026",
+    "vertrauen": "mittel"
+   },
+   "quellen": [
+    "wp_raccoons",
+    "enwp_raccoons",
+    "wp_tele5_liste",
+    "jw_raccoons_at"
+   ]
+  },
+  {
+   "id": "bobobobs",
+   "titel_de": "Die Bobobobs",
+   "titel_original": "Los Bobobobs",
+   "land": "Spanien (Figuren und Bücher von Henk und Nerida Zwart)",
+   "jahre": "1988–1989",
+   "folgen_staffeln": "26 Folgen in 2 Serien",
+   "wann_bei_bimbambino": {
+    "sender": "Tele 5",
+    "zeitraum": "Die englische Wikipedia nennt die Bobobobs ausdrücklich als Bim-Bam-Bino-Serie; Zuschauer erinnern sich an 1990 bis Ende 1992.",
+    "wochentag_uhrzeit": "nicht belegt",
+    "vertrauen": "mittel"
+   },
+   "worum_es_geht": "Winzige Wesen aus dem All, die Bobobobs, ziehen mit ihrem Raumschiff durch das Universum. Ihr Schiff, die 'Bobular Quest', ist ein Segelschiff aus Holz unter einer großen, schützenden Kuppel. Kapitän Bob Wouter mit dem Holzbein will mit seiner Mannschaft zur Erde, um die Menschen der Urzeit vor den Dinosauriern zu schützen. Unterwegs treffen sie auf freundliche und gefährliche Außerirdische und helfen sich mit Kräften wie Unsichtbar-Werden und Teleportieren. An Bord sind u. a. der uralte Sternkundige Cornelius, der schwebende Pelzkopf Blip, der Koch Fritz und Tante Agatha.",
+   "hintergrund": {
+    "studio": "BRB Internacional (Spanien), zusammen mit dem katalanischen Sender TV3",
+    "macher": "Geschichten und Figuren von Henk und Nerida Zwart (zuerst als Bücher bei einem belgischen Verlag); Regie Tim Reid",
+    "deutsche_stimmen": "nicht belegt (eine deutsche Fassung gab es; Sprecher in keiner zugänglichen Quelle genannt)",
+    "musik": "Guido & Maurizio De Angelis; englisches Titellied (Text Ted Mather) gesungen von Rita Irasena und Emilio Aragón"
+   },
+   "heute_sehen_kaufen": {
+    "dvd": "deutsche DVD nicht belegt (früher VHS-Kassetten)",
+    "stream": "Laut JustWatch Deutschland: im Abo über den Kinderkanal 'Kixi Select' (als Amazon Channel) und zum Kauf bei Apple TV und Amazon Video; die Apple-TV-Seite listet deutschen Ton. Englische und spanische Folgen auf dem offiziellen YouTube-Kanal von BRB (laut Wikipedia).",
+    "neutral": "als Stream im Kinder-Abo und als Kauf-Download mit deutschem Ton",
+    "stand": "Suche 29.11.2026",
+    "vertrauen": "mittel"
+   },
+   "quellen": [
+    "enwp_bobobobs",
+    "enwp_tele5",
+    "wp_bbb",
+    "fs_bobobobs",
+    "jw_bobobobs",
+    "apple_bobobobs",
+    "wikidata_bobobobs"
+   ]
+  },
+  {
+   "id": "david",
+   "titel_de": "David, der Kabauter",
+   "titel_original": "David el gnomo (Staffel 1) und La llamada de los gnomos (in Deutschland als Staffel 2)",
+   "land": "Spanien",
+   "jahre": "1985–1986 (Spanien), dazu der Ableger",
+   "folgen_staffeln": "in Deutschland 52 Folgen in 2 Staffeln",
+   "wann_bei_bimbambino": {
+    "sender": "nicht bei Bim Bam Bino belegt",
+    "zeitraum": "Deutsche Erstausstrahlung bei RTLplus im 'Li-La-Launebär' (Wikipedia: 1989, wunschliste.de: 1988); später u. a. bei 'Vampy' auf RTL II (1993) – dem Nachfolger des Bino-Teams. In den Serienlisten von Bim Bam Bino (Tele 5 und Kabel 1) taucht die Serie nicht auf.",
+    "wochentag_uhrzeit": "–",
+    "vertrauen": "mittel"
+   },
+   "worum_es_geht": "David ist ein 400 Jahre alter Kabauter, ein kleiner Waldzwerg, und zugleich Arzt seines Volkes. Mit seiner Frau Lisa und dem Fuchs Swift hilft er verletzten Tieren und schützt den Wald; Gegenspieler sind die tölpelhaften Trolle. In der zweiten Staffel reist 'David der Richter' mit seinem Gehilfen Danny durch viele Länder. Wichtig: Ein Kabauter lebt im Wald – der Klabautermann gehört zur See (das erklärt David sogar in einer Folge).",
+   "hintergrund": {
+    "studio": "BRB Internacional (Spanien); englische Fassung beim kanadischen Studio Cinar",
+    "macher": "nach den Büchern 'Das große Buch der Heinzelmännchen' (1976) und 'Das geheime Buch der Heinzelmännchen' (1981) von Wil Huygen und Rien Poortvliet",
+    "deutsche_stimmen": "Synchron bei H.W. Film München, Buch und Regie Hendrik Wiethase; Fred Maire (David), Anita Höfer (Lisa), Willy Schäfer, Willi Röbke, Peter Musäus und Arnim André (Trolle/Erzähler)",
+    "musik": "Javier Losada"
+   },
+   "heute_sehen_kaufen": {
+    "dvd": "2003 drei DVDs mit nur neun Folgen (Qualität wurde bemängelt)",
+    "stream": "Folgen auf der Streaming-Plattform Joyn abrufbar (Stand der Suche)",
+    "neutral": "kostenloser Stream eines deutschen Senderverbunds; alte DVDs unvollständig",
+    "stand": "Suche 29.11.2026",
+    "vertrauen": "mittel"
+   },
+   "quellen": [
+    "wp_david",
+    "enwp_david",
+    "ws_david",
+    "joyn_david"
+   ]
+  },
+  {
+   "id": "saberrider",
+   "titel_de": "Saber Rider und die Starsheriffs",
+   "titel_original": "Saber Rider and the Star Sheriffs (nach der japanischen Serie Sei Jūshi Bismarck)",
+   "land": "USA / Japan",
+   "jahre": "1987",
+   "folgen_staffeln": "52 Folgen (+ 5 erst 2010 deutsch vertonte 'Lost Episodes')",
+   "wann_bei_bimbambino": {
+    "sender": "Tele 5",
+    "zeitraum": "Erstausstrahlung Do 20.07.1989 (geplant war So 09.07.1989); Erstlauf bis So 31.12.1989; laut Sendeliste bei Tele 5 bis 1992",
+    "wochentag_uhrzeit": "1989 täglich im Bino-Block um 14:00 Uhr und im 20-Uhr-Zeichentrickblock; ab 16.10.1989 am frühen Abend (gegen 17:50/18:00 Uhr)",
+    "vertrauen": "fan"
+   },
+   "worum_es_geht": "Ein Weltraum-Western: Saber Rider, der Ex-Rennfahrer Fireball, der Ex-Kopfgeldjäger Colt und April schützen die Siedler einer fernen Grenzregion. Ihr Raumschiff Ramrod verwandelt sich in einen riesigen Cowboy-Roboter. Gegner sind die Outrider aus der 'Phantomzone' und der Überläufer Jesse Blue.",
+   "hintergrund": {
+    "studio": "World Events Productions (USA), Bilder aus der japanischen Vorlage",
+    "macher": "–",
+    "deutsche_stimmen": "Synchron im Mai 1989 bei der FFS Film- & Fernseh-Synchron, Buch und Dialogregie Ekkehardt Belle; Ekkehardt Belle (Saber Rider), Florian Halm (Fireball), Christian Tramitz (Colt), Norbert Gastell (Commander Eagle), Arne Elsholtz bzw. später Philipp Moog (Jesse Blue), Hartmut Neugebauer (Nemesis)",
+    "musik": "Dale Schacker"
+   },
+   "heute_sehen_kaufen": {
+    "dvd": "seit 2003 mehrere DVD-/Blu-ray-Ausgaben, auch Sammlereditionen; 2013 eine fünfteilige Hörspiel-Fortsetzung mit den alten Sprechern",
+    "stream": "Laut JustWatch Deutschland bei Crunchyroll im Abo und zum Kauf bei Amazon Video",
+    "neutral": "im Anime-Streaming-Abo und als Kauf-Download; DVD/Blu-ray",
+    "stand": "Suche 29.11.2026",
+    "vertrauen": "mittel"
+   },
+   "quellen": [
+    "wp_saber",
+    "yuma_ea",
+    "yuma_rek",
+    "wp_tele5_liste",
+    "jw_saber"
+   ]
+  },
+  {
+   "id": "willyfog",
+   "titel_de": "Um die Welt mit Willy Fog",
+   "titel_original": "La vuelta al mundo de Willy Fog",
+   "land": "Spanien / Japan",
+   "jahre": "1981 produziert, 1983 erstmals in Spanien gesendet",
+   "folgen_staffeln": "26 Folgen",
+   "wann_bei_bimbambino": {
+    "sender": "Tele 5",
+    "zeitraum": "deutsche Erstausstrahlung 1989 bei Tele 5; die englische Wikipedia nennt sie als Bim-Bam-Bino-Serie",
+    "wochentag_uhrzeit": "nicht belegt",
+    "vertrauen": "hoch"
+   },
+   "worum_es_geht": "Frei nach Jules Vernes 'Reise um die Erde in 80 Tagen' – aber alle Figuren sind Tiere: Der Gentleman Willy Fog wettet in seinem Londoner Klub, in 80 Tagen um die Welt zu reisen. Ein Saboteur will ihn scheitern lassen, und Inspektor Dix mit seinem Gehilfen Bully ist ihm dicht auf den Fersen.",
+   "hintergrund": {
+    "studio": "BRB Internacional (Spanien), gezeichnet bei Nippon Animation (Japan)",
+    "macher": "Drehbuch Ryūzō Nakanishi; Regie Fumio Kurokawa und Luis Ballester Bustos",
+    "deutsche_stimmen": "nicht ausgewertet",
+    "musik": "Guido & Maurizio De Angelis (Titellied 'Eighty Days Around The World'; in Deutschland lief die englische Fassung des Liedes)"
+   },
+   "heute_sehen_kaufen": {
+    "dvd": "2003 die ersten neun Folgen auf drei DVDs (ohne Titellied aus Rechtegründen)",
+    "stream": "Eine Übersichtsseite nennt mehrere Kinder- und Kauf-Angebote; nicht geprüft",
+    "neutral": "teilweise auf DVD; Stream unsicher",
+    "stand": "Suche 29.11.2026",
+    "vertrauen": "unsicher"
+   },
+   "quellen": [
+    "wp_willyfog",
+    "enwp_tele5",
+    "mmo_rtl2"
+   ]
+  },
+  {
+   "id": "schluempfe",
+   "titel_de": "Die Schlümpfe",
+   "titel_original": "The Smurfs",
+   "land": "USA / Belgien",
+   "jahre": "1981–1989",
+   "folgen_staffeln": "9 Staffeln (über 250 Folgen)",
+   "wann_bei_bimbambino": {
+    "sender": "Tele 5",
+    "zeitraum": "laut Tele-5-Sendeliste 1989–1992; Fans nennen den 01.10.1989 bis 31.12.1992 (ein anderer Fan meint, schon ab dem ersten Bino-Tag 1988)",
+    "wochentag_uhrzeit": "nicht belegt",
+    "vertrauen": "unsicher"
+   },
+   "worum_es_geht": "Die kleinen blauen Wichte leben in ihrem Pilzdorf im Wald, jeder mit eigener Eigenart, und müssen sich immer wieder vor dem Zauberer Gargamel und seinem Kater Azrael in Acht nehmen.",
+   "hintergrund": {
+    "studio": "Hanna-Barbera (USA) nach den Comics des Belgiers Peyo",
+    "macher": "–",
+    "deutsche_stimmen": "Das ZDF zeigte 1983/84 zuerst 52 Folgen; Tele 5 ließ die Serie neu synchronisieren und den Vorspann von Eberhard Cronshagen neu singen – diese Tele-5-Fassung ist die heute bekannte.",
+    "musik": "deutscher Vorspann neu eingesungen von Eberhard Cronshagen (Tele 5)"
+   },
+   "heute_sehen_kaufen": {
+    "dvd": "alle neun Staffeln als DVD-Boxen (2011/2012); Gesamtausgabe mit 43 DVDs (2016)",
+    "stream": "nicht geprüft",
+    "neutral": "komplett auf DVD",
+    "stand": "Suche 29.11.2026",
+    "vertrauen": "hoch"
+   },
+   "quellen": [
+    "wp_schluempfe",
+    "wp_tele5_liste",
+    "fs_bbb_community"
+   ]
+  },
+  {
+   "id": "heman",
+   "titel_de": "He-Man – Tal der Macht (bei Tele 5 unter dem Originaltitel)",
+   "titel_original": "He-Man and the Masters of the Universe",
+   "land": "USA",
+   "jahre": "1983–1984",
+   "folgen_staffeln": "130 Folgen in 2 Staffeln",
+   "wann_bei_bimbambino": {
+    "sender": "Tele 5",
+    "zeitraum": "25.01.1988 bis 29.11.1992 im Rahmen der täglichen Sendung Bim Bam Bino, in neuer Synchronfassung",
+    "wochentag_uhrzeit": "nicht belegt",
+    "vertrauen": "hoch"
+   },
+   "worum_es_geht": "Ein junger Prinz wird an seinem 16. Geburtstag zum Schloss Grayskull gerufen und bekommt ein magisches Schwert. Damit verwandelt er sich in den starken He-Man und beschützt den Planeten Eternia vor dem Bösen.",
+   "hintergrund": {
+    "studio": "Filmation (USA), zusammen mit dem Spielzeughersteller Mattel",
+    "macher": "Produzent Lou Scheimer",
+    "deutsche_stimmen": "neue Synchronfassung für Tele 5 (Sprecher nicht ausgewertet)",
+    "musik": "Erika Lane, Shuki Levy, Haim Saban"
+   },
+   "heute_sehen_kaufen": {
+    "dvd": "2003–2005 zwölf DVD-Boxen; ab 2007 vier neue Boxen mit englischem Originalton",
+    "stream": "für die alte Serie kein sicherer Anbieter gefunden",
+    "neutral": "auf DVD",
+    "stand": "Suche 29.11.2026",
+    "vertrauen": "mittel"
+   },
+   "quellen": [
+    "wp_heman",
+    "enwp_tele5"
+   ]
+  },
+  {
+   "id": "ghostbusters",
+   "titel_de": "Ghostbusters (die Filmation-Serie)",
+   "titel_original": "Ghostbusters / Filmation's Ghostbusters",
+   "land": "USA",
+   "jahre": "1986–1988",
+   "folgen_staffeln": "65 Folgen",
+   "wann_bei_bimbambino": {
+    "sender": "Tele 5, später auch Kabel 1",
+    "zeitraum": "ab 30.04.1989 im Programm Bim Bam Bino",
+    "wochentag_uhrzeit": "nicht belegt",
+    "vertrauen": "hoch"
+   },
+   "worum_es_geht": "Nicht die Film-Geisterjäger: Jake Kong und Eddie Spencer, Söhne der Geisterjäger einer älteren Fernsehserie, jagen mit dem Gorilla Tracy Gespenster. Ihr Hauptquartier ist ein unscheinbares altes Haus mitten in der Großstadt.",
+   "hintergrund": {
+    "studio": "Filmation (USA)",
+    "macher": "Entwurf Marc Richards",
+    "deutsche_stimmen": "nicht ausgewertet",
+    "musik": "nicht ausgewertet"
+   },
+   "heute_sehen_kaufen": {
+    "dvd": "seit April 2008 deutsche DVD-Ausgaben ('Vol. 1' u. a.)",
+    "stream": "nicht geprüft",
+    "neutral": "auf DVD",
+    "stand": "Suche 29.11.2026",
+    "vertrauen": "mittel"
+   },
+   "quellen": [
+    "wp_ghostbusters",
+    "wp_bbb",
+    "enwp_tele5"
+   ]
+  },
+  {
+   "id": "galaxyrangers",
+   "titel_de": "Galaxy Rangers",
+   "titel_original": "The Adventures of the Galaxy Rangers",
+   "land": "USA",
+   "jahre": "1986–1989",
+   "folgen_staffeln": "65 Folgen",
+   "wann_bei_bimbambino": {
+    "sender": "Tele 5",
+    "zeitraum": "deutsche Erstausstrahlung 17.04.1990",
+    "wochentag_uhrzeit": "nicht belegt",
+    "vertrauen": "hoch"
+   },
+   "worum_es_geht": "Im Jahr 2086 bekommen die Menschen von Außerirdischen den Überlicht-Antrieb – als Dank für Hilfe gegen das Reich der 'Kronenkönigin'. Eine kleine Truppe von Weltraum-Rangern schützt nun die neuen Siedlungen draußen im All.",
+   "hintergrund": {
+    "studio": "Gaylord Entertainment (USA)",
+    "macher": "Robert Mandell",
+    "deutsche_stimmen": "nicht ausgewertet",
+    "musik": "Phil Galdston, John Van Tongeren, Peter Wetzler"
+   },
+   "heute_sehen_kaufen": {
+    "dvd": "seit 2006 auf Deutsch auf DVD",
+    "stream": "nicht geprüft",
+    "neutral": "auf DVD",
+    "stand": "Suche 29.11.2026",
+    "vertrauen": "hoch"
+   },
+   "quellen": [
+    "wp_galaxy",
+    "wp_bbb"
+   ]
+  },
+  {
+   "id": "bravestarr",
+   "titel_de": "Bravestarr",
+   "titel_original": "BraveStarr",
+   "land": "USA",
+   "jahre": "1987–1989",
+   "folgen_staffeln": "65 Folgen",
+   "wann_bei_bimbambino": {
+    "sender": "Tele 5",
+    "zeitraum": "ab 14.05.1989 bis 1992 im Rahmen von Bim Bam Bino; später auch im Kabel-1-Bino gelistet",
+    "wochentag_uhrzeit": "nicht belegt",
+    "vertrauen": "hoch"
+   },
+   "worum_es_geht": "Western im Weltall: Auf dem Planeten New Texas im 23. Jahrhundert schützt ein Marshal Siedler vieler Arten vor Banditen – oft geht es um das wertvolle Erz Kerium.",
+   "hintergrund": {
+    "studio": "nicht ausgewertet",
+    "macher": "–",
+    "deutsche_stimmen": "nicht ausgewertet",
+    "musik": "nicht ausgewertet"
+   },
+   "heute_sehen_kaufen": {
+    "dvd": "nicht geprüft",
+    "stream": "lief bis 2013 bei einem Spartensender; aktueller Stream nicht geprüft",
+    "neutral": "nicht geprüft",
+    "stand": "Suche 29.11.2026",
+    "vertrauen": "unsicher"
+   },
+   "quellen": [
+    "wp_bravestarr",
+    "wp_bbb"
+   ]
+  },
+  {
+   "id": "teddyruxpin",
+   "titel_de": "Die Abenteuer des Teddy Ruxpin",
+   "titel_original": "The Adventures of Teddy Ruxpin",
+   "land": "USA",
+   "jahre": "1987–1988",
+   "folgen_staffeln": "65 Folgen",
+   "wann_bei_bimbambino": {
+    "sender": "Tele 5",
+    "zeitraum": "deutsche Erstausstrahlung 1991",
+    "wochentag_uhrzeit": "nicht belegt",
+    "vertrauen": "hoch"
+   },
+   "worum_es_geht": "Der Bär Teddy Ruxpin wohnt mit Freunden in einem Häuschen auf dem Land und fliegt mit dem Luftschiff seines Freundes, eines Professors, auf Abenteuerreisen – immer wieder verfolgt von Gegenspielern.",
+   "hintergrund": {
+    "studio": "nicht ausgewertet",
+    "macher": "–",
+    "deutsche_stimmen": "nicht ausgewertet",
+    "musik": "nicht ausgewertet"
+   },
+   "heute_sehen_kaufen": {
+    "dvd": "auf mehreren DVDs erschienen",
+    "stream": "nicht geprüft",
+    "neutral": "auf DVD",
+    "stand": "Suche 29.11.2026",
+    "vertrauen": "mittel"
+   },
+   "quellen": [
+    "wp_teddy",
+    "enwp_tele5"
+   ]
+  },
+  {
+   "id": "fantasticmax",
+   "titel_de": "Fantastic Max (in der Bino-Liste auch als 'Space Baby')",
+   "titel_original": "Fantastic Max",
+   "land": "USA / Großbritannien",
+   "jahre": "1988",
+   "folgen_staffeln": "26 Folgen in 2 Staffeln",
+   "wann_bei_bimbambino": {
+    "sender": "Tele 5",
+    "zeitraum": "1992 im Rahmen von Bim Bam Bino",
+    "wochentag_uhrzeit": "nicht belegt",
+    "vertrauen": "hoch"
+   },
+   "worum_es_geht": "Das rothaarige Baby Max fliegt mit dem kleinen grünen Zauber-Außerirdischen Fidibus und dem Bauklotz-Kindermädchen A. B. Sitter durchs Weltall.",
+   "hintergrund": {
+    "studio": "Hanna-Barbera (USA)",
+    "macher": "Idee Mike Young",
+    "deutsche_stimmen": "nicht ausgewertet",
+    "musik": "Michael Tavera"
+   },
+   "heute_sehen_kaufen": {
+    "dvd": "nicht geprüft",
+    "stream": "nicht geprüft",
+    "neutral": "nicht geprüft",
+    "stand": "–",
+    "vertrauen": "unsicher"
+   },
+   "quellen": [
+    "wp_fantasticmax",
+    "wp_bbb"
+   ]
+  },
+  {
+   "id": "grimm",
+   "titel_de": "Grimms Märchen",
+   "titel_original": "Gurimu Meisaku Gekijō",
+   "land": "Japan",
+   "jahre": "1987–1989",
+   "folgen_staffeln": "47 Folgen in 2 Staffeln",
+   "wann_bei_bimbambino": {
+    "sender": "Tele 5",
+    "zeitraum": "deutsche Erstausstrahlung 22.03.1992",
+    "wochentag_uhrzeit": "nicht belegt",
+    "vertrauen": "hoch"
+   },
+   "worum_es_geht": "Zeichentrick-Fassungen der Märchen der Brüder Grimm – jede Geschichte meist in einer oder wenigen Folgen erzählt.",
+   "hintergrund": {
+    "studio": "Nippon Animation (Japan)",
+    "macher": "–",
+    "deutsche_stimmen": "Synchron bei den Planet Wave Studios",
+    "musik": "Hideo Shimazu; der japanische Vorspann mit dem Lied von Shiori Matsumoto blieb auch in der deutschen Fassung"
+   },
+   "heute_sehen_kaufen": {
+    "dvd": "nicht geprüft",
+    "stream": "nicht geprüft",
+    "neutral": "nicht geprüft",
+    "stand": "–",
+    "vertrauen": "unsicher"
+   },
+   "quellen": [
+    "wp_grimm",
+    "enwp_tele5"
+   ]
+  },
+  {
+   "id": "koenigin",
+   "titel_de": "Die Königin der tausend Jahre",
+   "titel_original": "Shin Taketori Monogatari: 1000-nen Joō (engl. Queen Millennia)",
+   "land": "Japan",
+   "jahre": "1981–1982",
+   "folgen_staffeln": "42 Folgen",
+   "wann_bei_bimbambino": {
+    "sender": "Tele 5",
+    "zeitraum": "offiziell ab 15.03.1991; Hinweise deuten auf einen Lauf schon im Sommer 1990",
+    "wochentag_uhrzeit": "nicht belegt",
+    "vertrauen": "unsicher"
+   },
+   "worum_es_geht": "Der 14-jährige Hajime aus Tokio verliert seine Eltern und lebt bei seinem Onkel, dem Leiter einer Sternwarte. Dort trifft er die geheimnisvolle Yayoi wieder – und ein fremder Planet rast auf die Erde zu.",
+   "hintergrund": {
+    "studio": "nicht ausgewertet",
+    "macher": "nach dem Manga von Leiji Matsumoto; Regie Nobutaka Nishizawa",
+    "deutsche_stimmen": "nicht ausgewertet",
+    "musik": "japanische Vor- und Abspannlieder auch in der deutschen Fassung"
+   },
+   "heute_sehen_kaufen": {
+    "dvd": "Eine deutsche DVD wurde 2021 angekündigt, dann wegen eines Rechteproblems abgesagt.",
+    "stream": "nicht geprüft",
+    "neutral": "keine deutsche DVD",
+    "stand": "Suche 29.11.2026",
+    "vertrauen": "hoch"
+   },
+   "quellen": [
+    "wp_koenigin",
+    "tsubassa",
+    "enwp_tele5"
+   ]
+  },
+  {
+   "id": "lucy",
+   "titel_de": "Lucy in Australien",
+   "titel_original": "Minami no Niji no Rūshī",
+   "land": "Japan",
+   "jahre": "1982",
+   "folgen_staffeln": "50 Folgen (Folge 45 lief in Deutschland nicht)",
+   "wann_bei_bimbambino": {
+    "sender": "Tele 5",
+    "zeitraum": "deutsche Erstausstrahlung Sommer (Juni) 1991",
+    "wochentag_uhrzeit": "nicht belegt",
+    "vertrauen": "hoch"
+   },
+   "worum_es_geht": "Eine Farmerfamilie wandert von England nach Südaustralien aus, wo ihr Land versprochen wurde – doch der Neuanfang ist viel härter als gedacht. Im Mittelpunkt steht die siebenjährige Lucy May.",
+   "hintergrund": {
+    "studio": "Nippon Animation (Japan)",
+    "macher": "nach dem Roman 'Southern Rainbow' von Phyllis Piddington",
+    "deutsche_stimmen": "nicht ausgewertet",
+    "musik": "Kōichi Sakata; Lieder von Sumiko Yamagata"
+   },
+   "heute_sehen_kaufen": {
+    "dvd": "nicht geprüft",
+    "stream": "nicht geprüft",
+    "neutral": "nicht geprüft",
+    "stand": "–",
+    "vertrauen": "unsicher"
+   },
+   "besonderheit": "Nach dieser Serie bekam die Bino-Katze Lucy ihren Namen.",
+   "quellen": [
+    "wp_lucy",
+    "wp_bbb"
+   ]
+  },
+  {
+   "id": "kickers",
+   "titel_de": "Kickers",
+   "titel_original": "Ganbare! Kickers",
+   "land": "Japan",
+   "jahre": "1986–1988",
+   "folgen_staffeln": "26 Folgen",
+   "wann_bei_bimbambino": {
+    "sender": "Tele 5",
+    "zeitraum": "deutsche Erstausstrahlung 05.05.1992",
+    "wochentag_uhrzeit": "nicht belegt",
+    "vertrauen": "hoch"
+   },
+   "worum_es_geht": "Der kleine, fußballverrückte Gregor zieht in eine neue Stadt und will in die Schulmannschaft 'Kickers' – die gerade 0:21 verloren hat. Mit viel Einsatz wird aus dem Verliererteam eine echte Mannschaft.",
+   "hintergrund": {
+    "studio": "nicht ausgewertet",
+    "macher": "–",
+    "deutsche_stimmen": "nicht ausgewertet",
+    "musik": "nicht ausgewertet"
+   },
+   "heute_sehen_kaufen": {
+    "dvd": "nicht geprüft",
+    "stream": "nicht geprüft",
+    "neutral": "nicht geprüft",
+    "stand": "–",
+    "vertrauen": "unsicher"
+   },
+   "quellen": [
+    "wp_kickers",
+    "wp_bbb"
+   ]
+  },
+  {
+   "id": "robinson",
+   "titel_de": "Familie Robinson",
+   "titel_original": "Kazoku Robinson Hyōryūki: Fushigi na Shima no Furōne (japanisch)",
+   "land": "Japan",
+   "jahre": "1981",
+   "folgen_staffeln": "50 Folgen",
+   "wann_bei_bimbambino": {
+    "sender": "Tele 5",
+    "zeitraum": "ab 28.03.1991, 1991 und 1992 im Rahmen von Bim Bam Bino",
+    "wochentag_uhrzeit": "nicht belegt",
+    "vertrauen": "hoch"
+   },
+   "worum_es_geht": "Ein Schweizer Arzt will mit seiner Familie nach Australien auswandern. Ein Sturm beschädigt das Schiff, und die Familie strandet allein auf einer einsamen Insel, wo sie sich alles selbst aufbauen muss.",
+   "hintergrund": {
+    "studio": "Nippon Animation (Japan)",
+    "macher": "nach dem Roman 'Der Schweizerische Robinson' von Johann David Wyss",
+    "deutsche_stimmen": "nicht ausgewertet",
+    "musik": "nicht ausgewertet"
+   },
+   "heute_sehen_kaufen": {
+    "dvd": "nicht geprüft",
+    "stream": "nicht geprüft",
+    "neutral": "nicht geprüft",
+    "stand": "–",
+    "vertrauen": "unsicher"
+   },
+   "quellen": [
+    "wp_robinson"
+   ]
+  },
+  {
+   "id": "odysseus31",
+   "titel_de": "Odysseus 31",
+   "titel_original": "Uchū Densetsu Ulysses 31 (frz. Ulysse 31)",
+   "land": "Frankreich / Japan",
+   "jahre": "1981",
+   "folgen_staffeln": "26 Folgen",
+   "wann_bei_bimbambino": {
+    "sender": "Tele 5",
+    "zeitraum": "im Rahmen von Bim Bam Bino (laut Sendeliste 1990 und 1992); verschwand mit Tele 5 Ende 1992 aus dem deutschen Fernsehen",
+    "wochentag_uhrzeit": "nicht belegt",
+    "vertrauen": "hoch"
+   },
+   "worum_es_geht": "Homers Odyssee im 31. Jahrhundert: Odysseus hat einen Roboter-Zyklopen besiegt und damit die Götter erzürnt. Mit seinem Raumschiff, seinem Sohn Telemach, dem außerirdischen Mädchen Temis und einem kleinen Roboter irrt er durchs All und sucht den Weg nach Hause.",
+   "hintergrund": {
+    "studio": "französisch-japanische Gemeinschaftsproduktion",
+    "macher": "–",
+    "deutsche_stimmen": "nicht ausgewertet",
+    "musik": "nicht ausgewertet"
+   },
+   "heute_sehen_kaufen": {
+    "dvd": "keine deutsche DVD (vor der Tele-5-Zeit nur zehn Folgen auf fünf Videokassetten)",
+    "stream": "nicht geprüft",
+    "neutral": "keine deutsche DVD",
+    "stand": "Suche 29.11.2026",
+    "vertrauen": "hoch"
+   },
+   "quellen": [
+    "wp_odysseus",
+    "wp_tele5_liste"
+   ]
+  },
+  {
+   "id": "bluffers",
+   "titel_de": "Die Bluffers",
+   "titel_original": "The Bluffers",
+   "land": "Niederlande",
+   "jahre": "1986",
+   "folgen_staffeln": "13 Folgen",
+   "wann_bei_bimbambino": {
+    "sender": "Tele 5",
+    "zeitraum": "ab 27.08.1989",
+    "wochentag_uhrzeit": "nicht belegt",
+    "vertrauen": "hoch"
+   },
+   "worum_es_geht": "Auf dem einst blühenden Planeten Blufoonia hat ein Tyrann die Natur ruiniert; kindgerecht geht es darum, warum Umweltschutz wichtig ist. Auffällig ist die viele, abwechslungsreiche Musik.",
+   "hintergrund": {
+    "studio": "nicht ausgewertet",
+    "macher": "Idee Frank Fehmers und Gene Deitch",
+    "deutsche_stimmen": "nicht ausgewertet",
+    "musik": "Eric Jan Harmsen"
+   },
+   "heute_sehen_kaufen": {
+    "dvd": "nicht geprüft",
+    "stream": "nicht geprüft",
+    "neutral": "nicht geprüft",
+    "stand": "–",
+    "vertrauen": "unsicher"
+   },
+   "quellen": [
+    "wp_bluffers",
+    "wp_bbb"
+   ]
+  },
+  {
+   "id": "defenders",
+   "titel_de": "Defenders – Die Retter der Erde",
+   "titel_original": "Defenders of the Earth",
+   "land": "USA",
+   "jahre": "1986–1987",
+   "folgen_staffeln": "65 Folgen",
+   "wann_bei_bimbambino": {
+    "sender": "Tele 5 (später auch Kabel-1-Bino)",
+    "zeitraum": "deutsche Erstausstrahlung 19.09.1990",
+    "wochentag_uhrzeit": "nicht belegt",
+    "vertrauen": "hoch"
+   },
+   "worum_es_geht": "Die Comic-Helden Flash Gordon, Mandrake der Zauberer, das Phantom und der starke Lothar tun sich zusammen, um im Jahr 2015 die Erde gegen den bösen Herrscher Ming zu verteidigen.",
+   "hintergrund": {
+    "studio": "nicht ausgewertet",
+    "macher": "–",
+    "deutsche_stimmen": "nicht ausgewertet",
+    "musik": "Robert J. Walsh"
+   },
+   "heute_sehen_kaufen": {
+    "dvd": "seit 2005 komplett auf 13 DVDs in zwei Boxen",
+    "stream": "nicht geprüft",
+    "neutral": "komplett auf DVD",
+    "stand": "Suche 29.11.2026",
+    "vertrauen": "hoch"
+   },
+   "quellen": [
+    "wp_defenders",
+    "wp_bbb"
+   ]
+  },
+  {
+   "id": "inhumanoids",
+   "titel_de": "Inhumanoids",
+   "titel_original": "Inhumanoids",
+   "land": "USA",
+   "jahre": "1986",
+   "folgen_staffeln": "13 Folgen",
+   "wann_bei_bimbambino": {
+    "sender": "Tele 5",
+    "zeitraum": "deutsche Erstausstrahlung 17.03.1989",
+    "wochentag_uhrzeit": "nicht belegt",
+    "vertrauen": "hoch"
+   },
+   "worum_es_geht": "Ein Forscherteam, das Earth Corps, kämpft gegen drei riesige Urzeit-Monster aus dem Erdinneren, die die Welt unterwerfen wollen. Eher gruselig für ein Kinderprogramm.",
+   "hintergrund": {
+    "studio": "nicht ausgewertet",
+    "macher": "Idee Flint Dille",
+    "deutsche_stimmen": "nicht ausgewertet",
+    "musik": "Robert J. Walsh"
+   },
+   "heute_sehen_kaufen": {
+    "dvd": "Komplett-DVD seit 2005, aber nicht in Deutschland vertrieben",
+    "stream": "nicht geprüft",
+    "neutral": "keine deutsche DVD",
+    "stand": "Suche 29.11.2026",
+    "vertrauen": "hoch"
+   },
+   "quellen": [
+    "wp_inhumanoids",
+    "wp_bbb"
+   ]
+  },
+  {
+   "id": "miyuki",
+   "titel_de": "Miyuki",
+   "titel_original": "Miyuki",
+   "land": "Japan",
+   "jahre": "1983–1984",
+   "folgen_staffeln": "37 Folgen",
+   "wann_bei_bimbambino": {
+    "sender": "Tele 5",
+    "zeitraum": "1990–1991",
+    "wochentag_uhrzeit": "nicht belegt",
+    "vertrauen": "hoch"
+   },
+   "worum_es_geht": "Eine Liebeskomödie unter Jugendlichen in Tokio: Masato wohnt mit seiner Stiefschwester Miyuki zusammen – und seine Freundin heißt ebenfalls Miyuki.",
+   "hintergrund": {
+    "studio": "Kitty Films (Japan)",
+    "macher": "–",
+    "deutsche_stimmen": "nicht ausgewertet",
+    "musik": "Lion Merry u. a."
+   },
+   "heute_sehen_kaufen": {
+    "dvd": "nicht geprüft",
+    "stream": "nicht geprüft",
+    "neutral": "nicht geprüft",
+    "stand": "–",
+    "vertrauen": "unsicher"
+   },
+   "quellen": [
+    "wp_miyuki",
+    "wp_bbb"
+   ]
+  },
+  {
+   "id": "mikrobi",
+   "titel_de": "Mikrobi",
+   "titel_original": "Mikrobi",
+   "land": "Ungarn",
+   "jahre": "nicht ausgewertet",
+   "folgen_staffeln": "13 Folgen in 2 Staffeln",
+   "wann_bei_bimbambino": {
+    "sender": "Tele 5",
+    "zeitraum": "in der Bino-Serienliste (Tele 5) genannt, Jahr nicht belegt",
+    "wochentag_uhrzeit": "nicht belegt",
+    "vertrauen": "mittel"
+   },
+   "worum_es_geht": "Der sprechende Roboter Mikrobi mit drei Beinen und vier Augen kann fliegen und tauchen – hat aber ständig Angst, im Wasser zu rosten.",
+   "hintergrund": {
+    "studio": "Pannonia Filmstudio (Budapest)",
+    "macher": "György Botond-Bolics, Ágnes Bálint",
+    "deutsche_stimmen": "nicht ausgewertet",
+    "musik": "Ferenc Lovas, Zoltán Pongrácz"
+   },
+   "heute_sehen_kaufen": {
+    "dvd": "seit Frühjahr 2012 deutsche DVD ('Ich heiße Mikrobi – Lustige Weltraumabenteuer')",
+    "stream": "nicht geprüft",
+    "neutral": "auf DVD",
+    "stand": "Suche 29.11.2026",
+    "vertrauen": "hoch"
+   },
+   "quellen": [
+    "wp_mikrobi",
+    "wp_bbb"
+   ]
+  },
+  {
+   "id": "adolar",
+   "titel_de": "Archibald der Weltraumtrotter (im Osten: Adolars phantastische Abenteuer) und 'Die Abenteuer der Familie Metzger'",
+   "titel_original": "Mézga Aladár különös kalandjai (und weitere Mézga-Serien)",
+   "land": "Ungarn",
+   "jahre": "1973 (Adolar); die Mézga-Reihe umfasst drei Serien",
+   "folgen_staffeln": "je 13 Folgen",
+   "wann_bei_bimbambino": {
+    "sender": "Tele 5",
+    "zeitraum": "laut Tele-5-Sendeliste 1988–1990; die dritte Mézga-Serie lief Anfang der 1990er erstmals auf Deutsch bei Bim Bam Bino",
+    "wochentag_uhrzeit": "nicht belegt",
+    "vertrauen": "mittel"
+   },
+   "worum_es_geht": "Der zwölfjährige Erfinder Adolar holt abends aus seinem Geigenkasten ein aufblasbares Raumschiff und fliegt mit seinem sprechenden Hund zu fremden Planeten – mit feinem Witz und versteckter Gesellschaftskritik.",
+   "hintergrund": {
+    "studio": "Pannonia Filmstudio (Budapest)",
+    "macher": "József Romhányi und József Nepp",
+    "deutsche_stimmen": "westdeutsche Fassung von der Bavaria Film (Titel 'Archibald der Weltraumtrotter'), ostdeutsche von der DEFA",
+    "musik": "Tamás Deák"
+   },
+   "heute_sehen_kaufen": {
+    "dvd": "DEFA-Fassung (12 Folgen) seit 2004 auf DVD",
+    "stream": "nicht geprüft",
+    "neutral": "auf DVD (Ost-Fassung)",
+    "stand": "Suche 29.11.2026",
+    "vertrauen": "mittel"
+   },
+   "quellen": [
+    "wp_adolar",
+    "wp_bbb",
+    "wp_tele5_liste"
+   ]
+  },
+  {
+   "id": "volldampf",
+   "titel_de": "Volldampf voraus!",
+   "titel_original": "Les Tribulations Cabotin / Sea Dogs",
+   "land": "Kanada / Frankreich",
+   "jahre": "1995",
+   "folgen_staffeln": "13 Folgen",
+   "wann_bei_bimbambino": {
+    "sender": "Kabel 1",
+    "zeitraum": "deutsche Premiere 03.02.1996",
+    "wochentag_uhrzeit": "1996 Sa/So vormittags; 1998 samstags 12:30 Uhr",
+    "vertrauen": "mittel"
+   },
+   "worum_es_geht": "Eine Schiffsmannschaft entdeckt in einer Flaschenpost die Spur eines Schiffbrüchigen und macht sich auf die Suche.",
+   "hintergrund": {
+    "studio": "nicht ausgewertet",
+    "macher": "Regie Olivier Poirette",
+    "deutsche_stimmen": "nicht ausgewertet",
+    "musik": "nicht ausgewertet"
+   },
+   "heute_sehen_kaufen": {
+    "dvd": "nicht belegt",
+    "stream": "laut wunschliste.de keine Streams",
+    "neutral": "derzeit nicht erhältlich",
+    "stand": "Suche 29.11.2026",
+    "vertrauen": "mittel"
+   },
+   "quellen": [
+    "fs_volldampf",
+    "ws_volldampf",
+    "wp_bbb"
+   ]
+  },
+  {
+   "id": "captainfuture",
+   "titel_de": "Captain Future",
+   "titel_original": "Kyaputen Fyūchā",
+   "land": "Japan",
+   "jahre": "1978–1979",
+   "folgen_staffeln": "in Deutschland 40 Folgen",
+   "wann_bei_bimbambino": {
+    "sender": "Kabelkanal",
+    "zeitraum": "21.01.1993 bis 30.09.1993 (Wiederholung; deutsche Erstausstrahlung war 1980 im ZDF)",
+    "wochentag_uhrzeit": "nicht belegt",
+    "vertrauen": "mittel"
+   },
+   "worum_es_geht": "Curtis Newton, auf dem Mond aufgewachsen, wird zum Weltraumhelden Captain Future. Mit dem Roboter Grag, dem Androiden Otto und Professor Simon Wright – einem lebenden Gehirn in einem fliegenden Behälter – kämpft er im Sonnensystem gegen Schurken.",
+   "hintergrund": {
+    "studio": "Tōei Dōga (Japan)",
+    "macher": "nach den Romanen von Edmond Hamilton",
+    "deutsche_stimmen": "Arena Synchron Berlin; Titelheld: Hans-Jürgen Dittberner",
+    "musik": "deutsche Fassung: Christian Bruhn"
+   },
+   "heute_sehen_kaufen": {
+    "dvd": "in Deutschland auf DVD (und Blu-ray) erschienen",
+    "stream": "nicht geprüft",
+    "neutral": "auf DVD",
+    "stand": "Suche 29.11.2026",
+    "vertrauen": "mittel"
+   },
+   "quellen": [
+    "wp_captainfuture",
+    "ws_kabel1_1993",
+    "enwp_tele5",
+    "wp_bbb"
+   ]
+  },
+  {
+   "id": "anne",
+   "titel_de": "Anne mit den roten Haaren",
+   "titel_original": "Akage no An",
+   "land": "Japan",
+   "jahre": "1979",
+   "folgen_staffeln": "50 Folgen",
+   "wann_bei_bimbambino": {
+    "sender": "Kabelkanal/Kabel 1 (Wiederholung)",
+    "zeitraum": "deutsche Erstausstrahlung 06.10.1988 bei Sat.1; später u. a. bei Kabel 1 – in der Kabel-1-Bino-Liste und von der englischen Wikipedia als Bino-Serie genannt",
+    "wochentag_uhrzeit": "nicht belegt",
+    "vertrauen": "mittel"
+   },
+   "worum_es_geht": "Das fantasievolle Waisenmädchen Anne kommt mit elf Jahren zu einem älteren Geschwisterpaar, das eigentlich einen Jungen für den Hof wollte – und gewinnt mit ihrer Art alle für sich.",
+   "hintergrund": {
+    "studio": "Nippon Animation (Japan)",
+    "macher": "nach dem Roman von Lucy Maud Montgomery (1908)",
+    "deutsche_stimmen": "Dialogbuch und Regie Andrea Wagner",
+    "musik": "Akira Miyoshi"
+   },
+   "heute_sehen_kaufen": {
+    "dvd": "deutsche DVD 2005",
+    "stream": "nicht geprüft",
+    "neutral": "auf DVD",
+    "stand": "Suche 29.11.2026",
+    "vertrauen": "mittel"
+   },
+   "quellen": [
+    "wp_anne",
+    "wp_bbb",
+    "enwp_tele5"
+   ]
+  }
+ ],
+ "serien_gesamtliste": {
+  "hinweis": "Alle Serien, die laut deutscher Wikipedia im Rahmen von Bim Bam Bino liefen (Tele 5: 61, Kabelkanal/Kabel 1: 139 Einträge; manche Serien in beiden Listen). Ausführlich beschrieben sind oben nur die bekanntesten bzw. für Xander wichtigen.",
+  "quelle": [
+   "wp_bbb"
+  ],
+  "tele5": [
+   {
+    "titel": "Die Abenteuer der Familie Metzger",
+    "sender": "Tele 5",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Die Abenteuer des Teddy Ruxpin",
+    "sender": "Tele 5",
+    "ausfuehrlich_oben": true
+   },
+   {
+    "titel": "Die Abenteuer von Tim und Struppi",
+    "sender": "Tele 5",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Alvin und die Chipmunks",
+    "sender": "Tele 5",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Archibald der Weltraumtrotter",
+    "sender": "Tele 5",
+    "ausfuehrlich_oben": true
+   },
+   {
+    "titel": "Die Barkleys",
+    "sender": "Tele 5",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Beetle Bailey",
+    "sender": "Tele 5",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Bigfoot",
+    "sender": "Tele 5",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Die Biskitts",
+    "sender": "Tele 5",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Die Bluffers",
+    "sender": "Tele 5",
+    "ausfuehrlich_oben": true
+   },
+   {
+    "titel": "Bob und Bobette",
+    "sender": "Tele 5",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Die Bobobobs",
+    "sender": "Tele 5",
+    "ausfuehrlich_oben": true
+   },
+   {
+    "titel": "Bravestarr",
+    "sender": "Tele 5",
+    "ausfuehrlich_oben": true
+   },
+   {
+    "titel": "Cadichon – die Erinnerungen eines Esels",
+    "sender": "Tele 5",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Chuck der Biber",
+    "sender": "Tele 5",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Clever & Smart",
+    "sender": "Tele 5",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Cool McCool",
+    "sender": "Tele 5",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Defenders – Die Retter der Erde",
+    "sender": "Tele 5",
+    "ausfuehrlich_oben": true
+   },
+   {
+    "titel": "Die drei Fischketiere",
+    "sender": "Tele 5",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Familie Robinson",
+    "sender": "Tele 5",
+    "ausfuehrlich_oben": true
+   },
+   {
+    "titel": "Fantastic Max",
+    "sender": "Tele 5",
+    "ausfuehrlich_oben": true
+   },
+   {
+    "titel": "Flash Gordon",
+    "sender": "Tele 5",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Freedom Force",
+    "sender": "Tele 5",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Galaxy Rangers",
+    "sender": "Tele 5",
+    "ausfuehrlich_oben": true
+   },
+   {
+    "titel": "Ghostbusters",
+    "sender": "Tele 5",
+    "ausfuehrlich_oben": true
+   },
+   {
+    "titel": "Glimmerlinge",
+    "sender": "Tele 5",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Grimms Märchen (Grimm Meisaku Gekijou)",
+    "sender": "Tele 5",
+    "ausfuehrlich_oben": true
+   },
+   {
+    "titel": "He-Man (Masters of the Universe)",
+    "sender": "Tele 5",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Huckleberry Finn",
+    "sender": "Tele 5",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Inhumanoids",
+    "sender": "Tele 5",
+    "ausfuehrlich_oben": true
+   },
+   {
+    "titel": "Jil & Jo",
+    "sender": "Tele 5",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Kickers",
+    "sender": "Tele 5",
+    "ausfuehrlich_oben": true
+   },
+   {
+    "titel": "Kissyfur",
+    "sender": "Tele 5",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Die kleinen Strolche (Zeichentrick)",
+    "sender": "Tele 5",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Die Königin der tausend Jahre (Queen Millennia)",
+    "sender": "Tele 5",
+    "ausfuehrlich_oben": true
+   },
+   {
+    "titel": "Krazy Kat",
+    "sender": "Tele 5",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Little Rosey",
+    "sender": "Tele 5",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Der Lone Ranger",
+    "sender": "Tele 5",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Lucy in Australien",
+    "sender": "Tele 5",
+    "ausfuehrlich_oben": true
+   },
+   {
+    "titel": "Die magische Krone",
+    "sender": "Tele 5",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Max und sein Kuschelmonster / Mein Teddy-Monster",
+    "sender": "Tele 5",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Mein kleines Pony",
+    "sender": "Tele 5",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Mikrobi",
+    "sender": "Tele 5",
+    "ausfuehrlich_oben": true
+   },
+   {
+    "titel": "Mirakulus und Supermaus",
+    "sender": "Tele 5",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Miyuki",
+    "sender": "Tele 5",
+    "ausfuehrlich_oben": true
+   },
+   {
+    "titel": "Moondreamers",
+    "sender": "Tele 5",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Odysseus 31",
+    "sender": "Tele 5",
+    "ausfuehrlich_oben": true
+   },
+   {
+    "titel": "Popeye",
+    "sender": "Tele 5",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Popeye Sohn und Co.",
+    "sender": "Tele 5",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Die Raccoons",
+    "sender": "Tele 5",
+    "ausfuehrlich_oben": true
+   },
+   {
+    "titel": "Rambo",
+    "sender": "Tele 5",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Richie Rich",
+    "sender": "Tele 5",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Saber Rider und die Starsheriffs",
+    "sender": "Tele 5",
+    "ausfuehrlich_oben": true
+   },
+   {
+    "titel": "Die Schlümpfe",
+    "sender": "Tele 5",
+    "ausfuehrlich_oben": true
+   },
+   {
+    "titel": "She-Ra Princess of Power",
+    "sender": "Tele 5",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Starcom",
+    "sender": "Tele 5",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Space Baby",
+    "sender": "Tele 5",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Die Toffels",
+    "sender": "Tele 5",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Um die Welt mit Willy Fog",
+    "sender": "Tele 5",
+    "ausfuehrlich_oben": true
+   },
+   {
+    "titel": "Die Visionäre",
+    "sender": "Tele 5",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Der Zauberer von Oz",
+    "sender": "Tele 5",
+    "ausfuehrlich_oben": false
+   }
+  ],
+  "kabel1": [
+   {
+    "titel": "Die Abenteuer der Bremer Stadtmusikanten",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Abenteuer im Maulwurfsland",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Die Abenteuer von Tom Sawyer und Huck Finn",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Die Addams Family (1. Zeichentrickserie)",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Die Addams Family (2. Zeichentrickserie)",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Albert, der 5. Musketier",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Alf im Märchenland",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Alf – Erinnerungen an Melmac",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Alle meine Freunde",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Alvin und die Chipmunks",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Anne mit den roten Haaren",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": true
+   },
+   {
+    "titel": "Die Astro-Dinos",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Ausflug ins Märchenland",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Beetlejuice – Ein außergewöhnlicher Geist",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Betty Boop",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Die Biskitts",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Boubou, König der Tiere",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Bravestarr",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": true
+   },
+   {
+    "titel": "Captain Future",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": true
+   },
+   {
+    "titel": "Captain Scarlet und die Rache der Mysterons",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Casimir & Co. / Casper, der freundliche Geist",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Centurions",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Die Champions – Anpfiff für 11 Freunde",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Chip & Charly",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Die Chipmunks geh’n zum Film",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Cliff Hanger",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Cloppa Castle",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Conan, der Abenteurer",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Danger Mouse",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Das ist Amerika, Charlie Brown",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Defenders – Die Retter der Erde",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": true
+   },
+   {
+    "titel": "Delfy",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Dennis",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Dr. Pickels Horrorshow",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Doktor Dolittle",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Das Dschungelbuch – Die Serie",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Die Dschungelprinzessin",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Dynodog, der Wunderhund",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "1-2-3-4 Winnie ist hier!",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Ein Elefant für alle Fälle (Terrytoons)",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Die Enterprise",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Ein Fall für Batman",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Felix der Kater",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Fenn – Hong Kong Pfui",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Die Flugbärchen kommen",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Die Fraggles",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Freunde im All",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Galaxy Rangers",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": true
+   },
+   {
+    "titel": "Gändy, der Gänserich (Terrytoons)",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Garfield und seine Freunde",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Ghostbusters",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": true
+   },
+   {
+    "titel": "Die Gobots",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Godzilla – Der Retter der Erde",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Graf Duckula",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Gravedale High – Die total verrückte Monsterschule",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "The Greatest Adventure: Stories From The Bible",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Hallo Bobby",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Heathcliff",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Heckle und Jeckle, die frechen Elstern (Terrytoons)",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Henry und der rosarote Drache",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Hobberdy Dick – Der kleine Hauself",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Die Hollidays aus Rom",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Die Houndcats",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Im Reich der wilden Filme (Terrytoons)",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "In 80 Tagen um die Welt",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Inspector Gadget",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Irre Kinderei",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Jabberjaw",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Jackie und Jill – Die Bärenkinder vom Berg Tarak",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "James Bond jr.",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Jetzt kommt Bogus!",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Ein Job für Superman",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Josie und die Pussycats",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Karate Kid (Zeichentrick)",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Katastrophen-Charlie und der rasende Super-Opa (Baggy Pants and the Nitwits)",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Der Kater mit den Zauberstiefeln",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Killertomaten",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Kimba, der weiße Löwe",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Der kleine Prinz",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Die kleinen Strolche (Zeichentrick)",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Klein Lulu",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Koalabärchens Streifzüge",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "König Arthur",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Kum Kum",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Die magische Krone",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Marco",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Mr. Magoo",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Mr. T (Zeichentrick)",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Niklaas, ein Junge aus Flandern",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Oh Schreck, oh Graus: Die Supermaus",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Ollies total verrückte Farm",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Oskar, die Supermaus (Terrytoons)",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Paddington Bär",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Die Peanuts / Die Charlie Brown und Snoopy Show",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Peter Pan und die Piraten",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Pepito",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Pierre & Isa",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Piff und Herkules",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Piraten unter dem Doppelmond",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Pixi im Wolkenkuckucksheim",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Police Academy",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Popeye",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Puschel, das Eichhorn",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Die Raccoons",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": true
+   },
+   {
+    "titel": "Rascal, der Waschbär",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Rasende Motoren",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "The Real Ghostbusters",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Reporter Blues",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Die Schlümpfe",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": true
+   },
+   {
+    "titel": "Schweinchen gehabt!",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Die Scooby Doo Show",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Setons Welt der Tiere",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Silverhawks – Die Retter des Universums",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Sindbad",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Sonic der irre Igel",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Space Ghost und Dino-Boy",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Space Ghost und der Dschungelplanet",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Die Space-Kids / Samson & Goliath",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Die Sternenjäger",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Stunt Dawgs",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Superkater",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Superted",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "ThunderCats",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Thunderbirds",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Der Tick",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Tommy und die Hundebande",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Topo Gigio, die Weltraummaus",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "UPA-Cartoons",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Volldampf voraus! (BimBamBino)",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": true
+   },
+   {
+    "titel": "Walburgas Zauberschloss",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Wenn die Söhne mit dem Vater (Terrytoons)",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Widget – Der kleine Wächter",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Winjin Pom",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Yogi auf Schatzsuche",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "The Yogi Bear Show",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Yogis Gang",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Yogi’s Space Race",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Der Zauberer von Oz",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   },
+   {
+    "titel": "Zazoo U",
+    "sender": "Kabelkanal/Kabel 1",
+    "ausfuehrlich_oben": false
+   }
+  ]
+ },
+ "programmplan": {
+  "ehrlich_gesagt": "Ein täglicher Folgenplan (welche Folge an welchem Tag um wie viel Uhr) ließ sich für Bim Bam Bino nicht belegen. fernsehserien.de hat zwar eine Sendetermin-Chronik für Tele 5, die war aus dieser Arbeitsumgebung aber nicht lesbar. Belegt sind: das Tagesraster 1989, die Starttermine vieler Serien und einige Zeiträume. Mehr steht in den Links unter 'weiter_suchen'.",
+  "tagesraster": [
+   {
+    "zeitraum": "1988",
+    "plan": [
+     {
+      "uhrzeit": "unbekannt",
+      "was": "Bim Bam Bino, ca. 1 Stunde (Basteln, Kochtipps, Bino-Szenen, erste Zeichentrickserien)"
+     }
+    ],
+    "quelle": [
+     "wp_bbb",
+     "fs_bbb"
+    ],
+    "vertrauen": "hoch"
+   },
+   {
+    "zeitraum": "1989 bis So 15.10.1989",
+    "plan": [
+     {
+      "uhrzeit": "14:00–14:55",
+      "was": "Bim Bam Bino, Montag bis Sonntag (z. B. ab 20.07.1989 mit Saber Rider)"
+     },
+     {
+      "uhrzeit": "20:00",
+      "was": "eigener 'Cartoons'-Block"
+     }
+    ],
+    "quelle": [
+     "yuma_ea",
+     "yuma_rek"
+    ],
+    "vertrauen": "fan"
+   },
+   {
+    "zeitraum": "ab Mo 16.10.1989",
+    "plan": [
+     {
+      "uhrzeit": "7:00",
+      "was": "Wiederholung von Bim Bam Bino"
+     },
+     {
+      "uhrzeit": "16:30–18:30",
+      "was": "Bim Bam Bino (erst ab 16:30, bald auf zwei Stunden verlängert); Saber Rider lief Ende 1989 gegen 17:50/18:00"
+     }
+    ],
+    "quelle": [
+     "yuma_rek"
+    ],
+    "vertrauen": "fan"
+   },
+   {
+    "zeitraum": "1990–1992",
+    "plan": [
+     {
+      "uhrzeit": "vormittags und nachmittags",
+      "was": "insgesamt ca. 4–5 Stunden; zuletzt etwa 9 Uhr bis 18/19 Uhr (mit anderen Sendungen dazwischen)"
+     }
+    ],
+    "quelle": [
+     "fs_bbb",
+     "enwp_tele5"
+    ],
+    "vertrauen": "mittel"
+   },
+   {
+    "zeitraum": "1993–1998 (Kabelkanal/Kabel 1)",
+    "plan": [
+     {
+      "uhrzeit": "unbekannt",
+      "was": "Bino-Block mit Zeichentrick; Beispiel: 'Volldampf voraus!' 1996 Sa/So vormittags, 1998 samstags 12:30"
+     }
+    ],
+    "quelle": [
+     "fs_volldampf"
+    ],
+    "vertrauen": "mittel"
+   }
+  ],
+  "serienstarts_chronologisch": [
+   {
+    "datum": "1988-01-16",
+    "serie": "Bim Bam Bino startet",
+    "sender": "Tele 5",
+    "quelle": [
+     "wp_bbb"
+    ]
+   },
+   {
+    "datum": "1988-01-25",
+    "serie": "He-Man (bis 29.11.1992)",
+    "sender": "Tele 5",
+    "quelle": [
+     "wp_heman"
+    ]
+   },
+   {
+    "datum": "1988",
+    "serie": "Mein kleines Pony; Die kleinen Strolche; Alvin und die Chipmunks; Adolar/Archibald (laut Sendeliste)",
+    "sender": "Tele 5",
+    "quelle": [
+     "wp_tele5_liste"
+    ],
+    "vertrauen": "mittel"
+   },
+   {
+    "datum": "1988-11",
+    "serie": "Chuck, der schlaue Biber (erster Anime bei Tele 5)",
+    "sender": "Tele 5",
+    "quelle": [
+     "tsubassa",
+     "wp_tele5_liste"
+    ],
+    "vertrauen": "fan"
+   },
+   {
+    "datum": "1989-03-17",
+    "serie": "Inhumanoids",
+    "sender": "Tele 5",
+    "quelle": [
+     "wp_inhumanoids"
+    ]
+   },
+   {
+    "datum": "1989-04-30",
+    "serie": "Ghostbusters (Filmation)",
+    "sender": "Tele 5",
+    "quelle": [
+     "wp_ghostbusters"
+    ]
+   },
+   {
+    "datum": "1989-05-14",
+    "serie": "Bravestarr",
+    "sender": "Tele 5",
+    "quelle": [
+     "wp_bravestarr"
+    ]
+   },
+   {
+    "datum": "1989-07-20",
+    "serie": "Saber Rider und die Starsheriffs",
+    "sender": "Tele 5",
+    "quelle": [
+     "yuma_ea",
+     "wp_saber"
+    ]
+   },
+   {
+    "datum": "1989-08-27",
+    "serie": "Die Bluffers",
+    "sender": "Tele 5",
+    "quelle": [
+     "wp_bluffers"
+    ]
+   },
+   {
+    "datum": "1989",
+    "serie": "Um die Welt mit Willy Fog",
+    "sender": "Tele 5",
+    "quelle": [
+     "wp_willyfog"
+    ]
+   },
+   {
+    "datum": "1989-10-01",
+    "serie": "Die Schlümpfe (neue Tele-5-Synchronfassung; Datum laut Fan-Kommentar)",
+    "sender": "Tele 5",
+    "quelle": [
+     "fs_bbb_community",
+     "wp_tele5_liste"
+    ],
+    "vertrauen": "fan"
+   },
+   {
+    "datum": "1990",
+    "serie": "Die Bobobobs (Fan-Erinnerung: 1990 bis Ende 1992)",
+    "sender": "Tele 5",
+    "quelle": [
+     "fs_bobobobs",
+     "enwp_tele5"
+    ],
+    "vertrauen": "fan"
+   },
+   {
+    "datum": "1990",
+    "serie": "Miyuki (1990–1991)",
+    "sender": "Tele 5",
+    "quelle": [
+     "wp_miyuki"
+    ]
+   },
+   {
+    "datum": "1990-04-17",
+    "serie": "Galaxy Rangers",
+    "sender": "Tele 5",
+    "quelle": [
+     "wp_galaxy"
+    ]
+   },
+   {
+    "datum": "1990-09-19",
+    "serie": "Defenders – Die Retter der Erde",
+    "sender": "Tele 5",
+    "quelle": [
+     "wp_defenders"
+    ]
+   },
+   {
+    "datum": "1991-03-15",
+    "serie": "Die Königin der tausend Jahre (vielleicht schon Sommer 1990)",
+    "sender": "Tele 5",
+    "quelle": [
+     "wp_koenigin"
+    ],
+    "vertrauen": "unsicher"
+   },
+   {
+    "datum": "1991-03-28",
+    "serie": "Familie Robinson",
+    "sender": "Tele 5",
+    "quelle": [
+     "wp_robinson"
+    ]
+   },
+   {
+    "datum": "1991-06",
+    "serie": "Lucy in Australien",
+    "sender": "Tele 5",
+    "quelle": [
+     "wp_lucy"
+    ]
+   },
+   {
+    "datum": "1991",
+    "serie": "Die Abenteuer des Teddy Ruxpin",
+    "sender": "Tele 5",
+    "quelle": [
+     "wp_teddy"
+    ]
+   },
+   {
+    "datum": "1992-03-22",
+    "serie": "Grimms Märchen",
+    "sender": "Tele 5",
+    "quelle": [
+     "wp_grimm"
+    ]
+   },
+   {
+    "datum": "1992-05-05",
+    "serie": "Kickers",
+    "sender": "Tele 5",
+    "quelle": [
+     "wp_kickers"
+    ]
+   },
+   {
+    "datum": "1992",
+    "serie": "Fantastic Max",
+    "sender": "Tele 5",
+    "quelle": [
+     "wp_fantasticmax"
+    ]
+   },
+   {
+    "datum": "1993-01-16",
+    "serie": "Bim Bam Bino im Kabelkanal",
+    "sender": "Kabelkanal",
+    "quelle": [
+     "wp_bbb"
+    ]
+   },
+   {
+    "datum": "1993-01-21",
+    "serie": "Captain Future (bis 30.09.1993)",
+    "sender": "Kabelkanal",
+    "quelle": [
+     "ws_kabel1_1993"
+    ],
+    "vertrauen": "mittel"
+   },
+   {
+    "datum": "1993",
+    "serie": "Mr. Ed (Sitcom mit sprechendem Pferd) im Bino-Block",
+    "sender": "Kabelkanal",
+    "quelle": [
+     "wp_bbb"
+    ]
+   },
+   {
+    "datum": "1996-02-03",
+    "serie": "Volldampf voraus!",
+    "sender": "Kabel 1",
+    "quelle": [
+     "fs_volldampf"
+    ],
+    "vertrauen": "mittel"
+   },
+   {
+    "datum": "1998-03-29",
+    "serie": "letzte Sendung",
+    "sender": "Kabel 1",
+    "quelle": [
+     "wp_bbb"
+    ]
+   }
+  ],
+  "weiter_suchen": [
+   {
+    "was": "Tele-5-Sendetermine von Bim Bam Bino (archivierte Fassung 2013)",
+    "url": "https://web.archive.org/web/20131111173344/http://www.fernsehserien.de/bim-bam-bino/sendetermine/tele5/-1"
+   },
+   {
+    "was": "fernsehserien.de: alle Tele-5-Sendetermine",
+    "url": "https://www.fernsehserien.de/bim-bam-bino/im-tv/tele5"
+   },
+   {
+    "was": "fernsehserien.de: Serien bei Tele 5 im Jahr 1988 (andere Jahre über die Adresse)",
+    "url": "https://www.fernsehserien.de/serien-nach-sendern/tele5/1988"
+   },
+   {
+    "was": "wunschliste.de: Was lief 1993 beim Kabelkanal",
+    "url": "https://www.wunschliste.de/wannliefwas/sender/kabel-eins/jahr/1993"
+   },
+   {
+    "was": "Rekonstruktion des Tele-5-Programms 1989 (Saber-Rider-Fanseite)",
+    "url": "https://www.yuma-city.de/saber-rider-and-the-star-sheriffs/deutsche-fassung/rekonstruktion-fernsehprogramm/"
+   }
+  ]
+ },
+ "erinnerungs_hilfe": [
+  {
+   "frage": "Bei Bim Bam Bino gab es ein Schiff mit einer Glaskuppel – welche Serie war das?",
+   "antwort": "Sehr wahrscheinlich 'Die Bobobobs'. Die winzigen Bobobobs reisen im Raumschiff 'Bobular Quest' durchs All – einem hölzernen Segelschiff (einer Galeone), das unter einer großen, schützenden Glaskuppel fliegt. Die Serie lief bei Tele 5 innerhalb von Bim Bam Bino (die englische Wikipedia nennt sie ausdrücklich als Bino-Serie; Zuschauer erinnern sich an 1990 bis Ende 1992). Die Bobobobs sind klein und wirken wie Zwerge – daher passt auch die Erinnerung an 'fliegende Kabautermänner'.",
+   "vertrauen": "hoch (Schiff mit Kuppel und Bino-Zugehörigkeit doppelt belegt; der Zeitraum nur von Fans)",
+   "quelle": [
+    "enwp_bobobobs",
+    "tvtropes_bobobobs",
+    "enwp_tele5",
+    "wp_bbb",
+    "fs_bobobobs"
+   ]
+  },
+  {
+   "frage": "Oder war es 'David, der Kabauter'?",
+   "antwort": "Eher nicht. David ist ein Waldzwerg und Tierarzt; er ist mit seiner Frau Lisa und dem Fuchs Swift im Wald unterwegs – ein Schiff mit Glaskuppel kommt in den Beschreibungen nicht vor. Außerdem lief David nicht bei Bim Bam Bino, sondern zuerst bei RTLplus im 'Li-La-Launebär' (1988/89) und später beim RTL-II-Block 'Vampy' (1993), den das frühere Bino-Team machte. Gut möglich, dass sich beide Erinnerungen mischen: Vampy hatte ja fast dieselben Macher und dieselbe Bino-Stimme.",
+   "vertrauen": "hoch",
+   "quelle": [
+    "wp_david",
+    "ws_david",
+    "wp_bbb",
+    "fs_vampy"
+   ]
+  },
+  {
+   "frage": "Gab es eine Serie namens 'Die fliegenden Kabautermänner'?",
+   "antwort": "Unter diesem Namen wurde keine Serie gefunden. 'Kabauter' (ohne L) ist das Wort aus der David-Serie; es erinnert an das niederländische 'kabouter' – so heißen die Wichtel in der niederländischen Buchvorlage ('Leven en werken van de kabouter'). Der 'Klabautermann' gehört dagegen zur See. Die Bobobobs-Figuren stammen ebenfalls aus Büchern, die zuerst in Belgien erschienen. Die Erinnerung 'fliegende kleine Wesen auf einem Schiff' passt am besten zu den Bobobobs.",
+   "vertrauen": "mittel (Fehlen eines Titels lässt sich nie ganz beweisen)",
+   "quelle": [
+    "wp_david",
+    "enwp_bobobobs"
+   ]
+  },
+  {
+   "frage": "Welche anderen Schiffe und Flugschiffe gab es im Bino-Programm?",
+   "antwort": "Teddy Ruxpin reist im Luftschiff eines Professor-Freundes (Tele 5 ab 1991); Odysseus 31 fliegt mit seinem Raumschiff durchs All; Adolar/Archibald hat ein aufblasbares Raumschiff aus dem Geigenkasten; Saber Riders Raumschiff Ramrod wird zum Cowboy-Roboter; bei Kabel 1 lief ab 1996 'Volldampf voraus!' mit einer echten Schiffsmannschaft. Eine Glaskuppel ist bei keiner davon beschrieben.",
+   "vertrauen": "mittel",
+   "quelle": [
+    "wp_teddy",
+    "wp_odysseus",
+    "wp_adolar",
+    "wp_saber",
+    "fs_volldampf"
+   ]
+  },
+  {
+   "frage": "Woher hat die Katze Lucy ihren Namen?",
+   "antwort": "Aus einer Zuschauerumfrage – der Vorschlag 'Lucy' kam von der Anime-Serie 'Lucy in Australien', die damals bei Bim Bam Bino lief.",
+   "quelle": [
+    "wp_bbb"
+   ]
+  },
+  {
+   "frage": "Wer war Bino?",
+   "antwort": "Eine Klappmaulpuppe. Bis 1993 spielte und sprach sie der Münchner Puppenspieler Siegfried Böhmke, danach Albert Frische. Fans erinnern sich in Foren an die hörbar andere Stimme ab 1993.",
+   "quelle": [
+    "wp_bbb",
+    "fs_bbb_cast",
+    "df_forum"
+   ]
+  },
+  {
+   "frage": "Warum war Bino plötzlich nicht mehr bei Tele 5?",
+   "antwort": "Tele 5 gab es Ende 1992 nicht mehr: Leo Kirch hatte den Sender gekauft, ab 01.01.1993 wurde daraus der Sportsender DSF. Bim Bam Bino zog zum Kabelkanal (später Kabel 1) um und lief dort ab 16.01.1993 weiter – bis März 1998.",
+   "quelle": [
+    "wp_tele5",
+    "enwp_tele5",
+    "wp_bbb"
+   ]
+  },
+  {
+   "frage": "Wie hieß das Lied am Ende der Raccoons?",
+   "antwort": "'Run With Us', gesungen von Lisa Lougheed; in Kanada war es einige Wochen in den Charts.",
+   "quelle": [
+    "wp_raccoons"
+   ]
+  }
+ ],
+ "stil": {
+  "farben": {
+   "original": "Die Farben von Logo und Studio sind in keiner zugänglichen Quelle beschrieben (Bilder und Videos waren nicht abrufbar). Bitte nicht als 'Original' ausgeben.",
+   "vorschlag_eigen": {
+    "hinweis": "eigener Vorschlag im Geist bunter Kinder-TV-Grafik um 1990 – kein Originalbeleg",
+    "token": {
+     "sonne": "#FFC83D",
+     "himmel": "#3DA5FF",
+     "kirsche": "#E8414A",
+     "wiese": "#3FB96B",
+     "nacht": "#1D2747",
+     "creme": "#FFF6E3",
+     "maus_grau": "#9AA0AC"
+    }
+   }
+  },
+  "schrift_logo": {
+   "original": "nicht belegt (keine Quelle nennt die Logoschrift)",
+   "freie_vorschlaege": [
+    {
+     "name": "Fredoka",
+     "art": "runde, freundliche Überschrift",
+     "quelle": "https://fonts.google.com/specimen/Fredoka"
+    },
+    {
+     "name": "Chewy",
+     "art": "verspielte Comic-Lettern",
+     "quelle": "https://fonts.google.com/specimen/Chewy"
+    },
+    {
+     "name": "Luckiest Guy",
+     "art": "dicke Cartoon-Buchstaben für den Titel",
+     "quelle": "https://fonts.google.com/specimen/Luckiest+Guy"
+    },
+    {
+     "name": "Nunito",
+     "art": "gut lesbare runde Grundschrift für Text",
+     "quelle": "https://fonts.google.com/specimen/Nunito"
+    }
+   ]
+  },
+  "typische_elemente": [
+   {
+    "element": "Puppen-Moderation: freche Maus Bino, ruhigere Katze Lucy, dazu ein menschlicher Partner",
+    "quelle": [
+     "wp_bbb",
+     "fs_bbb"
+    ]
+   },
+   {
+    "element": "Ansagen zwischen den Serien – Bino als 'Ansager' eines langen Zeichentrick-Tages",
+    "quelle": [
+     "enwp_tele5",
+     "fs_special_tele5"
+    ]
+   },
+   {
+    "element": "Kinder als Studiogäste, Basteln, Kochtipps, Themensendungen, Sommerfeste",
+    "quelle": [
+     "wp_bbb"
+    ]
+   },
+   {
+    "element": "ab August 1993 neue Studiokulisse (beschrieben als 'eine Art Keller' bzw. 'Café')",
+    "quelle": [
+     "wp_bbb",
+     "df_forum",
+     "ws_bbb"
+    ],
+    "vertrauen": "unsicher"
+   },
+   {
+    "element": "Das alte Tele 5 gehörte zu einer Senderfamilie mit der Zahl 5 und einer stilisierten Blume im Logo (Markenzeichen – nicht nachbauen, nur als Stimmung)",
+    "quelle": [
+     "enwp_tele5"
+    ]
+   }
+  ],
+  "gestaltungs_ideen_eigen": "Vorschlag ohne Originalbezug: Röhrenfernseher-Rahmen (4:3, abgerundete Ecken) als Bühne, eine selbst gezeichnete SVG-Maus (keine Nachbildung der Puppe), Sendeuhr-Ziffern im 80er-Stil, Programmzeitschrift-Raster für den Programmplan."
+ },
+ "kurioses": [
+  {
+   "text": "Die Katze Lucy wurde nach einer Anime-Serie benannt, die gleichzeitig in der Sendung lief – die Zuschauer hatten abgestimmt.",
+   "quelle": [
+    "wp_bbb"
+   ]
+  },
+  {
+   "text": "Benjamin Blümchen war zu Gast: In der Hörspielfolge 72 (1992) tritt der Elefant in der Sendung auf und wird Binos Freund.",
+   "quelle": [
+    "wp_bbb"
+   ]
+  },
+  {
+   "text": "2009 tauchte ein offizielles Bino-Video auf YouTube auf. Viele hofften auf ein Comeback – es war aber nur eine Einladung zu einem Wiedersehen früherer Mitarbeiter.",
+   "quelle": [
+    "wp_bbb",
+    "ws_comeback"
+   ]
+  },
+  {
+   "text": "Noch 2006 lief Bino – in Amerika, bei einem deutschsprachigen Bezahlsender, den man in Deutschland gar nicht empfangen konnte.",
+   "quelle": [
+    "wp_bbb"
+   ]
+  },
+  {
+   "text": "Binos erster Puppenspieler lernte bei Jim Henson in London und spielte bei den deutschen Fraggles die Figuren Gobo und Onkel Matt. Heute leitet er das Münchner Marionettentheater und bekam die Medaille 'München leuchtet' in Silber.",
+   "quelle": [
+    "wp_boehmke"
+   ]
+  },
+  {
+   "text": "Das Kinderprogramm von Tele 5 war so erfolgreich, dass es den Sendern von Leo Kirch Zuschauer abnahm – Kirch kaufte Tele 5 1992 und machte daraus einen Sportsender.",
+   "quelle": [
+    "enwp_tele5",
+    "wp_tele5"
+   ]
+  },
+  {
+   "text": "1993 gehörte sogar die alte US-Sitcom 'Mr. Ed' über ein sprechendes Pferd zum Bino-Block im Kabelkanal.",
+   "quelle": [
+    "wp_bbb"
+   ]
+  },
+  {
+   "text": "Bei Bim Bam Bino lief auch 'Bony und Anja' – eine Mischung aus Computeranimation und echtem Film, die Kindern Medien erklären sollte.",
+   "quelle": [
+    "wp_bbb"
+   ]
+  },
+  {
+   "text": "Der deutsche Start von Saber Rider war für Sonntag, 09.07.1989, 14 Uhr angekündigt – lief aber aus ungeklärten Gründen nicht. Die erste Folge kam erst am 20.07.1989.",
+   "quelle": [
+    "yuma_ea"
+   ],
+   "vertrauen": "fan"
+  },
+  {
+   "text": "Kabauter ist nicht Klabautermann: Der Kabauter wohnt im Wald, der Klabautermann auf See – das erklärt David in einer Folge selbst.",
+   "quelle": [
+    "wp_david"
+   ]
+  },
+  {
+   "text": "Mehrere spätere Fernsehgesichter begannen bei Bino: Für Sonja Zietlow war es eine ihrer ersten Sendungen; Alexa Hennig von Lange moderierte ab 1995, bevor sie als Autorin bekannt wurde.",
+   "quelle": [
+    "wp_zietlow",
+    "wp_hennig"
+   ]
+  },
+  {
+   "text": "Bei Bim Bam Bino auf Tele 5 lief auch eine kleine Sendung namens '…-Gummy-Zirkus' – der Titel enthält einen Markennamen, deshalb auf der Seite besser umschreiben.",
+   "quelle": [
+    "wp_bbb"
+   ]
+  }
+ ],
+ "bilder": [
+  {
+   "was": "Gundis Zámbó (2008)",
+   "datei": "Gundis Zambo Diva 2008.JPG",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Gundis_Zambo_Diva_2008.JPG",
+   "seite": "https://commons.wikimedia.org/wiki/File:Gundis_Zambo_Diva_2008.JPG",
+   "urheber": "Klaus Mueller",
+   "lizenz": "CC BY 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by/3.0"
+  },
+  {
+   "was": "Wolfgang Binder (2016)",
+   "datei": "Wolfgang Binder 6142.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Wolfgang_Binder_6142.jpg",
+   "seite": "https://commons.wikimedia.org/wiki/File:Wolfgang_Binder_6142.jpg",
+   "urheber": "Harald Bischoff",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+   "was": "Alexa Hennig von Lange (Buchmesse 2026)",
+   "datei": "Alexa Hennig von Lange auf der Frankfurter Buchmesse 2026 Ausschnitt 1.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Alexa_Hennig_von_Lange_auf_der_Frankfurter_Buchmesse_2026_Ausschnitt_1.jpg",
+   "seite": "https://commons.wikimedia.org/wiki/File:Alexa_Hennig_von_Lange_auf_der_Frankfurter_Buchmesse_2026_Ausschnitt_1.jpg",
+   "urheber": "Elena Ternovaja",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+   "was": "letztes Logo des alten Tele 5 (ab Sommer 1992)",
+   "datei": "Tele 5 Logo 1992.svg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Tele_5_Logo_1992.svg",
+   "seite": "https://commons.wikimedia.org/wiki/File:Tele_5_Logo_1992.svg",
+   "urheber": "unbekannt",
+   "lizenz": "gemeinfrei (laut Wikimedia Commons)",
+   "hinweis": "urheberrechtlich frei, aber ein Markenzeichen – nach der Grundregel nicht in der Oberfläche verwenden"
+  }
+ ],
+ "bilder_hinweis": "Von der Bino-Puppe, Lucy und dem Studio wurde kein frei lizenziertes Bild gefunden. Die Personenfotos zeigen die Moderatoren Jahre später, nicht in der Sendung. Bei CC BY-SA muss ein bearbeitetes Bild unter derselben Lizenz stehen.",
+ "videos": [
+  {
+   "titel": "Bino is back 2009",
+   "url": "https://www.youtube.com/watch?v=EQ2I5fp24Yw",
+   "kanal": "unbekannt (laut Wikipedia offizieller Upload)",
+   "hinweis": "die Einladung zum Mitarbeitertreffen 2009; von der deutschen Wikipedia als Beleg verlinkt"
+  },
+  {
+   "titel": "Bim Bam Bino Intro / Vorspann / Trailer / Opener (TELE 5, 1990)",
+   "url": "https://www.youtube.com/watch?v=4j4zkkFO7fk",
+   "kanal": "nicht geprüft",
+   "hinweis": "Fan-Upload eines Vorspanns von 1990; nur verlinken, nicht einbetten"
+  },
+  {
+   "titel": "Bim Bam Bino Intro Tele 5",
+   "url": "https://www.youtube.com/watch?v=TM6bvRbK0JQ",
+   "kanal": "nicht geprüft",
+   "hinweis": "kurzer Vorspann; Fan-Upload"
+  },
+  {
+   "titel": "Bim Bam Bino // Tele 5 & Kabel 1",
+   "url": "https://www.youtube.com/watch?v=6W_CW_u7s3A",
+   "kanal": "nicht geprüft",
+   "hinweis": "Zusammenschnitt beider Sender-Zeiten (laut Titel)"
+  },
+  {
+   "titel": "Bim Bam Bino – Unser Geheimnis – Tele 5",
+   "url": "https://www.youtube.com/watch?v=-RJmMKUAfL8",
+   "kanal": "nicht geprüft",
+   "hinweis": "Ausschnitt aus der Tele-5-Zeit (laut Titel)"
+  },
+  {
+   "titel": "25 Jahre Bim Bam Bino",
+   "url": "https://www.youtube.com/watch?v=XlORXfzElwU",
+   "kanal": "nicht geprüft",
+   "hinweis": "Erinnerungsvideo zum Jubiläum"
+  },
+  {
+   "titel": "Kanal 'Bim Bam Bino' (Archiv-Uploads)",
+   "url": "https://www.youtube.com/@BimBamBinoTELE5Maus",
+   "kanal": "Bim Bam Bino",
+   "hinweis": "ob offiziell, ist nicht geklärt"
+  },
+  {
+   "titel": "Der Kabelkanal wird zu Kabel 1 (Trailer von 1994)",
+   "url": "https://www.youtube.com/watch?v=Kv3FVlxXyWg",
+   "kanal": "nicht geprüft",
+   "hinweis": "Senderwechsel Ende 1994; von der Wikipedia als Beleg verlinkt"
+  },
+  {
+   "titel": "Offizieller Kanal des Bobobobs-Studios (Folgen englisch/spanisch)",
+   "url": "https://www.youtube.com/user/BRBInternacional",
+   "kanal": "BRB Internacional (offiziell)",
+   "hinweis": "laut englischer Wikipedia offizielle Folgen; deutsche Folgen dort nicht belegt"
+  }
+ ],
+ "videos_hinweis": "YouTube war aus der Arbeitsumgebung nicht erreichbar – Titel stammen aus Suchergebnissen bzw. Wikipedia-Belegen. Vor dem Einbau einmal anklicken, ob die Videos noch online sind. Nur verlinken, nichts herunterladen oder einbetten.",
+ "quellen": [
+  {
+   "id": "wp_bbb",
+   "titel": "Wikipedia (de): Bim Bam Bino",
+   "url": "https://de.wikipedia.org/wiki/Bim_Bam_Bino",
+   "vertrauen": "hoch",
+   "notiz": "Version vom 03.10.2026"
+  },
+  {
+   "id": "wp_tele5",
+   "titel": "Wikipedia (de): Tele 5",
+   "url": "https://de.wikipedia.org/wiki/Tele_5",
+   "vertrauen": "hoch",
+   "notiz": ""
+  },
+  {
+   "id": "enwp_tele5",
+   "titel": "Wikipedia (en): Tele 5 – Abschnitt Bim Bam Bino",
+   "url": "https://en.wikipedia.org/wiki/Tele_5",
+   "vertrauen": "hoch",
+   "notiz": "Abschnitte ohne Einzelnachweis"
+  },
+  {
+   "id": "wp_tele5_liste",
+   "titel": "Wikipedia (de): Liste von Tele-5-Sendungen",
+   "url": "https://de.wikipedia.org/wiki/Liste_von_Tele-5-Sendungen",
+   "vertrauen": "hoch",
+   "notiz": "Jahresangaben je Serie"
+  },
+  {
+   "id": "wp_kabeleins",
+   "titel": "Wikipedia (de): Kabel Eins",
+   "url": "https://de.wikipedia.org/wiki/Kabel_Eins",
+   "vertrauen": "hoch",
+   "notiz": "Umbenennung 24.12.1994"
+  },
+  {
+   "id": "wp_boehmke",
+   "titel": "Wikipedia (de): Siegfried Böhmke",
+   "url": "https://de.wikipedia.org/wiki/Siegfried_B%C3%B6hmke",
+   "vertrauen": "hoch",
+   "notiz": ""
+  },
+  {
+   "id": "wp_zambo",
+   "titel": "Wikipedia (de): Gundis Zámbó",
+   "url": "https://de.wikipedia.org/wiki/Gundis_Z%C3%A1mb%C3%B3",
+   "vertrauen": "hoch",
+   "notiz": ""
+  },
+  {
+   "id": "wp_zietlow",
+   "titel": "Wikipedia (de): Sonja Zietlow",
+   "url": "https://de.wikipedia.org/wiki/Sonja_Zietlow",
+   "vertrauen": "hoch",
+   "notiz": ""
+  },
+  {
+   "id": "wp_hennig",
+   "titel": "Wikipedia (de): Alexa Hennig von Lange",
+   "url": "https://de.wikipedia.org/wiki/Alexa_Hennig_von_Lange",
+   "vertrauen": "hoch",
+   "notiz": ""
+  },
+  {
+   "id": "wp_binder",
+   "titel": "Wikipedia (de): Wolfgang Binder (Moderator)",
+   "url": "https://de.wikipedia.org/wiki/Wolfgang_Binder_(Moderator)",
+   "vertrauen": "hoch",
+   "notiz": ""
+  },
+  {
+   "id": "wp_blaschke",
+   "titel": "Wikipedia (de): Jürgen Blaschke",
+   "url": "https://de.wikipedia.org/wiki/J%C3%BCrgen_Blaschke",
+   "vertrauen": "hoch",
+   "notiz": ""
+  },
+  {
+   "id": "fs_bbb",
+   "titel": "fernsehserien.de: Bim Bam Bino",
+   "url": "https://www.fernsehserien.de/bim-bam-bino",
+   "vertrauen": "mittel",
+   "notiz": "nur über Suchauszug gelesen"
+  },
+  {
+   "id": "fs_bbb_cast",
+   "titel": "fernsehserien.de: Bim Bam Bino – Cast & Crew",
+   "url": "https://www.fernsehserien.de/bim-bam-bino/cast-crew",
+   "vertrauen": "mittel",
+   "notiz": "nur über Suchauszug gelesen"
+  },
+  {
+   "id": "fs_bbb_community",
+   "titel": "fernsehserien.de: Bim Bam Bino – Kommentare der Nutzer",
+   "url": "https://www.fernsehserien.de/bim-bam-bino/community",
+   "vertrauen": "fan",
+   "notiz": "Zuschauer-Erinnerungen"
+  },
+  {
+   "id": "fs_special_tele5",
+   "titel": "fernsehserien.de: Special 'Das war das alte Tele 5' (Glenn Riedmeier), Seite 4",
+   "url": "https://www.fernsehserien.de/news/special/dasaltetele5/4",
+   "vertrauen": "mittel",
+   "notiz": "nur über Suchauszug gelesen"
+  },
+  {
+   "id": "fs_vampy",
+   "titel": "fernsehserien.de: Vampy (mit Text aus dem Fernsehlexikon)",
+   "url": "https://www.fernsehserien.de/vampy",
+   "vertrauen": "mittel",
+   "notiz": "nur über Suchauszug gelesen"
+  },
+  {
+   "id": "fs_volldampf",
+   "titel": "fernsehserien.de: Volldampf voraus!",
+   "url": "https://www.fernsehserien.de/volldampf-voraus",
+   "vertrauen": "mittel",
+   "notiz": "nur über Suchauszug gelesen"
+  },
+  {
+   "id": "fs_bobobobs",
+   "titel": "fernsehserien.de: Die Bobobobs (mit Nutzerkommentaren)",
+   "url": "https://www.fernsehserien.de/die-bobobobs",
+   "vertrauen": "fan",
+   "notiz": "Zeitraum 1990–1992 nur aus Nutzerkommentar"
+  },
+  {
+   "id": "ws_bbb",
+   "titel": "wunschliste.de: Bim Bam Bino / Guten Morgen, Bino",
+   "url": "https://www.wunschliste.de/serie/bim-bam-bino",
+   "vertrauen": "mittel",
+   "notiz": "nur über Suchauszug gelesen"
+  },
+  {
+   "id": "ws_comeback",
+   "titel": "wunschliste.de: Rückkehr von 'Bim Bam Bino'? (Update)",
+   "url": "https://www.wunschliste.de/tvnews/m/rueckkehr-von-bim-bam-bino-update",
+   "vertrauen": "mittel",
+   "notiz": ""
+  },
+  {
+   "id": "ws_kabel1_1993",
+   "titel": "wunschliste.de: Was lief wann – Kabel eins 1993",
+   "url": "https://www.wunschliste.de/wannliefwas/sender/kabel-eins/jahr/1993",
+   "vertrauen": "mittel",
+   "notiz": ""
+  },
+  {
+   "id": "ws_david",
+   "titel": "wunschliste.de: David, der Kabauter",
+   "url": "https://www.wunschliste.de/serie/david-der-kabauter",
+   "vertrauen": "mittel",
+   "notiz": ""
+  },
+  {
+   "id": "ws_volldampf",
+   "titel": "wunschliste.de: Volldampf voraus!",
+   "url": "https://www.wunschliste.de/serie/volldampf-voraus",
+   "vertrauen": "mittel",
+   "notiz": ""
+  },
+  {
+   "id": "df_forum",
+   "titel": "Forum digitalfernsehen.de: 'Bim Bam Bino beim Kabelkanal'",
+   "url": "https://forum.digitalfernsehen.de/threads/bim-bam-bino-beim-kabelkanal.273374/page-2",
+   "vertrauen": "fan",
+   "notiz": ""
+  },
+  {
+   "id": "yuma_rek",
+   "titel": "Yuma City (Saber-Rider-Fanseite): Rekonstruktion Fernsehprogramm",
+   "url": "https://www.yuma-city.de/saber-rider-and-the-star-sheriffs/deutsche-fassung/rekonstruktion-fernsehprogramm/",
+   "vertrauen": "fan",
+   "notiz": "aus Programmzeitschriften und Videoaufnahmen rekonstruiert"
+  },
+  {
+   "id": "yuma_ea",
+   "titel": "Yuma City: Saber Rider und die Erstausstrahlung in Deutschland (30.10.2023)",
+   "url": "https://www.yuma-city.de/2023/10/30/saber-rider-und-die-erstausstrahlung-in-deutschland/",
+   "vertrauen": "fan",
+   "notiz": ""
+  },
+  {
+   "id": "cinesg",
+   "titel": "cinesg.de: TV-Sender Tele 5 – Chronik",
+   "url": "https://cinesg.de/upfronts/tele5chronicle.htm",
+   "vertrauen": "mittel",
+   "notiz": ""
+  },
+  {
+   "id": "tsubassa",
+   "titel": "tsubassa-kurenai.de (Fanseite): Bim Bam Bino",
+   "url": "http://tsubassa-kurenai.de/Serien/bbb.htm",
+   "vertrauen": "fan",
+   "notiz": ""
+  },
+  {
+   "id": "diwop",
+   "titel": "diwop.de: Infoblatt Bim Bam Bino (PDF)",
+   "url": "https://www.diwop.de/seiten/07_synchron/synchron_bilder_pdfs/bim_bam_bino/bim_bam_bino_infos.pdf",
+   "vertrauen": "mittel",
+   "notiz": ""
+  },
+  {
+   "id": "audiodramas",
+   "titel": "audiodramaseurope.de: Bim Bam Bino Hörspiele",
+   "url": "https://audiodramaseurope.de/bim-bam-bino-hoerspiele/",
+   "vertrauen": "mittel",
+   "notiz": ""
+  },
+  {
+   "id": "hoerspielbaer",
+   "titel": "hoerspielbaer.de: Bim Bam Bino",
+   "url": "https://hoerspielbaer.de/kinderserien/bim-bam-bino/",
+   "vertrauen": "mittel",
+   "notiz": ""
+  },
+  {
+   "id": "imdb_bbb",
+   "titel": "IMDb: Bim Bam Bino",
+   "url": "https://www.imdb.com/title/tt0459678/",
+   "vertrauen": "mittel",
+   "notiz": ""
+  },
+  {
+   "id": "wp_raccoons",
+   "titel": "Wikipedia (de): Die Raccoons",
+   "url": "https://de.wikipedia.org/wiki/Die_Raccoons",
+   "vertrauen": "hoch",
+   "notiz": ""
+  },
+  {
+   "id": "enwp_raccoons",
+   "titel": "Wikipedia (en): The Raccoons",
+   "url": "https://en.wikipedia.org/wiki/The_Raccoons",
+   "vertrauen": "hoch",
+   "notiz": "DVD-Angaben"
+  },
+  {
+   "id": "jw_raccoons_at",
+   "titel": "JustWatch Österreich: Die Raccoons",
+   "url": "https://justwatch.com/at/Serie/Die-Raccoons",
+   "vertrauen": "mittel",
+   "notiz": ""
+  },
+  {
+   "id": "enwp_bobobobs",
+   "titel": "Wikipedia (en): Bobobobs",
+   "url": "https://en.wikipedia.org/wiki/Bobobobs",
+   "vertrauen": "hoch",
+   "notiz": "Schiff: 'galleon with a protective dome' (Beleg dort: TVWhirl)"
+  },
+  {
+   "id": "tvtropes_bobobobs",
+   "titel": "TV Tropes: Bobobobs",
+   "url": "https://tvtropes.org/pmwiki/pmwiki.php/WesternAnimation/Bobobobs",
+   "vertrauen": "mittel",
+   "notiz": "beschreibt die Galeone unter einer großen Glaskuppel; nur über Suchauszug gelesen"
+  },
+  {
+   "id": "wikidata_bobobobs",
+   "titel": "Wikidata: Bobobobs",
+   "url": "https://www.wikidata.org/wiki/Q3641432",
+   "vertrauen": "mittel",
+   "notiz": ""
+  },
+  {
+   "id": "jw_bobobobs",
+   "titel": "JustWatch Deutschland: Die Bobobobs",
+   "url": "https://www.justwatch.com/de/Serie/bobobobs",
+   "vertrauen": "mittel",
+   "notiz": "Stand Suche 29.11.2026"
+  },
+  {
+   "id": "apple_bobobobs",
+   "titel": "Apple-TV-Seite: Bobobobs (Deutschland)",
+   "url": "https://tv.apple.com/de/show/bobobobs/umc.cmc.1fknozscmls855cu4skeyluaa",
+   "vertrauen": "mittel",
+   "notiz": ""
+  },
+  {
+   "id": "wp_david",
+   "titel": "Wikipedia (de): David, der Kabauter",
+   "url": "https://de.wikipedia.org/wiki/David,_der_Kabauter",
+   "vertrauen": "hoch",
+   "notiz": ""
+  },
+  {
+   "id": "enwp_david",
+   "titel": "Wikipedia (en): The World of David the Gnome",
+   "url": "https://en.wikipedia.org/wiki/The_World_of_David_the_Gnome",
+   "vertrauen": "hoch",
+   "notiz": ""
+  },
+  {
+   "id": "joyn_david",
+   "titel": "Joyn: David, der Kabauter",
+   "url": "https://www.joyn.de/serien/david-der-kabauter",
+   "vertrauen": "mittel",
+   "notiz": "Stand Suche 29.11.2026"
+  },
+  {
+   "id": "wp_saber",
+   "titel": "Wikipedia (de): Saber Rider und die Starsheriffs",
+   "url": "https://de.wikipedia.org/wiki/Saber_Rider_und_die_Starsheriffs",
+   "vertrauen": "hoch",
+   "notiz": ""
+  },
+  {
+   "id": "jw_saber",
+   "titel": "JustWatch Deutschland: Saber Rider und die Star Sheriffs",
+   "url": "https://www.justwatch.com/de/Serie/Saber-Rider-und-die-Star-Sheriffs",
+   "vertrauen": "mittel",
+   "notiz": "Stand Suche 29.11.2026"
+  },
+  {
+   "id": "wp_willyfog",
+   "titel": "Wikipedia (de): Um die Welt mit Willy Fog",
+   "url": "https://de.wikipedia.org/wiki/Um_die_Welt_mit_Willy_Fog",
+   "vertrauen": "hoch",
+   "notiz": ""
+  },
+  {
+   "id": "mmo_rtl2",
+   "titel": "mein-mmo.de: RTL2-Animes im Stream (Übersicht)",
+   "url": "https://mein-mmo.de/rtl2-anime-stream-uebersicht/",
+   "vertrauen": "unsicher",
+   "notiz": "Datum der Übersicht unklar"
+  },
+  {
+   "id": "wp_schluempfe",
+   "titel": "Wikipedia (de): Die Schlümpfe (Zeichentrickserie)",
+   "url": "https://de.wikipedia.org/wiki/Die_Schl%C3%BCmpfe_(Zeichentrickserie)",
+   "vertrauen": "hoch",
+   "notiz": ""
+  },
+  {
+   "id": "wp_heman",
+   "titel": "Wikipedia (de): He-Man – Tal der Macht",
+   "url": "https://de.wikipedia.org/wiki/He-Man_%E2%80%93_Tal_der_Macht",
+   "vertrauen": "hoch",
+   "notiz": ""
+  },
+  {
+   "id": "wp_ghostbusters",
+   "titel": "Wikipedia (de): Ghostbusters (Fernsehserie)",
+   "url": "https://de.wikipedia.org/wiki/Ghostbusters_(Fernsehserie)",
+   "vertrauen": "hoch",
+   "notiz": ""
+  },
+  {
+   "id": "wp_galaxy",
+   "titel": "Wikipedia (de): Galaxy Rangers",
+   "url": "https://de.wikipedia.org/wiki/Galaxy_Rangers",
+   "vertrauen": "hoch",
+   "notiz": ""
+  },
+  {
+   "id": "wp_bravestarr",
+   "titel": "Wikipedia (de): Bravestarr",
+   "url": "https://de.wikipedia.org/wiki/Bravestarr",
+   "vertrauen": "hoch",
+   "notiz": ""
+  },
+  {
+   "id": "wp_teddy",
+   "titel": "Wikipedia (de): Die Abenteuer des Teddy Ruxpin",
+   "url": "https://de.wikipedia.org/wiki/Die_Abenteuer_des_Teddy_Ruxpin",
+   "vertrauen": "hoch",
+   "notiz": ""
+  },
+  {
+   "id": "wp_fantasticmax",
+   "titel": "Wikipedia (de): Fantastic Max",
+   "url": "https://de.wikipedia.org/wiki/Fantastic_Max",
+   "vertrauen": "hoch",
+   "notiz": ""
+  },
+  {
+   "id": "wp_grimm",
+   "titel": "Wikipedia (de): Grimms Märchen (Anime)",
+   "url": "https://de.wikipedia.org/wiki/Grimms_M%C3%A4rchen_(Anime)",
+   "vertrauen": "hoch",
+   "notiz": ""
+  },
+  {
+   "id": "wp_koenigin",
+   "titel": "Wikipedia (de): Die Königin der tausend Jahre",
+   "url": "https://de.wikipedia.org/wiki/Die_K%C3%B6nigin_der_tausend_Jahre",
+   "vertrauen": "hoch",
+   "notiz": ""
+  },
+  {
+   "id": "wp_lucy",
+   "titel": "Wikipedia (de): Lucy in Australien",
+   "url": "https://de.wikipedia.org/wiki/Lucy_in_Australien",
+   "vertrauen": "hoch",
+   "notiz": ""
+  },
+  {
+   "id": "wp_kickers",
+   "titel": "Wikipedia (de): Ganbare! Kickers",
+   "url": "https://de.wikipedia.org/wiki/Ganbare!_Kickers",
+   "vertrauen": "hoch",
+   "notiz": ""
+  },
+  {
+   "id": "wp_robinson",
+   "titel": "Wikipedia (de): Familie Robinson",
+   "url": "https://de.wikipedia.org/wiki/Familie_Robinson",
+   "vertrauen": "hoch",
+   "notiz": ""
+  },
+  {
+   "id": "wp_odysseus",
+   "titel": "Wikipedia (de): Odysseus 31",
+   "url": "https://de.wikipedia.org/wiki/Odysseus_31",
+   "vertrauen": "hoch",
+   "notiz": ""
+  },
+  {
+   "id": "wp_bluffers",
+   "titel": "Wikipedia (de): Die Bluffers",
+   "url": "https://de.wikipedia.org/wiki/Die_Bluffers",
+   "vertrauen": "hoch",
+   "notiz": ""
+  },
+  {
+   "id": "wp_defenders",
+   "titel": "Wikipedia (de): Defenders of the Earth – Die Retter der Erde",
+   "url": "https://de.wikipedia.org/wiki/Defenders_of_the_Earth_%E2%80%93_Die_Retter_der_Erde",
+   "vertrauen": "hoch",
+   "notiz": ""
+  },
+  {
+   "id": "wp_inhumanoids",
+   "titel": "Wikipedia (de): Inhumanoids",
+   "url": "https://de.wikipedia.org/wiki/Inhumanoids",
+   "vertrauen": "hoch",
+   "notiz": ""
+  },
+  {
+   "id": "wp_miyuki",
+   "titel": "Wikipedia (de): Miyuki",
+   "url": "https://de.wikipedia.org/wiki/Miyuki",
+   "vertrauen": "hoch",
+   "notiz": ""
+  },
+  {
+   "id": "wp_mikrobi",
+   "titel": "Wikipedia (de): Mikrobi",
+   "url": "https://de.wikipedia.org/wiki/Mikrobi",
+   "vertrauen": "hoch",
+   "notiz": ""
+  },
+  {
+   "id": "wp_adolar",
+   "titel": "Wikipedia (de): Adolars phantastische Abenteuer",
+   "url": "https://de.wikipedia.org/wiki/Adolars_phantastische_Abenteuer",
+   "vertrauen": "hoch",
+   "notiz": ""
+  },
+  {
+   "id": "wp_captainfuture",
+   "titel": "Wikipedia (de): Captain Future (Anime)",
+   "url": "https://de.wikipedia.org/wiki/Captain_Future_(Anime)",
+   "vertrauen": "hoch",
+   "notiz": ""
+  },
+  {
+   "id": "wp_anne",
+   "titel": "Wikipedia (de): Anne mit den roten Haaren",
+   "url": "https://de.wikipedia.org/wiki/Anne_mit_den_roten_Haaren",
+   "vertrauen": "hoch",
+   "notiz": ""
+  }
+ ]
+}
