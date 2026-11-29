@@ -6,13 +6,13 @@ for t in sys.argv[2:]:
         lang,t=t.split(':',1)
     u=f"https://{lang}.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&formatversion=2&titles="+urllib.parse.quote(t)
     req=urllib.request.Request(u,headers={'User-Agent':'recipe-research-script/1.0'})
-    time.sleep(1.2)
-    for k in range(4):
+    time.sleep(1.5)
+    d=None
+    for k in range(5):
       try:
         d=json.load(urllib.request.urlopen(req,timeout=30)); break
       except Exception as e:
-        if '429' in str(e): time.sleep(5*(k+1)); continue
-        d=None; break
+        time.sleep(4*(k+1)); continue
     try:
         if d is None: raise Exception('fail')
         p=d['query']['pages'][0]
