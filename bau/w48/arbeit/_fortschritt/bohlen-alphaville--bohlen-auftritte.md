@@ -14,3 +14,4 @@ Ziel: $S/arbeit/fanseiten/recherche-bohlen/bohlen-auftritte.json
 - 5. BS-Ost/UdSSR-Funde in websuche-notizen.md ergänzt. Nächster: Staubelsbad weiter (Forum-Liste 1990/91/93/94), MT 1985-87 TV, dann bau.py
 - 6. 1990/91/93-Fanlisten in websuche-notizen.md. Nächster: Staubelsbad-Lautsuche, dann bau.py
 - 7. Bohlen 2019/2023 in websuche-notizen.md. Nächster: MT TV 1985-87, Bohlen 2024/25 kurz, dann bau.py
+- 8. Recherche abgeschlossen; schreibe jetzt werkzeug-auftritte/bau.py (liest hitparade_treffer.json, wettendass_treffer.json, en_bfg_tour_alt.wiki) -> bohlen-auftritte.json

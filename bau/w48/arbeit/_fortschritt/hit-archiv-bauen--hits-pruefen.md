@@ -16,3 +16,11 @@ Start: 2026-11-29
 - app.js: weitere.slice(0,2) versteckt Stufe 3 bei [1,2,2,3] -> je Stufe ein Knopf
 ## Nächster Schritt
 - systematisch: DE-Platz in charts-andere aus falscher Fassung? dann Fixes umsetzen
+## Stand 2 (Audit fertig, Fixes als Nächstes)
+- de_fassung.py / us_peak_pruef.py (hits-pruef/): DE-Platz aus falscher Fassung (en_peak_de nimmt 1. Germany-Zeile):
+  andere: 43 Surfin DE6(Leif Garrett), 47 Blue Velvet DE49(Lana), 101 Light My Fire DE44(Will Young), 112 Love is Blue DE27->32,
+  144 American Woman DE78(Kravitz), 188 My Love DE43 unbelegt, 201 Redbone DE53(Real McCoy), 203 Loco-Motion DE3(Kylie), 262 HDIYL DE7(Take That), 472 Glad You Came DE44(Vize)
+  60/70: 41 Wooden Heart Dowell DE1(Elvis), 301 Lean on Me DE9(Club Nouveau)
+- US-Platz der Ur-Fassung an Cover gehängt (60/70+andere): Hundert Mann US1, Delilah P.Alexander US15, Mendocino Holm US27, Chirpy MotR US92 (Lally Stott), Ein Bett im Kornfeld US1/US36, Eruption Rain US38->18, Sunny Boney M US27 unbelegt
+- andere 1960-78: US-Höchstplätze systematisch kaputt (469, 596...) -> Werte aus Jahrzehnt-Datei übernehmen (alle ~45 per Wissen bestätigt)
+- Plan: hits-pruef/fix_daten.py (Sicherung in hits-pruef/sicherung/), dann bau.py-Fixes, app.js Leiter, sw.js -> hit-archiv-2, Test

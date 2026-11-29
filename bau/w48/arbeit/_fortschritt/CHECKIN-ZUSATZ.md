@@ -51,3 +51,10 @@ DANACH (Phase C, wenn die laufenden App-Läufe fertig sind, damit nichts kollidi
 - 05:58 Um die Ecke 1.0 gepusht a427168a, Projekt um-die-ecke (destination_dir umdieecke) angelegt, Deploy-Wiederholung läuft (bj1c0j7lv). Bücher neu gereiht (Survival-Buch 1, TTT raus; pruefen/buecher_rang.py). Übersicht-Eintrag. Gral-Bücher fertig → gral-essenz starten.
 - 06:03 Bildwerk 0.9.1 LIVE 10508b76 + Übersicht 492b4a16. Gral-Essenz läuft wf_2dc4d3ee-adb (Essenz-Startkarte, Bücher-Index, Gratis, Sprachen, Horror, Ab-18) → danach push/gral (rm+tar), Übersicht ver 1.1.
 - Um die Ecke: Deploy-Wiederholung bj1c0j7lv → canonical prüfen, dann Xander Link um-die-ecke.pages.dev.
+
+== 06:06 Check-in 81 ==
+- Sicherung ok. Kompass: keine neuen Antworten (29, alle schon im zweiten Gehirn). Zusatzfragen (gesundheit/geld/nach) noch unbeantwortet.
+- Nächster Check-in 82 um 06:57Z (trig_01VxkSdSejybTRGtpGDvF4UY).
+- Skills: wf_2285458e-5a2 baut scratchpad/skills/{app-bauen,antworten-fuer-xander,verlustfrei-arbeiten,zweites-gehirn} + skills-export/*.zip → Xander schicken, Speicherort klären (claude.ai-Skills oder privates Repo; Antwort des Doku-Agenten abwarten).
+- Garfield-Übersetzung (privat) an Xander geschickt: scratchpad/comic-uebers/garfield-en-de-it.jpg (nie veröffentlichen).
+- Skills-Speicherort geklärt: claude.ai → Customize → Skills → + → Create skill → Upload a skill (ZIP je Skill, Ordner <name>/SKILL.md, Ordnername = name). Lädt in jeder Cloud-Sitzung automatisch (Sync beim Sitzungsstart). Upload nur im Web belegt, nicht in der iPhone-App. Alternative privates Repo mit .claude/skills/ (nur Haupt-Repo sicher).
