@@ -69,3 +69,23 @@
 - Ideogram: 30 Credits/Woche nur bei Google/Apple-Anmeldung, öffentlich (docs.ideogram.ai)
 - Zarla: gratis PNG+SVG in 6 Farbvarianten, evtl. E-Mail nötig, Geld über Websites (logo.com Vergleich Juni 2026)
 - Canva Free: transparenter Hintergrund nur Pro (canva.com/help/transparent-background), SVG Pro; Pro ca. 18 $/Monat (Okt 2026)
+## dateien-senden
+- SwissTransfer (Infomaniak): 50 GB je Übertragung, kein Konto, Monatsgrenze keine, Standard 15 Tage (Verlängerung auf 30 per Mail), 250 Downloads (infomaniak faq 2451/2557)
+- WeTransfer Free 2026: Konto nötig, 10 Übertragungen oder 3 GB je 30 Tage, 3 Tage Link, nicht kommerziell (transfernow limits)
+- Wormhole: E2E, kein Konto, 5 GB gespeichert 24 h, 10 GB Peer-to-Peer (helgeklein), wormhole.app/security
+- LocalSend: MIT, lokal WLAN, HTTPS, keine Größengrenze (techspot, pcworld)
+## bildschirmaufnahme
+- Screenity: kostenlos, ohne Anmeldung, keine Grenzen, Open Source, Chrome-Store-Update 12.03.2026
+- Loom Starter: 25 Videos, 5 min, 720p (support.atlassian.com/loom/docs/starter-plan-faq/)
+- OBS 32 (Sept 2025), 32.2
+## fotos-restaurieren
+- CodeFormer (S-Lab 1.0, nicht kommerziell), GFPGAN (Apache), codeformer.io 1 Foto/Tag, GFPGAN Online kein Konto; Google Fotos „Hilf mir beim Bearbeiten“ Nano Banana, „restore this old photo“ (blog.google), Android+iOS
+## sprachen
+- Duolingo free: alle Kurse, Werbung, Energie-System (Fehler begrenzt), Super ~12,99 $/Monat (androidauthority)
+- Language Transfer: gratis, kein Konto, App iOS/Android, Kurse englischsprachig erklärt (8-9 Sprachen inkl. Deutsch)
+- Anki: Desktop/Web/AnkiDroid gratis, AnkiMobile iOS einmalig ca. 25-30 €
+## dateien-umwandeln
+- CloudConvert: 25 Umwandlungen/Tag gratis (cloudconvert.com/pricing), Konto-Pflicht widersprüchlich
+- VERT.sh: AGPL, lokal per WebAssembly (Bilder, Audio, Dokumente), Video über Server, ~250 Formate
+- Squoosh: Google Chrome Labs, offline im Browser, Open Source
+- HandBrake: gratis, Open Source, 1.11.x 2026

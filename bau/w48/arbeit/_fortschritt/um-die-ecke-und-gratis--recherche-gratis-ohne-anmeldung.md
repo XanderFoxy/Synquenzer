@@ -10,4 +10,4 @@ Bausteine: .../arbeit/gral/daten/_gratis-bausteine/kNN-<id>.json (je Kategorie e
 ## Erledigte Kategorien
 k01 bilder-erzeugen, k02 bild-bearbeiten, k03 hochskalieren, k04 video-schneiden, k05 video-ki, k06 lippensync, k07 untertitel-transkription, k08 sprachausgabe (Bausteine in _gratis-bausteine/, bau.py prüft ok, 8 Kat./48 Werkzeuge)
 ## Nächster Schritt
-Recherche+Baustein: k09 musik-ki, k10 stems, k11 audio-reinigen, k12 uebersetzen, k13 chat, k14 pdf, k15 praesentation, k16 logo-grafik, k17 dateien-senden, k18 bildschirmaufnahme, k19 fotos-restaurieren, k20 sprachen-lernen, k21 dateien-umwandeln. Dann bau.py, JSON prüfen, Bericht 4 Zeilen.
+Recherche für ALLE restlichen Kategorien ist fertig (siehe notizen.md). Jetzt Bausteine schreiben: k09 musik-ki, k10 stems, k11 audio-reinigen, k12 uebersetzen, k13 chat, k14 pdf, k15 praesentation, k16 logo-grafik, k17 dateien-senden, k18 bildschirmaufnahme, k19 fotos-restaurieren, k20 sprachen-lernen, k21 dateien-umwandeln. Dann bau.py, Bericht.
