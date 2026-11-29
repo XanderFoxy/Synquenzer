@@ -38,3 +38,9 @@ Der Bau setzt in `sw.js` und `index.html` automatisch eine neue Fassung (Prüfsu
 setzt Bereich, Jahr und bis zu 2 Quellen dazu. Ohne Titel im Eintrag gibt es einen Ersatztitel und eine Warnung im Bau.
 Karten können `ersatz: {k: Kürzel, t: Hinweis}` haben (gezeichneter Platzhalter, wenn es kein freies Foto gibt);
 Themen können eigene Symbole mitbringen (`"symbole": {name: SVG-Pfade}` in themen/<thema>.json).
+
+## Strips & Bilder (seit 29.11.)
+- Blocktyp `strip`: Strip-Kalender (Strip von heute / Zufall / Wunschtag / der allererste) – öffnet nur Links ins offizielle Archiv (`basis` + JJJJ/MM/TT, `start` = erster Tag), zeigt nichts Geschütztes. Mit `S.d['strip']` im Adapter erscheint dieselbe Karte kompakt auf der Startseite (optional `bild`, `mehr`).
+- Blocktyp `streifen`: Blätterer für gemeinfreie Commons-Strips, `folge` = [[datum, 'J'|'G', 'a/ab', breite, höhe], …]; lädt immer nur ein Bild.
+- Bilder: `form` ('streifen' | 'panel' = nie beschneiden), `wort` ('Zeichnung' statt 'Foto'), `gross` (Antippen öffnet Original).
+- Adressen: `fs_hilfe.commons_bild` nimmt zuerst die Vorschau-Adresse, die die Wikipedia-API meldet (seit 2026 thumb.wikimedia.org), dann den klassischen upload-Pfad, dann das Original (≤1700 px). Liefert 5 Werte.

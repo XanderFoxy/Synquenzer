@@ -21,3 +21,7 @@ Start 29.11. Arbeitsordner: scratchpad/arbeit/fanseiten (nur dort arbeiten).
 - 29.11. Bugfix: Streifen-Daten hießen 'eintraege' → kollidierte mit Suchindex (Suche kaputt) → umbenannt in 'folge', Suchindex kennt strip/streifen. neu-test.js (recherche-garfield/pruefung-2911/) „alles gut“ (Start-Karte, Zufall, Blättern, Wunschtag, Filter, Suche Pooky/Kart 2/Stretch/Squeak, 3 Formate).
 - Spiele: „Sind alle dabei?“ + „Die neuesten Spiele“ jetzt ganz oben. ALF: LaMotta-Sterbedatum ergänzt (29.01.2014). Alle 4 Fanseiten neu gebaut, node --check ok.
 - Nächster: pruefe.js (alle Themen) laufen lassen, dann Bericht
+- 29.11. ACHTUNG: paralleler Agent „alf-aufwerten“ hat gleichzeitig kern/fs_hilfe/baue/adapter_alf geändert – beide Änderungen geprüft, bestehen nebeneinander. Meine ALF-Änderung entfiel (LaMotta-Datum hatte der andere schon).
+- Wusstest-Quelle-Link auf 44 px Tippfläche gebracht (kern.css .wk-quelle a).
+- Alle 4 neu gebaut: garfield 1.0-29503ae3, alf 1.0-ca0adbfc, achtziger 1.0-3861406f, bimbambino 1.0-58839e1b. node --check ok. pruefe.js: nur gesperrte Geschwister-Icons (*.pages.dev) in der Sandbox; neu-test.js „alles gut“. LIESMICH ergänzt.
+- FERTIG – Bericht an Hauptsitzung.
