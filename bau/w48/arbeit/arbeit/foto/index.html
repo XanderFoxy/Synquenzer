@@ -11,7 +11,7 @@
   /* 0.7 Dunkelkammer: warmes Schwarz, Papierweiß, Bernstein wie Dunkelkammer-Licht; Masken in Rot. */
   :root {
     --grund: #0a0908; --bild-grund: #050504; --flaeche: #13110f; --flaeche2: #1c1915; --flaeche3: #26221c; --linie: #2e2924;
-    --text: #efe8dc; --leise: #a39a8c; --akzent: #e2a64b; --akzent-dunkel: #33260f; --rot: #e0553f; --maske: rgba(224, 85, 63, .45);
+    --text: #efe8dc; --leise: #a39a8c; --akzent: #e2a64b; --akzent-dunkel: #33260f; --rot: #e0553f; --maske: rgba(224, 85, 63, .45); --grenze: #e0763b;
     --tipp: 44px; --kopf: 54px; --reiter: 64px; --werkzeug: 58px; --regler: clamp(150px, 22vh, 230px);
     --sl: env(safe-area-inset-left); --sr: env(safe-area-inset-right); --st: env(safe-area-inset-top); --sb: env(safe-area-inset-bottom);
     --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
@@ -98,7 +98,25 @@
   #werkzeug .kachel.kunst { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; color: #fff3e2; border-color: rgba(255, 196, 120, .55);
     background: linear-gradient(135deg, #7a4a1c 0%, #5b2f4f 100%); }
   #werkzeug .kachel.kunst[aria-pressed="true"] { background: linear-gradient(135deg, #8a5520 0%, #6a3560 100%); box-shadow: 0 0 0 2px rgba(255, 196, 120, .55) inset; }
+  /* 1.0 Licht formen: ganz oben, Licht- und Schattenseite (Gold / Schieferblau) */
+  #werkzeug .kachel.lform { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; color: #fff7e8; border-color: rgba(255, 222, 160, .6);
+    background: linear-gradient(120deg, #9a6d1e 0%, #6b5a3a 48%, #2f3f5c 100%); }
+  #werkzeug .kachel.lform[aria-pressed="true"] { background: linear-gradient(120deg, #b27f22 0%, #7a6640 48%, #36496a 100%); box-shadow: 0 0 0 2px rgba(255, 222, 160, .6) inset; }
   .mo-kunst { margin-bottom: 6px; }
+  /* 1.0 Lupe 1:1 (links vorher, rechts nachher) – blendet nur über opacity/transform ein */
+  .lupe { position: absolute; top: 10px; right: calc(10px + var(--sr)); width: var(--d, 168px); height: var(--d, 168px); padding: 0; border-radius: 50%; overflow: hidden;
+    border: 2px solid rgba(239, 232, 220, .9); background: #000; box-shadow: 0 8px 26px rgba(0, 0, 0, .55); opacity: 0; transform: scale(.9); pointer-events: none; z-index: 6;
+    transition: opacity .22s ease, transform .22s ease; }
+  .lupe.an { opacity: 1; transform: none; pointer-events: auto; }
+  .lupe canvas { display: block; width: 100%; height: 100%; }
+  .lupe::after { content: ""; position: absolute; left: 50%; top: 0; bottom: 0; width: 1px; background: rgba(239, 232, 220, .75); }
+  .lupe b { position: absolute; top: 9%; left: 50%; transform: translateX(-50%); font-size: 11px; padding: 1px 7px; border-radius: 9px; background: rgba(10, 9, 8, .7); color: var(--akzent); }
+  .lupe span { position: absolute; bottom: 13%; font-size: 10px; font-weight: 600; letter-spacing: .04em; color: #fff; text-shadow: 0 1px 2px #000; }
+  .lupe .l-v { left: 17%; } .lupe .l-n { right: 15%; }
+  /* 1.0 harte Tonwert-Grenze: sanfter Anschlag (nur transform) */
+  .toast[data-art="grenze"] { border-color: var(--grenze); }
+  @media (prefers-reduced-motion: no-preference) { .status.anschlag { animation: anschlag .34s ease-out; } }
+  @keyframes anschlag { 0% { transform: translateX(0); } 35% { transform: translateX(-5px); } 70% { transform: translateX(3px); } 100% { transform: none; } }
   .kachel.look { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; padding: 4px 8px; min-height: 52px; border-radius: 12px !important; font-size: 12px; }
   .kachel.look canvas { width: 34px; height: 34px; object-fit: cover; border-radius: 6px; background: var(--flaeche); }
   #werkzeug:has(.kachel.look) { padding-top: 4px; padding-bottom: 4px; }
