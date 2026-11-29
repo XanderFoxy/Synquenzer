@@ -93,9 +93,13 @@ def skyline(w, y0, h, seed, fenster=True):
         x += bw + random.choice([0, 2, 4])
     return out
 
-def mond(cx, cy, rr, bg):
-    return ('<circle cx="%s" cy="%s" r="%s" fill="#F5D27A"/><circle cx="%s" cy="%s" r="%s" fill="%s"/>' %
-            (cx, cy, rr, r(cx + rr * .42), r(cy - rr * .22), r(rr * .9), bg))
+def mond(cx, cy, rr, mid):
+    """Mondsichel über eine Maske (der Himmel bleibt sichtbar)"""
+    return ('<mask id="%s"><rect x="%s" y="%s" width="%s" height="%s" fill="#fff"/><circle cx="%s" cy="%s" r="%s" fill="#000"/></mask>'
+            '<radialGradient id="%sh"><stop offset=".55" stop-color="#F2C14E" stop-opacity=".22"/><stop offset="1" stop-color="#F2C14E" stop-opacity="0"/></radialGradient>'
+            '<circle cx="%s" cy="%s" r="%s" fill="url(#%sh)"/>'
+            '<circle class="mond" cx="%s" cy="%s" r="%s" fill="#F5D27A" mask="url(#%s)"/>' %
+            (mid, cx - rr * 2, cy - rr * 2, rr * 4, rr * 4, r(cx + rr * .42), r(cy - rr * .22), r(rr * .9), mid, cx, cy, r(rr * 1.9), mid, cx, cy, rr, mid))
 
 def sternbild(punkte, cls='sb'):
     d = 'M' + ' L'.join('%s %s' % p for p in punkte)
@@ -109,12 +113,12 @@ def alphaville():
           '<stop offset="1" stop-color="#25336E"/></linearGradient><radialGradient id="ag" cx=".8" cy=".3" r=".5"><stop offset="0" stop-color="#F2C14E" stop-opacity=".22"/>'
           '<stop offset="1" stop-color="#F2C14E" stop-opacity="0"/></radialGradient></defs><rect width="800" height="220" fill="url(#ah)"/><rect width="800" height="220" fill="url(#ag)"/>')
     hero = ('<svg class="hero av-szene" viewBox="0 0 800 220" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">' + bg + sterne(120, 800, 170, 3) +
-            sternbild([(468, 40), (512, 62), (560, 52), (600, 84), (648, 70)]) + mond(712, 58, 30, '#0B1638') +
+            sternbild([(468, 40), (512, 62), (560, 52), (600, 84), (648, 70)]) + mond(712, 58, 30, 'avm') +
             '<path class="schnuppe" d="M300 30 l70 22" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" opacity=".8"/>' +
             skyline(800, 150, 70, 5) + '</svg>')
     icon = ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><defs><linearGradient id="ai" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#03061A"/>'
             '<stop offset=".65" stop-color="#0E1B45"/><stop offset="1" stop-color="#2A3A7A"/></linearGradient></defs><rect width="512" height="512" fill="url(#ai)"/>' +
-            sterne(40, 512, 330, 9, 2.6, 'i') + sternbild([(90, 150), (150, 110), (214, 136), (260, 92)]) + mond(372, 156, 82, '#0A1536') +
+            sterne(40, 512, 330, 9, 2.6, 'i') + sternbild([(90, 150), (150, 110), (214, 136), (260, 92)]) + mond(372, 156, 82, 'avmi') +
             skyline(512, 330, 182, 12) + '</svg>')
     return hero, icon
 
