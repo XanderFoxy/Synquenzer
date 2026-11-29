@@ -13,3 +13,4 @@ Start 2026-11-29. Prüfordner: F/pruefung/fanseiten-pruefen/ (F = scratchpad/arb
 - Rechtliches: 0 Fotos, 0 Cover, keine Liedtexte/langen Zitate; Markennamen nur als Hallennamen (Uber Eats Music Hall, GETEC, O2, Avicii, Quarterback) – belassen (Ortsnamen).
 - Alphaville-Termine per Suche bestätigt (Monheim 04.12.26, Prag 30.01.27, Mainz 15.06.27, Königstein 04.07.27, Walbeck 20.08.27, Straßburg, Hannover); offizielle Seite alphaville.earth nicht erreichbar.
 ## Nächster Schritt: Server starten, pruefe.js alle 6, Bericht
+- (7) pruefe.js alle 6: ALLES OK (F/pruefung/fanseiten-pruefen/pruef-lauf.txt, Bilder F/prueffotos-pruefen). FERTIG – nur noch Bericht.

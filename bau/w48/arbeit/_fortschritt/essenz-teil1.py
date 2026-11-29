@@ -137,10 +137,10 @@ E1 = {
 'buecher-weltliteratur': {
   'begruendung': 'Hunderte Geschichten in einem Werk – Abenteuer, Liebe, Märchen, Gaunerstücke – für Kinder wie Erwachsene, und eine ältere vollständige Übersetzung ist kostenlos zu lesen.',
   'hersteller_foto_link': None,
-  'guenstigste_quelle': {'wo': 'Buchhandel (Übersetzung Claudia Ott, dtv-Taschenbuch; Buchpreisbindung)', 'preis_ca_eur': 16,
-      'stand': 'Gral-Daten Nov 2026, nicht neu geprüft', 'link': 'https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Tausendundeine%20Nacht'},
+  'guenstigste_quelle': {'wo': 'Buchhandel (Übersetzung Claudia Ott, dtv-Taschenbuch „Wie alles begann“; Buchpreisbindung)', 'preis_ca_eur': 22,
+      'stand': 'dtv-Verlagspreis 22,00 € (Taschenbuch, 704 Seiten), geprüft Nov 2026', 'link': 'https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Tausendundeine%20Nacht'},
   'spar_umweg': {'text': 'Die ältere Übersetzung von Gustav Weil (19. Jahrhundert) ist gemeinfrei und bei Projekt Gutenberg-DE kostenlos lesbar – ehrlich: sprachlich altmodischer und nach einer anderen Textfassung als die moderne Übersetzung von Claudia Ott.',
-      'ersparnis': '100 % (0 € statt ca. 16 €)',
+      'ersparnis': '100 % (0 € statt 22 €)',
       'quelle': 'https://projekt-gutenberg.org/authors/gustav-weil/books/tausend-und-eine-nacht-erster-band', 'belegt': 'ja'},
   'wie_es_dazu_kam': 'Der Kern geht auf eine persische Sammlung zurück, die schon im 10. Jahrhundert erwähnt wird; arabische Erzähler erweiterten sie um Geschichten aus Bagdad und Kairo, die älteste vollständige Handschrift stammt aus dem 14./15. Jahrhundert. In Europa berühmt wurde das Werk durch die französische Übersetzung von Antoine Galland ab 1704, der auch Aladdin und Ali Baba hinzufügte, die er von dem syrischen Erzähler Hanna Diyab hörte (aus Wissen). Claudia Ott übersetzte 2004 erstmals die älteste arabische Handschrift ins Deutsche.',
   'aehnliche_konzepte': [

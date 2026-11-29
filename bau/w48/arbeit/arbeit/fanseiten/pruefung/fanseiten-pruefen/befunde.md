@@ -17,3 +17,7 @@ Quellen erreichbar: Wikipedia (WebFetch) + roh-Cache; Discogs, germancharts.de, 
 - Geburt 7.2.1954 Berne, Ehen 1983/1996/31.12.2025, Vater 1928–2025, Sportschau 1987, Rivalen der Rennbahn Platz 2, Mit 17 Platz 3: alles bestätigt.
 - Zeitleiste-Charts (Halé Hey Louise 14, I Can Lose My Heart Tonight 13, Midnight Lady 1, In 100 Years 9.11.1987, Sorry Little Sarah 19.10.1987, Love Will Drive Me Crazy 12.1.1998, TV Makes the Superstar 3.3.2003, Final Album 23.6.2003): gleich de-WP.
 - FEHLER: Bühnencomeback Zitadelle Spandau war am 31.08.2019 (Presse, Auftritte-Liste), Zeitleiste sagt „im September 2019“ (de-WP ungenau) -> berichtigen + Quelle Morgenpost.
+## Alphaville (Stichproben 31-40)
+- Big in Japan, Sounds Like a Melody, Heartbreak City, Soul Messiah, Romeos, Dance with Me 2001 (van Dyk, Forever Pop), To Germany with Love (Titel 4), Symphonic-Singles, Gold „Today“ (Promo 1992): gleich de/en-WP. Geburt Gold 26.05.1954 Herford (Hartwig Schierbaum), Nelson Community 1981, Forum Enger: gleich.
+## UI
+- pruefe.js alle 6 Seiten, 3 Formate: ALLES OK, 0 FEHLER (pruef-lauf.txt), Bilder in F/prueffotos-pruefen
