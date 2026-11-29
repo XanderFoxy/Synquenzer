@@ -16,3 +16,6 @@ Arbeitsordner: scratchpad/arbeit/umdieecke/ (App: app/, Bau: bau-app/bau-c.py, B
 - [x] pruef-d Lauf 2 (pruefen/pruef-d-2.log): ALLES OK (13 Seiten × 3 Formate + Offline)
 - [x] test-c ALLES OK, test-extra ALLES OK, test-alle-karten 410×2 ALLES OK, Daten gleich
 - [ ] Sichtprüfung Bilder (Grün), Bericht
+- [x] Neu: pruefen/quer-leiste.cjs – bei 375 px ragten „Ich brauche“/„Was ist da?“ 3 px aus dem Knopf → stil-c.css @media (max-width:400px) Schrift 10px; jetzt ok in 5 Formaten
+- [x] Endlauf: node --check ok, test-c / test-extra / test-alle-karten / pruef-d ALLES OK, Daten gleich, SW ude-4
+- [x] FERTIG – Bericht an Hauptsitzung (nichts veröffentlicht, kein git)
