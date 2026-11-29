@@ -1220,7 +1220,8 @@ def arabisch_kopieren(Q, vz):
             fehler(f'arabisch u/{nr:03d}.json: Tanzil-Hinweis (q) fehlt')
         shutil.copyfile(q, AUS / 'u' / f'{nr:03d}.json')
     shutil.copyfile(qa / 'meta.json', AUS / 'ar-meta.json')
-    shutil.copyfile(qa / 'orient.js', APP / 'orient.js')
+    # 1.3.1: App-Fassung werkzeug/orient.js (Grundlage arabisch/app/orient.js + Juzʾ-Namen, Ordnungszahlen, Surennamen)
+    shutil.copyfile(HIER / 'orient.js' if (HIER / 'orient.js').exists() else qa / 'orient.js', APP / 'orient.js')
     shutil.copyfile(qa / 'lizenz-tanzil.txt', APP / 'lizenz-tanzil.txt')
     (APP / 'schrift').mkdir(exist_ok=True)
     for f in ('amiri-quran-arabic.woff2', 'OFL.txt'):

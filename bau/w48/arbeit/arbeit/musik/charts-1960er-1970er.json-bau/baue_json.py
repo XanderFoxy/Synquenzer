@@ -46,6 +46,10 @@ for l in L:
     titel = h.get('titel', l['titel']); interpret = sauber_interpret(h.get('interpret', l['interpret']))
     en = f.get('en_box') if f.get('en_box') and f['en_box'].get('passt') else None
     de = f.get('de_box') if f.get('de_box') and f['de_box'].get('passt') else None
+    if de and not de.get('interpret'):
+        # Infobox ohne Interpret: nur nehmen, wenn das Jahr zum Chartjahr passt (sonst beschreibt sie eine ältere Fassung)
+        jd = jahr(de.get('veröffentlichung'))
+        if not jd or abs(jd - l['jahr_chart']) > 1: de = None
     quellen = []
     # ---- Chart
     weitere = []
@@ -81,7 +85,11 @@ for l in L:
         if us_pl and not l['us_jahr']: weitere.append(dict(land='US', platz=us_pl))
     if l['de_nr1'] and l['de_jahr'] and de_liste_url(l['de_jahr'][0]['jahr']) not in quellen: quellen.append(de_liste_url(l['de_jahr'][0]['jahr']))
     # ---- Veröffentlichung
-    s_datum = datum(en['released']) if en and en.get('released') else (datum(de['veröffentlichung']) if de and de.get('veröffentlichung') else None)
+    kand_d = [x for x in [datum(en['released']) if en and en.get('released') else None, datum(de['veröffentlichung']) if de and de.get('veröffentlichung') else None] if x]
+    s_datum = min(kand_d, key=lambda x: (x[0], x[1] or 13, x[2] or 32)) if kand_d else None
+    konflikt = None
+    if s_datum and s_datum[0] > l['jahr_chart']:
+        konflikt = s_datum[0]; s_datum = None
     s_label = kurzlabel(en.get('label')) if en and en.get('label') else (kurzlabel(de.get('label')) if de and de.get('label') else (f.get('de_label_text') if de else None))
     alb = album_info(f)
     if alb and ist_compilation(alb['typ'], alb['titel']): alb_comp = alb; alb = None
@@ -89,7 +97,8 @@ for l in L:
     typ = (en.get('type') or '').lower() if en else ''
     reihenfolge_unsicher = False
     geprueft = bool(s_datum or (alb and alb.get('jahr')))
-    if alb and alb.get('datum') and (typ == 'song' or (s_datum and tuple(x or 0 for x in alb['datum']) < tuple(x or 0 for x in s_datum) and (alb['datum'][1] and s_datum[1]))):
+    if alb and alb.get('datum') and alb['datum'][0] > l['jahr_chart'] + 0 and not s_datum: pass
+    if alb and alb.get('datum') and alb['datum'][0] <= l['jahr_chart'] and ((typ in ('song', '') and (not s_datum or tuple(x or 0 for x in alb['datum']) <= tuple(x or 0 for x in s_datum))) or (s_datum and tuple(x or 0 for x in alb['datum']) < tuple(x or 0 for x in s_datum) and (alb['datum'][1] and s_datum[1]))):
         ev = dict(art='Album', titel=alb['titel'], jahr=alb['jahr'], label=kurzlabel(alb['label']) or s_label)
         if typ == 'song' and not s_datum: ev['hinweis'] = 'Zuerst als Albumtitel erschienen; die Single kam später bzw. nur in einzelnen Ländern.'
         elif s_datum: ev['hinweis'] = f'Album vor der Single ({s_datum[0]}) erschienen.'

@@ -9,7 +9,7 @@ doc={
   "Kauf-Links sind Suchlinks im deutschen Apple-Music-/iTunes-Angebot. Ob ein Titel dort wirklich erhältlich ist, konnte nicht geprüft werden (Shop-Abfrage von hier aus gesperrt).",
   "Video: offiziell_url stammt aus der Infobox der englischen Wikipedia (dort verlinktes Musikvideo); der Link selbst wurde nicht abgerufen. Sonst nur Suchlink.",
   "chart.platz = höchste Platzierung in Deutschland, chart.wochen = Wochen in den deutschen Single-Charts (laut Wikipedia/offizielle Charts); bei Ergänzungen aus UK/US steht dort Platz 1 im jeweiligen Land, die deutsche Platzierung in de_platz.",
-  "chart.jahrescharts: Plätze 1–10 aus de.wikipedia (Listen der Nummer-eins-Hits), Plätze 11–20 aus den offiziellen Jahrescharts (offiziellecharts.de, über eine Websuche gelesen) – dort einzelne Plätze ungenauer (1996 Platz 14, 1999 Plätze 11–20).",
+  "chart.jahrescharts: Plätze 1–10 aus de.wikipedia (Listen der Nummer-eins-Hits), Plätze 11–20 aus den offiziellen Jahrescharts (offiziellecharts.de, über eine Websuche gelesen); 63 dieser Plätze stimmen mit den Wikipedia-Artikeln der Lieder überein, der Rest ist nur so belegt (Feld beleg). Ein Widerspruch: Computerliebe 1995 (17 oder 27).",
   "sicherheit = geprüft: Veröffentlichung/Album mit Wikipedia belegt. aus_wissen: keine belegende Seite gefunden, Angaben aus Wissen – bitte selbst prüfen.",
   "vorlage: bei Coverversionen der ursprüngliche Interpret. Gekauft wird trotzdem die Fassung des Chart-Interpreten, weil die den Hit gemacht hat."
  ],

@@ -9,6 +9,9 @@
                                          „جزء ٣“, „حزب ٥“, „صفحة ٤٢“, „Seite 42“, „#2:255“ …) oder {fehler}
    KoranOrt.text(s, a, sprache)        → kurze Ortsangabe 'ar' oder 'de'
    KoranOrt.zahlAr(n) / zahlWest(t)    → arabisch-indische Ziffern (٠–٩, wie in Ägypten) ↔ 0–9
+
+   App-Fassung (Koran-App 1.3.1, werkzeug/orient.js): wie religion/v2/arabisch/app/orient.js, dazu traditionelle Juzʾ-Namen
+   („جزء لا يحب الله“, „جزء يعتذرون“ …), Ordnungszahlen („الجزء الثالث“, „الجزء الثلاثون“) und die Surennamen „تبارك“ (67), „ن“ (68).
 */
 (function (g) {
   'use strict';
@@ -19,6 +22,24 @@
     .replace(/[۰-۹]/g, (c) => c.charCodeAt(0) - 0x6F0);
 
   let M = null, NV = [], START = [], JUZ = [], VIER = [], SEITE = [], SAJ = new Set(), NAMEN = [];
+  // Weitere geläufige Surennamen (zusätzlich zu meta.suren[i][6])
+  const ZUSATZ = { 67: ['تبارك'], 68: ['ن', 'ن والقلم'] };
+  // Traditionelle Juzʾ-Namen = Anfangswörter, wie sie in Juzʾ-Listen genannt werden. Manche stehen in anderen Drucken ein paar
+  // Verse früher als im Medina-Mushaf (z. B. „لن تنالوا“); der Sprung geht immer an den Anfang nach dem Medina-Mushaf.
+  const JUZ_NAMEN = [['الم'], ['سيقول'], ['تلك الرسل'], ['لن تنالوا'], ['والمحصنات'], ['لا يحب الله'], ['وإذا سمعوا'],
+    ['ولو أننا'], ['قال الملأ'], ['واعلموا'], ['يعتذرون'], ['وما من دابة'], ['وما أبرئ'], ['ربما'], ['سبحان الذي'], ['قال ألم'],
+    ['اقترب'], ['قد أفلح'], ['وقال الذين'], ['أمن خلق'], ['اتل ما أوحي'], ['ومن يقنت'], ['وما لي', 'ومالي'], ['فمن أظلم'],
+    ['إليه يرد'], ['حم'], ['قال فما خطبكم'], ['قد سمع الله'], ['تبارك الذي'], ['عم']];
+  // Ordnungszahlen für „الجزء الأول“ … „الجزء الثلاثون“ (auch „الحادي عشر“, „الثاني والعشرون“, gesprochen „التلاتين“)
+  const ORD = { 'اول': 1, 'حادي': 1, 'ثاني': 2, 'ثالث': 3, 'رابع': 4, 'خامس': 5, 'سادس': 6, 'سابع': 7, 'ثامن': 8, 'تاسع': 9, 'عاشر': 10 };
+  const ZEHN = { 'عشر': 10, 'عشرون': 20, 'عشرين': 20, 'ثلاثون': 30, 'ثلاثين': 30, 'تلاتون': 30, 'تلاتين': 30 };
+  function ordnung(t) {
+    const w = normAr(t).split(' ').map((x) => x.replace(/^و?ال/, '')).filter(Boolean);
+    let n = 0;
+    if (w.length === 1) n = (w[0] !== 'حادي' && ORD[w[0]]) || (w[0] !== 'عشر' && ZEHN[w[0]]) || 0;
+    else if (w.length === 2 && ORD[w[0]] && ORD[w[0]] < 10 && ZEHN[w[1]]) n = ORD[w[0]] + ZEHN[w[1]];
+    return n >= 1 && n <= 30 ? n : 0;
+  }
 
   // Arabisch für die Suche vereinfachen: Vokalzeichen, Tatwīl, Koran-Zeichen weg; Alif-Formen, Tā' marbūṭa, Alif maqṣūra
   function normAr(t) {
@@ -45,7 +66,7 @@
     SAJ = new Set(meta.sajda.map(P));
     NAMEN = meta.suren.map((x, i) => ({
       nr: i + 1,
-      ar: [x[0]].concat(x[6] || []).map((n) => ohneAl(normAr(n).replace(/\s/g, ''))),
+      ar: [x[0]].concat(x[6] || [], ZUSATZ[i + 1] || []).map((n) => ohneAl(normAr(n).replace(/\s/g, ''))),
       lat: [normLat(x[1])],
     }));
     return api;
@@ -123,11 +144,18 @@
     }
     // Juzʾ beim traditionellen Namen = seine ersten Wörter: „جزء عم“, „جزء تبارك“, „جزء قد سمع“, „جزء سيقول“, „جزء الم“
     if ((m = t.match(/^(?:الجزء|جزء)\s+(\D+)$/))) {
-      const lose = (x) => normAr(x).replace(/ا/g, '').split(' ');   // Uthmani „تَبَٰرَكَ“ hat kein Alif, getippt „تبارك“
+      const o = ordnung(m[1]);
+      if (o) return Object.assign({ art: 'juz', n: o }, anfang('juz', o));
+      const lose = (x) => normAr(x).replace(/ا/g, '').split(' ').filter(Boolean);   // Uthmani „تَبَٰرَكَ“ ohne Alif, getippt „تبارك“
       const w = lose(m[1]);
-      if (w.join(' ') === 'لم') return Object.assign({ art: 'juz', n: 1 }, anfang('juz', 1));
-      const i = M.juz.findIndex((j, k) => k > 0 && w.every((x, n) => lose(j[2])[n] === x));
-      if (i > 0) return Object.assign({ art: 'juz', n: i + 1 }, anfang('juz', i + 1));
+      // je Juzʾ: traditionelle Namen und die ersten Wörter im Medina-Mushaf (Juzʾ 1 dort „بسم الله“ – gemeint ist „الم“)
+      const namen = JUZ_NAMEN.map((ns, k) => ns.map(lose).concat(k > 0 ? [lose(M.juz[k][2])] : []));
+      const gleich = (a, b, n) => a.slice(0, n).every((x, i) => x === b[i]);
+      const finde = (pr) => namen.findIndex((ns) => ns.some(pr));
+      let i = finde((n) => n.length === w.length && gleich(n, w, n.length));        // genau der Name
+      if (i < 0) i = finde((n) => w.length < n.length && gleich(n, w, w.length));   // Anfang des Namens („جزء قد سمع“)
+      if (i < 0) i = finde((n) => n.length >= 1 && w.length > n.length && gleich(w, n, n.length) && n.join('').length >= 2);  // Name + mehr („عم يتساءلون“)
+      if (i >= 0) return Object.assign({ art: 'juz', n: i + 1 }, anfang('juz', i + 1));
     }
     // Sure:Vers (auch 2.255, 2/255, 2 255, Bereich 2:255-257)
     if ((m = t.match(/^(\d{1,3})\s*[:.\/,\s]\s*(\d{1,3})(?:\s*[-–]\s*(\d{1,3}))?$/))) return pruefe(zahl(m[1]), zahl(m[2]), m[3] && zahl(m[3]));

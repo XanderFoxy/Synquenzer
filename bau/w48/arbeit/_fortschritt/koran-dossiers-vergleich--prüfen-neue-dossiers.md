@@ -1,7 +1,7 @@
 # Fortschritt: Adversariale Prüfung der 4 neuen Dossiers
-Start: 29.11. (UTC)
-Arbeitsordner Prüfung: religion/v2/_pruef_neu/
+Arbeitsordner Prüfung: religion/v2/_pruef_neu/ (dump.py, *.txt = lesbare Fassungen)
 ## Erledigt
-- (noch nichts)
+- Format: alle 4 haben key/titel/kurz/abschnitte/thesen_xander/tabellen/korrekturen; Abschnittsfelder titel,text,verse,status,quellen,frage; Status belegt/umstritten/deutung, Thesen gestützt/teilweise -> passt zu dossiers/.
+- Privat-Check: keine Inhalte aus religion/notiz gefunden. ABER religionen_vergleich korrekturen enthalten "(nicht aus dem Sprachchat)"/"(von Xander genannt)" -> auf "(Häufige Behauptung) " vereinheitlichen (Konvention aus astrologie/halal).
 ## Nächster Schritt
-- Format-Abgleich (Felder/Status) gegen dossiers/
+- religionen_vergleich.txt lesen, 15 Aussagen prüfen

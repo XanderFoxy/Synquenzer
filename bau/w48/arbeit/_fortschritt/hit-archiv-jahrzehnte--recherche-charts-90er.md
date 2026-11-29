@@ -32,3 +32,5 @@ Vorlage: Skripte aus arbeit/musik/charts80-bau kopiert (hole_seite.py, suche.py,
 - manuell.json (Overrides/Cover/Vorlagen, 60 Einträge) geschrieben; baue_json.py erweitert (Label, Platz>20, en-Peak, chart-Override, compilation_ist_original)
 - ENDFASSUNG geschrieben: arbeit/musik/daten/charts-1990er.json (endfassung.py aus stufe1.json). 215 Lieder (93 Nr.1, 108 Top20, 7 Eurodance, 7 UK/US), 206 geprüft, 9 aus_wissen, 156 mit Video-ID. Strukturprüfung ok.
 - Nächster Schritt: Stichproben-Durchsicht (Labels, Daten, Plätze), dann Bericht
+- Jahrescharts-Abgleich: 144 Plätze stimmen mit Liedartikeln, 1 Widerspruch (Computerliebe 1995: 17 vs 27). Feld beleg je Jahrescharts-Eintrag. Endfassung neu geschrieben.
+- FERTIG. Bericht an Hauptsitzung. Offene Punkte siehe Bericht.

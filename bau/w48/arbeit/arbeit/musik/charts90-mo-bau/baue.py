@@ -77,8 +77,18 @@ def wochen_platz1(laeufe):
         tot += round(d / 7)
     return tot or None
 
-def de_chart_wahl(w, nr1):
-    c = [x for x in w.get('de_charts', []) if not x['jahrescharts'] and x['platz'] and re.match(r'^\d+$', x['platz'] or '')]
+def de_chart_wahl(w, nr1, jahr=None):
+    alle = w.get('de_charts', [])
+    # Jahr je Eintrag: eigenes Jahr= oder das des folgenden Jahrescharts-Eintrags
+    for i, x in enumerate(alle):
+        if x['jahrescharts'] or x.get('ej'): continue
+        x['ej'] = x.get('jahr') or next((y.get('jahr') for y in alle[i + 1:] if y['jahrescharts'] and y.get('jahr')), None)
+    c = [x for x in alle if not x['jahrescharts'] and x['platz'] and re.match(r'^\d+$', x['platz'] or '')]
+    if jahr:
+        nah = [x for x in c if x.get('ej') and abs(x['ej'] - jahr) <= 1]
+        fern = [x for x in c if x.get('ej') and abs(x['ej'] - jahr) > 1]
+        if nah: c = nah
+        elif fern and len(fern) == len(c): return None
     if not c: return None
     pas = [x for x in c if x['passt']]
     if nr1:
@@ -95,21 +105,27 @@ def baue(nr, titel, interpret, w, chart, jahr, hg, auswahl, quellen0):
     rel = (eb or {}).get('released') or (db or {}).get('released') or ''
     d_single = datum(rel)
     de_rel = (db or {}).get('released', '')
-    if db and '(Album' in de_rel and eb:  # de-Infobox nennt Album-Datum -> Single-Datum aus en
+    ms = re.search(r'([^/]*?)\s*\(Single', de_rel)
+    if ms and datum(ms.group(1)): d_single = datum(ms.group(1)) if not eb or not datum(eb.get('released')) else datum(eb.get('released'))
+    elif db and '(Album' in de_rel and eb:  # de-Infobox nennt nur Album-Datum -> Single-Datum aus en
         d_single = datum(eb.get('released')) or d_single
+    elif db and '(Album' in de_rel and not eb:
+        d_single = None
     label = label_kurz((eb or {}).get('label') or (db or {}).get('label'))
     typ = ((eb or {}).get('typ') or '').lower()
     art = 'Single' if (not typ or 'single' in typ) else ('EP' if 'ep' == typ else 'Single')
     erst = dict(art=art, titel=titel, jahr=d_single[0] if d_single else None, label=label, datum=dstr(d_single) if d_single and d_single[1] else None)
     # Album
-    alb_name = (eb or {}).get('album_text') or erstes_album((eb or {}).get('album') or (db or {}).get('album'))
+    at = (eb or {}).get('album_text')
+    if at and not at[:1].isupper() and not at[:1].isdigit(): at = None
+    alb_name = at or erstes_album((eb or {}).get('album') or (db or {}).get('album'))
     alb_link = (eb or {}).get('album_link')
     ainfo = ALB.get(alb_link) if alb_link else None
     album = None; kompil = None
     if alb_name and alb_name not in ('–', '-'):
         aj = datum(ainfo['released']) if ainfo else None
         m = re.search(r'([^/]*?)\s*\(Album', (db or {}).get('released', ''))
-        if m and datum(m.group(1)) and datum(m.group(1))[1]: aj = datum(m.group(1))
+        if m and datum(m.group(1)) and datum(m.group(1))[1] and not (aj and aj[1]): aj = datum(m.group(1))
         album = dict(titel=alb_name, jahr=aj[0] if aj else None)
         if ainfo:
             album['quelle'] = ainfo['url']
@@ -120,6 +136,9 @@ def baue(nr, titel, interpret, w, chart, jahr, hg, auswahl, quellen0):
             elif 'compilation' in ainfo['typ'] or 'greatest' in ainfo['typ']: album['art'] = 'Sammlung des Künstlers'
             elif 'soundtrack' in ainfo['typ']: album['art'] = 'Soundtrack'
             # erschien das Album sicher vor der Single? -> Album ist die Erstveröffentlichung
+        if album and not ainfo and aj and frueher(aj, d_single):
+            erst = dict(art='Album', titel=album['titel'], jahr=aj[0], label=label, datum=dstr(aj) if aj[1] else None, hinweis=f'Die Single folgte {d_single[0]}.')
+        if ainfo:
             if album and frueher(aj, d_single):
                 eigen = album['titel'] == alb_name
                 if not eigen: album['jahr'] = aj[0]
@@ -202,7 +221,7 @@ for l in L:
     if nr1 and jahr < 1990: jahr = 1990
     if nr1 and not jc: jahr = max(1990, int(l['nr1_ab'][:4]))
     chart = dict(land='DE', platz=1 if nr1 else None, wochen=None, liste='Media Control (offizielle deutsche Single-Charts)')
-    dc = de_chart_wahl(w, nr1)
+    dc = de_chart_wahl(w, nr1, jahr)
     if dc:
         if not nr1 and dc['platz']: chart['platz'] = int(dc['platz'])
         if dc['wochen'] and re.match(r'^\d+$', dc['wochen']): chart['wochen'] = int(dc['wochen'])
@@ -211,6 +230,8 @@ for l in L:
         chart['wochen_platz_1'] = wochen_platz1(l['laeufe'])
         chart['erstmals_platz_1'] = l['nr1_ab']
     if jc: chart['jahrescharts'] = [dict(jahr=x['jahr'], platz=x['platz']) for x in jc]
+    if chart['platz'] is None and w.get('en_de_platz'):
+        chart['platz'] = w['en_de_platz']; chart['platz_quelle'] = 'Charttabelle der englischen Wikipedia (Germany)'
     if chart['platz'] is None:
         chart['hinweis'] = 'Höchstplatz nicht geprüft; belegt ist der Platz in der Jahreshitparade.'
     if chart['wochen'] is None:

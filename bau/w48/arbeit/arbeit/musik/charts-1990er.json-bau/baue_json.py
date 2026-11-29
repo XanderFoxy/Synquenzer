@@ -74,7 +74,22 @@ for nr,v in sorted(roh.items(), key=lambda x:int(x[0])):
     else:
         chart.update({'platz':platz,'wochen':wochen})
         if b.get('nr1_ab'): chart.update({'wochen_platz1':b['wochen_nr1'],'nr1_ab':b['nr1_ab']})
-        chart['jahrescharts']=b.get('jahrescharts',[])
+        jc={}
+        if de:
+            for c in de['charts']:
+                if len(c['nums'])==1:
+                    mm=re.findall(r'Jahr = (\d{4})',c['ctx'])
+                    if c['jahr'] and re.match(r'\d{4}',c['jahr']): jc.setdefault(int(c['jahr']),c['nums'][0])
+                    elif mm: jc.setdefault(int(mm[-1]),c['nums'][0])
+        js=[]
+        for j in b.get('jahrescharts',[]):
+            j=dict(j)
+            if j['platz']<=10: j['beleg']='de.wikipedia Jahreshitparade'
+            elif jc.get(j['jahr'])==j['platz']: j['beleg']='offiziellecharts.de (Websuche) + Liedartikel'
+            elif j['jahr'] in jc: j['beleg']=f"Widerspruch: Websuche Platz {j['platz']}, Liedartikel Platz {jc[j['jahr']]}"; log.append(f"{nr} Jahrescharts-Widerspruch")
+            else: j['beleg']='offiziellecharts.de (Websuche)'
+            js.append(j)
+        chart['jahrescharts']=js
     if M.get('chart'): chart.update(M['chart'])
     # ---- Veröffentlichung
     single_d=None; label=None; album=None; alb_link=None

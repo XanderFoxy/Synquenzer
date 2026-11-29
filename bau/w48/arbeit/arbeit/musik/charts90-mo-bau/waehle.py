@@ -53,7 +53,9 @@ def de_charts(wt, interpret):
         q=n.get('q',''); jahr='single-jahr' in q or 'jahr' in q.lower() and 'for-date' in q
         url=re.search(r'url=\s*(https?://[^\s|}]+)',q); tt=re.search(r'titel=([^|}]*)',q)
         vals=[x.strip() for x in p[1:]]
-        out.append(dict(platz=vals[0] if vals else None, wochen=vals[1] if len(vals)>1 else None, jahrescharts='single-jahr' in q, url=url.group(1) if url else None, titel=tt.group(1).strip() if tt else '', passt=artist_ok(tt.group(1),interpret) if tt else None))
+        jy=re.search(r'(19\d\d|20\d\d)', (tt.group(1) if tt else '') + ' ' + (url.group(1) if url else '')) if 'single-jahr' in q else None
+        jj=n.get('jahr')
+        out.append(dict(jahr=int(jj) if jj and jj.isdigit() else (int(jy.group(1)) if jy else None), platz=vals[0] if vals else None, wochen=vals[1] if len(vals)>1 else None, jahrescharts='single-jahr' in q, url=url.group(1) if url else None, titel=tt.group(1).strip() if tt else '', passt=artist_ok(tt.group(1),interpret) if tt else None))
     return out
 def kandidaten(titel, interpret, ersten):
     c=[]
@@ -94,6 +96,10 @@ def waehle(titel, interpret, de_link, en_hint):
         nb=len(boxes(en[k]['wikitext'],'en'))
         ok=[i for i in ids if i[1]] or ([i for i in ids if i[2]] if nb==1 else []) or (ids if nb==1 else [])
         r['yt']=b.get('yt_box') or (ok[0][0] if ok and nb==1 else None)
+        wt=en[k]['wikitext']; nxt=[x['pos'] for x in bb if x['pos']>b['pos']]
+        seg=wt[b['pos']:(nxt[0] if nxt else len(wt))]
+        m=re.search(r'\{\{\s*single ?chart\s*\|\s*(?:Germany|Germany2)\s*\|\s*(\d+)',seg,re.I)
+        r['en_de_platz']=int(m.group(1)) if m else None
     elif vorl:
         k,b=vorl; r['en']=en[k]['titel']; r['en_url']=en[k]['url']; r['en_vorlage']=b
     return r
