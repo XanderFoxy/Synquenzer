@@ -3,7 +3,7 @@
 // und die App startet trotzdem offline.
 // VERSION und DATEIEN trägt skripte/bau_app.py ein (Fassung + Prüfsumme aller App-Dateien). Nicht von Hand ändern:
 // neue Fassung = FASSUNG in skripte/bau_app.py hochzählen und das Skript laufen lassen.
-const VERSION = 'erfinder-2-b7a531a0';
+const VERSION = 'erfinder-2-d60b9e58';
 const DATEIEN = ['./', './index.html', './stil.css', './app.js', './manifest.webmanifest', './icon.svg', './icon-180.png', './icon-192.png', './icon-512.png', './daten/app/akten-alltag.json', './daten/app/akten-computer.json', './daten/app/akten-kommunikation.json', './daten/app/akten-licht.json', './daten/app/akten-medizin.json', './daten/app/akten-verkehr.json', './daten/app/akten-wissenschaft.json', './daten/app/register.json'];
 const PREFIX = 'erfinder-';
 
