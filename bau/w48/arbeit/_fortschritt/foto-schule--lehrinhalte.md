@@ -10,4 +10,5 @@ Erledigt: teil4.json (L23-27 Kamera-Funktionen) OK
 Erledigt: teil5.json (L28-36 Genres) OK
 Erledigt: teil6.json (L37-43 Bearbeitung) OK
 Erledigt: teil7.json (L44-46 Ausruestung+Abschluss) OK
-Naechster Schritt: bau.py schreiben + ausfuehren -> lektionen.json, Pruefungen (Pflichtfelder, URLs in urls_geprueft, Markennamen, Emoji)
+Erledigt: bau.py -> lektionen.json (46 Lektionen, 8 Kapitel, 8 Uebungs-Bausteine, 140 KB, alle Pruefungen OK)
+STATUS: FERTIG. Naechster Schritt: nur noch Bericht an Hauptsitzung.
