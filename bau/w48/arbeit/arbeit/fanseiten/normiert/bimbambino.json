@@ -4431,7 +4431,6 @@
          "v": "hoch (Schiff mit Kuppel und Bino-Zugehörigkeit doppelt belegt; der Zeitraum nur von Fans)"
         }
        ],
-       "knopf": "Wie sicher?",
        "links": [
         {
          "t": "Zur Serie: Die Bobobobs",
@@ -4493,7 +4492,6 @@
          "v": "mittel (Fehlen eines Titels lässt sich nie ganz beweisen)"
         }
        ],
-       "knopf": "Wie sicher?",
        "links": [
         {
          "t": "Die Bobobobs",
@@ -4617,7 +4615,7 @@
      "karten": [
       {
        "id": "kurioses-1",
-       "titel": null,
+       "titel": "Woher hat Katze Lucy ihren Namen?",
        "text": "Die Katze Lucy wurde nach einer Anime-Serie benannt, die gleichzeitig in der Sendung lief – die Zuschauer hatten abgestimmt.",
        "q": [
         1
@@ -4625,7 +4623,7 @@
       },
       {
        "id": "kurioses-2",
-       "titel": null,
+       "titel": "Benjamin Blümchen zu Besuch",
        "text": "Benjamin Blümchen war zu Gast: In der Hörspielfolge 72 (1992) tritt der Elefant in der Sendung auf und wird Binos Freund.",
        "q": [
         1
@@ -4633,7 +4631,7 @@
       },
       {
        "id": "kurioses-3",
-       "titel": null,
+       "titel": "2009: Kommt Bino zurück?",
        "text": "2009 tauchte ein offizielles Bino-Video auf einer Videoplattform auf. Viele hofften auf ein Comeback – es war aber nur eine Einladung zu einem Wiedersehen früherer Mitarbeiter.",
        "q": [
         1,
@@ -4642,7 +4640,7 @@
       },
       {
        "id": "kurioses-4",
-       "titel": null,
+       "titel": "Bino in Amerika",
        "text": "Noch 2006 lief Bino – in Amerika, bei einem deutschsprachigen Bezahlsender, den man in Deutschland gar nicht empfangen konnte.",
        "q": [
         1
@@ -4650,7 +4648,7 @@
       },
       {
        "id": "kurioses-5",
-       "titel": null,
+       "titel": "Binos erster Puppenspieler",
        "text": "Binos erster Puppenspieler lernte bei Jim Henson in London und spielte bei den deutschen Fraggles die Figuren Gobo und Onkel Matt. Heute leitet er das Münchner Marionettentheater und bekam die Medaille 'München leuchtet' in Silber.",
        "q": [
         26
@@ -4658,7 +4656,7 @@
       },
       {
        "id": "kurioses-6",
-       "titel": null,
+       "titel": "Zu erfolgreich für Tele 5?",
        "text": "Das Kinderprogramm von Tele 5 war so erfolgreich, dass es den Sendern von Leo Kirch Zuschauer abnahm – Kirch kaufte Tele 5 1992 und machte daraus einen Sportsender.",
        "q": [
         4,
@@ -4667,7 +4665,7 @@
       },
       {
        "id": "kurioses-7",
-       "titel": null,
+       "titel": "Ein sprechendes Pferd im Programm",
        "text": "1993 gehörte sogar die alte US-Sitcom 'Mr. Ed' über ein sprechendes Pferd zum Bino-Block im Kabelkanal.",
        "q": [
         1
@@ -4675,7 +4673,7 @@
       },
       {
        "id": "kurioses-8",
-       "titel": null,
+       "titel": "Bony und Anja: Medien erklärt",
        "text": "Bei Bim Bam Bino lief auch 'Bony und Anja' – eine Mischung aus Computeranimation und echtem Film, die Kindern Medien erklären sollte.",
        "q": [
         1
@@ -4683,7 +4681,7 @@
       },
       {
        "id": "kurioses-9",
-       "titel": null,
+       "titel": "Saber Rider kam zu spät",
        "text": "Der deutsche Start von Saber Rider war für Sonntag, 09.07.1989, 14 Uhr angekündigt – lief aber aus ungeklärten Gründen nicht. Die erste Folge kam erst am 20.07.1989.",
        "plakette": {
         "t": "Fan-Erinnerung",
@@ -4695,7 +4693,7 @@
       },
       {
        "id": "kurioses-10",
-       "titel": null,
+       "titel": "Kabauter oder Klabautermann?",
        "text": "Kabauter ist nicht Klabautermann: Der Kabauter wohnt im Wald, der Klabautermann auf See – das erklärt David in einer Folge selbst.",
        "q": [
         54
@@ -4703,7 +4701,7 @@
       },
       {
        "id": "kurioses-11",
-       "titel": null,
+       "titel": "Spätere Fernsehgesichter",
        "text": "Mehrere spätere Fernsehgesichter begannen bei Bino: Für Sonja Zietlow war es eine ihrer ersten Sendungen; Alexa Hennig von Lange moderierte ab 1995, bevor sie als Autorin bekannt wurde.",
        "q": [
         21,
@@ -4712,7 +4710,7 @@
       },
       {
        "id": "kurioses-12",
-       "titel": null,
+       "titel": "Eine kleine Zirkus-Sendung",
        "text": "Auf Tele 5 lief im Rahmen von Bim Bam Bino auch eine kleine Zirkus-Sendung, deren Titel einen Markennamen enthielt.",
        "q": [
         1
@@ -4892,32 +4890,39 @@
  ],
  "wusstest": [
   {
-   "text": "16.01.1988: Bim Bam Bino startet an einem Samstag – zunächst rund eine Stunde lang, mit Bino, Kochtipps und Basteln.",
-   "ziel": "zeitleiste/zeitleiste-2"
+   "text": "Bim Bam Bino startet an einem Samstag – zunächst rund eine Stunde lang, mit Bino, Kochtipps und Basteln.",
+   "ziel": "zeitleiste/zeitleiste-2",
+   "titel": "Erste Sendung"
   },
   {
-   "text": "November 1988: 'Chuck, der schlaue Biber' gilt als erste japanische Zeichentrickserie im Tele-5-Programm (Fanseite: Nov. 1988 – Jan. 1989 bei Bim Bam Bino).",
-   "ziel": "zeitleiste/zeitleiste-5"
+   "text": "'Chuck, der schlaue Biber' gilt als erste japanische Zeichentrickserie im Tele-5-Programm (Fanseite: Nov. 1988 – Jan. 1989 bei Bim Bam Bino).",
+   "ziel": "zeitleiste/zeitleiste-5",
+   "titel": "Erster Anime"
   },
   {
-   "text": "16.10.1989: Programmreform: Bim Bam Bino rückt auf 16:30 Uhr, wird bald auf zwei Stunden bis 18:30 Uhr verlängert und morgens um 7:00 Uhr wiederholt; der eigene 20-Uhr-Zeichentrickblock entfällt.",
-   "ziel": "zeitleiste/zeitleiste-8"
+   "text": "Programmreform: Bim Bam Bino rückt auf 16:30 Uhr, wird bald auf zwei Stunden bis 18:30 Uhr verlängert und morgens um 7:00 Uhr wiederholt; der eigene 20-Uhr-Zeichentrickblock entfällt.",
+   "ziel": "zeitleiste/zeitleiste-8",
+   "titel": "Neuer Sendeplatz"
   },
   {
-   "text": "31.12.1992: Leo Kirch hatte den Sender 1992 gekauft; am 01.01.1993 wird aus Tele 5 der Sportsender DSF.",
-   "ziel": "zeitleiste/zeitleiste-11"
+   "text": "Leo Kirch hatte den Sender 1992 gekauft; am 01.01.1993 wird aus Tele 5 der Sportsender DSF.",
+   "ziel": "zeitleiste/zeitleiste-11",
+   "titel": "Tele 5 hört auf"
   },
   {
-   "text": "August 1993: Erst im August 1993 wird das Studio stark umgebaut.",
-   "ziel": "zeitleiste/zeitleiste-14"
+   "text": "Erst im August 1993 wird das Studio stark umgebaut.",
+   "ziel": "zeitleiste/zeitleiste-14",
+   "titel": "Neues Studio, neue Moderatorin"
   },
   {
-   "text": "03.02.1996: Die Seefahrer-Zeichentrickserie 'Volldampf voraus!' (Kanada/Frankreich 1995) hat Deutschlandpremiere bei Kabel 1 – eine der späten Bino-Serien.",
-   "ziel": "zeitleiste/zeitleiste-17"
+   "text": "Die Seefahrer-Zeichentrickserie 'Volldampf voraus!' (Kanada/Frankreich 1995) hat Deutschlandpremiere bei Kabel 1 – eine der späten Bino-Serien.",
+   "ziel": "zeitleiste/zeitleiste-17",
+   "titel": "Volldampf voraus!"
   },
   {
-   "text": "12.08.2009: Ein Video mit Bino taucht auf einer Videoplattform auf und weckt Hoffnung auf ein Comeback.",
-   "ziel": "zeitleiste/zeitleiste-20"
+   "text": "Ein Video mit Bino taucht auf einer Videoplattform auf und weckt Hoffnung auf ein Comeback.",
+   "ziel": "zeitleiste/zeitleiste-20",
+   "titel": "'Bino is back'?"
   },
   {
    "text": "Die Katze Lucy wurde nach einer Anime-Serie benannt, die gleichzeitig in der Sendung lief – die Zuschauer hatten abgestimmt.",
@@ -4967,10 +4972,9 @@
  "bilder": {
   "gundis-zambo-diva-2008": {
    "id": "gundis-zambo-diva-2008",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Gundis_Zambo_Diva_2008.JPG/500px-Gundis_Zambo_Diva_2008.JPG",
-   "alt_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Gundis_Zambo_Diva_2008.JPG/500px-Gundis_Zambo_Diva_2008.JPG",
-   "w": 500,
-   "h": 667,
+   "src": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Gundis_Zambo_Diva_2008.JPG",
+   "w": 0,
+   "h": 0,
    "titel": "Gundis Zámbó (2008)",
    "urheber": "Klaus Mueller",
    "lizenz": "CC BY 3.0",
@@ -4979,10 +4983,9 @@
   },
   "wolfgang-binder-6142": {
    "id": "wolfgang-binder-6142",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Wolfgang_Binder_6142.jpg/500px-Wolfgang_Binder_6142.jpg",
-   "alt_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Wolfgang_Binder_6142.jpg/500px-Wolfgang_Binder_6142.jpg",
-   "w": 500,
-   "h": 515,
+   "src": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Wolfgang_Binder_6142.jpg",
+   "w": 0,
+   "h": 0,
    "titel": "Wolfgang Binder (2016)",
    "urheber": "Harald Bischoff",
    "lizenz": "CC BY-SA 3.0",
@@ -4991,10 +4994,9 @@
   },
   "alexa-hennig-von-lange-auf-der-frankfurt": {
    "id": "alexa-hennig-von-lange-auf-der-frankfurt",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Alexa_Hennig_von_Lange_auf_der_Frankfurter_Buchmesse_2026_Ausschnitt_1.jpg/500px-Alexa_Hennig_von_Lange_auf_der_Frankfurter_Buchmesse_2026_Ausschnitt_1.jpg",
-   "alt_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Alexa_Hennig_von_Lange_auf_der_Frankfurter_Buchmesse_2026_Ausschnitt_1.jpg/500px-Alexa_Hennig_von_Lange_auf_der_Frankfurter_Buchmesse_2026_Ausschnitt_1.jpg",
-   "w": 500,
-   "h": 631,
+   "src": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Alexa_Hennig_von_Lange_auf_der_Frankfurter_Buchmesse_2026_Ausschnitt_1.jpg",
+   "w": 0,
+   "h": 0,
    "titel": "Alexa Hennig von Lange (Buchmesse 2026)",
    "urheber": "Elena Ternovaja",
    "lizenz": "CC BY-SA 3.0",

@@ -8,3 +8,5 @@ Stand: Start (29.11.)
 Ziel: arbeit/speicher/plan-musik.md
 - [x] Mischpult fertig -> Abschnitt 1 in arbeit/speicher/plan-musik.md (Quelle HEAD nach arbeit/speicher/_quelle-mischpult-HEAD extrahiert)
 Nächster Schritt: Synquenzer (push/index.html greppen)
+- [x] Synquenzer fertig -> Abschnitt 2 (Cloud existiert schon, nur auf github.io/Synquenzer aktiv; Takes-Audio fehlt)
+Nächster Schritt: Gesangstrainer (push/gesangstrainer/js/speicher.js)

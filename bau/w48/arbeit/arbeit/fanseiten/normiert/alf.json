@@ -10,7 +10,7 @@
    "id": "steckbrief",
    "titel": "Steckbrief",
    "kurz": "Wer ist ALF?",
-   "symbol": "ausweis",
+   "symbol": "melmac",
    "bloecke": [
     {
      "typ": "fakten",
@@ -73,7 +73,7 @@
       },
       {
        "k": "Deutschland",
-       "v": "ZDF, ab Januar 1988 (Premiere laut PC Games am 5. Januar 1988 mit „Hallo, da bin ich“) bis Frühjahr 1991, insgesamt 100 Folgen"
+       "v": "ZDF, ab Januar 1988 (Premiere laut PC Games am 5. Januar 1988 mit „Hallo, da bin ich“) bis Juni 1991, insgesamt 100 Folgen"
       },
       {
        "k": "Staffeln",
@@ -119,6 +119,32 @@
        "v": "Tommi Piper"
       }
      ]
+    },
+    {
+     "typ": "text",
+     "id": "steckbrief-4",
+     "titel": "Wo ist ALF auf den Bildern?",
+     "text": "Die Figur ALF ist urheberrechtlich geschützt. Darum zeigt diese Fanseite kein Serienbild und zeichnet ALF auch nicht nach – die Zeichnungen hier zeigen nur seine Welt: Melmac, das Raumschiff, die Garage, das Wohnzimmer. Echte Bilder von ALF gibt es über diese Links:",
+     "ton": "hinweis"
+    },
+    {
+     "typ": "links",
+     "id": "steckbrief-5",
+     "titel": "ALF ansehen",
+     "links": [
+      {
+       "t": "ALF – Artikel mit Bild der Figur (Wikipedia, englisch)",
+       "u": "https://en.wikipedia.org/wiki/ALF_(character)"
+      },
+      {
+       "t": "Die Serie – Artikel mit Titelbild (Wikipedia, englisch)",
+       "u": "https://en.wikipedia.org/wiki/ALF_(TV_series)"
+      },
+      {
+       "t": "Alf (Fernsehserie) – deutsche Wikipedia",
+       "u": "https://de.wikipedia.org/wiki/Alf_(Fernsehserie)"
+      }
+     ]
     }
    ]
   },
@@ -134,7 +160,7 @@
      "karten": [
       {
        "id": "zeitleiste-1",
-       "titel": null,
+       "titel": "Die Idee mit der Handpuppe",
        "text": "Paul Fusco erfindet die Figur mit einer außerirdisch aussehenden Handpuppe – zunächst, um Familie und Freunde zu ärgern.",
        "jahr": "1984",
        "q": [
@@ -143,8 +169,8 @@
       },
       {
        "id": "zeitleiste-2",
-       "titel": null,
-       "text": "Manager Bernie Brillstein (damals Manager von Jim Henson) ist erst skeptisch, lässt sich aber von Fuscos Vorführung überzeugen. Bei NBC-Chef Brandon Tartikoff niest die Puppe dem Manager auf den Ärmel – laut Brillstein „so haben wir die Serie verkauft“.",
+       "titel": "Der Nieser, der die Serie verkaufte",
+       "text": "Manager Bernie Brillstein (damals Manager von Jim Henson) ist erst skeptisch, lässt sich aber von Fuscos Vorführung überzeugen. Beim Verkaufsgespräch niest die Puppe NBC-Chef Brandon Tartikoff auf den Ärmel – laut Brillstein „so haben wir die Serie verkauft“ (die Anekdote stammt aus Brillsteins eigener Erzählung).",
        "jahr": "vor 1986",
        "q": [
         3,
@@ -154,7 +180,7 @@
       },
       {
        "id": "zeitleiste-3",
-       "titel": null,
+       "titel": "Start bei NBC",
        "text": "Erstausstrahlung bei NBC mit der Folge „A.L.F.“.",
        "jahr": "22.09.1986",
        "q": [
@@ -164,7 +190,7 @@
       },
       {
        "id": "zeitleiste-4",
-       "titel": null,
+       "titel": "Preise und Plüsch-Boom",
        "text": "People's Choice Award als beliebteste neue Comedy; ALF-Fanartikel für über 250 Millionen US-Dollar werden verkauft, davon 85 Millionen mit Plüschpuppen von Coleco.",
        "jahr": "1987",
        "q": [
@@ -174,7 +200,7 @@
       },
       {
        "id": "zeitleiste-5",
-       "titel": null,
+       "titel": "Erstes Spiel, Besuch im Weißen Haus",
        "text": "Erstes Computerspiel „ALF: The First Adventure“; im Dezember Einladung zur Weihnachtsfeier ins Weiße Haus – Ronald Reagan nennt ALF seine Lieblingsserie.",
        "jahr": "1987",
        "q": [
@@ -184,7 +210,7 @@
       },
       {
        "id": "zeitleiste-6",
-       "titel": null,
+       "titel": "ALF als Zeichentrickserie",
        "text": "Start der Zeichentrickserie „ALF: The Animated Series“ (dt. „Alf – Erinnerungen an Melmac“), die auf Melmac vor der Explosion spielt.",
        "jahr": "26.09.1987",
        "q": [
@@ -194,7 +220,7 @@
       },
       {
        "id": "zeitleiste-7",
-       "titel": null,
+       "titel": "Start im ZDF",
        "text": "Deutschlandstart im ZDF mit „Hallo, da bin ich“ (laut PC Games; die deutsche Wikipedia nennt „Anfang 1988“).",
        "jahr": "05.01.1988",
        "q": [
@@ -204,7 +230,7 @@
       },
       {
        "id": "zeitleiste-8",
-       "titel": null,
+       "titel": "Comics und Märchen-Zeichentrick",
        "text": "Marvel startet unter dem Label Star Comics ein ALF-Comicheft (bis etwa 1992: 50 Hefte und 3 Jahresbände). Kids' Choice Award als Lieblingsserie. Im September folgt die zweite Zeichentrickserie „ALF Tales“ (dt. „Alf im Märchenland“).",
        "jahr": "1988",
        "q": [
@@ -215,8 +241,8 @@
       },
       {
        "id": "zeitleiste-9",
-       "titel": null,
-       "text": "Konsolenspiel für das Sega Master System; Tommi Piper landet mit „Hallo Alf, hier ist Rhonda“ zwölf Wochen in den deutschen Charts; ALF selbst gewinnt den Kids' Choice Award als Lieblings-TV-Darsteller und moderiert die Macy's Thanksgiving Parade.",
+       "titel": "Konsolenspiel, Hitparade, Parade",
+       "text": "Konsolenspiel für das Sega Master System; Tommi Piper landet mit „Hallo Alf, hier ist Rhonda“ zwölf Wochen in den deutschen Charts (bis Platz 43); ALF selbst gewinnt den Kids' Choice Award als Lieblings-TV-Darsteller und moderiert die Macy's Thanksgiving Parade.",
        "jahr": "1989",
        "q": [
         10,
@@ -227,7 +253,7 @@
       },
       {
        "id": "zeitleiste-10",
-       "titel": null,
+       "titel": "Das Ende mit Cliffhanger",
        "text": "Letzte Folge „Consider Me Gone“ (dt. „Die Entscheidung“). NBC hatte eine 5. Staffel mündlich zugesagt, zog dann aber zurück – der Cliffhanger wird zum ungewollten Serienende.",
        "jahr": "24.03.1990",
        "q": [
@@ -237,16 +263,16 @@
       },
       {
        "id": "zeitleiste-11",
-       "titel": null,
-       "text": "Das ZDF zeigt die letzten der insgesamt 100 deutschen Folgen.",
-       "jahr": "Frühjahr 1991",
+       "titel": "Die letzten Folgen im ZDF",
+       "text": "Das ZDF zeigt bis Juni 1991 die letzten der insgesamt 100 deutschen Folgen (laut Folgenliste der deutschen Wikipedia zuletzt am 28. Juni 1991).",
+       "jahr": "1991",
        "q": [
         0
        ]
       },
       {
        "id": "zeitleiste-12",
-       "titel": null,
+       "titel": "Project: ALF – der Film zum Finale",
        "text": "Fernsehfilm „Project: ALF“ bei ABC (u. a. mit Martin Sheen) – ohne die Tanners. In Deutschland läuft er ab 9. Mai 1996 als „Alf – Der Film“ im Kino (392.957 Besucher).",
        "jahr": "17.02.1996",
        "q": [
@@ -257,7 +283,7 @@
       },
       {
        "id": "zeitleiste-13",
-       "titel": null,
+       "titel": "ALF im Freizeitpark",
        "text": "ALF spielt in der Fahrt „Gremlins Invasion“ der Warner Bros. Movie World in Bottrop (heute Movie Park Germany) mit – deutsche Stimme: Tommi Piper.",
        "jahr": "1996–2004",
        "q": [
@@ -267,7 +293,7 @@
       },
       {
        "id": "zeitleiste-14",
-       "titel": null,
+       "titel": "Der Film bei RTL",
        "text": "TV-Premiere des Films in Deutschland bei RTL: 3,19 Millionen Zuschauer.",
        "jahr": "21.06.1998",
        "q": [
@@ -276,7 +302,7 @@
       },
       {
        "id": "zeitleiste-15",
-       "titel": null,
+       "titel": "Talkshow und gekürzte DVDs",
        "text": "„ALF's Hit Talk Show“ beim US-Kabelsender TV Land mit Ed McMahon als Sidekick (7 Folgen). In den USA erscheinen DVDs – aber nur in gekürzten Wiederholungsfassungen, was Fans verärgert.",
        "jahr": "2004",
        "q": [
@@ -286,7 +312,7 @@
       },
       {
        "id": "zeitleiste-16",
-       "titel": null,
+       "titel": "Ungekürzt auf DVD",
        "text": "Warner Home Video bringt in Deutschland alle vier Staffeln auf DVD – ungekürzt nach den US-Originalbändern.",
        "jahr": "2009–2010",
        "q": [
@@ -296,7 +322,7 @@
       },
       {
        "id": "zeitleiste-17",
-       "titel": null,
+       "titel": "Kinofilm-Rechte, Haus abgerissen",
        "text": "Sony Pictures Animation sichert sich die Rechte für einen Kinofilm (ALF als Computerfigur in echter Umgebung). Seitdem nichts Neues. Im selben Jahr wird das echte Vorbild des Tanner-Hauses in Brentwood abgerissen.",
        "jahr": "2012",
        "q": [
@@ -307,7 +333,7 @@
       },
       {
        "id": "zeitleiste-18",
-       "titel": null,
+       "titel": "Neuauflage angekündigt – und abgesagt",
        "text": "Warner Bros. kündigt eine Neuauflage an – im November 2018 wieder abgesagt, weil sich kein Sender fand.",
        "jahr": "08/2018",
        "q": [
@@ -317,7 +343,7 @@
       },
       {
        "id": "zeitleiste-19",
-       "titel": null,
+       "titel": "Abschied von Max Wright",
        "text": "Max Wright (Willie Tanner) stirbt mit 75 Jahren an Lymphdrüsenkrebs.",
        "jahr": "26.06.2019",
        "q": [
@@ -327,7 +353,7 @@
       },
       {
        "id": "zeitleiste-20",
-       "titel": null,
+       "titel": "Neuer Rechteinhaber",
        "text": "Shout! Factory übernimmt die Vertriebsrechte und will neue ALF-Inhalte entwickeln.",
        "jahr": "02/2022",
        "q": [
@@ -337,7 +363,7 @@
       },
       {
        "id": "zeitleiste-21",
-       "titel": null,
+       "titel": "Neue Kurzclips",
        "text": "Ryan Reynolds' Sender Maximum Effort zeigt neue Kurzclips und Werbespots mit ALF rund um einen ALF-Marathon – kein echtes Comeback der Serie.",
        "jahr": "07/2023",
        "q": [
@@ -348,7 +374,7 @@
       },
       {
        "id": "zeitleiste-22",
-       "titel": null,
+       "titel": "Die große Komplettbox",
        "text": "US-Box „ALF: The Complete Series (Deluxe Edition)“: Serie, beide Zeichentrickserien und der Film, restauriert.",
        "jahr": "17.10.2023",
        "q": [
@@ -358,7 +384,7 @@
       },
       {
        "id": "zeitleiste-23",
-       "titel": null,
+       "titel": "Dauer-Livestream und Podcast",
        "text": "Die Serie läuft für etwa zwei Jahre als Dauer-Livestream auf YouTube und Twitch. Außerdem startet der Fan-Podcast „ALFsplaining“.",
        "jahr": "03/2024",
        "q": [
@@ -368,7 +394,7 @@
       },
       {
        "id": "zeitleiste-24",
-       "titel": null,
+       "titel": "Abschied von Benji Gregory",
        "text": "Benji Gregory (Brian Tanner) stirbt mit 46 Jahren.",
        "jahr": "13.06.2024",
        "q": [
@@ -378,7 +404,7 @@
       },
       {
        "id": "zeitleiste-25",
-       "titel": null,
+       "titel": "Abschied von Anne Schedeen",
        "text": "Anne Schedeen (Kate Tanner) stirbt mit 77 Jahren.",
        "jahr": "14.06.2026",
        "q": [
@@ -389,7 +415,7 @@
       },
       {
        "id": "zeitleiste-26",
-       "titel": null,
+       "titel": "40 Jahre ALF",
        "text": "40 Jahre ALF – US-Medien erinnern an den Serienstart. Ein neues Projekt wurde dazu nicht angekündigt (Stand Recherche).",
        "jahr": "22.09.2026",
        "q": [
@@ -421,7 +447,17 @@
         14,
         3,
         0
-       ]
+       ],
+       "links": [
+        {
+         "t": "Wikipedia-Artikel (ohne Foto)",
+         "u": "https://en.wikipedia.org/wiki/Paul_Fusco"
+        }
+       ],
+       "ersatz": {
+        "k": "PF",
+        "t": "Kein freies Foto bekannt"
+       }
       },
       {
        "id": "macher-2",
@@ -431,7 +467,17 @@
        "q": [
         30,
         18
-       ]
+       ],
+       "links": [
+        {
+         "t": "Wikipedia-Artikel (ohne Foto)",
+         "u": "https://en.wikipedia.org/wiki/Tom_Patchett"
+        }
+       ],
+       "ersatz": {
+        "k": "TP",
+        "t": "Kein freies Foto bekannt"
+       }
       },
       {
        "id": "macher-3",
@@ -441,7 +487,17 @@
        "q": [
         5,
         3
-       ]
+       ],
+       "links": [
+        {
+         "t": "Bild ansehen (Wikipedia)",
+         "u": "https://en.wikipedia.org/wiki/Bernie_Brillstein"
+        }
+       ],
+       "ersatz": {
+        "k": "BB",
+        "t": "Kein freies Foto – Bild über den Link unten"
+       }
       },
       {
        "id": "macher-4",
@@ -462,7 +518,17 @@
         31,
         1,
         0
-       ]
+       ],
+       "links": [
+        {
+         "t": "Bild ansehen (Wikipedia)",
+         "u": "https://en.wikipedia.org/wiki/Michu_Meszaros"
+        }
+       ],
+       "ersatz": {
+        "k": "MM",
+        "t": "Kein freies Foto – Bild über den Link unten"
+       }
       },
       {
        "id": "macher-6",
@@ -502,15 +568,21 @@
    "id": "besetzung",
    "titel": "Darsteller",
    "kurz": "Die Tanners, die Ochmoneks & Co.",
-   "symbol": "figuren",
+   "symbol": "sofa",
    "bloecke": [
     {
+     "typ": "motiv",
+     "id": "besetzung-1",
+     "svg": "<svg viewBox=\"0 0 360 200\" role=\"img\" aria-label=\"Gezeichnetes 80er-Wohnzimmer: Sofa, Stehlampe, Röhrenfernseher, Telefon, Katze auf der Sofalehne, im Fenster ein Raumschiff\"><defs><pattern id=\"tap\" width=\"18\" height=\"18\" patternUnits=\"userSpaceOnUse\"><rect width=\"18\" height=\"18\" fill=\"#3E2E58\"/><path d=\"M0 18 L18 0\" stroke=\"#4A3868\" stroke-width=\"5\"/></pattern></defs><rect width=\"360\" height=\"200\" fill=\"url(#tap)\"/><rect y=\"150\" width=\"360\" height=\"50\" fill=\"#5A3B22\"/><path d=\"M0 150 H360\" stroke=\"#7A5232\" stroke-width=\"4\"/><path d=\"M0 170 H360 M0 186 H360\" stroke=\"#4A301B\" stroke-width=\"1.5\"/><rect x=\"138\" y=\"22\" width=\"84\" height=\"64\" rx=\"4\" fill=\"#17122B\"/><g><g fill=\"#FFF4E0\" opacity=\".85\"><circle transform=\"translate(138 22)\" cx=\"11.9\" cy=\"34.5\" r=\"1.02\"/><circle transform=\"translate(138 22)\" cx=\"50.0\" cy=\"25.4\" r=\"0.72\"/><circle transform=\"translate(138 22)\" cx=\"52.3\" cy=\"53.2\" r=\"0.44\"/><circle transform=\"translate(138 22)\" cx=\"27.4\" cy=\"37.8\" r=\"0.54\"/><circle transform=\"translate(138 22)\" cx=\"55.0\" cy=\"26.0\" r=\"0.79\"/><circle transform=\"translate(138 22)\" cx=\"2.5\" cy=\"36.0\" r=\"0.48\"/><circle transform=\"translate(138 22)\" cx=\"71.1\" cy=\"24.7\" r=\"1.07\"/><circle transform=\"translate(138 22)\" cx=\"82.4\" cy=\"25.4\" r=\"0.45\"/></g><g class=\"fu fu1\" fill=\"#FFF4E0\"><circle transform=\"translate(138 22)\" cx=\"38.0\" cy=\"35.8\" r=\"1.05\"/><circle transform=\"translate(138 22)\" cx=\"38.0\" cy=\"54.7\" r=\"0.53\"/><circle transform=\"translate(138 22)\" cx=\"52.9\" cy=\"50.8\" r=\"0.47\"/><circle transform=\"translate(138 22)\" cx=\"16.0\" cy=\"15.5\" r=\"0.42\"/><circle transform=\"translate(138 22)\" cx=\"53.8\" cy=\"32.0\" r=\"0.86\"/><circle transform=\"translate(138 22)\" cx=\"59.5\" cy=\"20.2\" r=\"0.56\"/><circle transform=\"translate(138 22)\" cx=\"17.9\" cy=\"59.3\" r=\"0.44\"/><circle transform=\"translate(138 22)\" cx=\"65.4\" cy=\"17.3\" r=\"0.46\"/></g></g><g transform=\"translate(196 44) rotate(28) scale(.28)\"><path d=\"M26 0 Q44 -9 64 -2 Q50 0 64 3 Q44 9 26 0Z\" fill=\"#FF9B3D\"/><path d=\"M-26 0 Q-24 -11 0 -11 Q22 -11 28 0 Q22 11 0 11 Q-24 11 -26 0Z\" fill=\"#D9C7A8\"/></g><path d=\"M180 22 V86 M138 54 H222\" stroke=\"#6B4423\" stroke-width=\"4\"/><rect x=\"134\" y=\"18\" width=\"92\" height=\"72\" rx=\"6\" fill=\"none\" stroke=\"#8C5A30\" stroke-width=\"6\"/><path d=\"M128 14 Q140 60 132 98 L126 98 Q130 56 118 14Z M232 14 Q220 60 228 98 L234 98 Q230 56 242 14Z\" fill=\"#B5523B\" opacity=\".9\"/><path d=\"M38 152 V70\" stroke=\"#D9B98C\" stroke-width=\"3\"/><path d=\"M24 70 L52 70 L46 46 L30 46Z\" fill=\"#FFC857\"/><ellipse cx=\"38\" cy=\"152\" rx=\"12\" ry=\"3\" fill=\"#2A1A0E\"/><circle class=\"lampe\" cx=\"38\" cy=\"72\" r=\"26\" fill=\"#FFD27A\" opacity=\".18\"/><path d=\"M70 112 Q70 98 84 98 H220 Q234 98 234 112 V128 H70Z\" fill=\"#C9853F\"/><path d=\"M60 122 Q60 112 72 112 Q82 112 82 124 V150 H60Z M222 124 Q222 112 232 112 Q244 112 244 122 V150 H222Z\" fill=\"#9A6235\"/><rect x=\"80\" y=\"126\" width=\"144\" height=\"18\" rx=\"6\" fill=\"#E0A766\"/><path d=\"M128 126 V144 M176 126 V144\" stroke=\"#C9853F\" stroke-width=\"2\"/><path d=\"M70 150 v6 M234 150 v6\" stroke=\"#2A1A0E\" stroke-width=\"4\"/><g transform=\"translate(236.0 104.0) scale(0.70)\" fill=\"#1A1228\"><path d=\"M-8 12 Q-11 -2 -4 -8 Q-2 -10 2 -10 Q9 -9 9 0 L9 12Z\"/><circle cx=\"1.5\" cy=\"-14\" r=\"6.2\"/><path d=\"M-3.8 -17 L-3 -24.5 L1 -19Z M2.5 -19.5 L6.6 -24.8 L7.4 -16.6Z\"/><path d=\"M8 10 Q17 10 16 2 Q15.5 -3 12 -2\" fill=\"none\" stroke=\"#1A1228\" stroke-width=\"3\" stroke-linecap=\"round\"/></g><rect x=\"252\" y=\"122\" width=\"34\" height=\"5\" fill=\"#6B4423\"/><path d=\"M256 127 V152 M282 127 V152\" stroke=\"#6B4423\" stroke-width=\"3\"/><path d=\"M258 122 Q258 112 269 112 Q280 112 280 122Z\" fill=\"#B5523B\"/><path d=\"M257 111 Q269 104 281 111\" stroke=\"#2A1A0E\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"269\" cy=\"117\" r=\"3\" fill=\"#F7EFE4\"/><rect x=\"298\" y=\"104\" width=\"54\" height=\"46\" rx=\"8\" fill=\"#8C5A30\"/><rect x=\"304\" y=\"110\" width=\"34\" height=\"32\" rx=\"5\" fill=\"#17122B\"/><g class=\"tv-bild\"><rect x=\"305.0\" y=\"112\" width=\"4.4\" height=\"28\" fill=\"#FFC857\"/><rect x=\"309.6\" y=\"112\" width=\"4.4\" height=\"28\" fill=\"#7FD1C1\"/><rect x=\"314.2\" y=\"112\" width=\"4.4\" height=\"28\" fill=\"#9BE597\"/><rect x=\"318.8\" y=\"112\" width=\"4.4\" height=\"28\" fill=\"#E08A45\"/><rect x=\"323.4\" y=\"112\" width=\"4.4\" height=\"28\" fill=\"#B5523B\"/><rect x=\"328.0\" y=\"112\" width=\"4.4\" height=\"28\" fill=\"#7B6BD6\"/><rect x=\"332.6\" y=\"112\" width=\"4.4\" height=\"28\" fill=\"#F7EFE4\"/></g><circle cx=\"345\" cy=\"118\" r=\"2.4\" fill=\"#2A1A0E\"/><circle cx=\"345\" cy=\"128\" r=\"2.4\" fill=\"#2A1A0E\"/><path d=\"M316 104 L306 86 M324 104 L338 84\" stroke=\"#D9B98C\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"302\" y=\"150\" width=\"46\" height=\"4\" fill=\"#4A301B\"/><ellipse cx=\"160\" cy=\"176\" rx=\"96\" ry=\"12\" fill=\"#7FD1C1\" opacity=\".25\"/></svg>",
+     "text": "Eigene Zeichnung, kein Serienbild: ein 80er-Wohnzimmer, wie man es sich bei den Tanners vorstellt – mit Telefon für ALFs Anrufe und einer Katze auf der Sofalehne."
+    },
+    {
      "typ": "karten",
-     "id": "besetzung-14",
+     "id": "besetzung-15",
      "intro": "Und was wurde aus ihnen?",
      "karten": [
       {
-       "id": "besetzung-1",
+       "id": "besetzung-2",
        "titel": "Max Wright",
        "text": "Wright empfand die Arbeit mit der Puppe als zermürbend und war froh, als die Serie endete. Später sah er es milder: ALF habe vielen Menschen Freude gebracht. Danach spielte er u. a. Terry, den Chef des Central Perk in „Friends“, wirkte in „The Stand“ (1994) mit und war 1998 am Broadway für „Ivanov“ für den Tony nominiert. 1995 erkrankte er an Lymphdrüsenkrebs, der lange zurückgedrängt war; 2019 starb er mit 75 Jahren.",
        "unter": "Willie Tanner, Familienvater und Sozialarbeiter",
@@ -526,10 +598,16 @@
        ],
        "bilder": [
         "max_wright_buffalo_bill_1983_nbc_press_p"
+       ],
+       "links": [
+        {
+         "t": "Mehr auf Wikipedia",
+         "u": "https://en.wikipedia.org/wiki/Max_Wright"
+        }
        ]
       },
       {
-       "id": "besetzung-2",
+       "id": "besetzung-3",
        "titel": "Anne Schedeen",
        "text": "Schedeen beschrieb die Dreharbeiten offen als technischen Albtraum – eine halbstündige Folge habe 20 bis 25 Stunden Drehzeit gebraucht. Ihre echte Schwangerschaft wurde zur Geburt des Serienbabys Eric. Nach ALF spielte sie u. a. in „Heaven's Prisoners“ (1996) und wiederkehrend in „Judging Amy“ (2001). 2015 wurde sie Botschafterin einer bulgarischen Hilfsorganisation für benachteiligte Familien. Sie starb im Juni 2026 mit 77 Jahren; ihre Familie gab den Tod bekannt.",
        "unter": "Kate Tanner, Mutter",
@@ -546,10 +624,16 @@
        ],
        "bilder": [
         "anne_schedeen_2019_crop"
+       ],
+       "links": [
+        {
+         "t": "Mehr auf Wikipedia",
+         "u": "https://en.wikipedia.org/wiki/Anne_Schedeen"
+        }
        ]
       },
       {
-       "id": "besetzung-3",
+       "id": "besetzung-4",
        "titel": "Andrea Elson",
        "text": "Vorher bekannt aus „Whiz Kids“. Nach ALF hatte sie Gastrollen, etwa in „Eine schrecklich nette Familie“, „Verrückt nach dir“ und „Eine starke Familie“ (Step by Step). 1993 heiratete sie Scott Hopper, den Bühnenmanager von ALF; die beiden haben zwei Kinder. Laut Wikipedia führte sie (Stand 2016) ein Yoga-Studio. Über die Dreharbeiten sagte sie, noch ein Jahr länger hätte niemand durchgehalten.",
        "unter": "Lynn Tanner, ältere Tochter",
@@ -561,10 +645,20 @@
        "q": [
         36,
         1
-       ]
+       ],
+       "links": [
+        {
+         "t": "Wikipedia-Artikel (ohne Foto)",
+         "u": "https://en.wikipedia.org/wiki/Andrea_Elson"
+        }
+       ],
+       "ersatz": {
+        "k": "AE",
+        "t": "Kein freies Foto bekannt"
+       }
       },
       {
-       "id": "besetzung-4",
+       "id": "besetzung-5",
        "titel": "Benji Gregory",
        "text": "Nach ALF sprach er noch eine Rolle im Zeichentrickfilm „Once Upon a Forest“ (1993) – das war seine letzte. 2003 ging er zur US-Marine (Wetterdienst, Flugzeugträger USS Carl Vinson) und wurde 2005 ehrenhaft aus gesundheitlichen Gründen entlassen. Er starb im Juni 2024 mit 46 Jahren in Arizona; die Gerichtsmedizin stufte den Tod als Unfall ein (große Hitze bei vorgeschädigter Leber).",
        "unter": "Brian Tanner, Sohn",
@@ -577,10 +671,20 @@
         23,
         24,
         37
-       ]
+       ],
+       "links": [
+        {
+         "t": "Bild ansehen (Wikipedia)",
+         "u": "https://en.wikipedia.org/wiki/Benji_Gregory"
+        }
+       ],
+       "ersatz": {
+        "k": "BG",
+        "t": "Kein freies Foto – Bild über den Link unten"
+       }
       },
       {
-       "id": "besetzung-5",
+       "id": "besetzung-6",
        "titel": "Liz Sheridan",
        "text": "Direkt danach wurde sie als Jerrys Mutter Helen in „Seinfeld“ bekannt – sie war in allen neun Staffeln dabei. Sie schrieb ein Buch über ihre frühe Liebe zu James Dean. Sie starb 2022 mit 93 Jahren.",
        "unter": "Raquel Ochmonek, neugierige Nachbarin",
@@ -591,24 +695,44 @@
        ],
        "q": [
         38
-       ]
+       ],
+       "links": [
+        {
+         "t": "Bild ansehen (Wikipedia)",
+         "u": "https://en.wikipedia.org/wiki/Liz_Sheridan"
+        }
+       ],
+       "ersatz": {
+        "k": "LS",
+        "t": "Kein freies Foto – Bild über den Link unten"
+       }
       },
       {
-       "id": "besetzung-6",
+       "id": "besetzung-7",
        "titel": "John LaMotta",
        "text": "Neffe des Boxers Jake LaMotta. Er spielte in 40 Folgen mit und war danach in kleinen Rollen u. a. in „Emergency Room“ und „Frasier“ zu sehen. Rückblickend nannte er ALF 2010 seine schlechteste Arbeit. Er starb 2014 in Los Angeles.",
        "unter": "Trevor Ochmonek, Nachbar",
        "chips": [
         {
-         "t": "8. Januar 1939 – 2014"
+         "t": "8. Januar 1939 – 29. Januar 2014"
         }
        ],
        "q": [
         39
-       ]
+       ],
+       "links": [
+        {
+         "t": "Wikipedia-Artikel (ohne Foto)",
+         "u": "https://en.wikipedia.org/wiki/John_LaMotta"
+        }
+       ],
+       "ersatz": {
+        "k": "JL",
+        "t": "Kein freies Foto bekannt"
+       }
       },
       {
-       "id": "besetzung-7",
+       "id": "besetzung-8",
        "titel": "Josh Blake",
        "text": "Bürgerlich Josh Buxbaum. Später Gastrollen u. a. in „Wunderbare Jahre“, „Hör mal, wer da hämmert“, „Full House“ und „Sabrina“.",
        "unter": "Jake Ochmonek, Neffe der Nachbarn",
@@ -622,10 +746,16 @@
        ],
        "bilder": [
         "josh_blake"
+       ],
+       "links": [
+        {
+         "t": "Mehr auf Wikipedia",
+         "u": "https://en.wikipedia.org/wiki/Josh_Blake_(actor)"
+        }
        ]
       },
       {
-       "id": "besetzung-8",
+       "id": "besetzung-9",
        "titel": "Anne Meara",
        "text": "Komikerin aus dem Duo „Stiller and Meara“ mit ihrem Mann Jerry Stiller; Mutter von Ben Stiller. Sie schrieb später auch Theaterstücke.",
        "unter": "Dorothy, Kates Mutter (ALFs Lieblingsfeindin)",
@@ -639,10 +769,16 @@
        ],
        "bilder": [
         "anne_meara_1975"
+       ],
+       "links": [
+        {
+         "t": "Mehr auf Wikipedia",
+         "u": "https://en.wikipedia.org/wiki/Anne_Meara"
+        }
        ]
       },
       {
-       "id": "besetzung-9",
+       "id": "besetzung-10",
        "titel": "Paul Dooley",
        "text": "Charakterdarsteller u. a. in „Sixteen Candles“ und den Filmen von Christopher Guest; in „Cars“ lieh er dem Jeep Sarge im Original die Stimme.",
        "unter": "Whizzer, Dorothys zweiter Mann",
@@ -656,10 +792,16 @@
        ],
        "bilder": [
         "paul_dooley"
+       ],
+       "links": [
+        {
+         "t": "Mehr auf Wikipedia",
+         "u": "https://en.wikipedia.org/wiki/Paul_Dooley"
+        }
        ]
       },
       {
-       "id": "besetzung-10",
+       "id": "besetzung-11",
        "titel": "Bill Daily",
        "text": "Bekannt als Major Healey in „Bezaubernde Jeannie“ und aus der „Bob Newhart Show“.",
        "unter": "Dr. Larry Dykstra, Psychiater",
@@ -674,10 +816,16 @@
        ],
        "bilder": [
         "major_healy_bill_daily_5844956128"
+       ],
+       "links": [
+        {
+         "t": "Mehr auf Wikipedia",
+         "u": "https://en.wikipedia.org/wiki/Bill_Daily"
+        }
        ]
       },
       {
-       "id": "besetzung-11",
+       "id": "besetzung-12",
        "titel": "Jim J. Bullock",
        "text": "Vorher bekannt aus der Sitcom „Too Close for Comfort“.",
        "unter": "Neal Tanner, Willies Bruder (Staffel 4)",
@@ -689,25 +837,43 @@
        "q": [
         44,
         1
-       ]
+       ],
+       "links": [
+        {
+         "t": "Wikipedia-Artikel (ohne Foto)",
+         "u": "https://en.wikipedia.org/wiki/Jim_J._Bullock"
+        }
+       ],
+       "ersatz": {
+        "k": "JJ",
+        "t": "Kein freies Foto bekannt"
+       }
       },
       {
-       "id": "besetzung-12",
+       "id": "besetzung-13",
        "titel": "Charles Nickerson",
        "text": "Keine belegten Angaben gefunden.",
        "unter": "Baby Eric Tanner",
        "q": [
         1
-       ]
+       ],
+       "ersatz": {
+        "k": "CN",
+        "t": "Kein Foto bekannt"
+       }
       },
       {
-       "id": "besetzung-13",
+       "id": "besetzung-14",
        "titel": "Andrea Covell",
        "text": "Keine belegten Angaben gefunden.",
        "unter": "Jody, ALFs blinde Freundin",
        "q": [
         1
-       ]
+       ],
+       "ersatz": {
+        "k": "AC",
+        "t": "Kein Foto bekannt"
+       }
       }
      ]
     }
@@ -717,7 +883,7 @@
    "id": "folgen",
    "titel": "Folgen & Staffeln",
    "kurz": "4 Staffeln, besondere Folgen",
-   "symbol": "film",
+   "symbol": "fernseher",
    "bloecke": [
     {
      "typ": "tabelle",
@@ -836,7 +1002,7 @@
    "id": "deutschland",
    "titel": "Deutschland",
    "kurz": "Tommi Piper & „Null Problemo“",
-   "symbol": "flagge",
+   "symbol": "mikro",
    "bloecke": [
     {
      "typ": "text",
@@ -844,22 +1010,28 @@
      "text": "In Westdeutschland wurde ALF ein Riesenerfolg – vor allem wegen der deutschen Stimme von Tommi Piper und der sehr freien Übersetzung."
     },
     {
+     "typ": "motiv",
+     "id": "deutschland-2",
+     "svg": "<svg viewBox=\"0 0 360 170\" role=\"img\" aria-label=\"Gezeichnetes Synchronstudio: Mikrofon mit Poppschutz, Kopfhörer, Dialogbuch und Sprechblase Null Problemo\"><rect width=\"360\" height=\"170\" fill=\"#231B3E\"/><g fill=\"#2E2550\"><path d=\"M0 0 h22 v170 h-22z\"/><path d=\"M44 0 h22 v170 h-22z\"/><path d=\"M88 0 h22 v170 h-22z\"/><path d=\"M132 0 h22 v170 h-22z\"/><path d=\"M176 0 h22 v170 h-22z\"/><path d=\"M220 0 h22 v170 h-22z\"/><path d=\"M264 0 h22 v170 h-22z\"/><path d=\"M308 0 h22 v170 h-22z\"/><path d=\"M352 0 h22 v170 h-22z\"/></g><rect x=\"0\" y=\"146\" width=\"360\" height=\"24\" fill=\"#3A2A1C\"/><path d=\"M120 146 V112\" stroke=\"#9C8BB8\" stroke-width=\"5\"/><ellipse cx=\"120\" cy=\"148\" rx=\"26\" ry=\"5\" fill=\"#120D22\"/><path d=\"M104 112 Q120 120 136 112\" stroke=\"#9C8BB8\" stroke-width=\"4\" fill=\"none\"/><rect x=\"104\" y=\"40\" width=\"32\" height=\"64\" rx=\"16\" fill=\"#D9C7A8\"/><path d=\"M106 56 H134 M106 66 H134 M106 76 H134 M106 86 H134\" stroke=\"#A99472\" stroke-width=\"2\"/><path d=\"M140 66 H142\" stroke=\"#9C8BB8\" stroke-width=\"3\"/><circle cx=\"164\" cy=\"66\" r=\"22\" fill=\"#17122B\" opacity=\".55\" stroke=\"#9C8BB8\" stroke-width=\"2.4\"/><path d=\"M150 56 H178 M146 64 H182 M146 72 H182 M150 80 H178 M156 46 V86 M164 44 V88 M172 46 V86\" stroke=\"#4A3868\" stroke-width=\"1\"/><g class=\"wellen\" fill=\"none\" stroke=\"#7FD1C1\" stroke-linecap=\"round\" stroke-width=\"3\"><path d=\"M196 52 Q206 66 196 80\"/><path d=\"M208 44 Q224 66 208 88\" opacity=\".7\"/><path d=\"M220 36 Q242 66 220 96\" opacity=\".45\"/></g><path d=\"M36 120 Q36 92 62 92 Q88 92 88 120\" fill=\"none\" stroke=\"#E08A45\" stroke-width=\"5\"/><rect x=\"28\" y=\"114\" width=\"14\" height=\"22\" rx=\"5\" fill=\"#B5523B\"/><rect x=\"82\" y=\"114\" width=\"14\" height=\"22\" rx=\"5\" fill=\"#B5523B\"/><g transform=\"translate(270 112) rotate(-6)\"><rect x=\"-34\" y=\"-12\" width=\"68\" height=\"44\" rx=\"3\" fill=\"#F7EFE4\"/><path d=\"M-26 0 H26 M-26 8 H18 M-26 16 H24 M-26 24 H10\" stroke=\"#C4B6A6\" stroke-width=\"2\"/></g><path d=\"M238 8 H348 Q356 8 356 16 V64 Q356 72 348 72 H270 L252 86 L256 72 H238 Q230 72 230 64 V16 Q230 8 238 8Z\" fill=\"#F09A55\"/><g fill=\"none\" stroke=\"#1B1209\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path transform=\"translate(267.1 18.0) scale(1.300)\" stroke-width=\"1.69\" d=\"M0 10V0L8 10V0\"/><path transform=\"translate(280.9 18.0) scale(1.300)\" stroke-width=\"1.69\" d=\"M0 0V6.5Q0 10 4 10Q8 10 8 6.5V0\"/><path transform=\"translate(294.7 18.0) scale(1.300)\" stroke-width=\"1.69\" d=\"M0 0V10H8\"/><path transform=\"translate(308.5 18.0) scale(1.300)\" stroke-width=\"1.69\" d=\"M0 0V10H8\"/></g><g fill=\"none\" stroke=\"#1B1209\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path transform=\"translate(232.7 44.0) scale(1.300)\" stroke-width=\"1.69\" d=\"M0 10V0H5Q8 0 8 2.7Q8 5.4 5 5.4H0\"/><path transform=\"translate(246.5 44.0) scale(1.300)\" stroke-width=\"1.69\" d=\"M0 10V0H5Q8 0 8 2.7Q8 5.4 5 5.4H0M4.5 5.4L8 10\"/><path transform=\"translate(260.2 44.0) scale(1.300)\" stroke-width=\"1.69\" d=\"M4 0Q0 0 0 5Q0 10 4 10Q8 10 8 5Q8 0 4 0Z\"/><path transform=\"translate(274.0 44.0) scale(1.300)\" stroke-width=\"1.69\" d=\"M0 0H5Q7.6 0 7.6 2.5Q7.6 5 5 5H0M5 5Q8 5 8 7.5Q8 10 5 10H0V0\"/><path transform=\"translate(287.8 44.0) scale(1.300)\" stroke-width=\"1.69\" d=\"M0 0V10H8\"/><path transform=\"translate(301.6 44.0) scale(1.300)\" stroke-width=\"1.69\" d=\"M8 0H0V10H8M0 5H6\"/><path transform=\"translate(315.4 44.0) scale(1.300)\" stroke-width=\"1.69\" d=\"M0 10V0L4 6L8 0V10\"/><path transform=\"translate(329.1 44.0) scale(1.300)\" stroke-width=\"1.69\" d=\"M4 0Q0 0 0 5Q0 10 4 10Q8 10 8 5Q8 0 4 0Z\"/><path transform=\"translate(342.9 44.0) scale(1.300)\" stroke-width=\"1.69\" d=\"M4 0V6.5M4 9.6V10\"/></g></svg>",
+     "text": "Eigene Zeichnung: Im Synchronstudio bekam ALF seine deutsche Stimme – samt dem Spruch, den es im Original so nicht gibt."
+    },
+    {
      "typ": "karten",
-     "id": "deutschland-5",
+     "id": "deutschland-6",
      "titel": "Im ZDF",
      "karten": [
       {
-       "id": "deutschland-2",
-       "titel": null,
-       "text": "ZDF ab Januar 1988 (Premiere laut PC Games am 5. Januar 1988) bis Frühjahr 1991, insgesamt 100 Folgen im Vorabendprogramm. Später liefen die Folgen oft bei Privatsendern.",
+       "id": "deutschland-3",
+       "titel": "Wann und wie oft lief ALF?",
+       "text": "ZDF ab Januar 1988 (Premiere laut PC Games am 5. Januar 1988) bis Juni 1991, insgesamt 100 Folgen im Vorabendprogramm. Später liefen die Folgen oft bei Privatsendern.",
        "q": [
         0,
         4
        ]
       },
       {
-       "id": "deutschland-3",
-       "titel": null,
+       "id": "deutschland-4",
+       "titel": "Nie deutsch synchronisiert",
        "text": "Die Doppelfolge „Tonight, Tonight“, in der ALF die Tonight Show von Johnny Carson übernimmt, wurde nie deutsch synchronisiert – es gibt sie nur mit Untertiteln auf der DVD zur 3. Staffel (2010).",
        "q": [
         0,
@@ -867,8 +1039,8 @@
        ]
       },
       {
-       "id": "deutschland-4",
-       "titel": null,
+       "id": "deutschland-5",
+       "titel": "Geteilt und gekürzt",
        "text": "Die lange Folge „Gestatten, mein Name ist Schlegel“ schnitt das ZDF 1988 in zwei Teile und kürzte dafür Szenen. Auf DVD wurden diese Stellen mit anderen Sprechern nachsynchronisiert.",
        "q": [
         0
@@ -878,13 +1050,13 @@
     },
     {
      "typ": "punkte",
-     "id": "deutschland-6",
+     "id": "deutschland-7",
      "titel": "Tommi Piper – die deutsche Stimme",
      "intro": "Thomas „Tommi“ Piper, geboren am 19. März 1941 in Berlin, Schauspieler, Synchronsprecher und Sänger, Sohn des Fernsehansagers Heinz Piper.",
      "punkte": [
       "Schon vor ALF eine bekannte Stimme: u. a. Little Joe in „Bonanza“, Nick Nolte in „Nur 48 Stunden“ und Sulu in „Star Trek IV“ und „V“; außerdem der Zauberer Rumburak in „Die Märchenbraut“.",
       "Ende der 1970er sang er bei der Krautrock-Band Amon Düül II.",
-      "1989 Album „Tommi Piper singt Alf – Alles Paradiso!“; die Single „Hallo Alf, hier ist Rhonda“ (Rhondas Stimme: Sopranistin Amélie Sandmann) war zwölf Wochen in den Charts. Weitere Singles: „Frohfest“ (1988), „Tujujahe (Es tut so wohl, schön faul zu sein)“ (1989), „Alf wird unser Bundeskanzler“ (1990); 1991 Album „Alf – Jetzt sing' ich!“.",
+      "1989 Album „Tommi Piper singt Alf – Alles Paradiso!“; die Single „Hallo Alf, hier ist Rhonda“ (Rhondas Stimme: Sopranistin Amélie Sandmann) war zwölf Wochen in den Charts, bestenfalls auf Platz 43. Weitere Singles: „Frohfest“ (1988), „Tujujahe (Es tut so wohl, schön faul zu sein)“ (1989), „Alf wird unser Bundeskanzler“ (1990); 1991 Album „Alf – Jetzt sing' ich!“.",
       "Später sagte er, ALF habe seiner Synchronkarriere eher geschadet, weil man ihn nur noch mit der Figur verband.",
       "Er sprach ALF auch bei späteren Gastauftritten, etwa in „Mr. Robot“, „Young Sheldon“ und „Bumblebee“ (2018).",
       "Weitere bekannte Arbeiten: Manny Calavera im PC-Spiel „Grim Fandango“ (1998); 2019 Platz 10 im Dschungelcamp."
@@ -900,7 +1072,7 @@
     },
     {
      "typ": "text",
-     "id": "deutschland-7",
+     "id": "deutschland-8",
      "titel": "„Null Problemo!“",
      "text": "„Null Problemo!“ wurde zum deutschen Kultspruch – im Original sagt ALF schlicht „no problem“. Wer ihn erfand, ist nicht ganz klar: Piper sagt in einem dpa-Interview, der Spruch stamme von ihm; PC Games schreibt ihn dem Dialogbuchautor Siegfried Rabe zu.",
      "q": [
@@ -910,7 +1082,7 @@
     },
     {
      "typ": "text",
-     "id": "deutschland-8",
+     "id": "deutschland-9",
      "titel": "Die freie Übersetzung",
      "text": "Rabe ersetzte US-Anspielungen durch bekannte deutsche – oft mit ganz anderem Sinn. Beispiele: Feldwebel Schultz („Ein Käfig voller Helden“) wurde zu Professor Brinkmann aus der „Schwarzwaldklinik“, Roseanne Barr zu Miss Piggy und Zarah Leander, Porsche zu Ferrari. Willie heißt bei ALF auf Deutsch gern mal „Wilhelm“ oder „Willibald“.",
      "q": [
@@ -919,7 +1091,7 @@
     },
     {
      "typ": "text",
-     "id": "deutschland-9",
+     "id": "deutschland-10",
      "titel": "Hörspiele & Bücher",
      "text": "Bei Karussell erschienen parallel zur Ausstrahlung 43 Hörspielkassetten plus zwei „Weihnachten mit ALF“ – mit dem Fernsehton, aber ohne Lacher und mit Erzählstimme. 90 der 100 deutschen Folgen gibt es so als Hörspiel; laut Wikipedia die umfangreichste Hörspielumsetzung von Fernsehton überhaupt. Für ALF in Deutschland führt die Wikipedia zudem 4× Gold und 6× Platin auf. 2005 folgten vier CDs mit je zwei Folgen. Dazu kamen eigene Hörspiele (Gute-Nacht-Geschichten, Remus-Verlag) und mehrere Bücher von Rainer Büttner, die Folgen nacherzählen.",
      "q": [
@@ -928,7 +1100,7 @@
     },
     {
      "typ": "text",
-     "id": "deutschland-10",
+     "id": "deutschland-11",
      "titel": "Der Film",
      "text": "„Alf – Der Film“ war eine deutsch-amerikanische Koproduktion (mit UFA Babelsberg) und lief am 9. Mai 1996 in deutschen Kinos (392.957 Besucher). In der deutschen Fassung werden die Tanners an den Südpol gebracht – im Original nach Island. Fernsehpremiere: 21. Juni 1998 bei RTL, 3,19 Millionen Zuschauer.",
      "q": [
@@ -937,7 +1109,7 @@
     },
     {
      "typ": "text",
-     "id": "deutschland-11",
+     "id": "deutschland-12",
      "titel": "Im Freizeitpark",
      "text": "1996–2004 tauchte ALF als bewegte Figur in der Fahrt „Gremlins Invasion“ der Warner Bros. Movie World in Bottrop auf.",
      "q": [
@@ -1215,15 +1387,21 @@
    "id": "theorien",
    "titel": "Theorien & Easter Eggs",
    "kurz": "Melmac, Katzen, Geheimnisse",
-   "symbol": "lupe",
+   "symbol": "truemmer",
    "bloecke": [
     {
+     "typ": "motiv",
+     "id": "theorien-1",
+     "svg": "<svg viewBox=\"0 0 360 170\" role=\"img\" aria-label=\"Gezeichneter zerberstender Planet Melmac mit zwei Erklärungen: Atomkrieg laut Serie, Haartrockner unsicher\"><rect width=\"360\" height=\"170\" fill=\"#17122B\"/><g fill=\"#FFF4E0\" opacity=\".85\"><circle cx=\"303.6\" cy=\"168.3\" r=\"0.78\"/><circle cx=\"335.8\" cy=\"72.8\" r=\"0.52\"/><circle cx=\"249.8\" cy=\"110.3\" r=\"1.15\"/><circle cx=\"55.7\" cy=\"139.0\" r=\"0.50\"/><circle cx=\"54.4\" cy=\"113.1\" r=\"0.78\"/><circle cx=\"26.9\" cy=\"33.6\" r=\"0.94\"/><circle cx=\"44.1\" cy=\"81.0\" r=\"1.06\"/><circle cx=\"1.0\" cy=\"11.9\" r=\"0.88\"/><circle cx=\"205.7\" cy=\"54.2\" r=\"1.18\"/><circle cx=\"124.8\" cy=\"101.5\" r=\"0.65\"/><circle cx=\"135.0\" cy=\"116.2\" r=\"0.94\"/><circle cx=\"146.5\" cy=\"168.1\" r=\"1.17\"/><circle cx=\"317.9\" cy=\"83.5\" r=\"0.70\"/><circle cx=\"89.5\" cy=\"67.1\" r=\"1.10\"/><circle cx=\"10.2\" cy=\"36.1\" r=\"1.07\"/><circle cx=\"110.9\" cy=\"90.8\" r=\"0.62\"/><circle cx=\"92.6\" cy=\"69.0\" r=\"1.17\"/><circle cx=\"48.1\" cy=\"16.1\" r=\"0.48\"/><circle cx=\"231.0\" cy=\"133.6\" r=\"0.46\"/><circle cx=\"142.7\" cy=\"151.0\" r=\"0.90\"/><circle cx=\"66.2\" cy=\"64.2\" r=\"0.97\"/></g><g class=\"fu fu1\" fill=\"#FFF4E0\"><circle cx=\"59.4\" cy=\"117.3\" r=\"0.91\"/><circle cx=\"181.8\" cy=\"40.1\" r=\"0.40\"/><circle cx=\"331.7\" cy=\"118.0\" r=\"0.75\"/><circle cx=\"221.7\" cy=\"5.8\" r=\"0.66\"/><circle cx=\"163.1\" cy=\"93.8\" r=\"0.67\"/><circle cx=\"122.8\" cy=\"24.8\" r=\"0.83\"/><circle cx=\"131.5\" cy=\"76.7\" r=\"0.71\"/><circle cx=\"139.2\" cy=\"4.6\" r=\"0.47\"/><circle cx=\"65.0\" cy=\"28.9\" r=\"0.68\"/><circle cx=\"60.7\" cy=\"156.9\" r=\"0.54\"/><circle cx=\"337.1\" cy=\"41.8\" r=\"0.85\"/><circle cx=\"289.9\" cy=\"131.6\" r=\"0.79\"/><circle cx=\"18.8\" cy=\"43.9\" r=\"0.63\"/><circle cx=\"354.0\" cy=\"126.8\" r=\"0.78\"/><circle cx=\"50.3\" cy=\"110.5\" r=\"1.13\"/><circle cx=\"317.3\" cy=\"102.2\" r=\"0.74\"/><circle cx=\"137.7\" cy=\"21.4\" r=\"0.97\"/><circle cx=\"213.7\" cy=\"109.5\" r=\"1.08\"/><circle cx=\"235.9\" cy=\"21.5\" r=\"0.83\"/></g><defs><radialGradient id=\"tglut\"><stop offset=\"0\" stop-color=\"#FFE7A3\" stop-opacity=\".95\"/><stop offset=\".45\" stop-color=\"#FF9B3D\" stop-opacity=\".45\"/><stop offset=\"1\" stop-color=\"#FF6B2D\" stop-opacity=\"0\"/></radialGradient><radialGradient id=\"tkern\" cx=\".38\" cy=\".35\" r=\".75\"><stop offset=\"0\" stop-color=\"#E7AE6B\"/><stop offset=\".6\" stop-color=\"#C9853F\"/><stop offset=\"1\" stop-color=\"#7A4A26\"/></radialGradient><clipPath id=\"tclip\"><circle cx=\"180.0\" cy=\"86.0\" r=\"34.0\"/></clipPath></defs><circle class=\"glut\" cx=\"180.0\" cy=\"86.0\" r=\"78.2\" fill=\"url(#tglut)\"/><circle class=\"welle\" cx=\"180.0\" cy=\"86.0\" r=\"52.7\" fill=\"none\" stroke=\"#FFD27A\" stroke-width=\"1.7\" opacity=\".5\"/><ellipse cx=\"180.0\" cy=\"86.0\" rx=\"61.2\" ry=\"15.3\" fill=\"none\" stroke=\"#7FD1C1\" stroke-width=\"3.1\" opacity=\".5\" stroke-dasharray=\"37.4 11.9\" transform=\"rotate(-18 180.0 86.0)\"/><g clip-path=\"url(#tclip)\"><circle cx=\"180.0\" cy=\"86.0\" r=\"34.0\" fill=\"url(#tkern)\"/><path d=\"M146.0 77.5 h68.0 v8.8 h-68.0 z\" fill=\"#9A6235\" opacity=\".55\" transform=\"rotate(-18 180.0 86.0)\"/><path d=\"M146.0 96.9 h68.0 v5.1 h-68.0 z\" fill=\"#B5523B\" opacity=\".5\" transform=\"rotate(-18 180.0 86.0)\"/></g><path class=\"riss\" d=\"M180.9 82.8 L188.6 86.4 L197.6 93.4 L210.2 84.3 L213.2 82.7 M178.1 86.0 L181.1 93.5 L177.8 103.6 L175.9 111.8 L189.6 117.9 M182.1 87.3 L172.7 91.1 L162.0 95.3 L157.8 103.2 L147.9 94.9 M182.1 87.6 L176.8 76.9 L168.6 71.2 L163.1 61.7 L160.1 59.2 M181.4 82.9 L183.0 78.1 L185.1 70.6 L188.3 63.4 L193.6 55.6\" fill=\"none\" stroke=\"#FFE08A\" stroke-width=\"3.1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M180.9 82.8 L188.6 86.4 L197.6 93.4 L210.2 84.3 L213.2 82.7 M178.1 86.0 L181.1 93.5 L177.8 103.6 L175.9 111.8 L189.6 117.9 M182.1 87.3 L172.7 91.1 L162.0 95.3 L157.8 103.2 L147.9 94.9 M182.1 87.6 L176.8 76.9 L168.6 71.2 L163.1 61.7 L160.1 59.2 M181.4 82.9 L183.0 78.1 L185.1 70.6 L188.3 63.4 L193.6 55.6\" fill=\"none\" stroke=\"#FFF7D6\" stroke-width=\"1.0\" stroke-linecap=\"round\" opacity=\".9\"/><g class=\"brocken b0\" style=\"--dx:4.2px;--dy:-3.5px\"><path d=\"M219.6 52.1 L223.9 60.1 L212.4 64.0 L207.0 59.0 L211.1 50.8Z\" fill=\"#C9853F\"/><path d=\"M219.6 52.1 L223.9 60.1 L212.4 64.0\" fill=\"none\" stroke=\"#FFD27A\" stroke-width=\"1.1\" opacity=\".7\"/></g><g class=\"brocken b1\" style=\"--dx:5.4px;--dy:0.9px\"><path d=\"M238.5 98.2 L234.1 101.2 L227.7 96.7 L230.5 93.3 L235.2 91.2Z\" fill=\"#9A6235\"/><path d=\"M238.5 98.2 L234.1 101.2 L227.7 96.7\" fill=\"none\" stroke=\"#FFD27A\" stroke-width=\"0.7\" opacity=\".7\"/></g><g class=\"brocken b2\" style=\"--dx:2.7px;--dy:4.7px\"><path d=\"M209.1 133.2 L199.0 130.3 L198.6 124.2 L206.2 121.5 L208.8 125.2Z\" fill=\"#B5523B\"/><path d=\"M209.1 133.2 L199.0 130.3 L198.6 124.2\" fill=\"none\" stroke=\"#FFD27A\" stroke-width=\"0.9\" opacity=\".7\"/></g><g class=\"brocken b0\" style=\"--dx:-3.1px;--dy:4.5px\"><path d=\"M146.7 133.1 L143.1 126.7 L149.3 124.4 L155.6 129.3 L153.2 131.7Z\" fill=\"#E0A766\"/><path d=\"M146.7 133.1 L143.1 126.7 L149.3 124.4\" fill=\"none\" stroke=\"#FFD27A\" stroke-width=\"0.8\" opacity=\".7\"/></g><g class=\"brocken b1\" style=\"--dx:-5.4px;--dy:-0.5px\"><path d=\"M123.6 83.1 L130.7 75.1 L135.2 76.9 L134.3 87.9 L125.3 88.0Z\" fill=\"#C9853F\"/><path d=\"M123.6 83.1 L130.7 75.1 L135.2 76.9\" fill=\"none\" stroke=\"#FFD27A\" stroke-width=\"1.0\" opacity=\".7\"/></g><g class=\"brocken b2\" style=\"--dx:-2.7px;--dy:-4.7px\"><path d=\"M147.4 32.8 L154.5 33.1 L155.6 37.1 L151.8 40.1 L145.8 37.3Z\" fill=\"#9A6235\"/><path d=\"M147.4 32.8 L154.5 33.1 L155.6 37.1\" fill=\"none\" stroke=\"#FFD27A\" stroke-width=\"0.6\" opacity=\".7\"/></g><g class=\"brocken b0\" style=\"--dx:1.9px;--dy:-5.1px\"><path d=\"M200.2 34.2 L201.9 38.2 L197.4 44.8 L193.0 42.1 L194.2 35.1Z\" fill=\"#B5523B\"/><path d=\"M200.2 34.2 L201.9 38.2 L197.4 44.8\" fill=\"none\" stroke=\"#FFD27A\" stroke-width=\"0.8\" opacity=\".7\"/></g><g class=\"brocken b1\" style=\"--dx:4.7px;--dy:-2.7px\"><path d=\"M237.8 53.4 L236.6 57.4 L234.3 57.7 L230.2 55.5 L234.7 50.4Z\" fill=\"#E0A766\"/><path d=\"M237.8 53.4 L236.6 57.4 L234.3 57.7\" fill=\"none\" stroke=\"#FFD27A\" stroke-width=\"0.6\" opacity=\".7\"/></g><g class=\"brocken b2\" style=\"--dx:-0.5px;--dy:5.4px\"><path d=\"M174.3 154.2 L170.6 151.9 L172.1 150.1 L175.6 149.0 L176.1 153.3Z\" fill=\"#C9853F\"/><path d=\"M174.3 154.2 L170.6 151.9 L172.1 150.1\" fill=\"none\" stroke=\"#FFD27A\" stroke-width=\"0.6\" opacity=\".7\"/></g><g class=\"brocken b0\" style=\"--dx:-4.9px;--dy:-2.3px\"><path d=\"M114.4 55.5 L116.7 53.4 L118.9 56.0 L118.2 59.2 L115.6 58.5Z\" fill=\"#9A6235\"/><path d=\"M114.4 55.5 L116.7 53.4 L118.9 56.0\" fill=\"none\" stroke=\"#FFD27A\" stroke-width=\"0.6\" opacity=\".7\"/></g><path d=\"M120 54 L72 36\" stroke=\"#9BE597\" stroke-width=\"2\" stroke-dasharray=\"3 4\"/><path d=\"M240 118 L288 136\" stroke=\"#FFD27A\" stroke-width=\"2\" stroke-dasharray=\"3 4\"/><rect x=\"8\" y=\"18\" width=\"118\" height=\"34\" rx=\"10\" fill=\"rgba(110,200,100,.18)\" stroke=\"#9BE597\"/><g fill=\"none\" stroke=\"#9BE597\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path transform=\"translate(18.0 30.0) scale(1.000)\" stroke-width=\"1.80\" d=\"M0 10L4 0L8 10M1.7 6.2H6.3\"/><path transform=\"translate(28.6 30.0) scale(1.000)\" stroke-width=\"1.80\" d=\"M0 0H8M4 0V10\"/><path transform=\"translate(39.2 30.0) scale(1.000)\" stroke-width=\"1.80\" d=\"M4 0Q0 0 0 5Q0 10 4 10Q8 10 8 5Q8 0 4 0Z\"/><path transform=\"translate(49.8 30.0) scale(1.000)\" stroke-width=\"1.80\" d=\"M0 10V0L4 6L8 0V10\"/><path transform=\"translate(60.4 30.0) scale(1.000)\" stroke-width=\"1.80\" d=\"M0 0V10M8 0L0 6M2.6 4.4L8 10\"/><path transform=\"translate(71.0 30.0) scale(1.000)\" stroke-width=\"1.80\" d=\"M0 10V0H5Q8 0 8 2.7Q8 5.4 5 5.4H0M4.5 5.4L8 10\"/><path transform=\"translate(81.6 30.0) scale(1.000)\" stroke-width=\"1.80\" d=\"M4 0V10M1.5 0H6.5M1.5 10H6.5\"/><path transform=\"translate(92.2 30.0) scale(1.000)\" stroke-width=\"1.80\" d=\"M8 0H0V10H8M0 5H6\"/><path transform=\"translate(102.8 30.0) scale(1.000)\" stroke-width=\"1.80\" d=\"M8 1.6Q4 -1.4 1.2 1.8Q-1 5 1.2 8.2Q4 11.4 8 8.4V5.4H4.6\"/></g><rect x=\"226\" y=\"124\" width=\"128\" height=\"34\" rx=\"10\" fill=\"rgba(255,200,90,.15)\" stroke=\"#FFD27A\"/><g fill=\"none\" stroke=\"#FFD27A\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path transform=\"translate(234.0 136.0) scale(0.900)\" stroke-width=\"1.89\" d=\"M0 0V10M8 0V10M0 5H8\"/><path transform=\"translate(243.2 136.0) scale(0.900)\" stroke-width=\"1.89\" d=\"M0 10L4 0L8 10M1.7 6.2H6.3\"/><path transform=\"translate(252.4 136.0) scale(0.900)\" stroke-width=\"1.89\" d=\"M0 10L4 0L8 10M1.7 6.2H6.3\"/><path transform=\"translate(261.5 136.0) scale(0.900)\" stroke-width=\"1.89\" d=\"M0 10V0H5Q8 0 8 2.7Q8 5.4 5 5.4H0M4.5 5.4L8 10\"/><path transform=\"translate(270.7 136.0) scale(0.900)\" stroke-width=\"1.89\" d=\"M0 0H8M4 0V10\"/><path transform=\"translate(279.9 136.0) scale(0.900)\" stroke-width=\"1.89\" d=\"M0 10V0H5Q8 0 8 2.7Q8 5.4 5 5.4H0M4.5 5.4L8 10\"/><path transform=\"translate(289.1 136.0) scale(0.900)\" stroke-width=\"1.89\" d=\"M4 0Q0 0 0 5Q0 10 4 10Q8 10 8 5Q8 0 4 0Z\"/><path transform=\"translate(298.3 136.0) scale(0.900)\" stroke-width=\"1.89\" d=\"M8 1.6Q4 -1.4 1.2 1.8Q-1 5 1.2 8.2Q4 11.4 8 8.4\"/><path transform=\"translate(307.4 136.0) scale(0.900)\" stroke-width=\"1.89\" d=\"M0 0V10M8 0L0 6M2.6 4.4L8 10\"/><path transform=\"translate(316.6 136.0) scale(0.900)\" stroke-width=\"1.89\" d=\"M0 10V0L8 10V0\"/><path transform=\"translate(325.8 136.0) scale(0.900)\" stroke-width=\"1.89\" d=\"M8 0H0V10H8M0 5H6\"/><path transform=\"translate(335.0 136.0) scale(0.900)\" stroke-width=\"1.89\" d=\"M0 10V0H5Q8 0 8 2.7Q8 5.4 5 5.4H0M4.5 5.4L8 10\"/></g></svg>",
+     "text": "Eigene Zeichnung: Melmac zerbricht. Grün die Version aus der Serie (Atomkrieg), gelb die unsichere Version aus der deutschen Wikipedia (Haartrockner)."
+    },
+    {
      "typ": "karten",
-     "id": "theorien-16",
+     "id": "theorien-17",
      "filter": "chips",
      "karten": [
       {
-       "id": "theorien-1",
+       "id": "theorien-2",
        "titel": "Reddit-Theorie: Melmac und die ThunderCats",
        "text": "Ein Reddit-Nutzer spann: Überlebende Melmacianer könnten zum Planeten Thundera geflogen sein – und weil sie Katzen essen, hätten sie die ThunderCats als Futter gesehen. Selbst CBR merkt an, dass ALFs Technik dafür kaum reicht. Reine Spielerei (der Reddit-Originalbeitrag konnte nicht direkt geöffnet werden; Quelle ist der Bericht darüber).",
        "chips": [
@@ -1237,9 +1415,9 @@
        ]
       },
       {
-       "id": "theorien-2",
+       "id": "theorien-3",
        "titel": "Melmac heißt wie Plastikgeschirr",
-       "text": "„Melmac“ war in den USA der Markenname für Melamin-Geschirr (1940er bis 1960er). In der Serie witzelt ALF, sein Planet sei auch daraus gemacht. Eine offizielle Bestätigung der Macher für die Namensherkunft fand sich nicht.",
+       "text": "„Melmac“ war in den USA der Markenname für Melamin-Geschirr (1940er bis 1960er). Laut dem Magazin Looper witzelt ALF in der Serie, sein Planet sei daraus gemacht (in der Wikipedia nicht erwähnt, daher unsicher). Eine offizielle Bestätigung der Macher für die Namensherkunft fand sich nicht.",
        "chips": [
         {
          "t": "Easter Egg"
@@ -1251,7 +1429,7 @@
        ]
       },
       {
-       "id": "theorien-3",
+       "id": "theorien-4",
        "titel": "Team-Namen auf Melmac",
        "text": "Die Melmac-Währung „Wernicks“ ist nach Herstellungsleiter Sandy Wernick benannt, die blutsaugenden „Jaffees“ nach Produzent James M. Jaffee und der Feiertag „Fappiano“ nach Puppenspieler Bob Fappiano.",
        "chips": [
@@ -1264,7 +1442,7 @@
        ]
       },
       {
-       "id": "theorien-4",
+       "id": "theorien-5",
        "titel": "Songtitel als Folgentitel",
        "text": "Jeder Originaltitel ist ein bekannter Song – passend zum Inhalt der Folge.",
        "chips": [
@@ -1278,9 +1456,9 @@
        ]
       },
       {
-       "id": "theorien-5",
-       "titel": "Warum explodierte Melmac?",
-       "text": "Laut englischer Wikipedia und Mental Floss durch einen Atomkrieg; die deutsche Wikipedia nennt als Grund, dass alle Bewohner gleichzeitig ihren Föhn einschalteten. ALF überlebte, weil er gerade mit der Orbit Guard unterwegs war.",
+       "id": "theorien-6",
+       "titel": "Wie wurde Melmac zerstört?",
+       "text": "Melmac, ALFs Heimatplanet, ging in einem Atomkrieg unter – so erzählt es die Serie (laut englischer Wikipedia und Mental Floss). ALF überlebte nur, weil er gerade mit der Orbit Guard, der Raumpatrouille seines Planeten, unterwegs war. Darum ruft er in der Folge „Pennsylvania 6-5000“ sogar den US-Präsidenten an, damit es der Erde nicht genauso ergeht. Unsicher ist eine zweite Version aus der deutschen Wikipedia: Alle Bewohner hätten gleichzeitig ihren Haartrockner eingeschaltet – dort nur mit einem Blogartikel belegt, eine Folge wird nicht genannt.",
        "chips": [
         {
          "t": "Widerspruch"
@@ -1293,7 +1471,7 @@
        ]
       },
       {
-       "id": "theorien-6",
+       "id": "theorien-7",
        "titel": "Wie alt ist ALF?",
        "text": "Im Piloten ist ALF 285 Jahre alt, in „Help Me, Rhonda“ nennt er 227 – spätere Folgen bleiben bei der jüngeren Zahl. Laut deutscher Wikipedia ist sein Geburtstag der 28. Oktober 1756.",
        "chips": [
@@ -1308,7 +1486,7 @@
        ]
       },
       {
-       "id": "theorien-7",
+       "id": "theorien-8",
        "titel": "Rodney oder Neal?",
        "text": "In Staffel 1 heißt Willies Bruder noch Rodney, ab Staffel 4 Neal. Kate ist mal Einzelkind, mal hat sie eine Schwester. Die Bewohner Melmacs heißen mal Melmacer, mal Melmacianer.",
        "chips": [
@@ -1322,7 +1500,7 @@
        ]
       },
       {
-       "id": "theorien-8",
+       "id": "theorien-9",
        "titel": "Kulissenrand im Vorspann",
        "text": "In den Vorspännen der ersten beiden Staffeln sieht man bei der Nahaufnahme von Benji Gregory links kurz das Ende der Studiokulisse.",
        "chips": [
@@ -1335,7 +1513,7 @@
        ]
       },
       {
-       "id": "theorien-9",
+       "id": "theorien-10",
        "titel": "Das echte Tanner-Haus",
        "text": "Außen sieht man nur in Zwischenbildern ein L-förmiges Tudor-Haus von 1926 in Brentwood (708 Moreno Avenue) – 2012 abgerissen. In der Serie lautet die Adresse 167 Hamdale, die Telefonnummer 555-7787.",
        "chips": [
@@ -1348,7 +1526,7 @@
        ]
       },
       {
-       "id": "theorien-10",
+       "id": "theorien-11",
        "titel": "Der Katzen-Witz und NBC",
        "text": "ALF will ständig Kater Lucky verspeisen. Nachdem laut NBC ein Kind nach der Serie eine Katze in die Mikrowelle gesteckt hatte, wurden solche Witze heikel. Fusco sagte später, die besten Gags seien die gewesen, die nicht gesendet werden durften. Bier trinkt ALF nach Staffel 1 nicht mehr.",
        "chips": [
@@ -1362,7 +1540,7 @@
        ]
       },
       {
-       "id": "theorien-11",
+       "id": "theorien-12",
        "titel": "Running Gags",
        "text": "„Alf! In die Küche!“ – sobald die Ochmoneks klingeln. Dazu ALFs Telefonate mit Prominenten bis zum Präsidenten (die Willie ausbaden muss) und Bestellungen auf Willies Kreditkarte.",
        "chips": [
@@ -1375,7 +1553,7 @@
        ]
       },
       {
-       "id": "theorien-12",
+       "id": "theorien-13",
        "titel": "Die Puppe war „echt“",
        "text": "Fusco ließ ALF nur auftreten, wenn die Puppenspieler unsichtbar blieben. Tina Fey erzählte, bei NBCs 75-Jahre-Show sei ALF nach dem Auftritt durch ein Loch verschwunden, in eine Kiste gesteckt und sofort aus dem Gebäude gebracht worden.",
        "chips": [
@@ -1388,7 +1566,7 @@
        ]
       },
       {
-       "id": "theorien-13",
+       "id": "theorien-14",
        "titel": "Spätere Simpsons-Stimmen",
        "text": "Gastrollen spielten u. a. Marcia Wallace (später Edna Krabappel) und Dan Castellaneta (später Homer Simpson), außerdem Fran Drescher.",
        "chips": [
@@ -1401,7 +1579,7 @@
        ]
       },
       {
-       "id": "theorien-14",
+       "id": "theorien-15",
        "titel": "ALF in anderen Werken",
        "text": "Im Spiel „XCOM: Enemy Unknown“ (2012) ist von einem abgestürzten Raumschiff bei einer Familie „Tanner“ die Rede. In „Guardians of the Galaxy“ (2014) kleben ALF-Sticker an Star-Lords Kassettenrekorder. Auch „Die Simpsons“, „Family Guy“ und „Robot Chicken“ spielen auf ALF an.",
        "chips": [
@@ -1415,7 +1593,7 @@
        ]
       },
       {
-       "id": "theorien-15",
+       "id": "theorien-16",
        "titel": "Das Nies-Verkaufsgespräch",
        "text": "Beim Pitch bei NBC beugte sich ALF zu Senderchef Brandon Tartikoff, sagte „Entschuldigung“ – und nieste ihm auf den Ärmel. Fusco: „Ich habe die Serie nicht verkauft – ALF hat es.“",
        "chips": [
@@ -1436,7 +1614,7 @@
    "id": "kurioses",
    "titel": "Kurioses",
    "kurz": "Geklaute Ortsschilder & mehr",
-   "symbol": "stern",
+   "symbol": "katze",
    "bloecke": [
     {
      "typ": "karten",
@@ -1444,7 +1622,7 @@
      "karten": [
       {
        "id": "kurioses-1",
-       "titel": null,
+       "titel": "Geklaute Ortsschilder an der Mosel",
        "text": "Im Moselort Alf (Rheinland-Pfalz) wurden Ende der 1980er ständig die Ortsschilder gestohlen – die Gemeinde verkaufte schließlich eigens hergestellte Schilder ganz legal.",
        "q": [
         0
@@ -1455,7 +1633,7 @@
       },
       {
        "id": "kurioses-2",
-       "titel": null,
+       "titel": "Bands und Vereine mit Serien-Namen",
        "text": "Nach den Nachbarn benannten sich die Düsseldorfer Rockband „Ochmoneks“ und 1988 der Baseballverein „BC Ochmoneks Lippstadt“; eine Kieler Punkband heißt „Gordon Shumway“. Die Antilopen Gang hat ein Lied namens „ALF“.",
        "q": [
         0
@@ -1463,7 +1641,7 @@
       },
       {
        "id": "kurioses-3",
-       "titel": null,
+       "titel": "Single: „Alf wird unser Bundeskanzler“",
        "text": "Tommi Piper veröffentlichte 1990 als ALF die Single „Alf wird unser Bundeskanzler“.",
        "q": [
         11
@@ -1471,8 +1649,8 @@
       },
       {
        "id": "kurioses-4",
-       "titel": null,
-       "text": "2016 tauchte ALF in der Satire „Donald Trump's The Art of the Deal: The Movie“ als Hochzeitsgast auf – gespielt wieder von Fusco, die Puppe führte auch seine Frau Linda.",
+       "titel": "ALF in einer Trump-Satire",
+       "text": "2016 tauchte ALF in der Satire „Donald Trump's The Art of the Deal: The Movie“ auf Trumps Hochzeit auf (Trump: Johnny Depp) – laut englischer Wikipedia sogar als Trauzeuge – gespielt wieder von Fusco, die Puppe führte auch seine Frau Linda.",
        "q": [
         0,
         3
@@ -1480,7 +1658,7 @@
       },
       {
        "id": "kurioses-5",
-       "titel": null,
+       "titel": "Hat ALF Hatsune Miku erfunden?",
        "text": "2020 behauptete ALF bei einem Summer-Game-Fest-Livestream, er habe die virtuelle Sängerin Hatsune Miku erfunden.",
        "q": [
         3
@@ -1488,7 +1666,7 @@
       },
       {
        "id": "kurioses-6",
-       "titel": null,
+       "titel": "Eine Statue für ALF?",
        "text": "2019 setzte sich ein Bewohner von New Haven – Fuscos Geburtsstadt – für eine ALF-Statue ein.",
        "q": [
         3
@@ -1496,7 +1674,7 @@
       },
       {
        "id": "kurioses-7",
-       "titel": null,
+       "titel": "Der Mann im ALF-Kostüm",
        "text": "Michu Meszaros, ALF im Kostüm, trat einst mit Pudeln auf, die auf den Hinterbeinen größer waren als er.",
        "q": [
         31
@@ -1504,7 +1682,7 @@
       },
       {
        "id": "kurioses-8",
-       "titel": null,
+       "titel": "Ein deutscher Doppelgänger?",
        "text": "Eine Ähnlichkeit fiel in Deutschland auf: In der RTL-Sitcom „Nicht von dieser Welt“ spielte Jochen Busse einen Außerirdischen namens Yok bei einer Familie.",
        "q": [
         0
@@ -1667,7 +1845,7 @@
    "id": "zukunft",
    "titel": "Zukunft",
    "kurz": "Kommt ALF zurück?",
-   "symbol": "rakete",
+   "symbol": "ufo",
    "bloecke": [
     {
      "typ": "text",
@@ -1797,7 +1975,8 @@
      "punkte": [
       "Aus dieser Sitzung waren nur de/en.wikipedia.org direkt lesbar. Presse, JustWatch, fernsehserien.de, Reddit und Commons-Bildserver waren gesperrt; Angaben daraus stammen aus Suchergebnissen (Titel, Ausschnitt, URL).",
       "Reddit-Threads konnten nicht direkt gelesen werden; die Fan-Theorie stammt aus einem Bericht von CBR über einen Reddit-Beitrag.",
-      "Streaming-Stand Deutschland nicht live geprüft – in der App als 'bitte selbst prüfen' kennzeichnen."
+      "Streaming-Stand Deutschland nicht live geprüft – in der App als 'bitte selbst prüfen' kennzeichnen.",
+      "Faktenprüfung 29.11.2026: 30 zentrale Aussagen erneut gegen Wikipedia (de/en) und Presseberichte geprüft – 25 bestätigt, 4 berichtigt, 1 als unsicher markiert (Haartrockner-Version der Melmac-Explosion)."
      ],
      "ton": "unsicher"
     },
@@ -1806,10 +1985,10 @@
      "id": "quellen-2",
      "titel": "Zu den Fotos",
      "punkte": [
-      "Von ALF selbst, Paul Fusco, Andrea Elson, Benji Gregory, Liz Sheridan, John LaMotta und Michu Meszaros gibt es auf Wikipedia/Commons kein frei lizenziertes Foto (nur „Fair use“ oder gar keins) – darum hier nicht enthalten. ALF in der App am besten als eigene SVG-Silhouette zeichnen, nicht als Foto.",
+      "Von ALF selbst, Paul Fusco, Andrea Elson, Benji Gregory, Liz Sheridan, John LaMotta und Michu Meszaros gibt es auf Wikipedia/Commons kein frei lizenziertes Foto (nur „Fair use“ oder gar keins) – darum hier nicht eingebunden. Die Figur ALF wird weder gezeigt noch nachgezeichnet; „Bild ansehen“ führt zu Wikipedia-Artikeln mit Bild.",
       "Das ALF-Schriftlogo auf Commons ist als Marke geschützt – nicht verwenden.",
       "Bei CC-BY- und CC-BY-SA-Bildern Urheber und Lizenz sichtbar nennen (z. B. in einer Bildunterschrift).",
-      "Die Bilddateien selbst wurden hier nicht geladen (Bildserver von dieser Sitzung aus gesperrt); Vorschau-URLs bitte beim Bau prüfen."
+      "Alle 11 eingebundenen Fotos am 29.11.2026 über die Wikipedia-Schnittstelle geprüft: Datei vorhanden, Urheber und Lizenz stimmen. Sie werden beim Öffnen von Wikimedia geladen."
      ]
     },
     {
@@ -1822,139 +2001,172 @@
  ],
  "wusstest": [
   {
-   "text": "1984: Paul Fusco erfindet die Figur mit einer außerirdisch aussehenden Handpuppe – zunächst, um Familie und Freunde zu ärgern.",
-   "ziel": "zeitleiste/zeitleiste-1"
+   "text": "Paul Fusco erfindet die Figur mit einer außerirdisch aussehenden Handpuppe – zunächst, um Familie und Freunde zu ärgern.",
+   "ziel": "zeitleiste/zeitleiste-1",
+   "titel": "Die Idee mit der Handpuppe"
   },
   {
-   "text": "1987: People's Choice Award als beliebteste neue Comedy; ALF-Fanartikel für über 250 Millionen US-Dollar werden verkauft, davon 85 Millionen mit Plüschpuppen von Coleco.",
-   "ziel": "zeitleiste/zeitleiste-4"
+   "text": "People's Choice Award als beliebteste neue Comedy; ALF-Fanartikel für über 250 Millionen US-Dollar werden verkauft, davon 85 Millionen mit Plüschpuppen von Coleco.",
+   "ziel": "zeitleiste/zeitleiste-4",
+   "titel": "Preise und Plüsch-Boom"
   },
   {
-   "text": "05.01.1988: Deutschlandstart im ZDF mit „Hallo, da bin ich“ (laut PC Games; die deutsche Wikipedia nennt „Anfang 1988“).",
-   "ziel": "zeitleiste/zeitleiste-7"
+   "text": "Deutschlandstart im ZDF mit „Hallo, da bin ich“ (laut PC Games; die deutsche Wikipedia nennt „Anfang 1988“).",
+   "ziel": "zeitleiste/zeitleiste-7",
+   "titel": "Start im ZDF"
   },
   {
-   "text": "24.03.1990: Letzte Folge „Consider Me Gone“ (dt. „Die Entscheidung“).",
-   "ziel": "zeitleiste/zeitleiste-10"
+   "text": "Letzte Folge „Consider Me Gone“ (dt. „Die Entscheidung“).",
+   "ziel": "zeitleiste/zeitleiste-10",
+   "titel": "Das Ende mit Cliffhanger"
   },
   {
-   "text": "1996–2004: ALF spielt in der Fahrt „Gremlins Invasion“ der Warner Bros.",
-   "ziel": "zeitleiste/zeitleiste-13"
+   "text": "ALF spielt in der Fahrt „Gremlins Invasion“ der Warner Bros. Movie World in Bottrop (heute Movie Park Germany) mit – deutsche Stimme: Tommi Piper.",
+   "ziel": "zeitleiste/zeitleiste-13",
+   "titel": "ALF im Freizeitpark"
   },
   {
-   "text": "2009–2010: Warner Home Video bringt in Deutschland alle vier Staffeln auf DVD – ungekürzt nach den US-Originalbändern.",
-   "ziel": "zeitleiste/zeitleiste-16"
+   "text": "Warner Home Video bringt in Deutschland alle vier Staffeln auf DVD – ungekürzt nach den US-Originalbändern.",
+   "ziel": "zeitleiste/zeitleiste-16",
+   "titel": "Ungekürzt auf DVD"
   },
   {
-   "text": "26.06.2019: Max Wright (Willie Tanner) stirbt mit 75 Jahren an Lymphdrüsenkrebs.",
-   "ziel": "zeitleiste/zeitleiste-19"
+   "text": "Max Wright (Willie Tanner) stirbt mit 75 Jahren an Lymphdrüsenkrebs.",
+   "ziel": "zeitleiste/zeitleiste-19",
+   "titel": "Abschied von Max Wright"
   },
   {
-   "text": "17.10.2023: US-Box „ALF: The Complete Series (Deluxe Edition)“: Serie, beide Zeichentrickserien und der Film, restauriert.",
-   "ziel": "zeitleiste/zeitleiste-22"
+   "text": "US-Box „ALF: The Complete Series (Deluxe Edition)“: Serie, beide Zeichentrickserien und der Film, restauriert.",
+   "ziel": "zeitleiste/zeitleiste-22",
+   "titel": "Die große Komplettbox"
   },
   {
-   "text": "14.06.2026: Anne Schedeen (Kate Tanner) stirbt mit 77 Jahren.",
-   "ziel": "zeitleiste/zeitleiste-25"
+   "text": "Anne Schedeen (Kate Tanner) stirbt mit 77 Jahren.",
+   "ziel": "zeitleiste/zeitleiste-25",
+   "titel": "Abschied von Anne Schedeen"
   },
   {
    "text": "Ein Reddit-Nutzer spann: Überlebende Melmacianer könnten zum Planeten Thundera geflogen sein – und weil sie Katzen essen, hätten sie die ThunderCats als Futter gesehen.",
-   "ziel": "theorien/theorien-1"
+   "ziel": "theorien/theorien-2",
+   "titel": "Reddit-Theorie: Melmac und die ThunderCats"
   },
   {
    "text": "„Melmac“ war in den USA der Markenname für Melamin-Geschirr (1940er bis 1960er).",
-   "ziel": "theorien/theorien-2"
+   "ziel": "theorien/theorien-3",
+   "titel": "Melmac heißt wie Plastikgeschirr"
   },
   {
-   "text": "Die Melmac-Währung „Wernicks“ ist nach Herstellungsleiter Sandy Wernick benannt, die blutsaugenden „Jaffees“ nach Produzent James M.",
-   "ziel": "theorien/theorien-3"
+   "text": "Die Melmac-Währung „Wernicks“ ist nach Herstellungsleiter Sandy Wernick benannt, die blutsaugenden „Jaffees“ nach Produzent James M. Jaffee und der Feiertag „Fappiano“ nach Puppenspieler Bob Fappiano.",
+   "ziel": "theorien/theorien-4",
+   "titel": "Team-Namen auf Melmac"
   },
   {
    "text": "Jeder Originaltitel ist ein bekannter Song – passend zum Inhalt der Folge.",
-   "ziel": "theorien/theorien-4"
+   "ziel": "theorien/theorien-5",
+   "titel": "Songtitel als Folgentitel"
   },
   {
-   "text": "Laut englischer Wikipedia und Mental Floss durch einen Atomkrieg; die deutsche Wikipedia nennt als Grund, dass alle Bewohner gleichzeitig ihren Föhn einschalteten.",
-   "ziel": "theorien/theorien-5"
+   "text": "Melmac, ALFs Heimatplanet, ging in einem Atomkrieg unter – so erzählt es die Serie (laut englischer Wikipedia und Mental Floss).",
+   "ziel": "theorien/theorien-6",
+   "titel": "Wie wurde Melmac zerstört?"
   },
   {
    "text": "Im Piloten ist ALF 285 Jahre alt, in „Help Me, Rhonda“ nennt er 227 – spätere Folgen bleiben bei der jüngeren Zahl.",
-   "ziel": "theorien/theorien-6"
+   "ziel": "theorien/theorien-7",
+   "titel": "Wie alt ist ALF?"
   },
   {
    "text": "In Staffel 1 heißt Willies Bruder noch Rodney, ab Staffel 4 Neal.",
-   "ziel": "theorien/theorien-7"
+   "ziel": "theorien/theorien-8",
+   "titel": "Rodney oder Neal?"
   },
   {
    "text": "In den Vorspännen der ersten beiden Staffeln sieht man bei der Nahaufnahme von Benji Gregory links kurz das Ende der Studiokulisse.",
-   "ziel": "theorien/theorien-8"
+   "ziel": "theorien/theorien-9",
+   "titel": "Kulissenrand im Vorspann"
   },
   {
    "text": "Außen sieht man nur in Zwischenbildern ein L-förmiges Tudor-Haus von 1926 in Brentwood (708 Moreno Avenue) – 2012 abgerissen.",
-   "ziel": "theorien/theorien-9"
+   "ziel": "theorien/theorien-10",
+   "titel": "Das echte Tanner-Haus"
   },
   {
    "text": "ALF will ständig Kater Lucky verspeisen. Nachdem laut NBC ein Kind nach der Serie eine Katze in die Mikrowelle gesteckt hatte, wurden solche Witze heikel.",
-   "ziel": "theorien/theorien-10"
+   "ziel": "theorien/theorien-11",
+   "titel": "Der Katzen-Witz und NBC"
   },
   {
    "text": "„Alf! In die Küche!“ – sobald die Ochmoneks klingeln.",
-   "ziel": "theorien/theorien-11"
+   "ziel": "theorien/theorien-12",
+   "titel": "Running Gags"
   },
   {
    "text": "Fusco ließ ALF nur auftreten, wenn die Puppenspieler unsichtbar blieben.",
-   "ziel": "theorien/theorien-12"
+   "ziel": "theorien/theorien-13",
+   "titel": "Die Puppe war „echt“"
   },
   {
    "text": "Gastrollen spielten u. a. Marcia Wallace (später Edna Krabappel) und Dan Castellaneta (später Homer Simpson), außerdem Fran Drescher.",
-   "ziel": "theorien/theorien-13"
+   "ziel": "theorien/theorien-14",
+   "titel": "Spätere Simpsons-Stimmen"
   },
   {
    "text": "Im Spiel „XCOM: Enemy Unknown“ (2012) ist von einem abgestürzten Raumschiff bei einer Familie „Tanner“ die Rede.",
-   "ziel": "theorien/theorien-14"
+   "ziel": "theorien/theorien-15",
+   "titel": "ALF in anderen Werken"
   },
   {
    "text": "Beim Pitch bei NBC beugte sich ALF zu Senderchef Brandon Tartikoff, sagte „Entschuldigung“ – und nieste ihm auf den Ärmel.",
-   "ziel": "theorien/theorien-15"
+   "ziel": "theorien/theorien-16",
+   "titel": "Das Nies-Verkaufsgespräch"
   },
   {
    "text": "Im Moselort Alf (Rheinland-Pfalz) wurden Ende der 1980er ständig die Ortsschilder gestohlen – die Gemeinde verkaufte schließlich eigens hergestellte Schilder ganz legal.",
-   "ziel": "kurioses/kurioses-1"
+   "ziel": "kurioses/kurioses-1",
+   "titel": "Geklaute Ortsschilder an der Mosel"
   },
   {
    "text": "Nach den Nachbarn benannten sich die Düsseldorfer Rockband „Ochmoneks“ und 1988 der Baseballverein „BC Ochmoneks Lippstadt“; eine Kieler Punkband heißt „Gordon Shumway“.",
-   "ziel": "kurioses/kurioses-2"
+   "ziel": "kurioses/kurioses-2",
+   "titel": "Bands und Vereine mit Serien-Namen"
   },
   {
    "text": "Tommi Piper veröffentlichte 1990 als ALF die Single „Alf wird unser Bundeskanzler“.",
-   "ziel": "kurioses/kurioses-3"
+   "ziel": "kurioses/kurioses-3",
+   "titel": "Single: „Alf wird unser Bundeskanzler“"
   },
   {
-   "text": "2016 tauchte ALF in der Satire „Donald Trump's The Art of the Deal: The Movie“ als Hochzeitsgast auf – gespielt wieder von Fusco, die Puppe führte auch seine Frau Linda.",
-   "ziel": "kurioses/kurioses-4"
+   "text": "2016 tauchte ALF in der Satire „Donald Trump's The Art of the Deal: The Movie“ auf Trumps Hochzeit auf (Trump: Johnny Depp) – laut englischer Wikipedia sogar als Trauzeuge – gespielt wieder …",
+   "ziel": "kurioses/kurioses-4",
+   "titel": "ALF in einer Trump-Satire"
   },
   {
    "text": "2020 behauptete ALF bei einem Summer-Game-Fest-Livestream, er habe die virtuelle Sängerin Hatsune Miku erfunden.",
-   "ziel": "kurioses/kurioses-5"
+   "ziel": "kurioses/kurioses-5",
+   "titel": "Hat ALF Hatsune Miku erfunden?"
   },
   {
    "text": "2019 setzte sich ein Bewohner von New Haven – Fuscos Geburtsstadt – für eine ALF-Statue ein.",
-   "ziel": "kurioses/kurioses-6"
+   "ziel": "kurioses/kurioses-6",
+   "titel": "Eine Statue für ALF?"
   },
   {
    "text": "Michu Meszaros, ALF im Kostüm, trat einst mit Pudeln auf, die auf den Hinterbeinen größer waren als er.",
-   "ziel": "kurioses/kurioses-7"
+   "ziel": "kurioses/kurioses-7",
+   "titel": "Der Mann im ALF-Kostüm"
   },
   {
    "text": "Eine Ähnlichkeit fiel in Deutschland auf: In der RTL-Sitcom „Nicht von dieser Welt“ spielte Jochen Busse einen Außerirdischen namens Yok bei einer Familie.",
-   "ziel": "kurioses/kurioses-8"
+   "ziel": "kurioses/kurioses-8",
+   "titel": "Ein deutscher Doppelgänger?"
   }
  ],
  "bilder": {
   "tommi_piper_im_juni_2016": {
    "id": "tommi_piper_im_juni_2016",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Tommi_Piper_im_Juni_2016.jpg/500px-Tommi_Piper_im_Juni_2016.jpg",
-   "alt_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Tommi_Piper_im_Juni_2016.jpg/500px-Tommi_Piper_im_Juni_2016.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Tommi_Piper_im_Juni_2016.jpg/500px-Tommi_Piper_im_Juni_2016.jpg",
+   "alt_src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Tommi_Piper_im_Juni_2016.jpg/500px-Tommi_Piper_im_Juni_2016.jpg",
+   "alt2": "https://upload.wikimedia.org/wikipedia/commons/8/82/Tommi_Piper_im_Juni_2016.jpg",
    "w": 500,
    "h": 751,
    "titel": "Tommi Piper, die deutsche Stimme von ALF (2016)",
@@ -1965,8 +2177,9 @@
   },
   "anne_schedeen_2019_crop": {
    "id": "anne_schedeen_2019_crop",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Anne_Schedeen_%282019_crop%29.jpg/500px-Anne_Schedeen_%282019_crop%29.jpg",
-   "alt_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Anne_Schedeen_%282019_crop%29.jpg/500px-Anne_Schedeen_%282019_crop%29.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Anne_Schedeen_%282019_crop%29.jpg/500px-Anne_Schedeen_%282019_crop%29.jpg",
+   "alt_src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Anne_Schedeen_%282019_crop%29.jpg/500px-Anne_Schedeen_%282019_crop%29.jpg",
+   "alt2": "https://upload.wikimedia.org/wikipedia/commons/6/64/Anne_Schedeen_%282019_crop%29.jpg",
    "w": 500,
    "h": 695,
    "titel": "Anne Schedeen (Kate Tanner) 2019 auf einer Fan-Messe in New Jersey",
@@ -1977,44 +2190,44 @@
   },
   "max_wright_buffalo_bill_1983_nbc_press_p": {
    "id": "max_wright_buffalo_bill_1983_nbc_press_p",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Max_Wright_%22Buffalo_Bill%22_%281983_NBC_press_photo%29_%28cropped%29.jpg/500px-Max_Wright_%22Buffalo_Bill%22_%281983_NBC_press_photo%29_%28cropped%29.jpg",
-   "alt_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Max_Wright_%22Buffalo_Bill%22_%281983_NBC_press_photo%29_%28cropped%29.jpg/500px-Max_Wright_%22Buffalo_Bill%22_%281983_NBC_press_photo%29_%28cropped%29.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Max_Wright_%22Buffalo_Bill%22_%281983_NBC_press_photo%29_%28cropped%29.jpg/500px-Max_Wright_%22Buffalo_Bill%22_%281983_NBC_press_photo%29_%28cropped%29.jpg",
+   "alt_src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Max_Wright_%22Buffalo_Bill%22_%281983_NBC_press_photo%29_%28cropped%29.jpg/500px-Max_Wright_%22Buffalo_Bill%22_%281983_NBC_press_photo%29_%28cropped%29.jpg",
+   "alt2": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Max_Wright_%22Buffalo_Bill%22_%281983_NBC_press_photo%29_%28cropped%29.jpg",
    "w": 500,
    "h": 544,
    "titel": "Max Wright (Willie Tanner) 1983 in einem NBC-Pressefoto zu „Buffalo Bill“",
    "urheber": "NBC Television",
    "lizenz": "Gemeinfrei (Public domain)",
-   "lizenz_url": "",
    "seite": "https://commons.wikimedia.org/wiki/File:Max_Wright_%22Buffalo_Bill%22_%281983_NBC_press_photo%29_%28cropped%29.jpg"
   },
   "josh_blake": {
    "id": "josh_blake",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Josh_Blake.jpg/500px-Josh_Blake.jpg",
-   "alt_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Josh_Blake.jpg/500px-Josh_Blake.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Josh_Blake.jpg/500px-Josh_Blake.jpg",
+   "alt_src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Josh_Blake.jpg/500px-Josh_Blake.jpg",
+   "alt2": "https://upload.wikimedia.org/wikipedia/commons/7/76/Josh_Blake.jpg",
    "w": 500,
    "h": 762,
    "titel": "Josh Blake (Jake Ochmonek) 1986",
    "urheber": "unbekannt",
    "lizenz": "Gemeinfrei (Public domain) laut Commons",
-   "lizenz_url": "",
    "seite": "https://commons.wikimedia.org/wiki/File:Josh_Blake.jpg"
   },
   "anne_meara_1975": {
    "id": "anne_meara_1975",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Anne_Meara_1975.JPG/500px-Anne_Meara_1975.JPG",
-   "alt_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Anne_Meara_1975.JPG/500px-Anne_Meara_1975.JPG",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Anne_Meara_1975.JPG/500px-Anne_Meara_1975.JPG",
+   "alt_src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Anne_Meara_1975.JPG/500px-Anne_Meara_1975.JPG",
+   "alt2": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Anne_Meara_1975.JPG",
    "w": 500,
    "h": 655,
    "titel": "Anne Meara (Dorothy) 1975",
    "urheber": "CBS Television",
    "lizenz": "Gemeinfrei (Public domain)",
-   "lizenz_url": "",
    "seite": "https://commons.wikimedia.org/wiki/File:Anne_Meara_1975.JPG"
   },
   "major_healy_bill_daily_5844956128": {
    "id": "major_healy_bill_daily_5844956128",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Major_Healy_Bill_Daily_%285844956128%29.jpg/500px-Major_Healy_Bill_Daily_%285844956128%29.jpg",
-   "alt_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Major_Healy_Bill_Daily_%285844956128%29.jpg/500px-Major_Healy_Bill_Daily_%285844956128%29.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Major_Healy_Bill_Daily_%285844956128%29.jpg/500px-Major_Healy_Bill_Daily_%285844956128%29.jpg",
+   "alt_src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Major_Healy_Bill_Daily_%285844956128%29.jpg/500px-Major_Healy_Bill_Daily_%285844956128%29.jpg",
    "w": 500,
    "h": 750,
    "titel": "Bill Daily (Dr. Larry Dykstra) 2011",
@@ -2025,8 +2238,9 @@
   },
   "paul_dooley": {
    "id": "paul_dooley",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Paul_Dooley.png/500px-Paul_Dooley.png",
-   "alt_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Paul_Dooley.png/500px-Paul_Dooley.png",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Paul_Dooley.png/500px-Paul_Dooley.png",
+   "alt_src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Paul_Dooley.png/500px-Paul_Dooley.png",
+   "alt2": "https://upload.wikimedia.org/wikipedia/commons/3/38/Paul_Dooley.png",
    "w": 500,
    "h": 758,
    "titel": "Paul Dooley (Whizzer) 2010",
@@ -2037,8 +2251,8 @@
   },
   "martin_sheen": {
    "id": "martin_sheen",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Martin_sheen.jpg/500px-Martin_sheen.jpg",
-   "alt_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Martin_sheen.jpg/500px-Martin_sheen.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Martin_sheen.jpg/500px-Martin_sheen.jpg",
+   "alt_src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Martin_sheen.jpg/500px-Martin_sheen.jpg",
    "w": 500,
    "h": 306,
    "titel": "Martin Sheen, Hauptdarsteller in „Project: ALF“ (Foto 2007)",
@@ -2050,7 +2264,6 @@
   "ed_mcmahon_1990": {
    "id": "ed_mcmahon_1990",
    "src": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Ed_mcmahon_1990.jpg",
-   "alt_src": null,
    "w": 307,
    "h": 422,
    "titel": "Ed McMahon, Sidekick in „ALF's Hit Talk Show“ (Foto 1990)",
@@ -2061,8 +2274,8 @@
   },
   "moviepark-tor": {
    "id": "moviepark-tor",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Moviepark-Tor.jpg/500px-Moviepark-Tor.jpg",
-   "alt_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Moviepark-Tor.jpg/500px-Moviepark-Tor.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Moviepark-Tor.jpg/500px-Moviepark-Tor.jpg",
+   "alt_src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Moviepark-Tor.jpg/500px-Moviepark-Tor.jpg",
    "w": 500,
    "h": 375,
    "titel": "Eingangstor des Movie Park Germany in Bottrop (2005), wo ALF 1996–2004 in einer Fahrt auftrat",
@@ -2073,14 +2286,13 @@
   },
   "alf_mit_schwimmbad": {
    "id": "alf_mit_schwimmbad",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/ALF_mit_schwimmbad.jpg/500px-ALF_mit_schwimmbad.jpg",
-   "alt_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/ALF_mit_schwimmbad.jpg/500px-ALF_mit_schwimmbad.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/ALF_mit_schwimmbad.jpg/500px-ALF_mit_schwimmbad.jpg",
+   "alt_src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/ALF_mit_schwimmbad.jpg/500px-ALF_mit_schwimmbad.jpg",
    "w": 500,
    "h": 375,
    "titel": "Der Moselort Alf mit Schwimmbad (2006) – berühmt für geklaute Ortsschilder",
    "urheber": "Joerg Hammes (Fockel007, de.wikipedia)",
    "lizenz": "Gemeinfrei (Public domain)",
-   "lizenz_url": "",
    "seite": "https://commons.wikimedia.org/wiki/File:ALF_mit_schwimmbad.jpg"
   }
  },

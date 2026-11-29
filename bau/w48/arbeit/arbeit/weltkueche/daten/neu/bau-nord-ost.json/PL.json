@@ -1,0 +1,549 @@
+{
+ "land": "Polen",
+ "iso2": "PL",
+ "referenz": {
+  "name_des_gerichts": "Pierogi (gefüllte Teigtaschen)",
+  "schon_vorhanden": true,
+  "warum": "Polen hat kein amtliches Nationalgericht. Pierogi sind im In- und Ausland das bekannteste polnische Gericht und werden in Listen polnischer Nationalgerichte zusammen mit Bigos und dem Schweineschnitzel (kotlet schabowy) genannt. Ehrlich: Bigos gilt wegen ‚Pan Tadeusz‘ oft als das ‚literarische‘ Nationalgericht, und das Kotelett ist das, was am häufigsten auf den Sonntagstisch kommt – beide sind hier dabei.",
+  "quelle": "https://en.wikipedia.org/wiki/National_dish ; https://en.wikipedia.org/wiki/Pierogi ; https://en.wikipedia.org/wiki/Polish_cuisine"
+ },
+ "korrekturen": [],
+ "weltberuehmt_vorhandene": [
+  {
+   "gericht": "Pierogi (gefüllte Teigtaschen)",
+   "grund": "Unter dem Namen ‚Pierogi‘ in Nordamerika und Europa auch außerhalb polnischer Gemeinden verbreitet, bis ins Tiefkühlregal normaler Supermärkte."
+  }
+ ],
+ "neue_gerichte": [
+  {
+   "name": "Polnisches Schweineschnitzel",
+   "original": "Kotlet schabowy",
+   "kurz": "Paniertes Schweinekotelett aus dem Rücken, in Schmalz goldbraun gebraten, mit Dillkartoffeln und Gurkensalat in Sauerrahm – Polens Sonntagsessen Nummer eins.",
+   "herkunft": "Panierte Koteletts kamen im 19. Jahrhundert aus der mitteleuropäischen Küche (Wiener Schnitzel, Mailänder Kotelett) nach Polen. Rezepte für Koteletts wie den schabowy stehen 1860 im berühmten Kochbuch ‚365 obiadów za pięć złotych‘ von Lucyna Ćwierczakiewiczowa, im Kochbuch von Wojciech Wielądek von 1786 fehlen sie noch. Nach dem Zweiten Weltkrieg wurde das Kotelett zum Standardgericht von Familien und Milchbars und steht heute in Listen polnischer Nationalgerichte.",
+   "urrezept": "Scheiben vom Schweinerücken, teils mit Knochen, werden flach geklopft, gesalzen, in Mehl, Ei und Semmelbröseln gewendet und in Schmalz oder Butter gebraten.",
+   "heute": "Dazu gibt es Salzkartoffeln mit Dill und Butter, mizeria (Gurkensalat mit Sauerrahm) oder gebratenes Weißkraut (kapusta zasmażana).",
+   "echt_tipps": [
+    "Rücken (schab) verwenden, nicht Schnitzelfleisch aus der Keule",
+    "Dünn klopfen, aber nicht so dünn wie ein Wiener Schnitzel",
+    "In Schmalz braten – das gibt den typischen Geschmack",
+    "Mizeria mit Dill und Sauerrahm gehört dazu"
+   ],
+   "beruehmte_versionen": [
+    {
+     "wer": "Lucyna Ćwierczakiewiczowa",
+     "was": "Ihr Kochbuch ‚365 obiadów za pięć złotych‘ (1860) gilt als früher gedruckter Beleg für das Kotelett."
+    }
+   ],
+   "zutaten": [
+    {
+     "menge": 4,
+     "einheit": "Scheiben",
+     "zutat": "Schweinerücken ohne Knochen (je ca. 150 g)"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "Salz"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "TL",
+     "zutat": "schwarzer Pfeffer"
+    },
+    {
+     "menge": 50,
+     "einheit": "g",
+     "zutat": "Mehl"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stück",
+     "zutat": "Eier"
+    },
+    {
+     "menge": 100,
+     "einheit": "g",
+     "zutat": "Semmelbrösel"
+    },
+    {
+     "menge": 80,
+     "einheit": "g",
+     "zutat": "Schweineschmalz"
+    },
+    {
+     "menge": 800,
+     "einheit": "g",
+     "zutat": "Kartoffeln"
+    },
+    {
+     "menge": 1,
+     "einheit": "Bund",
+     "zutat": "Dill"
+    },
+    {
+     "menge": 20,
+     "einheit": "g",
+     "zutat": "Butter"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stück",
+     "zutat": "Salatgurken"
+    },
+    {
+     "menge": 150,
+     "einheit": "g",
+     "zutat": "Sauerrahm"
+    }
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Das Fleisch zwischen Frischhaltefolie auf etwa 8 mm klopfen und mit Salz und Pfeffer würzen.",
+    "Für die mizeria die Gurken in dünne Scheiben hobeln, leicht salzen, 10 Minuten ziehen lassen, ausdrücken und mit Sauerrahm und etwas Dill mischen.",
+    "Kartoffeln schälen und in Salzwasser gar kochen.",
+    "Das Fleisch in Mehl, verquirltem Ei und Semmelbröseln wenden.",
+    "Schmalz in einer großen Pfanne erhitzen und die Koteletts je Seite 4–5 Minuten goldbraun braten.",
+    "Kartoffeln mit Butter und Dill schwenken und alles zusammen servieren."
+   ],
+   "zeit_min": 45,
+   "schwierigkeit": "leicht",
+   "quellen": [
+    {
+     "titel": "Wikipedia (en): Kotlet schabowy",
+     "url": "https://en.wikipedia.org/wiki/Kotlet_schabowy"
+    },
+    {
+     "titel": "Wikipedia (en): Lucyna Ćwierczakiewiczowa",
+     "url": "https://en.wikipedia.org/wiki/Lucyna_Ćwierczakiewiczowa"
+    }
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "Panierte Schnitzel kennt man überall, die polnische Form ist aber vor allem in Polen und bei Auswanderern bekannt."
+  },
+  {
+   "name": "Saure Mehlsuppe",
+   "original": "Żurek",
+   "kurz": "Säuerliche Suppe aus vergorenem Roggenmehl mit weißer Wurst, Ei und Majoran – zu Ostern oft im ausgehöhlten Brot serviert.",
+   "herkunft": "Żurek ist eine der ältesten polnischen Suppen; ihre Grundlage ist ein selbst angesetzter Sauerteig aus Roggenmehl und Wasser (zakwas). Er gehört zum Osterfrühstück, ist aber auch das ganze Jahr über ein Alltagsgericht. In manchen Gegenden heißt eine ähnliche Suppe aus Weizenmehl ‚barszcz biały‘ (weißer Borschtsch).",
+   "urrezept": "Roggenmehl wird mit Wasser, Knoblauch und Brotrinde einige Tage zum Gären angesetzt; der säuerliche Ansatz wird in einer Brühe aus Wurzelgemüse und Räucherfleisch gekocht und mit weißer Wurst, Majoran und Ei serviert.",
+   "heute": "Den Ansatz gibt es in Polen fertig in Flaschen. In Lokalen wird die Suppe gern im ausgehöhlten Brotlaib serviert, manchmal mit Meerrettich oder Kartoffeln.",
+   "echt_tipps": [
+    "Den Sauerteig 4–5 Tage vorher ansetzen oder fertigen żurek-Ansatz kaufen",
+    "Weiße polnische Wurst (biała kiełbasa) mitkochen",
+    "Majoran ist das wichtigste Gewürz",
+    "Mit halbiertem hart gekochtem Ei servieren"
+   ],
+   "beruehmte_versionen": [],
+   "zutaten": [
+    {
+     "menge": 500,
+     "einheit": "ml",
+     "zutat": "Żurek-Sauerteigansatz (fertig oder selbst angesetzt aus Roggenmehl und Wasser)"
+    },
+    {
+     "menge": 1.2,
+     "einheit": "l",
+     "zutat": "Wasser"
+    },
+    {
+     "menge": 400,
+     "einheit": "g",
+     "zutat": "weiße Wurst (biała kiełbasa)"
+    },
+    {
+     "menge": 150,
+     "einheit": "g",
+     "zutat": "Räucherspeck"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stück",
+     "zutat": "Möhre"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stück",
+     "zutat": "Petersilienwurzel"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stück",
+     "zutat": "Zwiebel"
+    },
+    {
+     "menge": 3,
+     "einheit": "Zehe",
+     "zutat": "Knoblauch"
+    },
+    {
+     "menge": 2,
+     "einheit": "TL",
+     "zutat": "getrockneter Majoran"
+    },
+    {
+     "menge": 100,
+     "einheit": "ml",
+     "zutat": "Sahne"
+    },
+    {
+     "menge": 4,
+     "einheit": "Stück",
+     "zutat": "Eier"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "Salz"
+    }
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Wasser mit Speck, Möhre, Petersilienwurzel und Zwiebel aufkochen und 30 Minuten köcheln lassen.",
+    "Die weiße Wurst zugeben und 15 Minuten leise ziehen lassen, dann herausnehmen und in Scheiben schneiden.",
+    "Gemüse und Speck herausnehmen; Speck klein schneiden und zurückgeben.",
+    "Den Sauerteigansatz gut aufschütteln und unter Rühren in die Brühe gießen, 10 Minuten köcheln lassen.",
+    "Zerdrückten Knoblauch, Majoran und Sahne einrühren, mit Salz abschmecken und die Wurst zurück in die Suppe geben.",
+    "Eier hart kochen, halbieren und in die Teller legen; die heiße Suppe darübergießen."
+   ],
+   "zeit_min": 75,
+   "schwierigkeit": "mittel",
+   "quellen": [
+    {
+     "titel": "Wikipedia (en): Żurek",
+     "url": "https://en.wikipedia.org/wiki/Żurek"
+    },
+    {
+     "titel": "Wikipedia (en): Polish cuisine",
+     "url": "https://en.wikipedia.org/wiki/Polish_cuisine"
+    }
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "Vor allem in Polen und bei polnischen Gemeinden im Ausland bekannt."
+  },
+  {
+   "name": "Polnische Kohlrouladen",
+   "original": "Gołąbki",
+   "kurz": "Weißkohlblätter, gefüllt mit Hackfleisch und Reis oder Graupen, in Tomatensoße geschmort – das Wort bedeutet ‚Täubchen‘.",
+   "herkunft": "Gefüllte Kohlblätter sind von der Türkei bis Skandinavien verbreitet; in Polen sind Gołąbki ein Alltags- und Festessen, auch bei Hochzeiten. Der Name ‚Täubchen‘ wird meist auf die Form zurückgeführt. Traditionell füllte man sie mit Graupen oder Buchweizengrütze, heute meist mit Reis und Schweinehack.",
+   "urrezept": "Blanchierte Weißkohlblätter werden mit einer Mischung aus Hackfleisch, gekochtem Reis oder Grütze und Zwiebel gefüllt, eingerollt und in Brühe oder Tomatensoße geschmort.",
+   "heute": "Meist mit Tomatensoße oder Pilzsoße und Kartoffeln serviert; am nächsten Tag aufgewärmt schmecken sie vielen noch besser.",
+   "echt_tipps": [
+    "Den Strunk großzügig herausschneiden und den ganzen Kohlkopf kurz kochen, dann lösen sich die Blätter leicht",
+    "Die dicke Mittelrippe flach schneiden",
+    "Den Topfboden mit Kohlresten auslegen, damit nichts anbrennt",
+    "Lange und leise schmoren"
+   ],
+   "beruehmte_versionen": [],
+   "zutaten": [
+    {
+     "menge": 1,
+     "einheit": "Stück",
+     "zutat": "Weißkohl (ca. 1,5 kg)"
+    },
+    {
+     "menge": 500,
+     "einheit": "g",
+     "zutat": "Schweinehack"
+    },
+    {
+     "menge": 150,
+     "einheit": "g",
+     "zutat": "Reis"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stück",
+     "zutat": "Zwiebel"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stück",
+     "zutat": "Ei"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "Salz"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "TL",
+     "zutat": "schwarzer Pfeffer"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "getrockneter Majoran"
+    },
+    {
+     "menge": 500,
+     "einheit": "ml",
+     "zutat": "Brühe"
+    },
+    {
+     "menge": 400,
+     "einheit": "g",
+     "zutat": "passierte Tomaten"
+    },
+    {
+     "menge": 2,
+     "einheit": "EL",
+     "zutat": "Tomatenmark"
+    },
+    {
+     "menge": 100,
+     "einheit": "g",
+     "zutat": "Sauerrahm"
+    }
+   ],
+   "portionen": 6,
+   "schritte": [
+    "Den Strunk aus dem Kohl schneiden, den ganzen Kopf in kochendes Salzwasser legen und die äußeren Blätter nach und nach ablösen, sobald sie weich sind.",
+    "Reis halb gar kochen und abkühlen lassen; Zwiebel würfeln und glasig dünsten.",
+    "Hackfleisch, Reis, Zwiebel, Ei, Salz, Pfeffer und Majoran verkneten.",
+    "Die Mittelrippen flach schneiden, je 2 EL Füllung auf ein Blatt geben, Seiten einschlagen und fest aufrollen.",
+    "Einen Topf mit Kohlresten auslegen, die Rouladen dicht hineinlegen, mit Brühe übergießen und zugedeckt 1 Stunde leise schmoren.",
+    "Passierte Tomaten und Tomatenmark zugeben, weitere 20 Minuten schmoren und mit Sauerrahm verfeinern."
+   ],
+   "zeit_min": 120,
+   "schwierigkeit": "mittel",
+   "quellen": [
+    {
+     "titel": "Wikipedia (en): Cabbage roll",
+     "url": "https://en.wikipedia.org/wiki/Cabbage_roll"
+    },
+    {
+     "titel": "Wikipedia (pl): Gołąbki",
+     "url": "https://pl.wikipedia.org/wiki/Gołąbki"
+    }
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "Kohlrouladen sind weit verbreitet, die polnischen Gołąbki aber vor allem in Mittel- und Osteuropa und Nordamerika bekannt."
+  },
+  {
+   "name": "Polnische Hühnersuppe",
+   "original": "Rosół",
+   "kurz": "Klare, goldene Brühe aus Huhn und Rind mit Wurzelgemüse, dazu feine Fadennudeln – in Polen das Sonntagsessen schlechthin.",
+   "herkunft": "Rosół ist in Polen seit Jahrhunderten die Suppe für Sonntage, Hochzeiten und Krankentage. Der Name bezeichnete ursprünglich gepökeltes Fleisch (von ‚sól‘, Salz), aus dem man die Brühe kochte. Typisch ist das lange, leise Köcheln, damit die Brühe ganz klar bleibt, und die Einlage aus sehr dünnen Fadennudeln.",
+   "urrezept": "Suppenhuhn und Rindfleisch werden mit Möhren, Petersilienwurzel, Sellerie, Lauch, einer angerösteten Zwiebel, Piment und Lorbeer stundenlang knapp unter dem Siedepunkt gegart.",
+   "heute": "Serviert mit Fadennudeln, Möhrenscheiben und frischer Petersilie; aus Resten wird am Montag oft Tomatensuppe (pomidorowa) gekocht.",
+   "echt_tipps": [
+    "Nie sprudelnd kochen – nur leise ziehen lassen, dann bleibt die Brühe klar",
+    "Die Zwiebelhälfte ohne Fett in der Pfanne schwarz anrösten, das gibt Farbe",
+    "Das Gemüse erst nach der ersten Stunde zugeben",
+    "Mit sehr dünnen Fadennudeln servieren"
+   ],
+   "beruehmte_versionen": [],
+   "zutaten": [
+    {
+     "menge": 1,
+     "einheit": "Stück",
+     "zutat": "Suppenhuhn (ca. 1,5 kg)"
+    },
+    {
+     "menge": 300,
+     "einheit": "g",
+     "zutat": "Rinderbrust oder Beinscheibe"
+    },
+    {
+     "menge": 3,
+     "einheit": "l",
+     "zutat": "kaltes Wasser"
+    },
+    {
+     "menge": 3,
+     "einheit": "Stück",
+     "zutat": "Möhren"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stück",
+     "zutat": "Petersilienwurzel"
+    },
+    {
+     "menge": 150,
+     "einheit": "g",
+     "zutat": "Knollensellerie"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stange",
+     "zutat": "Lauch"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stück",
+     "zutat": "Zwiebel"
+    },
+    {
+     "menge": 4,
+     "einheit": "Stück",
+     "zutat": "Pimentkörner"
+    },
+    {
+     "menge": 2,
+     "einheit": "Blatt",
+     "zutat": "Lorbeer"
+    },
+    {
+     "menge": 2,
+     "einheit": "TL",
+     "zutat": "Salz"
+    },
+    {
+     "menge": 250,
+     "einheit": "g",
+     "zutat": "Fadennudeln"
+    },
+    {
+     "menge": 1,
+     "einheit": "Bund",
+     "zutat": "Petersilie"
+    }
+   ],
+   "portionen": 6,
+   "schritte": [
+    "Huhn und Rindfleisch mit kaltem Wasser aufsetzen, langsam erhitzen und den Schaum sorgfältig abschöpfen.",
+    "Die halbierte Zwiebel ohne Fett in einer Pfanne an der Schnittfläche dunkel rösten.",
+    "Nach 1 Stunde Gemüse, Zwiebel, Piment, Lorbeer und Salz zugeben.",
+    "Weitere 1 ½–2 Stunden knapp unter dem Siedepunkt ziehen lassen.",
+    "Die Brühe durch ein Sieb gießen, die Möhren in Scheiben schneiden, das Fleisch zerpflücken.",
+    "Die Nudeln getrennt kochen, in Teller geben, mit heißer Brühe, Möhren und Petersilie servieren."
+   ],
+   "zeit_min": 200,
+   "schwierigkeit": "leicht",
+   "quellen": [
+    {
+     "titel": "Wikipedia (en): Rosół",
+     "url": "https://en.wikipedia.org/wiki/Rosół"
+    },
+    {
+     "titel": "Wikipedia (en): Polish cuisine",
+     "url": "https://en.wikipedia.org/wiki/Polish_cuisine"
+    }
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "Hühnersuppe gibt es überall, der polnische Rosół ist außerhalb Polens wenig bekannt."
+  },
+  {
+   "name": "Rote-Bete-Suppe mit Pilzöhrchen",
+   "original": "Barszcz czerwony z uszkami",
+   "kurz": "Klare, rubinrote und säuerliche Rote-Bete-Brühe mit winzigen Teigtaschen voller Waldpilze – die Suppe des polnischen Heiligabends.",
+   "herkunft": "Anders als der ukrainische Borschtsch mit Gemüse und Fleisch ist der polnische barszcz czerwony eine klare Brühe, die mit vergorenem Rote-Bete-Saft (zakwas buraczany) gesäuert wird. Zum Heiligabend (Wigilia), an dem traditionell kein Fleisch gegessen wird, gehört er mit uszka – ‚Öhrchen‘ aus Nudelteig mit getrockneten Waldpilzen – zu den zwölf Gerichten des Abendessens.",
+   "urrezept": "Eine Gemüse- und Pilzbrühe wird mit vergorener Roter Bete gesäuert, mit Knoblauch, Majoran, Salz und etwas Zucker abgeschmeckt und klar serviert, zusammen mit kleinen gefüllten Teigtaschen.",
+   "heute": "Außer zu Weihnachten trinkt man barszcz auch aus der Tasse, etwa mit einer Krokette (krokiet) oder einer Pastete.",
+   "echt_tipps": [
+    "Die Suppe muss klar sein – nicht pürieren",
+    "Mit Zitronensaft oder Rote-Bete-Sauerteig säuern, nach Geschmack mit Zucker ausgleichen",
+    "Getrocknete Steinpilze geben der Brühe und der Füllung die Tiefe",
+    "Nach dem Säuern nicht mehr kochen, sonst verliert die Suppe die Farbe"
+   ],
+   "beruehmte_versionen": [],
+   "zutaten": [
+    {
+     "menge": 1,
+     "einheit": "kg",
+     "zutat": "Rote Bete"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stück",
+     "zutat": "Möhre"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stück",
+     "zutat": "Petersilienwurzel"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stück",
+     "zutat": "Zwiebel"
+    },
+    {
+     "menge": 30,
+     "einheit": "g",
+     "zutat": "getrocknete Steinpilze"
+    },
+    {
+     "menge": 2,
+     "einheit": "l",
+     "zutat": "Wasser"
+    },
+    {
+     "menge": 3,
+     "einheit": "Zehe",
+     "zutat": "Knoblauch"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "getrockneter Majoran"
+    },
+    {
+     "menge": 2,
+     "einheit": "EL",
+     "zutat": "Zitronensaft"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "Zucker"
+    },
+    {
+     "menge": 2,
+     "einheit": "TL",
+     "zutat": "Salz"
+    },
+    {
+     "menge": 200,
+     "einheit": "g",
+     "zutat": "Mehl"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stück",
+     "zutat": "Ei"
+    },
+    {
+     "menge": 80,
+     "einheit": "ml",
+     "zutat": "warmes Wasser (für den Teig)"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stück",
+     "zutat": "kleine Zwiebel (für die Füllung)"
+    },
+    {
+     "menge": 20,
+     "einheit": "g",
+     "zutat": "Butter"
+    }
+   ],
+   "portionen": 6,
+   "schritte": [
+    "Die Pilze in 300 ml heißem Wasser 1 Stunde einweichen, dann herausnehmen und fein hacken; das Einweichwasser aufheben.",
+    "Rote Bete schälen und in Scheiben schneiden, mit Möhre, Petersilienwurzel, Zwiebel, dem Pilzwasser und dem Wasser 1 Stunde leise köcheln lassen.",
+    "Für die Füllung die kleine Zwiebel fein hacken, in Butter dünsten, mit den gehackten Pilzen mischen und salzen.",
+    "Mehl, Ei und warmes Wasser zu einem glatten Teig kneten, dünn ausrollen, in 4-cm-Quadrate schneiden, je etwas Füllung daraufgeben, zu Dreiecken falten und die Ecken zu ‚Öhrchen‘ zusammendrücken.",
+    "Die Öhrchen in Salzwasser kochen, bis sie aufschwimmen, und 2 Minuten ziehen lassen.",
+    "Die Brühe durch ein Sieb gießen, mit Knoblauch, Majoran, Zitronensaft, Zucker und Salz abschmecken, nur noch erhitzen und mit den Öhrchen servieren."
+   ],
+   "zeit_min": 150,
+   "schwierigkeit": "anspruchsvoll",
+   "quellen": [
+    {
+     "titel": "Wikipedia (en): Borscht",
+     "url": "https://en.wikipedia.org/wiki/Borscht"
+    },
+    {
+     "titel": "Wikipedia (en): Uszka",
+     "url": "https://en.wikipedia.org/wiki/Uszka"
+    }
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "Borschtsch als Familie ist weltbekannt, die polnische klare Form mit Uszka aber vor allem in Polen."
+  }
+ ]
+}

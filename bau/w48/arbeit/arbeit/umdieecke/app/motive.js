@@ -67,7 +67,7 @@
     '<path class="strich" d="M30 132h100v-110" stroke-dasharray="2 8" opacity=".6"/>' +
     '<path class="strich" d="M30 132C70 120 98 102 128 48" stroke-width="4"/><path class="strich" d="M114 52l15-6 3 16" stroke-width="4"/>' +
     '<circle class="fuell" cx="30" cy="132" r="7"/><circle class="strich" cx="30" cy="132" r="7"/>' +
-    '<path class="strich" d="M58 34v-14M52 20h12M58 20c0-6 6-6 6-2"/><path class="strich" d="M58 34v90" opacity=".35"/>' +
+    '<path class="strich" d="M66 124v-10M58 114a8 10 0 0 1 16 0zM60 104a6 8 0 0 1 12 0" opacity=".55"/>' +
     '</svg>';
   var KLECKSE = ['M12 32c0-13 9-22 22-21s19 9 18 21-10 21-22 21S12 45 12 32z', 'M10 30c2-12 14-20 26-18s18 12 16 23-12 19-24 18S8 42 10 30z', 'M13 34c-2-12 7-22 19-23s21 7 21 19-8 22-20 22-18-6-20-18z'];
   window.MOTIV = function (key, extraKlasse, titel) {

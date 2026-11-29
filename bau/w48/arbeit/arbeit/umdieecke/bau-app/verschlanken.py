@@ -47,26 +47,26 @@ TITEL_ERSATZ = [('Das MacGyver-Prinzip', 'Das Prinzip „aus dem, was da ist“'
 
 # Zeichnungen: Schlüsselwörter -> Motiv (Reihenfolge = Vorrang)
 MOTIVE = [
+    ('pille', r'tablette|ibuprofen|paracetamol|medikament|generik|wirkstoff|apothek|schmerzmittel'), ('drucker', r'drucker|tinte|toner'),
     ('stern', r'stern|plätzchen|platzchen|lebkuchen|advent'), ('kerze', r'kerze|kranz|lichterkette'),
     ('geschenk', r'geschenk|verpack|schleife'), ('baum', r'tanne|weihnachtsbaum|christbaum'),
-    ('tasse', r'kaffee|latte|espresso|cappuccino|frapp|chai|tee\b|kakao|schokolade|glühwein|gluehwein|punsch'),
-    ('eis', r'\beis\b|eiscreme|milcheis|frozen|kugel'), ('waffel', r'waffel'), ('burger', r'burger|muffin'),
-    ('pommes', r'pommes|kartoffel|hash'), ('pizza', r'pizza|tortilla|fladen|wrap'), ('popcorn', r'popcorn'),
-    ('keks', r'cookie|keks'), ('ei', r'\bei\b|eier|eischnee'), ('zitrone', r'zitron|limo|säure|saure'),
-    ('glas', r'wasser|mineral|sprudel|flasche|shake|sirup|glas|mayo'), ('topf', r'topf|suppe|brühe|nudel|reis|koch'),
+    ('burger', r'burger|muffin'), ('waffel', r'waffel'), ('pommes', r'pommes|kartoffel|hash'),
+    ('pizza', r'pizza|tortilla|fladen|wrap'), ('popcorn', r'popcorn'), ('keks', r'cookie|keks'),
+    ('tasse', r'kaffee|latte|espresso|cappuccino|frapp|chai|\btee\b|kakao|schokolade|glühwein|gluehwein|punsch'),
+    ('eis', r'\beis\b|eiscreme|milcheis|frozen|speiseeis'), ('ei', r'\bei\b|eier|eischnee'), ('zitrone', r'zitron|limo'),
+    ('glas', r'wasser|mineral|sprudel|flasche|shake|sirup|glas|mayo'), ('topf', r'topf|suppe|brühe|nudel|\breis\b|kochen'),
     ('pfanne', r'pfanne|pancake|pfannkuchen|toast|gyros'),
-    ('pille', r'tablette|ibuprofen|medikament|generik|wirkstoff|apothek'), ('tropfen', r'reinig|putz|spül|kalk|entkalk|seife|waschmittel|fleck'),
-    ('drucker', r'drucker|tinte|toner'), ('schere', r'schere|messer|schneid|schärf'),
+    ('tropfen', r'reinig|putz|spül|kalk|entkalk|seife|waschmittel|fleck'), ('schere', r'schere|messer|schneid|schärf'),
     ('klammer', r'klammer|klemme|kabelhalter|büro'), ('silber', r'silber|alufolie|glanz'),
-    ('kabel', r'kabel|usb|ladegerät|netzteil|stecker'), ('akku', r'akku|batterie|powerbank|zitronenbatterie'),
+    ('kabel', r'kabel|usb|ladegerät|netzteil|stecker'), ('akku', r'akku|batterie|powerbank'),
     ('sonne', r'balkon|solar|sonne'), ('blitz', r'strom|watt|stromausfall|steckdose'),
     ('werkzeug', r'reparatur|reparier|schraub|kleber|kleben|flick'),
     ('kolben', r'experiment|chemie|zahnpasta|reaktion|vulkan'), ('kristall', r'kristall|salz'),
     ('magnet', r'magnet|kompass'), ('licht', r'licht|leucht|lampe|glüh'),
-    ('handy', r'handy|sim|tarif|app\b|apps|smartphone|nummer|anruf'), ('schloss', r'privat|daten|passwort|tracking|vpn|sperr'),
+    ('handy', r'handy|sim|tarif|\bapp\b|apps|smartphone|nummer|anruf'), ('schloss', r'privat|daten|passwort|tracking|vpn|sperr'),
     ('muenze', r'abo|münze|guthaben|geld|preis|rabatt|gutschein|spiel'), ('lupe', r'cookie|kleingedruck|vertrag|kündig|kundig|banner'),
     ('kocher', r'wasserkocher|thermos|mikrowelle|toaster|heißluft|heissluft|bügeleisen|reiskocher|spülmaschine|grill'),
-    ('rakete', r'apollo|raumfahrt|weltraum|mond'), ('kompass', r'not\b|gefängnis|krieg|mangel|ersatz'),
+    ('rakete', r'apollo|raumfahrt|weltraum|mond'), ('kompass', r'\bnot\b|gefängnis|krieg|mangel|ersatz'),
 ]
 MOTIVE = [(m, re.compile(rx, re.I)) for m, rx in MOTIVE]
 
