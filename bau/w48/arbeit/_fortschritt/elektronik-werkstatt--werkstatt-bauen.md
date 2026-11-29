@@ -31,3 +31,6 @@ Ordner App: arbeit/elektronik/app/  · Bau-Skripte: arbeit/elektronik/bau/ (nich
 - Fixes: CSS .ring traf auch Widerstands-Ringe (jetzt svg.ring); unsichtbares „Sicherung defekt“-Schild fing Tipps auf Ω ab (pointer-events none für .glow/.pk/.sich/text); Multimeter hochkant kleiner (31vh)
 - Nächster: Fallback-dispatch-Zähler im Löser, test-ansichten.cjs (3 Viewports, Bilder, Tippflächen), Assistent alle Bäume, offline
 - bau/test-ansichten.cjs (3 Viewports x 16 Seiten, Von-null-Quiz, Assistent 7 Bäume/90 Knoten, Offline). Fixes: .chip bricht um (Fall-Seite lief 101px über), Speichern sofort bei pagehide/visibilitychange, Löser ohne Notklicks
+- Fixes: [hidden] versteckt jetzt wirklich (Zurück-Pfeil auf Startseite), Multimeter quer an Höhe angepasst, Werkstattname in Fall-Daten neutralisiert (bau/daten_bauen.py NEUTRAL + dienste_de), Daten neu gebaut (OK 47)
+- Prüfbilder gesehen: Start/Ohm/Farbcode/Multimeter/Paare/Platine/Fall 428, Start+MM 926x428, Start 760x1000 – ok
+- Nächster: test-update.cjs (SW-Update-Banner), sw-liste neu, Endlauf aller Tests, Bericht
