@@ -1460,7 +1460,7 @@ const q=window.innerWidth>window.innerHeight;P.land=q;ED.headFmt=window.innerWid
 EL.app.classList.toggle('mkq',q);sh.classList.add('mkp');sh.classList.toggle('mkq',q);
 if(!((ED.tab==='spiel'||ED.tab==='orig')&&q)){if(EL.app.classList.contains('mkqkb')){releaseInputs(r=>r==='play'||r==='pad');EL.app.classList.remove('mkqkb');UI.kbRelayout=true;}}
 const nav=navEl(),tabs=sh.querySelector('.sh-tabs');
-if(!q){tabs.appendChild(nav);return false;}
+if(!q){tabs.appendChild(nav);oNavFit(tabs,tabs,nav);return false;}
 const hd=el('div','mkqh'),play=el('button','hb rb mkqplay','<span class="g-play">▶</span><span class="g-stop">■</span>'),more=el('button','hb rb mkqmore','⋯');
 play.setAttribute('aria-label','Song Start / Stopp');more.setAttribute('aria-label','Mehr: Klangerzeugung, A/B, Sichern, Zufall, Init, Hören');
 on(play,'pointerdown',e=>{e.preventDefault();ensureAudio();togglePlay();});
@@ -1469,7 +1469,7 @@ const x=sh.querySelector('.sh-x'),ub=ED.undoBtns||[],pre=o.pre,lcd=ED.lcd;
 hd.append(x,ub[0],ub[1],play,pre,tabs,nav,more);
 if(lcd){lcd.classList.add('mkql');pre.appendChild(lcd);lcd._onShow=()=>{const was=lcd.classList.contains('on');lcd.classList.add('on');if(!was)lcdFit(lcd);clearTimeout(lcd._qt);lcd._qt=setTimeout(()=>lcd.classList.remove('on'),1500);};}
 sh.insertBefore(hd,sh.firstChild);
-hd.classList.toggle('nar',sh.getBoundingClientRect().width<800);
+hd.classList.toggle('nar',sh.getBoundingClientRect().width<800);oNavFit(hd,tabs,nav);
 return true;
 }
 function morePop(anchor,i,o){
@@ -2243,7 +2243,7 @@ else if(/^n\d$/.test(id)){cls+=' oky onum';html='<span class="lg">'+id.slice(1)+
 else if(id==='tim'){cls+=' oky otim';html='<span class="lg">TIMBRE</span><b class="kb"><i class="led"></i><i class="led l2"></i><em class="sl"></em></b>';}
 else{cls+=' oky';html=oKeyEl(OLAB[id]||id,id==='arp'?'tl':'');if(id==='arp')html=html.replace('<em class="sl"></em>','<i class="led t"></i><em class="sl"></em>');}
 const node=el('div',cls,html);node.dataset.k=id;
-Object.assign(node.style,{left:Math.round(x*s)+'px',top:Math.round(y*s)+'px',width:Math.round(w*s)+'px',height:Math.round(h*s)+'px'});
+{const l=Math.round(x*s),t=Math.round(y*s);Object.assign(node.style,{left:l+'px',top:t+'px',width:(Math.round((x+w)*s)-l)+'px',height:(Math.round((y+h)*s)-t)+'px'});}
 body.appendChild(node);ui.n[id]=node;
 if(cls.includes('okn'))oKnobWire(node,id);
 else if(cls.includes('orot'))oRotWire(node,id);
@@ -2408,14 +2408,13 @@ case'mA':oMxTap(OG.sel===2?2:1);break;
 renderSoon();
 }
 function oMxTap(w){
-const sc=oSec(w,OG.pos[w]);
-if(OG.sel!==w){OG.sel=w;OG.shift=0;lcdShow('EDIT-WAHL '+w+' · '+oSecName(sc,1),oKeys().map(k=>{const d=oD(k);return d?lcdNm(d):'–';}).join(' · '));haptic('tick');return;}
-const x=oMxView(sc);if(!x)return;
-if(x==='eigene'&&mk().scale!==9){lcdShow('EIGENE','erst STIMMUNG auf „Eigene“');return;}
+const sc=oSec(w,OG.pos[w]),x=oMxView(sc);
+if(OG.sel!==w){OG.sel=w;OG.shift=0;if(!x){lcdShow('EDIT-WAHL '+w+' · '+oSecName(sc,1),oKeys().map(k=>{const d=oD(k);return d?lcdNm(d):'–';}).join(' · '));haptic('tick');return;}}
+if(!x)return;
 if(x==='baender')P.bA=sc.vb||'chl';
 viewOpen(x);
 }
-function oMxView(sc){if(!sc)return null;if(voc())return sc.vx||(sc.vdark?null:sc.x)||null;return sc.x||null;}
+function oMxView(sc){if(!sc)return null;const x=voc()?sc.vx||(sc.vdark?null:sc.x)||null:sc.x||null;return x==='eigene'&&mk().scale!==9?null:x;}
 function oNum(n){
 const i=P.i,sh=OG.shift;
 if(sh){OG.shift=0;const vc=voc(),a=OG.ui&&OG.ui.n['n'+n];
@@ -2446,6 +2445,13 @@ lcdShow('TIMBRE',OG.sync?'beide: jeder Regler stellt T1 und T2 gleich (Anzeige z
 }
 function oSoloSet(t){OG.solo=t;try{const E=AU.synth[P.i];if(E&&E.node)E.node.port.postMessage({mkSolo:t|0});}catch(e){logErr(e);}lcdShow('TIMBRE SOLO',t?'nur Timbre '+t+' klingt · TIMBRE = Solo aus':'aus · beide Timbres klingen');haptic('tick');renderSoon();}
 function oSoloOff(){if(!OG.solo)return;OG.solo=0;try{const E=AU.synth[P.i];if(E&&E.node)E.node.port.postMessage({mkSolo:0});}catch(e){}}
+function oNavFit(box,tabs,nav,again){
+if(!box||!tabs||!nav)return;
+const go=()=>{try{if(!box.isConnected)return;const br=box.getBoundingClientRect();if(!br.width){if(!again)requestAnimationFrame(()=>oNavFit(box,tabs,nav,1));return;}
+const over=()=>[...tabs.querySelectorAll('.tab')].some(t=>t.scrollWidth>t.clientWidth+.5||t.getBoundingClientRect().right>br.right+.5);
+if(!over())return;for(const a of nav.querySelectorAll('.mkar'))a.style.display='none';if(!over())return;for(const t of tabs.querySelectorAll('.tab'))t.style.fontSize='10px';if(over())nav.style.display='none';}catch(e){}};
+if(again)go();else requestAnimationFrame(go);
+}
 function oRebuild(){if(P.pg&&P.pg.isConnected&&P.tab==='orig')build(P.pg,P.i);}
 // Anzeige
 function oDispTxt(t,ms){OG.disp=t;clearTimeout(OG.dispT);OG.dispT=setTimeout(()=>{OG.disp=null;renderSoon();},ms||1000);const n=OG.ui&&OG.ui.n.disp;if(n)segPaint(n,t);}
@@ -2492,7 +2498,7 @@ if(n.arp)oLed(n.arp,a.on?'on':'');
 const o=((S.tracks[P.i]&&S.tracks[P.i].kbOct)||4)-4;
 if(n.okd)oLed(n.okd,o<0?'on':'');if(n.oku)oLed(n.oku,o>0?'on':'');
 if(n.tim){const Ls=n.tim._ls||(n.tim._ls=n.tim.querySelectorAll('.led'));const t2=P.tim===2&&dualOn();
-oLedN(Ls[0],vc?(holdOn()?'gn':''):OG.solo===1?'on bl':OG.sync||!t2?'on':'');oLedN(Ls[1],vc?'':OG.solo===2?'on bl':OG.sync||t2?'on':'');}
+const sy=OG.sync&&dualOn();oLedN(Ls[0],vc?(holdOn()?'gn':''):OG.solo===1?'on bl':sy||!t2?'on':'');oLedN(Ls[1],vc?'':OG.solo===2?'on bl':sy||t2?'on':'');}
 for(let k=1;k<=8;k++){const b=n['n'+k];if(!b)continue;let st='';
 if(sm){st=k>a.last?'':(a.steps>>(k-1))&1?'on':'amb';}else if(!OG.shift&&oLit(k))st='on';
 oLed(b,st);
@@ -2503,7 +2509,7 @@ oTxt(sl,OG.shift?{side:'WAHL ⇄',okd:'WERT −1',oku:'WERT +1',tim:vc?'':'SOLO'
 for(const mid of['m1','m2','mA']){const m=n[mid];if(!m)continue;const w=mid==='mA'?(OG.sel===2?2:1):+mid.slice(1),sc=oSec(w,OG.pos[w]),dk=oDark(sc),act=OG.sel===w,lv=act&&OG.shift?OG.shift:1;
 const nm=(lv>1?'EB'+lv+' ':'')+(dk?'–':oSecName(sc,lv)),names=dk?['–','–','–','–','–']:oMxNames(sc,lv),x=oMxView(sc);
 const ms=m._ms||(m._ms=m.querySelector('.ms')),mz=m._mz||(m._mz=m.querySelector('.mz')),mc=m._mc||(m._mc=m.querySelectorAll('.mc'));
-oTxt(ms,(mid==='mA'?'WAHL '+w+' · ':'')+nm);oTxt(mz,act&&x?(x==='eigene'?'EIGENE ▸':x==='baender'?'16 BÄNDER ▸':'SCHRITTE ▸'):'');
+oTxt(ms,(mid==='mA'?'WAHL '+w+' · ':'')+nm);oTxt(mz,x?(x==='eigene'?'EIGENE ▸':x==='baender'?'16 BÄNDER ▸':'SCHRITTE ▸'):'');
 mc.forEach((c,k)=>oTxt(c,names[k]&&names[k]!=='–'?(OSH[names[k]]||names[k]):'–'));
 m.classList.toggle('act',act);m.classList.toggle('dim',!act);m.classList.toggle('gn',vc&&!dk);}
 if(n.prog){const p=oProgPos(),s_=snd(),nm=String(s_.name||'').replace(MK_LABEL,'').trim()||'INIT',pb=n.prog._pb||(n.prog._pb=n.prog.querySelector('.pb')),pn=n.prog._pn||(n.prog._pn=n.prog.querySelector('.pn'));

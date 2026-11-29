@@ -12,3 +12,12 @@ Erledigt:
 - 2019 Warentest: 5 von 18 stark belastet.
 - Oeko-Test 10/2026 (online 18.09.2026): 24 wasserbas. Gleitgele, 9 sehr gut; unter 4 EUR/100ml sehr gut: Preventivo (Rossmann), Waterglide Feel (Amor), Chaps Gel (Med Device); auch genannt: Joydivision Aquaglide, Amorelie Care. Verlierer: Super Rutscher Sex Max (Joydivision) ungenuegend (Formaldehydabspalter Imidazolidinyl Urea), Pjur Basic Water + Eros Aqua (Megasol) mangelhaft (Phenoxyethanol ueber Grenzwert). Preise 2,99-16,66 EUR/100ml.
 - Warentest Kondome: alt (2004: 26; spaeter 24 alle gut), keine Prüfnorm fuer Kunststoff -> kein Urteil.
+- Purple Vibes: mittl. Onlinepreis 29,99 EUR (Stand 14.08.2025), auch im Laden (Mueller).
+- App-Daten: Lovense Lush 4 (iOS-App sendete Daten u.a. an ChatGPT), Svakom-Masturbator; Rat: ohne App nutzen. We-Vibe Sync 2019 Schadstoff 5,3; We-Vibe frueher Millionenvergleich wg. App-Daten.
+- Kondomgroesse: Nennbreite = halber Umfang (ISO 4074); MY.SIZE 47-69 mm (Rossmann, dm, Apotheke); 3 Nachbargroessen probieren (AOK). Oeko-Test Kondome: 7 Kondome, Amor Wild Love Nitrosamine >10 ug/kg.
+- WHO: Osmolalitaet <1200 mOsm/kg (ideal <=380), pH vaginal ~4,5, anal 5,5-7.
+- REACH 2018/2005: DEHP, DBP, BBP, DIBP <0,1 % in weichgemachtem Material, gilt seit 07.07.2020.
+- Preise: Tenga Flip Zero ca. 120-125 EUR (Saturn), Flip Zero Electronic ca. 219 EUR; Arcwave Ion ca. 187-190 EUR (Geizhals), Ion 2 gelistet bei Galaxus; We-Vibe Chorus ca. 150-180 EUR.
+- Reinigung: dm/Apotheken Umschau: Wasser+milde Seife, gruendlich trocknen, keine Waerme, TPE poroes, kein Silikon-Gleitgel auf Sleeves, Kondom pro Person bei geteiltem Toy.
+- Reddit/Presse: Satisfyer Pro 2 (Budget-Konsens), Magic Wand, Womanizer, Lelo Sona; Tenga Flip Zero (Groesse beachten), Arcwave Voy, Tenga Egg Einstieg.
+Status: Recherche weitgehend fertig -> JSON schreiben.

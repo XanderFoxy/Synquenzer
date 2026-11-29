@@ -1,7 +1,7 @@
 # Fortschritt: Heiliger Gral – Mode individuell
 Ziel: arbeit/gral/daten/mode-individuell.json
 - [x] Bohlen-Outfits (belegt) -> notizen/mode-recherche.md
-- [ ] Sci-Fi/Avantgarde-Lederjacken
+- [x] Sci-Fi/Avantgarde-Lederjacken
 - [ ] Kunstleder/vegan
 - [ ] Wendejacken
 - [ ] Uhren < 300 €

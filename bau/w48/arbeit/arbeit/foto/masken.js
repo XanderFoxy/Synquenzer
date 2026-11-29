@@ -353,9 +353,12 @@ export function baueMaskeV2(ref, c, b, h, opts = {}) {
   let m = null; const teile = [];
   (ref.teile || []).forEach((t, i) => {
     if (t.aus) { teile.push({ i, info: { aus: true } }); return; }
-    const r = rechneTeil(c, t, t.rasterId ? opts.teilRaster?.[t.rasterId] : null);
+    let r;
+    try { r = rechneTeil(c, t, t.rasterId ? opts.teilRaster?.[t.rasterId] : null); }
+    catch (e) { if (!opts.still) throw e; r = { maske: leer(c.b, c.h), info: { leer: true, fehlt: e.code || 'fehler' } }; }
     const aus = { i, info: r.info };
-    if (r.neu && !t.rasterId && RASTER_TEILE.includes(t.quelle) && !r.info?.leer) aus.neu = r.maske;
+    // frisch gerechneter teurer Teil → Kopie zum Sichern (der Cache behält sein eigenes Feld; Worker überträgt Puffer)
+    if (r.neu && !t.rasterId && RASTER_TEILE.includes(t.quelle) && !r.info?.leer) aus.neu = { b: r.maske.b, h: r.maske.h, daten: Uint8Array.from(r.maske.daten) };
     teile.push(aus);
     const tm = r.maske, mo = t.modus || 'plus';
     if (!m) m = mo === 'minus' ? kombiniere(leer(c.b, c.h, 255), tm, 'minus') : mo === 'schnitt' ? leer(c.b, c.h) : { b: tm.b, h: tm.h, daten: Uint8Array.from(tm.daten) };
@@ -367,6 +370,12 @@ export function baueMaskeV2(ref, c, b, h, opts = {}) {
   if (ref.umkehren) m = umkehren(m);
   let anteil = 0; for (let i = 0; i < m.daten.length; i++) anteil += m.daten[i]; anteil /= 255 * m.daten.length;
   return { maske: skaliereMaske(m, b, h), teile, anteil };
+}
+
+/** Einmal bauen ohne gemerkten Kontext (Neustart, Rückgängig): Teile mit Raster kommen aus o.teile, teure Teile ohne Raster bleiben leer. */
+export function baueAusRezept(ref, o) {
+  const f = o.fuehrung, c = { schl: '_einmal', fuehrung: f, b: f.b, h: f.h, n: f.b * f.h, gesichter: o.gesichter || [], klassen: o.klassen || null, cache: new Map(), _k: {} };
+  return baueMaskeV2(ref, c, o.b, o.h, { teilRaster: o.teile || {}, still: true }).maske;
 }
 
 /** Deterministische Raster-ID einer Maskenfassung (nicht in IndexedDB: wird bei Bedarf aus den Teilen neu gebaut). */

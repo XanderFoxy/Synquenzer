@@ -373,6 +373,8 @@ const teilSchluessel = (t) => JSON.stringify([t.quelle, t.modus, t.params, t.ras
  *                   holeRaster?(id): Promise<MaskeU8>, tiefe?: KarteF32 }
  */
 export async function baueMaske(ref, ctx) {
+  // 0.9: Masken der neuen Masken-Liste (v2) rechnet masken.js – gleiches Ergebnis wie beim Bearbeiten
+  if (ref?.v === 2 && ctx.fuehrung) { const M = await import('./masken.js'); return M.baueAusRezept(ref, { b: ctx.b, h: ctx.h, fuehrung: ctx.fuehrung, gesichter: ctx.gesichter, teile: ctx.teile, klassen: ctx.klassen }); }
   const { b, h } = ctx, schluessel = JSON.stringify([b, h, ref.teile.map(teilSchluessel), ref.weich, ref.verfeinern, ref.umkehren]);
   if (CACHE.has(schluessel)) return CACHE.get(schluessel);
   let m = null;

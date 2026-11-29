@@ -26,3 +26,5 @@ Nächster Schritt: Version 0.2.4 / SCHALE v12, Prüfsummen, README, Gesamttest
 - 03:20 Version 0.2.4 (app.js VERSION, sw.js V + SCHALE atem-schale-v12), Prüfsummen neu (36 Dateien stimmen), README 0.2.4-Zeile. summ-mikro: Hinweiszeile 2 Zeilen reserviert, Pause-Text ohne „0 Züge“, Kreis zeigt „Pause“.
 - links-test.js: 162 innere Links ok, keine Fehler.
 Nächster Schritt: Schlusstests (summ-test hoch/quer, unterbrechung, Grundprüfung mit Service Worker), dann Bericht
+- 03:30 SCHLUSSTESTS: grund-sw-test (3 Größen, Schale v12 aktiv, 0.2.4, keine Fehler, kein Quer-Scroll); summ-test 26/26 hoch+quer; unterbrechung-test 19/19 hoch+quer; links 162 ok; knack-test (Offline-Klang) unverändert ok; perf 4×: Klang-Atem-Start LT 74 ms (vorher 157–168), Läufe p95 17 ms.
+- FERTIG. Geänderte Dateien: summ-mikro.js, klang-motor.js, klang.js, hypnose.js, meditation-seite.js, app.js, sw.js, README.md. Bericht abgegeben.

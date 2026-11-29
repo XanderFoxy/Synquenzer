@@ -377,14 +377,13 @@ case'mA':oMxTap(OG.sel===2?2:1);break;
 renderSoon();
 }
 function oMxTap(w){
-const sc=oSec(w,OG.pos[w]);
-if(OG.sel!==w){OG.sel=w;OG.shift=0;lcdShow('EDIT-WAHL '+w+' · '+oSecName(sc,1),oKeys().map(k=>{const d=oD(k);return d?lcdNm(d):'–';}).join(' · '));haptic('tick');return;}
-const x=oMxView(sc);if(!x)return;
-if(x==='eigene'&&mk().scale!==9){lcdShow('EIGENE','erst STIMMUNG auf „Eigene“');return;}
+const sc=oSec(w,OG.pos[w]),x=oMxView(sc);
+if(OG.sel!==w){OG.sel=w;OG.shift=0;if(!x){lcdShow('EDIT-WAHL '+w+' · '+oSecName(sc,1),oKeys().map(k=>{const d=oD(k);return d?lcdNm(d):'–';}).join(' · '));haptic('tick');return;}}
+if(!x)return;
 if(x==='baender')P.bA=sc.vb||'chl';
 viewOpen(x);
 }
-function oMxView(sc){if(!sc)return null;if(voc())return sc.vx||(sc.vdark?null:sc.x)||null;return sc.x||null;}
+function oMxView(sc){if(!sc)return null;const x=voc()?sc.vx||(sc.vdark?null:sc.x)||null:sc.x||null;return x==='eigene'&&mk().scale!==9?null:x;}
 function oNum(n){
 const i=P.i,sh=OG.shift;
 if(sh){OG.shift=0;const vc=voc(),a=OG.ui&&OG.ui.n['n'+n];
@@ -479,7 +478,7 @@ oTxt(sl,OG.shift?{side:'WAHL ⇄',okd:'WERT −1',oku:'WERT +1',tim:vc?'':'SOLO'
 for(const mid of['m1','m2','mA']){const m=n[mid];if(!m)continue;const w=mid==='mA'?(OG.sel===2?2:1):+mid.slice(1),sc=oSec(w,OG.pos[w]),dk=oDark(sc),act=OG.sel===w,lv=act&&OG.shift?OG.shift:1;
 const nm=(lv>1?'EB'+lv+' ':'')+(dk?'–':oSecName(sc,lv)),names=dk?['–','–','–','–','–']:oMxNames(sc,lv),x=oMxView(sc);
 const ms=m._ms||(m._ms=m.querySelector('.ms')),mz=m._mz||(m._mz=m.querySelector('.mz')),mc=m._mc||(m._mc=m.querySelectorAll('.mc'));
-oTxt(ms,(mid==='mA'?'WAHL '+w+' · ':'')+nm);oTxt(mz,act&&x?(x==='eigene'?'EIGENE ▸':x==='baender'?'16 BÄNDER ▸':'SCHRITTE ▸'):'');
+oTxt(ms,(mid==='mA'?'WAHL '+w+' · ':'')+nm);oTxt(mz,x?(x==='eigene'?'EIGENE ▸':x==='baender'?'16 BÄNDER ▸':'SCHRITTE ▸'):'');
 mc.forEach((c,k)=>oTxt(c,names[k]&&names[k]!=='–'?(OSH[names[k]]||names[k]):'–'));
 m.classList.toggle('act',act);m.classList.toggle('dim',!act);m.classList.toggle('gn',vc&&!dk);}
 if(n.prog){const p=oProgPos(),s_=snd(),nm=String(s_.name||'').replace(MK_LABEL,'').trim()||'INIT',pb=n.prog._pb||(n.prog._pb=n.prog.querySelector('.pb')),pn=n.prog._pn||(n.prog._pn=n.prog.querySelector('.pn'));
