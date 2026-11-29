@@ -488,45 +488,52 @@ void main(){ vec4 p = E(); vec3 c = max(p.rgb, 0.0); float ms = smoothstep(0.35,
   aus = vec4(mix(bg, c, ms), p.a); }`,
 
   // ---------------- 6) Kunstwerk (0.8): ein Tipp – Licht lenken, Formen modellieren, Mehrband-Details, Farbe; Tonwert-Wächter
-  // mk = Motiv-Karte (RGBA8, klein, weich): R Motiv, G Akzente (Augen, Brauen, Lippen), B Haut. karte = Licht-/Schatten-Karte.
+  // mk = Motiv-Karte (RGBA8, klein): R Motiv (weich), G Akzente (Augen, Brauen, Lippen), B Haut, A breiter Licht-Spot.
+  // Alles, was die Helligkeit großflächig ändert, hängt nur am breiten Spot oder ist punktweise (Kurven) → keine Aura um die Person.
   kunst: KOPF + `uniform sampler2D Lt; uniform sampler2D G1; uniform sampler2D G2; uniform sampler2D G3; uniform sampler2D mm; uniform sampler2D karte; uniform sampler2D mk; uniform sampler2D haut;
 uniform int mitKarte; uniform int mitMk; uniform int mitHaut; uniform int zeige; uniform int modus;
-uniform float st; uniform vec3 ev; uniform vec4 kF; uniform vec3 gB; uniform vec3 tau; uniform vec2 tauK; uniform float kKurve; uniform float pv; uniform vec2 lk;
+uniform float st; uniform vec3 ev; uniform vec4 kF; uniform vec3 gB; uniform vec3 tau; uniform vec2 tauK; uniform float kKurve; uniform float kVol; uniform vec3 anker; uniform vec3 lk;
 uniform vec4 reg; uniform float seiten; uniform float ueber;
+// weiches max(t, 0)
+float sp(float t){ return 0.5*(t + sqrt(t*t + 0.3)); }
 void main(){ vec4 p = E(); vec3 c = max(p.rgb, 0.0); float l = F(Lt);
   vec2 g = reg.xy + uv*reg.zw, d = (g - 0.5)*vec2(seiten, 1.0)/max(seiten, 1.0)*2.0; float rr = length(d)/1.41421, vr = smoothstep(0.4, 1.1, rr);
-  float Mo, Ak, Hs;
-  if (mitMk == 1){ vec4 m4 = texture(mk, uv); Mo = m4.r; Ak = m4.g; Hs = m4.b; }
-  else { vec2 dm = (g - vec2(0.5, 0.45))*vec2(seiten, 1.0)/max(seiten, 1.0)*2.0; Mo = 1.0 - smoothstep(0.15, 0.95, length(dm)); Ak = 0.0; Hs = 0.8*hautTon(c); }
+  float Mo, Ak, Hs, Lb;
+  if (mitMk == 1){ vec4 m4 = texture(mk, uv); Mo = m4.r; Ak = m4.g; Hs = m4.b; Lb = m4.a; }
+  else { vec2 dm = (g - vec2(0.5, 0.45))*vec2(seiten, 1.0)/max(seiten, 1.0)*2.0; Mo = 1.0 - smoothstep(0.15, 0.95, length(dm)); Lb = 1.0 - smoothstep(0.0, 1.2, length(dm)); Ak = 0.0; Hs = 0.8*hautTon(c); }
   if (mitHaut == 1) Hs = max(Hs, M(haut));
-  if (zeige == 1){ aus = vec4(ansicht(c, Mo, vec3(0.96, 0.68, 0.22)), 1.0); return; }
-  float wM = pow(clamp(Mo, 0.0, 1.0), 0.75), wU = pow(1.0 - clamp(Mo, 0.0, 1.0), 1.2);
-  vec4 k = mitKarte == 1 ? F4(karte) : vec4(0.0, 0.0, l, l); float base = k.b;
-  // 1) Licht je Ort, als Belichtung im linearen Licht (wie eine Lampe): Motiv auf, Umgebung ab, zum Rand weich ab
-  float evx = st*(ev.x*wM - ev.y*wU - ev.z*vr*vr*(1.0 - 0.6*wM));
-  if (modus >= 1) evx += st*lk.x*wU;                                           // Low-Key: Umgebung auf Zone I–II · High-Key: auf Zone VII–VIII
-  if (modus == 2) evx += st*lk.y*wM*(1.0 - smoothstep(0.18, 0.62, base))*(1.0 - Ak);   // High-Key: Tiefen im Motiv auf, Augen/Brauen/Lippen bleiben
-  float Y = max(dot(c, LW), 1e-7), e = kod1(Y*exp2(evx));
-  // 2) Formen modellieren: Lichter der Formen heben, Schatten in den Formen vertiefen (kantenerhaltende Bänder), Mitten zuerst
-  float wMi = 0.35 + 0.65*(1.0 - pow(abs(2.0*clamp(e, 0.0, 1.0) - 1.0), 2.0)), wOrt = mix(0.5, 1.0, wM);
-  if (mitKarte == 1){
-    float hk = modus == 2 ? mix(0.5, 1.0, wM) : 1.0;
-    e += st*hk*wOrt*wMi*(kF.x*kern(k.r, tauK.x)*(1.0 - 0.3*Hs) + kF.y*kern(k.g, tauK.y)*(1.0 - 0.55*Hs));
-  }
-  // 3) Mehrband-Details: entkernt unter der Rauschschwelle, Akzente betont, Haut geschont; Überschwinger auf das örtliche Min/Max
+  if (zeige == 1){ aus = vec4(ansicht(c, max(Mo, 0.5*Lb), vec3(0.96, 0.68, 0.22)), 1.0); return; }
+  float wO = mix(0.45, 1.0, clamp(Mo, 0.0, 1.0));
+  vec4 k = mitKarte == 1 ? F4(karte) : vec4(0.0, 0.0, l, l);
+  float Y = max(dot(c, LW), 1e-7), x = log2(Y/anker.x);
+  // 1) Licht wie beim Fotografieren: Low-Key = für die Lichter belichtet (Töne unter den hellen Motiv-Tönen sinken
+  //    zunehmend, weicher Fuß), High-Key = Tiefen angehoben (Augen/Brauen/Lippen behalten ihr Dunkel). Punktweise, monoton.
+  if (modus == 1) x -= st*lk.x*sp(-x);
+  if (modus == 2) x += st*lk.x*(1.0 - 0.7*Ak)*sp(-x)*(1.0 - 0.25*Lb);
+  // Licht-Spot (breit): Motiv-Lichter auf (nur obere Mitten → das Gesicht wird nicht flach), Umgebung und Ränder ab
+  float e0 = kod1(anker.x*exp2(x));
+  float auf = smoothstep(0.22, 0.55, e0)*(1.0 - smoothstep(0.72, 0.95, e0));
+  float evx = st*(ev.x*Lb*auf - ev.y*(1.0 - Lb) - ev.z*vr*vr*(1.0 - 0.5*Lb)) + (modus == 2 ? st*lk.y*(1.0 - 0.6*Ak) : 0.0);
+  float e = kod1(anker.x*exp2(x + evx));
+  // 2) Volumen: Kontrast um die Motiv-Mitte (punktweise, nur im Motiv) – Lichtseite heller, Schattenseite tiefer
+  float wMi = 0.3 + 0.7*(1.0 - pow(abs(2.0*clamp(e, 0.0, 1.0) - 1.0), 2.0));
+  e += st*kVol*Mo*wMi*(e - anker.y)*(1.0 - 0.3*Hs);
+  // 3) Formen modellieren (kantenerhaltende Bänder der Licht-Karte): Lichter der Formen heben, Schatten vertiefen
+  if (mitKarte == 1) e += st*wO*wMi*(kF.x*kern(k.r, tauK.x)*(1.0 - 0.3*Hs) + kF.y*kern(k.g, tauK.y)*(1.0 - 0.55*Hs))*(modus == 2 ? mix(0.6, 1.0, Mo) : 1.0);
+  // 4) Mehrband-Details: entkernt unter der Rauschschwelle, Akzente betont, Haut geschont; Überschwinger auf das örtliche Min/Max
   float a1 = F(G1), a2 = F(G2), a3 = F(G3), d1 = l - a1, d2 = a1 - a2, d3 = a2 - a3;
-  float det = st*kF.z*wOrt*(gB.x*kern(d1, tau.x)*(1.0 + 0.9*Ak)*(1.0 - 0.5*Hs) + gB.y*kern(d2, tau.y)*(1.0 + 0.6*Ak)*(1.0 - 0.7*Hs) + gB.z*kern(d3, tau.z)*(1.0 - 0.85*Hs));
+  float det = st*kF.z*wO*(gB.x*kern(d1, tau.x)*(1.0 + 0.9*Ak)*(1.0 - 0.5*Hs) + gB.y*kern(d2, tau.y)*(1.0 + 0.6*Ak)*(1.0 - 0.7*Hs) + gB.z*kern(d3, tau.z)*(1.0 - 0.85*Hs));
   vec2 mn = F4(mm).rg; float span = max(mn.y - mn.x, 0.0), dk = 0.002 + ueber*span*(1.0 - 0.65*smoothstep(0.2, 0.6, span));
   e += clamp(l + det, mn.x - dk, mn.y + dk) - l;
-  // 4) sanfte S-Kurve um die Bildmitte (Tiefe ohne HDR-Look)
-  float ec = clamp(e, 0.0, 1.0), sk = 2.0*ec*(1.0 - ec)*(ec - pv); if (sk < 0.0) sk *= smoothstep(0.02, 0.16, ec); e += kKurve*st*sk*(1.0 - 0.6*Hs);
-  // 5) Tonwert-Wächter: weiche Schulter/Fuß, nie neues Clipping
+  // 5) sanfte S-Kurve um die Bildmitte (Tiefe ohne HDR-Look)
+  float ec = clamp(e, 0.0, 1.0), sk = 2.0*ec*(1.0 - ec)*(ec - anker.z); if (sk < 0.0) sk *= smoothstep(0.02, 0.16, ec); e += kKurve*st*sk*(1.0 - 0.6*Hs);
+  // 6) Tonwert-Wächter: weiche Schulter/Fuß, nie neues Clipping
   float e2 = toene(l, e);
-  // 6) Farbe: Licht skaliert RGB (Farbton und Sättigungs-Eindruck bleiben); Mitten etwas satter, Lichter neutraler, Haut ruhig;
+  // 7) Farbe: Licht skaliert RGB (Farbton und Sättigungs-Eindruck bleiben); Mitten etwas satter, Lichter neutraler, Haut ruhig;
   //    Low-/High-Key: Umgebung leiser. Dann in den Farbraum (OKLab: L und Farbton fest)
   vec3 o = c*(lin1(e2)/Y), q = zuOk(o); float C = length(q.yz), ee = clamp(e2, 0.0, 1.0);
-  float wm = 1.0 - pow(abs(2.0*ee - 1.0), 2.0), wh = smoothstep(0.75, 0.97, ee);
-  q.yz *= max(1.0 + st*kF.w*(0.22*wm*(1.0 - smoothstep(0.08, 0.22, C))*(1.0 - 0.6*Hs) - 0.18*wh - (modus > 0 ? 0.25*wU : 0.0)), 0.0);
+  float wm = 1.0 - pow(abs(2.0*ee - 1.0), 2.0), wh = smoothstep(0.78, 0.97, ee);
+  q.yz *= max(1.0 + st*kF.w*(0.22*wm*(1.0 - smoothstep(0.08, 0.22, C))*(1.0 - 0.6*Hs) - 0.16*wh - (modus > 0 ? 0.22*(1.0 - Mo) : 0.0)), 0.0);
   aus = vec4(gamutOk(q, max(max(c.r, max(c.g, c.b)), KGR)), p.a); }`,
 };
 export const SHADER = Object.freeze(Object.fromEntries(Object.entries(FS).map(([k, v]) => ['labor-' + k, v])));
@@ -724,23 +731,31 @@ function randFokus(s, ks) { const p = FO(s); return Math.ceil(foRadius(p, ks) + 
  * modus 1 Low-Key (Umgebung → zielUmgebung, kodiert ≈ Zone I–II), 2 High-Key (Umgebung → Zone VII–VIII, Tiefen im Motiv auf).
  */
 export const KUNST_STILE = Object.freeze({
-  natuerlich: { titel: 'Natürlich', ev: [0.30, 0.35, 0.30], form: 1.4, mitte: 0.9, fein: 0.75, farbe: 0.45, kurve: 0.12, ziel: 1.28, modus: 0 },
-  plastisch: { titel: 'Plastisch', ev: [0.42, 0.50, 0.40], form: 2.0, mitte: 1.2, fein: 0.9, farbe: 0.6, kurve: 0.2, ziel: 1.42, modus: 0 },
-  dramatisch: { titel: 'Dramatisch', ev: [0.50, 0.85, 0.55], form: 2.6, mitte: 1.5, fein: 1.0, farbe: 0.75, kurve: 0.32, ziel: 1.6, modus: 0 },
-  lowkey: { titel: 'Low-Key', ev: [0.18, 0.0, 0.35], form: 1.8, mitte: 1.1, fein: 0.9, farbe: 0.55, kurve: 0.24, ziel: 1.38, modus: 1, zielUmgebung: 0.14 },
-  highkey: { titel: 'High-Key', ev: [0.10, 0.0, 0.0], form: 1.0, mitte: 0.8, fein: 0.9, farbe: 0.4, kurve: 0.04, ziel: 1.18, modus: 2, zielUmgebung: 0.84, tiefenAuf: 0.6 },
+  natuerlich: { titel: 'Natürlich', ev: [0.25, 0.30, 0.25], form: 1.2, mitte: 0.8, vol: 0.25, fein: 0.75, farbe: 0.45, kurve: 0.10, ziel: 1.12, modus: 0 },
+  plastisch: { titel: 'Plastisch', ev: [0.35, 0.45, 0.35], form: 1.7, mitte: 1.05, vol: 0.4, fein: 0.9, farbe: 0.6, kurve: 0.16, ziel: 1.2, modus: 0 },
+  dramatisch: { titel: 'Dramatisch', ev: [0.40, 0.75, 0.50], form: 2.2, mitte: 1.35, vol: 0.55, fein: 1.0, farbe: 0.7, kurve: 0.26, ziel: 1.3, modus: 0 },
+  lowkey: { titel: 'Low-Key', ev: [0.30, 0.35, 0.40], form: 1.6, mitte: 1.0, vol: 0.35, fein: 0.9, farbe: 0.5, kurve: 0.12, ziel: 1.18, modus: 1, zielUmgebung: 0.16 },
+  highkey: { titel: 'High-Key', ev: [0.15, 0.0, 0.0], form: 0.9, mitte: 0.7, vol: 0.15, fein: 0.9, farbe: 0.4, kurve: 0.0, ziel: 1.1, modus: 2, zielUmgebung: 0.84, kurveHoch: 0.55 },
 });
 const KUNST_FEIN = [0.45, 0.55, 0.35];   // feine Bänder fein/haare/textur bei Stil-Wert 1 (wie Mehrband-Regler 45/55/35)
 const KU = (s) => ({ ...STANDARD.kunst, ...(s.params || {}) });
-function kunstWerte(p) {
+const weichMax = (t) => 0.5 * (t + Math.sqrt(t * t + 0.3));   // = sp() im Shader
+/** Shader-Werte eines Kunstwerk-Schritts (rein, testbar). */
+export function kunstWerte(p) {
   const stil = KUNST_STILE[p.stil] || KUNST_STILE.plastisch, st = klemme(zahl(p.staerke, 100) / 100, 0, 1.5);
   const f = (id) => klemme(zahl(p.fein?.[id], 50) / 50, 0, 2), kal = klemme(zahl(p.kal, 1), 0, 3), kl = klemme(zahl(p.kalLicht, 1), 0.3, 1.2), m = p.mess || {};
-  const eBg = klemme(zahl(m.eBg, 0.45), 0.02, 0.98);
-  let lk = [0, 0];
-  if (stil.modus === 1) lk = [klemme(Math.log2(linear(stil.zielUmgebung) / linear(eBg)), -3.2, -0.5) * f('umgebung'), 0];
-  if (stil.modus === 2) lk = [klemme(Math.log2(linear(stil.zielUmgebung) / linear(eBg)), 0.3, 2.6) * f('umgebung'), stil.tiefenAuf * f('licht')];
-  return { stil, st, modus: stil.modus, lk, ev: [stil.ev[0] * f('licht') * kl, stil.ev[1] * f('umgebung') * kl, stil.ev[2] * f('umgebung') * kl],
-    kF: [stil.form * kal * f('form'), stil.mitte * kal * f('form'), stil.fein * f('details'), stil.farbe * f('farbe')], kurve: stil.kurve };
+  const eBg = klemme(zahl(m.eBg, 0.45), 0.03, 0.97), eHell = klemme(zahl(m.eHell, 0.6), 0.35, 0.85), eMo = klemme(zahl(m.eMo, 0.45), 0.15, 0.85);
+  const Ya = linear(eHell), xbg = Math.log2(linear(eBg) / Ya);
+  let lk = [0, 0, 0];
+  if (stil.modus === 1) {   // Low-Key: Kurvenstärke so, dass die Umgebung im Mittel auf zielUmgebung sinkt
+    const xT = Math.log2(linear(stil.zielUmgebung) / Ya); lk = [klemme((xbg - xT) / Math.max(weichMax(-xbg), 0.2), 0.3, 1.6) * f('umgebung'), 0, 0];
+  }
+  if (stil.modus === 2) {   // High-Key: Tiefen anheben, dann Belichtung so, dass die Umgebung auf zielUmgebung kommt
+    const g = stil.kurveHoch * f('umgebung'), x2 = xbg + g * weichMax(-xbg);
+    lk = [g, klemme(Math.log2(linear(stil.zielUmgebung) / (Ya * 2 ** x2)), 0, 1.8) * f('licht'), 0];
+  }
+  return { stil, st, modus: stil.modus, lk, anker: [Ya, eMo], ev: [stil.ev[0] * f('licht') * kl, stil.ev[1] * f('umgebung') * kl, stil.ev[2] * f('umgebung') * kl],
+    kF: [stil.form * kal * f('form'), stil.mitte * kal * f('form'), stil.fein * f('details'), stil.farbe * f('farbe')], kVol: stil.vol * kal * f('form'), kurve: stil.kurve };
 }
 function rendereKunst(ctx, ein, s, maske) {
   const p = KU(s), w = kunstWerte(p), zeige = !!anzeigeFuer(ctx, s, 'karte');
@@ -760,8 +775,8 @@ function rendereKunst(ctx, ein, s, maske) {
   const gesB = ctx.region ? ctx.b / ctx.region.b : ctx.b, gesH = ctx.region ? ctx.h / ctx.region.h : ctx.h;
   const o = ctx.pass(prog(ctx, 'kunst'), {
     mitKarte: karte ? 1 : 0, mitMk: mk ? 1 : 0, mitHaut: ht ? 1 : 0, zeige: zeige ? 1 : 0, modus: w.modus,
-    st: w.st, ev: w.ev, kF: w.kF, gB, tau, tauK: [0.3, 0.6].map((f) => Math.max(0.002, f * sig)), kKurve: w.kurve,
-    pv: klemme(ctx.analyse?.belichtung?.p50 ?? 0.42, 0.25, 0.42), lk: w.lk, reg, seiten: gesB / gesH, ueber: 0.02 + 0.25 * 0.35,
+    st: w.st, ev: w.ev, kF: w.kF, gB, tau, tauK: [0.3, 0.6].map((f) => Math.max(0.002, f * sig)), kKurve: w.kurve, kVol: w.kVol,
+    anker: [w.anker[0], w.anker[1], klemme(ctx.analyse?.belichtung?.p50 ?? 0.42, 0.25, 0.42)], lk: w.lk, reg, seiten: gesB / gesH, ueber: 0.02 + 0.25 * 0.35,
   }, { ein, Lt, G1: G[0], G2: G[1], G3: G[2], mm, karte: karte || Lt, mk: mk || Lt, haut: ht || Lt });
   for (const t of new Set([Lt, ...G, mm])) if (t) ctx.frei(t);
   if (zeige) ctx.anzeigeFertig = true;
@@ -827,15 +842,19 @@ export function motivKarte(bild, opts = {}) {
   }
   if (!P && !gs.length) { const s2 = Float32Array.from(M).sort(), p90 = Math.max(0.05, s2[Math.floor(n * 0.9)]); for (let i = 0; i < n; i++) M[i] = klemme(M[i] / p90); }
   let Mw = gaussF(M, b, h, 0.035 * kurz); Mw = gaussF(Mw, b, h, 0.035 * kurz);
-  const akW = gaussF(AK, b, h, 0.6), d = new Uint8Array(n * 4);
+  // breiter Licht-Spot (Alpha): kein Umriss der Person, nur ein weicher Lichtkegel → keine Aura
+  const Lb = gaussF(M, b, h, 0.16 * kurz); let lbMax = 1e-6; for (let i = 0; i < n; i++) if (Lb[i] > lbMax) lbMax = Lb[i];
+  const akW = gaussF(AK, b, h, 0.6), d = new Uint8Array(n * 4), hell = [];
   let sM = 0, sEM = 0, sU = 0, sEU = 0;
   for (let i = 0; i < n; i++) {
     const m = klemme(Mw[i] * 1.15), x = i % b, y = (i / b) | 0;
     const hs = hautM ? lies(hautM, x, y) : HT[i] * (P ? Math.max(0.15, lies(P, x, y)) : gs.length ? Math.max(0.15, F[i]) : 0.6);
-    d[i * 4] = Math.round(m * 255); d[i * 4 + 1] = Math.round(klemme(akW[i]) * 255); d[i * 4 + 2] = Math.round(klemme(hs) * 255); d[i * 4 + 3] = 255;
-    sM += m; sEM += m * E[i]; sU += 1 - m; sEU += (1 - m) * E[i];
+    d[i * 4] = Math.round(m * 255); d[i * 4 + 1] = Math.round(klemme(akW[i]) * 255); d[i * 4 + 2] = Math.round(klemme(hs) * 255); d[i * 4 + 3] = Math.round(klemme(Lb[i] / lbMax) * 255);
+    sM += m; sEM += m * E[i]; sU += 1 - m; sEU += (1 - m) * E[i]; if (m > 0.5) hell.push(E[i]);
   }
-  const mess = { eMo: +(sEM / Math.max(sM, 1e-6)).toFixed(4), eBg: +(sEU / Math.max(sU, 1e-6)).toFixed(4), anteil: +(sM / n).toFixed(3), person: !!P, gesichter: gs.length };
+  if (hell.length < 50) for (let i = 0; i < n; i++) hell.push(E[i]);
+  hell.sort((a, c) => a - c);
+  const mess = { eMo: +(sEM / Math.max(sM, 1e-6)).toFixed(4), eBg: +(sEU / Math.max(sU, 1e-6)).toFixed(4), eHell: +hell[Math.floor(hell.length * 0.8)].toFixed(4), anteil: +(sM / n).toFixed(3), person: !!P, gesichter: gs.length };
   return { b, h, daten: d, mess };
 }
 /** Örtlicher Kontrast (Mittel der Luma-Streuung in 8×8-Blöcken, gewichtet mit gew 0…1 je Pixel) eines RGBA8-Bildes. */
@@ -1031,10 +1050,10 @@ export async function kunstVorbereiten(app, opts = {}) {
   const andere = d.schritte.filter((s) => s.art !== ART.KUNST || s.maske), mini = (schritte) => app.pipeline.rendereMini({ doc: { ...d, schritte }, vergleich: 'nachher' }, 512, { roh: true });
   const probe = (kal, kalLicht = 1) => mini([...andere, kunstSchritt({ ...basis, kal, kalLicht })]);
   const vorher = await mini(andere), gew = motivGewicht(K, vorher.b, vorher.h);
-  const lc0 = oertlicherKontrast(await probe(0), gew);
-  let lo = 0.25, hi = 3, kal = 1, best = { kal: 1, q: 0, abw: Infinity, bild: null };
+  const lc0 = oertlicherKontrast(await probe(0), gew, 16);
+  let lo = 0.3, hi = 2.4, kal = 1, best = { kal: 1, q: 0, abw: Infinity, bild: null };
   for (let i = 0; i < 4; i++) {
-    const bild = await probe(kal), q = oertlicherKontrast(bild, gew) / Math.max(lc0, 1e-3), abw = Math.abs(q - stil.ziel);
+    const bild = await probe(kal), q = oertlicherKontrast(bild, gew, 16) / Math.max(lc0, 1e-3), abw = Math.abs(q - stil.ziel);
     if (abw < best.abw) best = { kal, q, abw, bild };
     if (q < stil.ziel) lo = kal; else hi = kal; kal = 0.5 * (lo + hi);
   }

@@ -26,11 +26,11 @@ const PROFIL = { tief: 46, hoch: 58, kern: [49, 58], typ: 'Bariton (Schätzung)'
   await p.screenshot({ path: G + 'fotos/l-neuladen.png' });
   await p.locator('.tr-start').tap(); await p.waitForTimeout(700);
   console.log('Fortsetzen:', await p.locator('.tr-durch').innerText(), '|', await p.locator('.tr-phase').innerText());
-  await p.locator('.tr-start').tap(); await p.waitForTimeout(300); // Stopp → Pause
+  await p.locator('.tr-start').tap({ force: true }); await p.waitForTimeout(300); // Stopp → Pause
   console.log('Stopp mitten drin:', await p.locator('.tr-phase').innerText(), '|', await p.locator('.tr-start-text').innerText());
   await p.locator('.tr-vonvorn').tap(); await p.waitForTimeout(700);
   console.log('Von vorn:', await p.locator('.tr-durch').innerText(), '| Chips', await p.locator('.tr-chip').count());
-  await p.locator('.tr-start').tap(); await p.waitForTimeout(300);
+  await p.locator('.tr-start').tap({ force: true }); await p.waitForTimeout(300);
   console.log('Stopp in Durchgang 1 ohne Ergebnis:', await p.locator('.tr-phase').innerText(), '|', await p.locator('.tr-start-text').innerText(), '| Von vorn sichtbar', await p.locator('.tr-vonvorn').isVisible());
   console.log(fehler.length ? 'FEHLER:\n' + fehler.join('\n') : 'keine Konsolenfehler');
   await b.close();

@@ -657,7 +657,7 @@
       <h2 class="abschnitt-titel">Fragen und Thesen im Faktencheck</h2>
       <div class="thema-karten"><a class="thema-karte thesen-karte" href="#/themen/thesen">
         <span class="tk-kopf">${IK.these}<b>Alle geprüften Thesen</b></span>
-        <p>Thesen des Initiators dieser App, gekennzeichnet als „These Xander“ – nicht übernommen, sondern geprüft wie jede andere Behauptung: mit Ampel und Begründung.</p>
+        <p>Thesen des Initiators („These Xander“) – nicht übernommen, sondern geprüft: mit Ampel und Begründung.</p>
         <span class="mini"><span>${zt.thesen || 0} aus den Themen</span>${zt.thesen_vers ? `<span>${zt.thesen_vers} an Versen</span>` : ''}${zt.thesen_alt ? `<span>${zt.thesen_alt} aus der ersten Recherche</span>` : ''}</span></a></div>`);
   }
   async function zeigeThema(t, key, abschnitt) {

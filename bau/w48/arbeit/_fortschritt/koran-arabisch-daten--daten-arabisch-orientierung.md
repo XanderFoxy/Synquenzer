@@ -42,3 +42,6 @@ Arbeitsordner: religion/v2/arabisch/ (quellen/, app/, werkzeug/, pruef/)
 - Amiri Quran arabic-Teilmenge woff2 = 45,7 KB (fonts.gstatic.com v19) -> app/schrift/ + OFL.txt
 ## Nächster Schritt: PLAN-ARABISCH.md schreiben, dann Abschlussbericht
 - 03:02 bau_arabisch.py erkennt ۞/۩ im Text (meta.text.rub_zeichen_im_text / sajda_zeichen_im_text, heute 0). Sure 55: App mk, Tanzil md (nur Hinweis im Plan).
+
+## Baustein 4 fertig (03:10): PLAN-ARABISCH.md geschrieben; orient.js kann „جزء عم/تبارك/قد سمع/الم“, Test 65/65
+## Nächster Schritt: Abschluss-Check (node --check, Bau FEHLER 0), sichern, Kurzbericht per SubagentHandback

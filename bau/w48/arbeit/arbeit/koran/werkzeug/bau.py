@@ -642,7 +642,7 @@ STOPP = re.compile(r'(Schön|Positiv|Bemerkenswert|Auffällig|Wichtig:|Historisc
                    r'Die spätere Überlieferung|Der Abschnitt|Das Berührungsgebot|Die Verbindung|Fragenketten|'
                    r'Sprachlich|Stilistisch|Unabhängig davon|Davon abgesehen|In \d{1,3}:\d|\(?\d{1,3}:\d{1,3})')
 WEITER = re.compile(r'(Gegenposition|Gegenstimme|Bewertung|Einschränkung|Muslimische Gegenposition)\s*:')
-WEITER2 = re.compile(r'(Andere|Manche|Viele|Muslime|Muslimische|Für Gläubige|Gläubige)\\b')
+WEITER2 = re.compile(r'(Andere|Manche|Viele|Muslime|Muslimische|Für Gläubige|Gläubige)\b')
 KASTEN_Z = Counter()
 
 

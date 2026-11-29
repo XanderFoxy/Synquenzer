@@ -424,7 +424,7 @@ button.chip { min-height: 44px; }
 .these-karte p { margin: 8px 0 0; color: var(--ink2); font-size: 15px; line-height: 1.55; }
 .these-karte .fuss { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin-top: 10px; font-size: 13px; }
 /* Geprüfte Thesen: bewusst klein und neutral – der Koran steht im Mittelpunkt */
-.these-marke { display: inline-block; margin-left: auto; font: 600 11px/1 var(--sans); letter-spacing: .2px; text-transform: none; color: var(--ink3); background: var(--bg3); border-radius: 999px; padding: 4px 8px; white-space: nowrap; }
+.these-marke { display: inline-block; margin-left: auto; font: 600 11px/1 var(--sans); letter-spacing: .2px; text-transform: none; color: var(--ink2); background: var(--bg3); border-radius: 999px; padding: 4px 8px; white-space: nowrap; }
 .feld.these { --fk: var(--ink3); background: transparent; border-style: dashed; padding: 10px 12px; margin-top: 16px; }
 .feld.these h4 { font-size: 11.5px; letter-spacing: .6px; }
 .feld.these h4 svg { width: 16px; height: 16px; }
