@@ -27,3 +27,4 @@ Bau-Ordner: arbeit/musik/steckbriefe80-bau/ (eigener Ordner; steckbriefe-bau/ ge
 - Fakten-Korrekturen in texte/ (Ace of Base, Aqua, Blur, Nino, Kate Yanai, Taylor Dayne, Setlur, Hardcastle, Zucchero, Adamski, 11 deutsche Kleinacts nach de-Artikeln). de_charts.py = Parser Infobox Chartplatzierungen ({{Charts|DE|Platz|Einstiegsdatum|Wochen}}) + Charttabelle. de_disko.json läuft (184 Unterseiten X/Diskografie), danach de_titel3.txt
 - baue.py geschrieben, erster Lauf ok (387, 359 geprüft). Nächster Schritt: Ergebnisse prüfen, nach de_disko-Abruf erneut bauen
 - de_disko.json fertig. Läuft: de_titel3 -> de_art3.json, disko_titel2 -> en_disko_roh.json (Zusatz). baue.py: ERSTER_FIX, HERKUNFT_FIX, en_disko_map.json, Produktions-/Gast-Tabellen ausgeschlossen
+- Genres kanonisiert, jahr1-Fix (1970s), Fallbacks unsicher. Nächster Schritt: Endprüfung (JSON, Felder, Stichproben), Bericht

@@ -35,3 +35,6 @@ Nächster Schritt: (3) Preise Halterungen per WebSearch (Fleshlight Shower Mount
   Zero Mount: kein Preis -> raus; Lovense Pro Grip Kit Galaxus.fr 67459594 ohne Preis -> nur Hinweis; Aarhus DokkX listet Shower Mount (dokkx.aarhus.dk/.../fleshlight-shower-mount)
 - ERLEDIGT (1): _horror/ab18_patch_presse.py (66 Ersetzungen, idempotent; Originale in _horror/ab18_vorher/). Hinweis "laut Presse" an "hinweis" angehängt, quellen.art gesetzt.
 Nächster Schritt: _horror/ab18_patch_links.py (Hersteller-Knöpfe) + Puppen-Suchlinks entfernen; dann _horror/ab18_patch_freihand.py
+- ERLEDIGT (3): _horror/ab18_patch_freihand.py (Kategorie freihand-halterung ersetzt freihaendig-halterungen, Position 7)
+- ERLEDIGT (2): _horror/ab18_patch_links.py (Hersteller-Knöpfe + Puppen-Such/Kategorie-Links entfernt). Reihenfolge: presse -> freihand -> links (alle idempotent)
+Nächster Schritt: Prüfen (JSON, grep Freihändig-Verweise, Probebau in _horror/testbau), Bericht

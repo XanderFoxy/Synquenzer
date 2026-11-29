@@ -206,3 +206,6 @@ open(os.path.join(D, 'bimbambino-buehne.svg'), 'w').write(h)
 open(os.path.join(D, 'bimbambino-icon.svg'), 'w').write(i)
 open(os.path.join(D, 'bimbambino-motiv.svg'), 'w').write(m)
 print('bimbambino', len(h), len(i), len(m))
+
+# Musik-Fanseiten (Bohlen, Alphaville): eigene Motive in zeichne_musik.py – einzeln aufrufen: python3 -I themen/zeichne_musik.py (29.11.)
+# ACHTUNG: zeichne.py überschreibt alf-buehne.svg mit einer älteren Fassung aus zeichne_alf.py – danach alf-buehne.svg zurückholen.

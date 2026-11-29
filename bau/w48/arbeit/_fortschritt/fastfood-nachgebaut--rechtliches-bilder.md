@@ -6,3 +6,9 @@ Teile: (1) Markenrecht nominative Nutzung, (2) Bilder Commons-Lizenzen + SVG-Mot
 - [ ] 2 Bilder
 - [ ] 3 Lebensmittelsicherheit
 - [ ] rahmen.json schreiben
+## 06:35 Zwischenstand
+- Netz: commons.wikimedia.org, bfr.bund.de, gesetze-im-internet.de NICHT erreichbar (ENOTFOUND). en.wikipedia.org/w/api.php geht (UA noetig, 429 bei schnellen Anfragen -> 7 s Pause).
+- Skript: scratchpad/skripte_rahmen/commons_suche.py (Dateisuche ns6 ueber enwiki, extmetadata). Lauf im Hintergrund -> daten/_rahmen_roh/wp_suche.json + .log
+- Markenrecht-Funde (WebSearch): Art. 14 UMV (VO 2017/1001) Beschraenkung, § 23 MarkenG (Bestimmungsangabe, anstaendige Gepflogenheiten); EuGH C-228/03 Gillette 17.03.2005; USA New Kids on the Block v. News America (9th Cir. 1992) 3 Prongs; Playboy v. Welles 279 F.3d 796. Markenrecht nur "im geschaeftlichen Verkehr" (§ 14 Abs. 2 MarkenG) – Wortlaut nicht direkt gelesen.
+- Lebensmittel-Funde: BfR Verbrauchertipps PDF (nur Suchauszug), BfR Salmonellen-FAQ (Rohei/Eis), BfR Hackepeter-Presse; Acrylamid: BfR "Vergolden statt Verkohlen" (2024), AGES 175 °C nicht ueberschreiten, BfR <180 °C.
+- Naechster Schritt: Kerntemperatur/Hack/Ei-Regeln per Suche belegen, Fettbrand, Bildliste auswerten, rahmen.json schreiben.
