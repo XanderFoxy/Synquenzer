@@ -186,7 +186,7 @@ const nextOpen=from=>{for(let i=from;i<NS;i++)if(!okOf(STEPS[i].k))return i;for(
 async function micStart(){
 if(Z.live)return true;if(!micAvail())return false;
 Z.err=null;paint();
-const c=ensureAudio();if(!c){Z.err={name:'Audio'};paint();return false;}
+const c=ensureAudio();if(!c){Z.err={name:'Audio'};paint();return false;}muteOut();
 for(const u of[...MICTAP.users])if(u!=='rec'){Z.mt.push(u);micTapPut(u);}
 const ask=id=>navigator.mediaDevices.getUserMedia({audio:Object.assign({},MIC_ASK,{channelCount:2},id?{deviceId:{exact:id}}:{})});
 try{micSess(stSessType());}catch(e){}
@@ -321,11 +321,12 @@ let d=document.getElementById('mkRec');if(!d){d=el('div','');d.id='mkRec';d.setA
 document.addEventListener('visibilitychange',()=>{if(document.hidden&&Z.rec){recAbort();Z.res={st:'bad',why:['unterbrochen (App im Hintergrund) – Nochmal']};paint();}});}
 Z.el=d;Z.open=true;d.classList.add('open');place();
 try{if(R.playing)stop();}catch(e){}try{panic();}catch(e){}
-try{if(AU.M&&!Z.mute){AU.M.set(Object.assign({},S.fxBus.master,{vol:0}));Z.mute=true;}}catch(e){}
+muteOut();
 build();
 loadRows().then(()=>{Z.cur=nextOpen(0);paint();});
 return true;
 }
+function muteOut(){try{if(AU.M&&!Z.mute){AU.M.set(Object.assign({},S.fxBus.master,{vol:0}));Z.mute=true;}}catch(e){}}
 function close(){
 if(Z.fl)Z.fl.abort=true;micStop();Z.open=false;Z.u=null;
 const d=Z.el;if(d){d.classList.remove('open');d.innerHTML='';}
@@ -431,7 +432,7 @@ if(Z.rec&&U.prt&&st.sec)U.prt.textContent='noch '+Math.max(0,st.sec-Z.rec.n/Z.re
 function paint(){
 const U=Z.u;if(!U)return;const st=STEPS[Z.cur],I=Z.inp;
 const ec=Z.err;
-if(!micAvail()){U.in.dataset.c='warn';U.in.textContent='Aufnehmen geht hier nicht (die App läuft eingebettet) – im Browser öffnen oder den Ersatzweg über Dateien nehmen';}
+if(!micAvail()){U.in.dataset.c='warn';U.in.textContent='Hier ist kein Mikrofon verfügbar (zum Beispiel in einer eingebetteten Ansicht) – die App direkt im Browser öffnen oder den Ersatzweg über Dateien nehmen';}
 else if(ec){U.in.dataset.c='err';U.in.textContent='Mikrofon: '+(typeof micErrText==='function'&&ec.name?micErrText(ec)||ec.name:String(ec.message||ec));}
 else if(Z.live){U.in.dataset.c='ok';U.in.textContent='Eingang: '+(micInShort?micInShort(I.label):I.label)+' · '+(I.ch||'?')+(I.ch===1?' Kanal':' Kanäle')+' · '+String(Math.round(I.sr/100)/10).replace('.',',')+' kHz';}
 else{U.in.dataset.c='';U.in.textContent='Mikrofon aus – erst nach deinem Tipp wird es geöffnet. Nichts wird hochgeladen.';}

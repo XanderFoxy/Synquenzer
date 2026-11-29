@@ -1,0 +1,285 @@
+{
+ "land": "Spanien",
+ "iso2": "ES",
+ "referenz": {
+  "name_des_gerichts": "Paella aus Valencia (Paella valenciana)",
+  "schon_vorhanden": true,
+  "warum": "Im Ausland das mit Abstand bekannteste spanische Gericht; die Tourismusbehörde spain.info stellt es als Aushängeschild vor. Ehrlich: Paella ist eigentlich ein Regionalgericht aus Valencia. Als Alltags-Nationalgericht, das in ganz Spanien gegessen wird, gilt vielen die Tortilla de patatas – die englische Wikipedia führt sie als Nationalgericht. Beide sind vorhanden; die Paella steht im Fokus, weil sie das Land weltweit am stärksten verkörpert.",
+  "quelle": "https://www.spain.info/es/receta/paella/ ; https://en.wikipedia.org/wiki/National_dish"
+ },
+ "korrekturen": [
+  {
+   "gericht": "Gebrannter Käsekuchen nach Art der Bar La Viña",
+   "feld": "name",
+   "alt": "Gebrannter Käsekuchen nach Art der Bar La Viña",
+   "neu": "Baskischer Käsekuchen (San Sebastián Cheesecake)",
+   "grund": "„Gebrannter Käsekuchen“ ist nur eine seltene Übersetzung des englischen „burnt“. In Spanien heißt der Kuchen „tarta de queso de La Viña“ oder „tarta de queso vasca“, international „Basque cheesecake“, „Basque burnt cheesecake“ oder „San Sebastián cheesecake“; in deutschen Rezepten ist „Baskischer Käsekuchen“ bzw. „San Sebastian Cheesecake“ üblich. Das Wort „burnt“ ist laut Wikipedia vor Ort wenig gebräuchlich.",
+   "quelle": "https://en.wikipedia.org/wiki/Basque_cheesecake ; https://www.sansebastianturismoa.eus/en/blog/food-drink/4779-why-san-sebastian-cheesecake-is-conquering-the-world ; https://www.lecker.de/san-sebastian-cheesecake-128940.html"
+  },
+  {
+   "gericht": "Gebrannter Käsekuchen nach Art der Bar La Viña",
+   "feld": "kurz",
+   "alt": "Außen fast schwarz karamellisiert, innen cremig und halb flüssig – der Käsekuchen, der aus einer Pintxo-Bar die Welt erobert hat.",
+   "neu": "Außen tief dunkel karamellisiert, innen cremig und halb flüssig – der Käsekuchen aus einer Pintxo-Bar in San Sebastián, der die Welt erobert hat. International „Basque (burnt) cheesecake“ oder „San Sebastián cheesecake“, im Deutschen auch „gebrannter Käsekuchen“; in Spanien „tarta de queso de La Viña“.",
+   "grund": "Beinote mit den international gebräuchlichen Namen, damit man das Gericht wiedererkennt. „Fast schwarz“ abgeschwächt: Das Original aus La Viña ist meist tief goldbraun bis dunkel, nicht ganz schwarz; die sehr dunkle Fassung ist eher die internationale Deutung.",
+   "quelle": "https://en.wikipedia.org/wiki/Basque_cheesecake ; https://www.nationalgeographic.com/travel/article/what-is-basque-burnt-cheesecake-where-to-eat-san-sebastian"
+  },
+  {
+   "gericht": "Gebrannter Käsekuchen nach Art der Bar La Viña",
+   "feld": "herkunft",
+   "alt": "… und die New York Times nannte ihn den „Geschmack des Jahres“.",
+   "neu": "… und die New York Times nahm ihn in ihre Trendvorschau für 2021 auf („Geschmack des Jahres“).",
+   "grund": "Präzisierung: Die Nennung bezog sich auf die Vorschau der New York Times auf das Jahr 2021; ohne Jahr klingt es wie eine allgemeine Auszeichnung. Wikipedia nennt als Entstehungsjahr 1988 – das passt zur vorhandenen Angabe „Ende der 1980er-Jahre“.",
+   "quelle": "https://en.wikipedia.org/wiki/Basque_cheesecake"
+  }
+ ],
+ "neue_gerichte": [
+  {
+   "name": "Andalusischer Gazpacho",
+   "original": "Gazpacho andaluz",
+   "kurz": "Kalte Suppe aus reifen Tomaten, Paprika, Gurke, Knoblauch, altbackenem Brot, Olivenöl und Essig – im andalusischen Sommer eher getrunken als gelöffelt.",
+   "herkunft": "Gazpacho stammt aus Andalusien. Lange war er eine einfache Speise der Landarbeiter aus altbackenem Brot, Knoblauch, Olivenöl, Salz, Essig und Wasser, im Mörser zerstoßen – verwandt mit der weißen Mandelsuppe Ajoblanco. Woher das Wort kommt, ist nicht sicher geklärt. Die heute weltweit bekannte rote Fassung entstand erst im 19. Jahrhundert, als Tomaten und Paprika aus Amerika hinzukamen.",
+   "urrezept": "Knoblauch wird im Mörser mit Salz zerrieben, eingeweichtes altbackenes Brot und Olivenöl werden zu einer Paste verarbeitet, dann kommen sehr reife Tomaten, Paprika, Gurke und Essig hinzu; mit kaltem Wasser verdünnt.",
+   "heute": "Meist im Mixer zubereitet und im Sommer aus dem Glas getrunken; in Spanien auch fertig im Kühlregal. Der dickere Salmorejo aus Córdoba ist ein naher Verwandter.",
+   "echt_tipps": [
+    "Nur sehr reife, aromatische Tomaten",
+    "Sherryessig und gutes Olivenöl",
+    "Gut durchkühlen lassen – nie mit Eiswürfeln verwässern",
+    "Wenig Knoblauch, er wird beim Stehen stärker"
+   ],
+   "beruehmte_versionen": [
+    {
+     "wer": "Córdoba",
+     "was": "Salmorejo – die dicke, cremige Schwester des Gazpacho, mit Ei und Schinken bestreut."
+    }
+   ],
+   "zutaten": [
+    {"menge": 1, "einheit": "kg", "zutat": "sehr reife Tomaten"},
+    {"menge": 1, "einheit": "Stk", "zutat": "grüne Paprika (italienische Sorte, ca. 100 g)"},
+    {"menge": 0.5, "einheit": "Stk", "zutat": "Salatgurke"},
+    {"menge": 1, "einheit": "Zehe", "zutat": "Knoblauch"},
+    {"menge": 50, "einheit": "g", "zutat": "altbackenes Weißbrot ohne Rinde"},
+    {"menge": 80, "einheit": "ml", "zutat": "Olivenöl extra vergine"},
+    {"menge": 2, "einheit": "EL", "zutat": "Sherryessig"},
+    {"menge": 1, "einheit": "TL", "zutat": "Salz"},
+    {"menge": 150, "einheit": "ml", "zutat": "kaltes Wasser"}
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Brot in etwas Wasser 10 Minuten einweichen und ausdrücken.",
+    "Tomaten grob schneiden, Paprika entkernen, Gurke schälen und alles in grobe Stücke schneiden.",
+    "Gemüse, Knoblauch, Brot, Salz und Essig im Mixer sehr fein pürieren.",
+    "Bei laufendem Gerät das Olivenöl in dünnem Strahl zugeben, bis die Suppe hell und cremig wird.",
+    "Durch ein Sieb streichen, mit kaltem Wasser auf die gewünschte Dicke bringen und abschmecken.",
+    "Mindestens 2 Stunden kühlen. In Gläsern oder Schalen servieren, nach Wunsch mit fein gewürfelter Gurke, Paprika und Brotwürfeln."
+   ],
+   "zeit_min": 20,
+   "schwierigkeit": "leicht",
+   "quellen": [
+    {"titel": "Gazpacho – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Gazpacho"},
+    {"titel": "Gazpacho – Wikipedia (spanisch)", "url": "https://es.wikipedia.org/wiki/Gazpacho"}
+   ],
+   "weltberuehmt": true,
+   "weltberuehmt_grund": "Als kalte spanische Suppe weltweit auf Speisekarten und in Kochbüchern unter diesem Namen bekannt."
+  },
+  {
+   "name": "Oktopus nach galicischer Art",
+   "original": "Pulpo a la gallega (galicisch: Polbo á feira)",
+   "kurz": "Zarter Oktopus in Scheiben auf dem Holzteller, mit grobem Salz, Paprika und Olivenöl – das Jahrmarktsessen Galiciens.",
+   "herkunft": "Der galicische Name „polbo á feira“ heißt „Oktopus nach Jahrmarktsart“: Er wurde auf ländlichen Märkten und Wallfahrtsfesten in Kupferkesseln gekocht und gleich ausgegeben. Besonders die Binnenprovinzen Ourense und Lugo sind dafür bekannt – damals kam frischer Fisch kaum ins Landesinnere, getrockneter Oktopus aber schon. Gekocht wird er traditionell von spezialisierten Köchinnen, den pulpeiras.",
+   "urrezept": "Der Oktopus wird am Kopf gehalten und dreimal kurz ins kochende Wasser getaucht, damit sich die Fangarme einrollen, dann im Kupferkessel weich gekocht, mit der Schere in Scheiben geschnitten und auf Holztellern mit grobem Salz, süßem und scharfem Paprika und Olivenöl angerichtet.",
+   "heute": "In Pulperías in ganz Galicien und auf Festen; oft mit gekochten Kartoffeln (cachelos). Statt frischem nimmt man meist tiefgekühlten Oktopus – das Einfrieren macht ihn genauso zart wie früheres Klopfen.",
+   "echt_tipps": [
+    "Oktopus vorher einfrieren und langsam auftauen – das macht ihn zart",
+    "Dreimal kurz eintauchen, bevor er ganz ins Wasser kommt",
+    "Nach dem Kochen 15–20 Minuten im heißen Wasser ruhen lassen",
+    "Mit der Schere schneiden und auf einem Holzbrett servieren"
+   ],
+   "beruehmte_versionen": [
+    {
+     "wer": "San Froilán (Lugo)",
+     "was": "Beim Stadtfest im Oktober ist Polbo á feira das typische Essen."
+    }
+   ],
+   "zutaten": [
+    {"menge": 2, "einheit": "kg", "zutat": "Oktopus, tiefgekühlt und aufgetaut"},
+    {"menge": 800, "einheit": "g", "zutat": "festkochende Kartoffeln (nach Wunsch)"},
+    {"menge": 2, "einheit": "TL", "zutat": "grobes Meersalz"},
+    {"menge": 2, "einheit": "TL", "zutat": "süßes Paprikapulver (pimentón dulce)"},
+    {"menge": 0.5, "einheit": "TL", "zutat": "scharfes Paprikapulver (pimentón picante)"},
+    {"menge": 60, "einheit": "ml", "zutat": "Olivenöl extra vergine"}
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Den Oktopus 1–2 Tage im Kühlschrank auftauen lassen und abspülen.",
+    "In einem großen Topf reichlich Wasser (ohne Salz) zum Kochen bringen.",
+    "Den Oktopus am Kopf halten und dreimal für einige Sekunden ins kochende Wasser tauchen, bis sich die Fangarme einrollen. Dann ganz hineingeben.",
+    "Etwa 15 Minuten pro Kilo leise köcheln lassen (bei 2 kg rund 30–40 Minuten). Garprobe: Eine Gabel lässt sich leicht in den dicksten Teil stechen.",
+    "Vom Herd nehmen und 15–20 Minuten im Wasser ruhen lassen. Nach Wunsch die Kartoffeln mit Schale im Oktopuswasser garen.",
+    "Fangarme mit der Schere in 1 cm dicke Scheiben schneiden, Kartoffeln in Scheiben darunterlegen.",
+    "Mit grobem Salz und beiden Paprikasorten bestreuen, mit Olivenöl beträufeln und warm servieren."
+   ],
+   "zeit_min": 70,
+   "schwierigkeit": "mittel",
+   "quellen": [
+    {"titel": "Polbo á feira – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Pulpo_a_la_gallega"},
+    {"titel": "Pulpo a la gallega – Wikipedia (spanisch)", "url": "https://es.wikipedia.org/wiki/Pulpo_a_la_gallega"}
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "In Spanien sehr bekannt, im Ausland aber vor allem in spanischen Tapas-Bars – nicht weltweit verbreitet."
+  },
+  {
+   "name": "Madrider Kichererbseneintopf",
+   "original": "Cocido madrileño",
+   "kurz": "Kichererbsen, Rind, Huhn, Speck, Chorizo und Gemüse, stundenlang in einem Topf gegart und in drei Gängen serviert: erst Suppe mit Nudeln, dann Kichererbsen und Gemüse, zuletzt das Fleisch.",
+   "herkunft": "Die genaue Herkunft ist unsicher. Viele Quellen sehen im Cocido eine Weiterentwicklung der Adafina, eines langsam gegarten Eintopfs der sephardischen Juden, der am Sabbat ohne Kochen gegessen werden konnte. Nach den Zwangsbekehrungen kam Schweinefleisch hinzu – auch, um nicht als heimlich jüdisch verdächtigt zu werden. Im 19. und 20. Jahrhundert wurde der Cocido zum günstigen, sättigenden Essen der Madrider Tavernen.",
+   "urrezept": "Eingeweichte Kichererbsen werden mit Rinderbein, Huhn, Speck, Schinkenknochen, Chorizo und Blutwurst lange gesiedet, später kommen Kartoffeln, Möhren und Kohl dazu. Serviert wird in „vuelcos“: Brühe mit feinen Nudeln, dann Kichererbsen und Gemüse, dann die Fleischplatte.",
+   "heute": "Ein Winteressen; viele Madrider Restaurants bieten es an bestimmten Wochentagen an. Aus Resten macht man Kroketten und Ropa vieja.",
+   "echt_tipps": [
+    "Kichererbsen über Nacht einweichen und erst ins heiße Wasser geben",
+    "Chorizo und Kohl getrennt garen, damit die Brühe klar bleibt",
+    "Die drei Gänge getrennt servieren",
+    "Den Schaum zu Beginn sorgfältig abschöpfen"
+   ],
+   "beruehmte_versionen": [
+    {
+     "wer": "Madrider Tavernen",
+     "was": "Halten den Cocido als Wochentagsgericht in der Tradition, oft im Tontopf je Gast."
+    }
+   ],
+   "zutaten": [
+    {"menge": 400, "einheit": "g", "zutat": "getrocknete Kichererbsen, über Nacht eingeweicht"},
+    {"menge": 500, "einheit": "g", "zutat": "Rinderbein oder Rinderbrust"},
+    {"menge": 0.5, "einheit": "Stk", "zutat": "Suppenhuhn (oder 2 Hähnchenkeulen)"},
+    {"menge": 150, "einheit": "g", "zutat": "durchwachsener Speck am Stück"},
+    {"menge": 1, "einheit": "Stk", "zutat": "Schinkenknochen (nach Wunsch)"},
+    {"menge": 2, "einheit": "Stk", "zutat": "Chorizo zum Kochen"},
+    {"menge": 1, "einheit": "Stk", "zutat": "Blutwurst (morcilla)"},
+    {"menge": 4, "einheit": "Stk", "zutat": "mittelgroße Kartoffeln"},
+    {"menge": 2, "einheit": "Stk", "zutat": "Möhren"},
+    {"menge": 0.5, "einheit": "Stk", "zutat": "Weißkohl oder Wirsing"},
+    {"menge": 1, "einheit": "Zehe", "zutat": "Knoblauch"},
+    {"menge": 100, "einheit": "g", "zutat": "feine Suppennudeln"},
+    {"menge": 2, "einheit": "TL", "zutat": "Salz"},
+    {"menge": 3, "einheit": "l", "zutat": "Wasser"}
+   ],
+   "portionen": 6,
+   "schritte": [
+    "Rindfleisch, Huhn, Speck und Schinkenknochen im kalten Wasser aufsetzen, aufkochen und den Schaum gründlich abschöpfen.",
+    "Die eingeweichten, abgetropften Kichererbsen in einem Netz oder lose dazugeben, sobald das Wasser kocht. Bei kleiner Hitze 2½ Stunden sieden lassen.",
+    "Kartoffeln und Möhren zugeben und weitere 30 Minuten garen; erst jetzt salzen.",
+    "Inzwischen Chorizo und Blutwurst mit dem Kohl in einem zweiten Topf in Wasser 30 Minuten garen. Kohl abgießen und mit Knoblauch in etwas Öl anbraten.",
+    "Etwa 1,5 l Brühe abnehmen, aufkochen und die Nudeln darin garen – das ist der erste Gang.",
+    "Als zweiten Gang Kichererbsen, Kartoffeln, Möhren und Kohl auf einer Platte anrichten.",
+    "Zum Schluss Fleisch und Würste in Stücke schneiden und als dritten Gang servieren."
+   ],
+   "zeit_min": 210,
+   "schwierigkeit": "mittel",
+   "quellen": [
+    {"titel": "Cocido madrileño – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Cocido_madrile%C3%B1o"},
+    {"titel": "Cocido madrileño – Wikipedia (spanisch)", "url": "https://es.wikipedia.org/wiki/Cocido_madrile%C3%B1o"}
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "Typisch für Madrid und in Spanien sehr bekannt, im Ausland aber kaum verbreitet."
+  },
+  {
+   "name": "Spanische Schinkenkroketten",
+   "original": "Croquetas de jamón",
+   "kurz": "Außen knusprig, innen fast flüssig: Kroketten aus sehr dicker Béchamel mit Serrano- oder Ibérico-Schinken – die beliebteste Tapa in jeder spanischen Bar.",
+   "herkunft": "Kroketten stammen aus der französischen Küche; das Wort kommt von „croquer“, knuspern, und frühe Rezepte gibt es seit dem späten 17. Jahrhundert. In Spanien wurde daraus eine eigene Form: Statt Kartoffel dient eine dicke Béchamel als Bindung. Traditionell verwertete man so Reste von Brathuhn oder Eintopf (Cocido). Heute gibt es in spanischen Städten eigene Krokettenbars, die croqueterías.",
+   "urrezept": "Aus Butter oder Olivenöl, Mehl und Milch wird eine sehr dicke Béchamel gekocht, in die fein gehackter Schinken (oder Reste von Huhn oder Cocido) kommt; die abgekühlte Masse wird geformt, in Ei und Bröseln paniert und frittiert.",
+   "heute": "Neben Schinken auch mit Huhn, Stockfisch, Pilzen, Blutwurst oder Käse; viele Familien machen sie in großen Mengen und frieren sie ein.",
+   "echt_tipps": [
+    "Béchamel lange kochen, bis sie sich vom Topfboden löst",
+    "Masse über Nacht kühlen – dann lässt sie sich formen",
+    "Doppelt panieren hält die Füllung im Inneren",
+    "In heißem Öl kurz frittieren, damit sie nicht aufplatzen"
+   ],
+   "beruehmte_versionen": [],
+   "zutaten": [
+    {"menge": 70, "einheit": "g", "zutat": "Butter (oder halb Butter, halb Olivenöl)"},
+    {"menge": 1, "einheit": "Stk", "zutat": "kleine Zwiebel, sehr fein gehackt (nach Wunsch)"},
+    {"menge": 90, "einheit": "g", "zutat": "Weizenmehl"},
+    {"menge": 750, "einheit": "ml", "zutat": "Vollmilch, warm"},
+    {"menge": 120, "einheit": "g", "zutat": "Serrano- oder Ibérico-Schinken, sehr fein gehackt"},
+    {"menge": 1, "einheit": "Prise", "zutat": "Muskatnuss"},
+    {"menge": 1, "einheit": "Prise", "zutat": "Salz (vorsichtig, der Schinken ist salzig)"},
+    {"menge": 2, "einheit": "Stk", "zutat": "Eier (Panade)"},
+    {"menge": 150, "einheit": "g", "zutat": "feine Semmelbrösel (Panade)"},
+    {"menge": 1, "einheit": "l", "zutat": "Olivenöl oder Pflanzenöl zum Frittieren"}
+   ],
+   "portionen": 6,
+   "schritte": [
+    "Butter in einem Topf schmelzen, die Zwiebel darin glasig dünsten und den Schinken 1 Minute mitbraten.",
+    "Mehl einrühren und 3 Minuten unter Rühren anschwitzen.",
+    "Die warme Milch nach und nach mit dem Schneebesen einrühren. Bei kleiner Hitze unter ständigem Rühren 15–20 Minuten kochen, bis die Masse sehr dick ist und sich vom Topf löst. Mit Muskat und wenig Salz würzen.",
+    "In eine Form streichen, die Oberfläche mit Frischhaltefolie bedecken und mindestens 6 Stunden, besser über Nacht, kühlen.",
+    "Mit zwei Löffeln oder feuchten Händen kleine Rollen formen, erst in verquirltem Ei, dann in Bröseln wenden (für extra Halt zweimal).",
+    "Öl auf 180 °C erhitzen und die Kroketten portionsweise 2 Minuten goldbraun frittieren. Vorsicht mit heißem Öl.",
+    "Auf Küchenpapier abtropfen lassen und sofort servieren."
+   ],
+   "zeit_min": 75,
+   "schwierigkeit": "mittel",
+   "quellen": [
+    {"titel": "Croquette – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Croquette"},
+    {"titel": "Croqueta – Wikipedia (spanisch)", "url": "https://es.wikipedia.org/wiki/Croqueta"}
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "Kroketten an sich sind weltweit verbreitet, die spanische Béchamel-Schinkenkrokette kennt man im Ausland aber vor allem aus Tapas-Bars."
+  },
+  {
+   "name": "Churros mit heißer Schokolade",
+   "original": "Churros con chocolate",
+   "kurz": "Frittiertes Spritzgebäck, außen knusprig und gerillt, zum Eintunken in dicke, heiße Trinkschokolade – Spaniens Frühstück nach langen Nächten.",
+   "herkunft": "Woher die Churros kommen, ist nicht geklärt. Der Food-Historiker Michael Krondl weist darauf hin, dass frittierte Teige aus Mehl und Wasser schon in der römischen Antike beschrieben werden. Die Erzählung, portugiesische Seefahrer hätten die Idee aus China mitgebracht, gilt als unbelegt. In Spanien wurden Churros zum Straßen- und Café-Gebäck; die Madrider Chocolatería San Ginés, gegründet 1894, ist berühmt dafür, sie rund um die Uhr zu servieren. Mit den Spaniern kamen sie nach Lateinamerika, wo es viele gefüllte Varianten gibt.",
+   "urrezept": "Kochendes Salzwasser wird mit Mehl zu einem festen Teig verrührt, durch eine Spritze mit Sterntülle direkt ins heiße Öl gedrückt, goldbraun frittiert und mit Zucker bestreut; dazu dicke, mit Stärke gebundene Trinkschokolade.",
+   "heute": "Zum Frühstück, als Nachmittagssnack oder nach dem Ausgehen. Die dickeren Porras sind vor allem in Madrid beliebt; in Lateinamerika gibt es Churros oft mit Dulce de leche gefüllt.",
+   "echt_tipps": [
+    "Spanischer Churro-Teig: nur Mehl, Wasser und Salz – ohne Ei",
+    "Geschlossene Sterntülle verwenden – die Rillen verhindern, dass der Teig im Öl aufplatzt",
+    "Öl auf 180–190 °C halten",
+    "Schokolade so dick kochen, dass der Churro darin stehen bleibt"
+   ],
+   "beruehmte_versionen": [
+    {
+     "wer": "Chocolatería San Ginés (Madrid)",
+     "was": "Seit 1894 ein Treffpunkt für Churros und Porras mit Schokolade, auch spät in der Nacht."
+    }
+   ],
+   "zutaten": [
+    {"menge": 250, "einheit": "g", "zutat": "Weizenmehl (Type 405)"},
+    {"menge": 300, "einheit": "ml", "zutat": "Wasser"},
+    {"menge": 1, "einheit": "TL", "zutat": "Salz"},
+    {"menge": 1, "einheit": "l", "zutat": "Sonnenblumenöl oder Olivenöl zum Frittieren"},
+    {"menge": 3, "einheit": "EL", "zutat": "Zucker zum Bestreuen"},
+    {"menge": 500, "einheit": "ml", "zutat": "Vollmilch (Schokolade)"},
+    {"menge": 150, "einheit": "g", "zutat": "Zartbitterschokolade (Schokolade)"},
+    {"menge": 2, "einheit": "TL", "zutat": "Speisestärke (Schokolade)"},
+    {"menge": 2, "einheit": "EL", "zutat": "Zucker (Schokolade)"}
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Für die Schokolade die Stärke in 100 ml kalter Milch glatt rühren. Restliche Milch mit Zucker erhitzen, die gehackte Schokolade darin schmelzen, die Stärkemilch einrühren und unter Rühren 3–4 Minuten köcheln, bis sie dick ist. Warm halten.",
+    "Wasser mit dem Salz aufkochen, vom Herd nehmen und das Mehl auf einmal hineinschütten. Kräftig zu einem glatten, festen Teig rühren und 5 Minuten abkühlen lassen.",
+    "Das Öl in einem hohen Topf oder einer tiefen Pfanne auf 180–190 °C erhitzen (höchstens zur Hälfte füllen).",
+    "Den Teig in einen stabilen Spritzbeutel oder eine Churro-Spritze mit geschlossener Sterntülle füllen.",
+    "Stränge von 10–15 cm direkt ins Öl spritzen und mit einer Schere abschneiden. Nicht zu viele auf einmal.",
+    "2–3 Minuten frittieren, einmal wenden, bis sie goldbraun sind. Auf Küchenpapier abtropfen lassen.",
+    "Mit Zucker bestreuen und sofort mit der heißen Schokolade servieren."
+   ],
+   "zeit_min": 40,
+   "schwierigkeit": "mittel",
+   "quellen": [
+    {"titel": "Churro – Wikipedia (englisch)", "url": "https://en.wikipedia.org/wiki/Churro"},
+    {"titel": "Chocolatería San Ginés – Wikipedia (spanisch)", "url": "https://es.wikipedia.org/wiki/Chocolater%C3%ADa_San_Gin%C3%A9s"}
+   ],
+   "weltberuehmt": true,
+   "weltberuehmt_grund": "In ganz Lateinamerika, den USA, auf den Philippinen und an Jahrmärkten und Freizeitparks vieler Länder verbreitet und unter diesem Namen bekannt."
+  }
+ ],
+ "weltberuehmt_vorhandene": [
+  {"gericht": "Paella aus Valencia", "grund": "Das weltweit bekannteste spanische Gericht, auf Speisekarten aller Kontinente."},
+  {"gericht": "Spanische Kartoffeltortilla", "grund": "Als „Spanish omelette“ bzw. Tortilla weltweit bekannt und in Tapas-Lokalen vieler Länder verbreitet."},
+  {"gericht": "Gebrannter Käsekuchen nach Art der Bar La Viña", "grund": "Als Basque cheesecake seit Ende der 2010er-Jahre ein weltweiter Trend in Cafés und Bäckereien von Asien bis Amerika; war bereits so gekennzeichnet."}
+ ]
+}

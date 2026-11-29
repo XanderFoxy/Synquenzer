@@ -20,3 +20,8 @@
 - ERLEDIGT (3) Frontmatter: fm.py (PyYAML) 93 Dateien gültig (nur _PLAN status=entwurf, nicht im Paket)
 - ERLEDIGT (1) Vollständigkeit: voll.py 3159 Zeilen, 145 nicht wörtlich = Umbauten (README->ueber-mich, FUER-KI->AGENTS, INHALT->index, Pfad-Umschreibungen); Stichproben DDG, TripAdvisor, Einordnungs-Fragen gefunden
 - Nächster Schritt: (4) Datenschutz-grep inkl. Namen aus _quellen
+- ERLEDIGT (4) Datenschutz: keine Krypto-Zahlen, Nummern, E-Mails, Namen Dritter (Namen aus _quellen gegen v2 geprüft: 0); Prüfung angehängt
+- ERLEDIGT (5) README "In 30 Sekunden" (wer/wie/wo), 80 Zeilen; alle Dateien in index + _moc; log.md Eintrag lint
+- Nächster Schritt: (6) Zip bauen und prüfen
+- ERLEDIGT (6) Zip: zweites-gehirn-export/zweites-gehirn-v2-29-11-2026.zip (95 Dateien, 288 KB, ohne Plan); entpackt geprüft: lint 0, Links 0 kaputt
+STATUS: FERTIG

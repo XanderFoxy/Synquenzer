@@ -1,0 +1,5 @@
+# Fortschritt: Gral Bücher – Praxis-Standardwerke
+- Start 29.11.2026. Ziel: arbeit/gral/daten/buecher-praxis.json
+- Format = wie daten/buecher-natur-technik.json (bereich, stand, hinweise[], kategorien[] mit gral/preis_leistung/geheimtipp/alternativen/fuer_wen/lesezeit_ca_h/gemeinfrei/worauf_achten/vermeiden/quellen/sicherheit/neu_pruefen)
+- Arbeitsordner: scratchpad/arbeit/gral/notizen/praxis/ (funde.md = Belege, hilfe.py, teil1.py.., bau.py)
+- Schritt 1 erledigt: Format angesehen. Nächster: Recherche (WebSearch) -> funde.md
