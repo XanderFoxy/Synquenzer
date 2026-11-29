@@ -11,3 +11,5 @@ Start 2026-11-29. Schritt 1: Struktur sichten.
 - FEHLER gefunden: IDs et-, et--2..6, er- (Originalname in äthiop. Schrift -> leerer Slug). Alle neu in F7 (alte IDs et-doro-wat, et-kitfo, er-tsebhi-* bleiben). Fix in skripte/bau_app.py: Slug-Rückfall auf Klammerinhalt bzw. Namen. Alte IDs: werkzeug-wk7/pruef7/alt/ (aus Sicherung).
 - ID-Fix gebaut: bau_app.py (gericht_slug), Neubau ok, 788 Gerichte, alle 296 alten IDs vorhanden, ET/ER jetzt et-injera, et-tibs, et-yemisir-wat, et-gomen, et-firfir, et-genfo, er-hilbet. sw.js Version weltkueche-7-18c1eef5. Sicherung alte bau_app: werkzeug-wk7/pruef7/bau_app.vor-pruef7.py
 - Nächster Schritt: Querprüfung aller 788 (Mengen, Arbeitsnotizen), dann Tests.
+- Querprüfung aller 788 (werkzeug-wk7/pruef7/quer.py): Mengen/Zeiten/Portionen ok; 1 Arbeitsnotiz gefunden: Tschad la-boule "(siehe vorhanden)" -> "(steht hier ebenfalls)" in daten/neu/afrika.json + bau-afrika.json/TD.json (Sicherung werkzeug-wk7/pruef7/afrika.vor-pruef7.json). Neubau: Version weltkueche-7-e074ff9c.
+- Nächster Schritt: Tests (node --check, pruefung.js, logik, offline, gegenprobe).
