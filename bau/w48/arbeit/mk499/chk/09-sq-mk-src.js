@@ -28,7 +28,7 @@ const grpOf=n=>GRP.find(g=>n>=g[0]&&n<=g[1])||GRP[0];
 const isOct=n=>n===35||n>=61;
 const OCTF=[];for(let j=0;j<8;j++)OCTF.push(440*Math.pow(2,(24+12*j-69)/12));
 const E35=[-2.0,-1.7,-0.1,0,-0.6,-0.7,-4.1];
-let D=null;
+let D=null,OW=null;const own=n=>(OW&&OW[n])||null;
 function b64(s){
 if(typeof atob==='function'){const t=atob(s),u=new Uint8Array(t.length);for(let i=0;i<t.length;i++)u[i]=t.charCodeAt(i);return u;}
 return new Uint8Array(Buffer.from(s,'base64'));
@@ -116,18 +116,18 @@ const p=peak0(n,n===35?HZ:f);
 return(NORM[key]=p>0?1/p:1);
 }
 function range(n,f,oct){
-if(!isOct(n)||oct==null)return[0,10];
-const r=data()[n].r,q=x=>Math.log2(x/r*512/11025);
+if(!(isOct(n)||own(n))||oct==null)return[0,10];
+const r=own(n)?own(n).r:data()[n].r,q=x=>Math.log2(x/r*512/11025);
 const lo=oct===0?0:Math.max(0,Math.ceil(q(f/2)-2.13)-1),hi=oct===7?10:Math.min(10,Math.ceil(q(2*f))+1);
 return[lo,Math.max(lo+1,hi)];
 }
 function builder(spec){
-const n=spec.n|0,oct=isOct(n)&&spec.oct!=null?spec.oct:null,f=isOct(n)?(spec.f||(oct!=null?OCTF[oct]:HZ)):0;
+const n=spec.n|0,ow=own(n),oct=(isOct(n)||ow)&&spec.oct!=null?spec.oct:null,f=ow?OCTF[oct!=null?oct:3]:isOct(n)?(spec.f||(oct!=null?OCTF[oct]:HZ)):0;
 const[lo,hi]=range(n,f,oct),buf=new Float32Array(SET),out=NL.map((N,L)=>buf.subarray(OFF[L],OFF[L]+N+1));
 let H=null,g=0,L=-1;
 return{lo,hi,out,buf,
 step(){
-if(L<0){H=harm(n,f);L=lo;return false;}
+if(L<0){H=ow?{A:ow.a[oct!=null?oct:3],P:ow.p}:harm(n,f);if(ow)g=1;L=lo;return false;}
 if(L>hi)return true;
 const N=NL[L],t=out[L];
 if(L===10){const a=out[9],M=a.length-1;for(let i=0;i<N;i++)t[i]=a[(i*M/N)|0];}
@@ -142,12 +142,12 @@ t[N]=t[0];L++;return L>hi;
 }
 function mkTables(spec){const B=builder(spec);while(!B.step());return B.out;}
 function wave(n){
-if(!isOct(n))return{n,r:data()[n]?data()[n].r:1,o:0,d:mkTables({n})[0].buffer,R:[[0,10]]};
+if(!isOct(n)&&!own(n))return{n,r:data()[n]?data()[n].r:1,o:0,d:mkTables({n})[0].buffer,R:[[0,10]]};
 const d=new Float32Array(SET*8),R=[];
 for(let j=0;j<8;j++){const B=builder({n,oct:j});while(!B.step());d.set(B.buf,j*SET);R.push([B.lo,B.hi]);}
-return{n,r:data()[n].r,o:1,d:d.buffer,R,e:envMsg(n)};
+return{n,r:own(n)?own(n).r:data()[n].r,o:1,d:d.buffer,R,e:own(n)?null:envMsg(n)};
 }
-return{mkTables,builder,range,wave:n=>Object.assign(wave(n),{L:NL}),harm,data,norm,isOct,env,envA,envMsg,r:n=>(data()[n]?data()[n].r:1),group:n=>{const g=grpOf(n);return[g[3],n-g[0]+1,g[2]];},
+return{mkTables,builder,range,wave:n=>Object.assign(wave(n),{L:NL}),harm,data,norm,isOct,env,envA,envMsg,own,setOwn:m=>{OW=m||null;},r:n=>(own(n)?own(n).r:data()[n]?data()[n].r:1),group:n=>{const g=grpOf(n);return[g[3],n-g[0]+1,g[2]];},
 NL,HL,OFF,SET,OCTF,HZ,GRP,ready:()=>data().length>1};
 })();
 /*}MKT*/
@@ -177,56 +177,6 @@ out[i]=x-xp;xp=x;
 if(o.rms!=null){let e=0;for(let i=0;i<n;i++)e+=out[i]*out[i];const r=Math.sqrt(e/Math.max(1,n)),g=r>0?Math.pow(10,o.rms/20)/r:0;for(let i=0;i<n;i++)out[i]*=g;}
 return out;
 }
-const MKOWN=(function(){
-'use strict';
-const DBN='synq-mkwaves',FLAG='synq-mkwaves-da';
-const S={use:true,w:new Map(),boot:null,err:null,at:0,db:null};
-const TW={};
-function fft(re,im){
-const n=re.length;let T=TW[n];if(!T){T=TW[n]={c:new Float64Array(n/2),s:new Float64Array(n/2)};for(let k=0;k<n/2;k++){T.c[k]=Math.cos(2*Math.PI*k/n);T.s[k]=Math.sin(2*Math.PI*k/n);}}
-for(let i=1,j=0;i<n;i++){let b=n>>1;for(;j&b;b>>=1)j^=b;j^=b;if(i<j){let x=re[i];re[i]=re[j];re[j]=x;x=im[i];im[i]=im[j];im[j]=x;}}
-for(let len=2;len<=n;len<<=1){const h=len>>1,st=n/len;for(let i=0;i<n;i+=len)for(let j=0;j<h;j++){const c=T.c[j*st],s=T.s[j*st],k=i+j,l=k+h,tr=re[l]*c-im[l]*s,ti=re[l]*s+im[l]*c;re[l]=re[k]-tr;im[l]=im[k]-ti;re[k]+=tr;im[k]+=ti;}}
-}
-function near(O,j){if(O[j])return O[j];for(let d=1;d<8;d++){if(O[j-d])return O[j-d];if(O[j+d])return O[j+d];}return null;}
-function rng(r,f,j){const q=x=>Math.log2(x/r*512/11025),lo=j===0?0:Math.max(0,Math.ceil(q(f/2)-2.13)-1),hi=j===7?10:Math.min(10,Math.ceil(q(2*f))+1);return[lo,Math.max(lo+1,hi)];}
-function builder(w,j){
-const o=near(w.oct,j),NL=MKTAB.NL,R=rng(w.r,MKTAB.OCTF[j],j),lo=R[0],hi=R[1],buf=new Float32Array(MKTAB.SET),out=NL.map((N,L)=>buf.subarray(MKTAB.OFF[L],MKTAB.OFF[L]+N+1));let L=lo;
-return{lo,hi,out,buf,step(){
-if(L>hi)return true;const N=NL[L],t=out[L];
-if(L===10){const a=out[9],M=a.length-1;for(let i=0;i<N;i++)t[i]=a[(i*M/N)|0];}
-else if(o){const K=Math.min(MKTAB.HL[L],N/2-1,o.A.length-1),re=new Float64Array(N),im=new Float64Array(N);
-for(let k=1;k<=K;k++){const a=o.A[k];if(!a)continue;re[k]=a*Math.sin(o.P[k]);im[k]=-a*Math.cos(o.P[k]);}
-fft(re,im);for(let i=0;i<N;i++)t[i]=re[i];}
-t[N]=t[0];L++;return L>hi;}};
-}
-const has=n=>S.use&&S.w.has(n);
-function own(n){if(!has(n))return null;const w=S.w.get(n);return{r:w.r,builder:j=>builder(w,j)};}
-function db(){
-if(S.db)return S.db;
-S.db=new Promise((res,rej)=>{let op;try{op=indexedDB.open(DBN,1);}catch(e){rej(e);return;}
-op.onupgradeneeded=()=>{const d=op.result;for(const s of['steps','meta','tab'])if(!d.objectStoreNames.contains(s))d.createObjectStore(s);};
-op.onsuccess=()=>{const d=op.result;d.onversionchange=()=>{try{d.close();}catch(e){}S.db=null;};res(d);};
-op.onerror=()=>rej(op.error);op.onblocked=()=>rej(new Error('Datenbank blockiert'));});
-S.db.catch(()=>{S.db=null;});return S.db;
-}
-const rq=r=>new Promise((res,rej)=>{r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error);});
-const done=tx=>new Promise((res,rej)=>{tx.oncomplete=()=>res();tx.onerror=()=>rej(tx.error);tx.onabort=()=>rej(tx.error||new Error('abgebrochen'));});
-async function all(st){const d=await db(),s=d.transaction(st,'readonly').objectStore(st),k=await rq(s.getAllKeys()),v=await rq(s.getAll());return k.map((x,i)=>[x,v[i]]);}
-async function get(st,key){const d=await db();return rq(d.transaction(st,'readonly').objectStore(st).get(key));}
-async function put(st,key,val){const d=await db(),tx=d.transaction(st,'readwrite');if(val==null)tx.objectStore(st).delete(key);else tx.objectStore(st).put(val,key);await done(tx);}
-function flag(on){try{if(on)localStorage.setItem(FLAG,'1');else localStorage.removeItem(FLAG);}catch(e){}}
-function changed(L){try{if(MKOWN.onChange)MKOWN.onChange(L);}catch(e){if(typeof logErr==='function')logErr(e);}}
-function set(map,use){const ch=new Set([...S.w.keys(),...map.keys()]);S.w=map;if(use!=null)S.use=!!use;S.at=Date.now();flag(S.w.size>0);changed([...ch]);}
-function setUse(u){S.use=!!u;changed([...S.w.keys()]);return get('meta','state').then(o=>put('meta','state',Object.assign(o||{},{use:S.use}))).catch(()=>{});}
-function boot(){
-if(S.boot)return S.boot;let f=null;try{f=localStorage.getItem(FLAG);}catch(e){}
-if(!f||!window.indexedDB)return(S.boot=Promise.resolve(false));
-return(S.boot=(async()=>{try{const st=await get('meta','state'),T=await all('tab'),m=new Map();for(const[k,v]of T)if(v&&v.oct)m.set(+k,v);set(m,!(st&&st.use===false));return true;}catch(e){S.err=String(e&&e.message||e);return false;}})());
-}
-const info=()=>({use:S.use,n:S.w.size,list:[...S.w.keys()].sort((a,b)=>a-b),err:S.err,at:S.at});
-return{own,has,n:()=>(S.use?S.w.size:0),set,setUse,boot,db,all,get,put,info,S,DBN,FLAG,onChange:null};
-})();
-MKOWN.boot();
 (function(){
 'use strict';
 const W=()=>SQMK.W();
@@ -355,6 +305,7 @@ arpLat:K('LATCH','arp.latch',{L:'onoff',f:v=>{const k=Math.round(v)?1:0;return[L
 arpSw:K('SWING','arp.swing',{f:v=>{const x=Math.round(v);return[Math.abs(x)>=100?'100':z3(x),x===0?'0 % · der Swing des Songs gilt':ft(x,1)+' % · gerade Schritte '+(x>0?'später':'früher')+' (statt Song-Swing)'];}}),
 arpKs:K('KEY SYNC','arp.ks',{L:'onoff',f:v=>{const k=Math.round(v)?1:0;return[L_.onoff[1][k],k?'an · jeder neue Akkord beginnt bei Schritt 1':'aus · das Muster läuft mit dem Takt'];}}),
 arpTgt:K('ZIEL','arp.tgt',{L:'atgt',f:v=>{const k=clamp(Math.round(v),0,2);return[L_.atgt[1][k],L_.atgt[0][k]+(dualOn()?(k?' · das andere Timbre hält den Akkord':''):' · wirkt bei SCHICHT bzw. SPLIT')];}}),
+arpLen:K('LÄNGE','arp.last',{stp:1,f:v=>{const n=clamp(Math.round(v),1,8);return[String(n),n+(n===1?' Schritt':' Schritte')+' · Tasten 1–8 auf dieser Seite = Schritte an/aus'];}}),
 });
 function arpTxt(pos){
 const a=mk().arp,on=a.on?'ARP an':'ARP aus (ARP-Taste)';
@@ -462,7 +413,7 @@ if(!d)return['',''];
 if(d.src){const L=srcList(),x=L[clamp(Math.round(v),0,L.length-1)]||L[0];return[x.code,x.name];}
 if(d.f)return d.f(v);
 if(d.L){const L=L_[d.L],k=clamp(Math.round(v),0,L[0].length-1);return[L[1][k],L[0][k]];}
-if(d.wv){const n=clamp(Math.round(v),1,64);return[z3(n),wvName(n)+(MKOWN.has(n)?' · eigene Aufnahme':wvM(n)+' · nachgezeichnet')];}
+if(d.wv){const n=clamp(Math.round(v),1,64);return[z3(n),wvName(n)+wvM(n)+(MKTAB.own(n)?' · eigene Aufnahme':' · nachgezeichnet')];}
 if(d.lfo&&/note/.test(d.p)){const k=clamp(Math.round(v),0,14),t=W().LSYNC_T[k];return[t.replace('/','.'),t+' (Song-Tempo)'];}
 return[z3(v),String(Math.round(v))];
 }
@@ -471,7 +422,7 @@ const v=get(d);
 if(d.src){const L=srcList(),x=L[clamp(Math.round(v),0,L.length-1)];return x?x.name:'aus';}
 if(d.p==='voc.efs'&&v>=127)return'HOLD';
 if(d.L){const k=clamp(Math.round(v),0,L_[d.L][0].length-1);return L_[d.L][0][k];}
-if(d.wv){const n=clamp(Math.round(v),1,64);return'W'+n+(n===60&&!MKOWN.has(n)?'≈':'');}
+if(d.wv){const n=clamp(Math.round(v),1,64);return'W'+n+(n===60?'≈':'');}
 if(d.lfo&&/note/.test(d.p))return W().LSYNC_T[clamp(Math.round(v),0,14)];
 if(d.p==='arp.range')return String(Math.round(v));
 if(d.p==='vmax')return v>=6?'8St':'4St';
@@ -493,7 +444,7 @@ if(d&&(d.p==='t.0.o1.c1'||d.p==='t.0.o1.c2'))return d.l+' ('+(voc()&&ct().o1.w==
 return d?d.l:'';
 }
 function secName(){if(P.tab==='orig'&&OG.sec)return OG.sec;const pg=curPage();return P.mode==='edit'&&pg?pg[1]:P.mode==='global'?'GLOBAL':(P.lastSec||'GERÄT');}
-const wvM=n=>(MKOWN.has(n)?' · eigen':n===60?' ≈':'');
+const wvM=n=>(n===60&&!MKTAB.own(n)?' ≈':'');
 function wvName(n){const g=MKTAB.group(n);return'Speicherwelle '+n+' · '+g[0]+(MKTAB.GRP.find(x=>x[3]===g[0])[1]>MKTAB.GRP.find(x=>x[3]===g[0])[0]?' '+g[1]:'');}
 function fxTxt(pos){
 const m=mk(),f=(k,v)=>fmtv(KN[k],v)[1];
@@ -567,7 +518,7 @@ const PS=[['01','COMMON',1,['mode4','tv','split','scl','skey','@eigene']],['02',
 ['18','SEQ COMMON',11,['sqOn','sqLen','sqTy','sqRun','sqKs','sqRes']],
 ['19','SEQ 1',0,['sqTg0','sqM0','@schritte']],['20','SEQ 2',0,['sqTg1','sqM1','@schritte']],['21','SEQ 3',0,['sqTg2','sqM2','@schritte']],
 ['22','MOD FX',12,['mfxT','mfxS','mfxD']],['23','DELAY FX',13,['dlyT','dlyS','dly*','dlyD']],['24','EQ',14,['eqLf','eqLg','eqHf','eqHg']],
-['25','ARPEGGIO',15,['arpOn','arpLat','arpTyp','arpOct','arpGate','arpTgt','arpKs','arpRes','arpSw']],
+['25','ARPEGGIO',15,['arpOn','arpLat','arpTyp','arpOct','arpGate','arpTgt','arpKs','arpRes','arpSw','arpLen']],
 ['26','UTILITY',16,['!init','!tneu','!tcopy','!tswap','!sinit','!scopy','!sswap','!werk']]];
 const PV=[['01','COMMON',1,['mode4','scl','skey','@eigene']],['02','NAME',0,['@name']],['03','VOICE',2,['asg','prio','trig','udet','vmx']],
 ['04','PITCH',3,['trans','tune','bend','vib','porta','mw']],['05','OSC 1',4,['o1w','c1','c2*']],['06','AUDIO IN 2',5,['vgs','vth','vhpl','vhpg']],
@@ -576,7 +527,7 @@ const PV=[['01','COMMON',1,['mode4','scl','skey','@eigene']],['02','NAME',0,['@n
 ['12','LFO 1',9,['l1w','l1k','l1s','l1f*']],['13','LFO 2',0,['l2w','l2k','l2s','l2f*']],
 ['14','CH LEVEL',10,CHS.map(c=>'ch'+c).concat(['@baender'])],['15','CH PAN',11,CHS.map(c=>'cp'+c).concat(['@baender'])],
 ['16','MOD FX',12,['mfxT','mfxS','mfxD']],['17','DELAY FX',13,['dlyT','dlyS','dly*','dlyD']],['18','EQ',14,['eqLf','eqLg','eqHf','eqHg']],
-['19','ARPEGGIO',15,['arpOn','arpLat','arpTyp','arpOct','arpGate','arpTgt','arpKs','arpRes','arpSw']],
+['19','ARPEGGIO',15,['arpOn','arpLat','arpTyp','arpOct','arpGate','arpTgt','arpKs','arpRes','arpSw','arpLen']],
 ['20','UTILITY',16,['!init','!chl','!chp','!werk']]];
 const PGL=[['1A','EINGANG 1',0,['g1']],['1B','EINGANG 2',0,['g2']],['1C','OKTAVE',0,['kbOct']],['1D','SEITEN-SPRUNG',0,['jump']]];
 const ACTS={init:'INIT',tneu:'TIMBRE NEU',tcopy:'TIMBRE KOPIEREN ▸',tswap:'TIMBRE TAUSCHEN',sinit:'SEQ-INIT',scopy:'SEQ KOPIEREN ▸',sswap:'SEQ TAUSCHEN ▸',
@@ -619,13 +570,13 @@ let l2;
 if(P.l2&&P.l2.until>now)l2=P.l2.t;
 else if(cmp)l2='== COMPARE ==';
 else{const md=voc()?'VOCODER':['EINZELN','DUAL','SPLIT'][mk().mode]||'EINZELN',sq=!voc()&&P.seqSel?'SEQ'+P.seqSel+':'+(L_.sqsh[0][Math.round(ct().seq.q[P.seqSel-1].k)]||'–'):voc()&&P.chSel?(P.chSel===1?'CH LEVEL':'CH PAN'):'';
-let left=sq||(md+(dualOn()?(OG.sync?' T1+2':P.tim===2?' T2':''):'')),t='♩='+S.bpm;const vb=typeof mkVbTxt==='function'?mkVbTxt(P.i):null,vt=vb&&vb[0]?(vb[2]?'4St!':'8St'):'';
-if(vt&&!sq){const sh={EINZELN:'EINZ.',VOCODER:'VOC.'},t2=dualOn()?(OG.sync?' T1+2':P.tim===2?' T2':''):'';let l=left+' '+vt;if(l.length+1+t.length>16)l=(sh[md]||md)+t2+' '+vt;if(l.length+1+t.length>16)t=String(S.bpm);left=l;}
+let left=sq||(md+tsTag()),t='♩='+S.bpm;const vb=typeof mkVbTxt==='function'?mkVbTxt(P.i):null,vt=vb&&vb[0]?(vb[2]?'4St!':'8St'):'';
+if(vt&&!sq){const sh={EINZELN:'EINZ.',VOCODER:'VOC.'},t2=tsTag();let l=left+' '+vt;if(l.length+1+t.length>16)l=(sh[md]||md)+t2+' '+vt;if(l.length+1+t.length>16)t=String(S.bpm);left=l;}
 l2=left.length+1+t.length<=16?left+' '.repeat(16-left.length-t.length)+t:left;}
 return[pad16(l1),pad16(l2)];
 }
 const pg=curPage(),d=curItem(),L=curItems(),letter=String.fromCharCode(65+P.cur);
-const eb=ebOf(pg,P.cur);let l1s=pg[0]+(L.length>1?letter:'')+' '+(eb?eb+' ':'')+(eb&&pg[0]==='10'?'EG 3':pg[1])+(P.mode==='edit'&&dualOn()?(OG.sync?' T1+2':P.tim===2?' T2':''):'');if(l1s.length>16)l1s=l1s.replace(' FILTER',' FILT').replace(' MIXER',' MIX');const l1=pad16(l1s);
+const eb=ebOf(pg,P.cur);let l1s=pg[0]+(L.length>1?letter:'')+' '+(eb?eb+' ':'')+(eb&&pg[0]==='10'?'EG 3':pg[1])+(P.mode==='edit'?tsTag():'');if(l1s.length>16)l1s=l1s.replace(' FILTER',' FILT').replace(' MIXER',' MIX');const l1=pad16(l1s);
 if(cmp)return[l1,pad16('== COMPARE ==')];
 if(P.splitArm)return[l1,pad16('SPLIT ← TASTE ?')];
 if(P.l2&&P.l2.until>now&&P.l2.edit)return[l1,pad16(P.l2.t)];
@@ -681,7 +632,7 @@ if(/^t\.0\.drv\./.test(d.p))hint('drv','DRIVE','Verzerrer vor Filter 1: weich, h
 if(/^t\.0\.e3\./.test(d.p)||d.p==='t.0.f2.egs')hint('hk3','HK 3','dritte Hüllkurve (10F–10J): Quelle EG 3 im PATCH (Seiten 14–17) oder F2-HK = EG 3 (08M)');
 if((d.p==='t.0.o1.w'||d.p==='t.0.o1.c1')&&Math.round(evp('o1.w'))===8)hint('fmt','FORMANT','Vokal-Oszillator: STEUER 1 = Mundform a → e → i → o → u, STEUER 2 = LFO 1 bewegt den Vokal');
 if(d.p==='vmax')hint('v8','STIMMEN-ZAHL','4 wie das Original oder 8 je Spur · bei viel Rechenlast spielen neue Noten wieder mit 4');
-if(d.wv||d.p==='t.0.o1.w'&&ct().o1.w===5)hint('wave','SPEICHERWELLE',wvTxt()+'. Tipp auf die Anzeige = Liste');
+if(d.wv||d.p==='t.0.o1.w'&&ct().o1.w===5)hint('wave','SPEICHERWELLE','64 nachgezeichnete Wellen (≈ = Nr. 60, nur grob). Tipp auf die Anzeige = Liste');
 }
 function hint(k,a,b){if(P.tab==='orig')return;if(P.hint[k])return;P.hint[k]=1;lcdShow(a,b);}
 function e3Used(){const T=ct();return T.p.some(x=>x.s===8&&x.i!==0)||(T.f2.egs>=2&&T.f2.eg!==0&&T.f2.type>0&&T.fr>0)||[0,1,2].some(k=>T.seq.on&&T.seq.q[k].k>=37&&T.seq.q[k].k<=40);}
@@ -702,13 +653,13 @@ function wavePop(anchor,d){
 const cur=clamp(Math.round(get(d)),1,64);
 wv.all();
 openPop(anchor,p=>{
-let h=`<h4>${esc('OSZ 1 · STEUER 2 · SPEICHERWELLE')}</h4><p class="small">${esc(wvTxt())}.</p><button class="mbtn rb mkrecb" data-rec="1">Eigene Wellen aufnehmen ▸</button><div class="plist mkl mkwv">`;
+let h=`<h4>${esc('OSZ 1 · STEUER 2 · SPEICHERWELLE')}</h4><p class="small">64 nachgezeichnete Wellen · ≈ = Nr. 60, nur grob nachgezeichnet.</p><div class="plist mkl mkwv">`;
 for(const g of MKTAB.GRP){h+=`<h5 class="mkgh">${esc(g[3])}</h5>`;for(let n=g[0];n<=g[1];n++)h+=`<button class="rb${n===cur?' on':''}" data-v="${n}"><b>${n}</b> ${esc(wvName(n).replace(/^Speicherwelle \d+ · /,'')+wvM(n))}</button>`;}
 p.innerHTML=h+'</div>';guardTouch(p);
 const L=p.querySelector('.plist.mkwv'),on_=p.querySelector('.rb.on');
 if(L)L.addEventListener('touchstart',ev=>ev.stopPropagation(),{passive:true});
 if(L&&on_)requestAnimationFrame(()=>{try{L.scrollTop=Math.max(0,on_.offsetTop-L.offsetTop-(L.clientHeight-on_.offsetHeight)/2);}catch(e){}});
-onTap(p,b=>{closePop();const v=+b.dataset.v;soundEdit(P.i,MK_LABEL+' Speicherwelle',()=>setv(d,v,false));P.lastKnob=d;renderSoon();lcdOf(d);dispShow(fmtv(d,get(d))[0]);},'button[data-v]');onTap(p,()=>{closePop();mkRecOpen();},'button[data-rec]');
+onTap(p,b=>{closePop();const v=+b.dataset.v;soundEdit(P.i,MK_LABEL+' Speicherwelle',()=>setv(d,v,false));P.lastKnob=d;renderSoon();lcdOf(d);dispShow(fmtv(d,get(d))[0]);},'button[data-v]');
 },{name:'mkwave'});
 }
 function timApply(i,label,fn){
@@ -1042,7 +993,7 @@ case'sq.sel':if(voc()){P.chSel=(P.chSel+1)%3;lcdShow('CH PARAM',P.chSel?'die 16 
 else{P.seqSel=(P.seqSel+1)%4;if(P.seqSel)P.sq=P.seqSel-1;lcdShow('SEQ EDIT',P.seqSel?'SEQ '+P.seqSel+': Regler n = Schritt n · '+seqTxt():'aus · die Regler bearbeiten wieder ihren Aufdruck');}
 haptic('tick');break;
 case'seq.rec':if(!voc())recArm(P.seqSel?P.seqSel-1:0);break;
-case'tim':timPress();break;
+case'tim':timTap();break;
 case'oct.d':case'oct.u':{const tr=S.tracks[i],o=clamp((tr.kbOct||4)+(id==='oct.u'?1:-1),1,7);if(o!==(tr.kbOct||4)){tr.kbOct=o;markDirty();UI.kbRelayout=true;UI.dirty.kb=true;}
 haptic('tick');lcdShow('OCTAVE',(o-4>0?'+':'')+(o-4)+' · Tastatur ab C'+(o-1));break;}
 case'bank.d':mkPanelProg('bank',-1);break;case'bank.u':mkPanelProg('bank',1);break;
@@ -1058,9 +1009,10 @@ renderSoon();
 }
 function stepKey(n){
 if(P.mode==='spiel'){mkPanelProg('select',n);return;}
+if(n<=8&&arpPg()){arpStepKey(n);return;}
 if(P.mode==='global')P.mode='edit';
 const k=pageOfKey(n);if(k>=0)goPage(k,0);haptic('tick');
-const pg=curPage();lcdShow('EDIT · '+pg[0]+' '+pg[1],curItems().map(x=>{const d=itemDef(x);return d?lcdNm(d):'';}).join(' · '));
+const pg=curPage();lcdShow('EDIT · '+pg[0]+' '+pg[1],pg[1]==='ARPEGGIO'?'Tasten 1–8 = Schritte an/aus (an │ blinkt = Pause │ dunkel = hinter LÄNGE) · Tasten 9–16 = Seiten':curItems().map(x=>{const d=itemDef(x);return d?lcdNm(d):'';}).join(' · '));
 }
 function compare(){
 const i=P.i,on=!!(UI.ab&&UI.ab.t===i&&UI.ab.side==='B');
@@ -1109,7 +1061,7 @@ const HELP={k:'Regler: senkrecht ziehen = Wert, seitlich weg = fein; in der Gesa
 lcd:'Anzeige: EDIT zeigt Seite und Wert; senkrecht ziehen = Wert; Tipp = Liste des Werts bzw. ▸ Zusatz-Ansicht',s:'SELECT 1–16: im Spielen Programme, in EDIT die Seiten',
 'ain.1':'Pegel des Eingangs 1 (Instrument) · live, nicht gespeichert','ain.2':'Pegel des Eingangs 2 (Stimme) · live, nicht gespeichert',
 'sq.sel':'SEQ EDIT: die 16 Regler setzen die Schritte der gewählten Sequenz (im Vocoder: Kanal-Pegel bzw. -Pan)',
-'seq.rec':'REC: einen Regler drehen – seine Bewegung wird die Sequenz',tim:'TIMBRE SELECT: Tipp T1 → T2 → beide → T1 (bei DUAL und SPLIT) · lange halten = Solo','fx.sel':'MOD/DELAY: wählt, was Regler 11 und 12 bearbeiten',
+'seq.rec':'REC: einen Regler drehen – seine Bewegung wird die Sequenz',tim:'TIMBRE SELECT: Timbre 1 ↔ 2 (bei DUAL und SPLIT)','fx.sel':'MOD/DELAY: wählt, was Regler 11 und 12 bearbeiten',
 'vp.sel':'VIRTUAL PATCH: SELECT wählt den Patch, SOURCE und DESTINATION schalten ihn, Regler 13–16 = Intensität',edit:'EDIT: alle Werte auf den Seiten 01–26'};
 function firstHint(id){const k=HELP[id]?id:/^k\d+$/.test(id)||KDEF[id]?'k':/^s\d+$/.test(id)?'s':id==='lcd'?'lcd':'key';hint('h:'+k,MK_LABEL,HELP[k]);}
 let RQ=0;
@@ -1143,7 +1095,7 @@ const pp=t.p[P.patchSel];
 for(let k=0;k<8;k++){setLed('vp.src.'+k,(vc?m.voc.msrc===k:pp.s===k||(pp.s===8&&k===0))?(!vc&&pp.s===8?'on bl':'on'):'');setLed('vp.dst.'+k,!vc&&(pp.d===k||(pp.d===8&&k===4))?(pp.d===8?'on bl':'on'):'');}
 for(let k=0;k<4;k++)setLed('vp.led.'+k,!vc&&P.patchSel===k?'on':'');
 for(let k=0;k<3;k++)setLed('sq.led.'+k,(vc?P.chSel===k+1:P.seqSel===k+1)?'on':'');
-const lit=P.run?0:litOf();for(let k=1;k<=16;k++)setLed('s'+k,P.run?(P.run===k?'on run':''):stepBase(k,lit));
+stepLeds();
 for(const id of['o2.wave','o2.mod','a.gate','tim','seq.on','seq.rec','vp.sel','vp.d']){const b=PL.ui.key[id];if(b)b.classList.toggle('grau',grau(id));}
 }
 function paintOrig(){
@@ -1162,7 +1114,7 @@ function render(){
 const U=P.el;if(!U||!U.fr||!U.fr.isConnected)return;
 const s_=snd();if(!s_||!s_.p.mk)return;
 einOn(true);
-if(P.xv){if(P.xv.steps)stepsPaint(true);else if(P.xv.bands)bandsDraw();else if(P.xv.arpst)arpStPaint();else if(P.xv.own)ownPaint();}
+if(P.xv){if(P.xv.steps)stepsPaint(true);else if(P.xv.bands)bandsDraw();else if(P.xv.own)ownPaint();}
 if(PL.ui&&P.tab!=='orig'){for(const id in PL.ui.knob)paintKnob(id);leds();paintOrig();wiaPaint();}
 lcdPaint();spielPaint();navPaint();if(OG.ui)oPaint();
 }
@@ -1206,8 +1158,8 @@ function origSync(s_){const okey=s_.origin+'|'+s_.name;if(P.origKey!==okey||!P.o
 function build(pg,i){
 if(P.i!==i){if(P.i>=0)leave();P.mode='spiel';P.seqSel=0;P.chSel=0;P.lastKnob=null;P.run=0;}
 P.i=i;P.pg=pg;const s_=sndOf(i);if(!s_||!s_.p.mk)return;
-const okey=s_.origin+'|'+s_.name;if(P.origKey&&P.origKey!==okey){P.mode='spiel';P.tim=1;}
-if(!dualOn())P.tim=1;
+const okey=s_.origin+'|'+s_.name;if(P.origKey&&P.origKey!==okey){P.mode='spiel';P.tim=1;OG.sync=false;oSoloOff();}
+if(!dualOn()){P.tim=1;OG.sync=false;}
 if(P.view==='eigene'&&s_.p.mk.scale!==9)P.view=null;
 if(P.view==='schritte'&&s_.p.mk.mode===3)P.view=null;
 if(P.view==='baender'&&s_.p.mk.mode!==3)P.view=null;
@@ -1267,7 +1219,7 @@ for(const o of PT.values())if(e&&o.e===e)st.kind='ign';
 try{U.fr.setPointerCapture(ev.pointerId);}catch(_){}
 PT.set(ev.pointerId,st);gestBegin(ev.pointerId,()=>{if(PT.get(ev.pointerId)===st)frEnd(st,null,true);});
 if(st.kind==='knob')knobStart(st,ev);
-else if(st.kind==='key'){const b=keyNode(e.id);if(b)b.classList.add('dn');if(e.id==='edit')P.editHeld++;if(e.id==='tim')st.lt=setTimeout(()=>{if(PT.get(st.id)===st&&!st.moved){st.long=1;const b2=keyNode('tim');if(b2)b2.classList.remove('dn');timSolo();}},600);}
+else if(st.kind==='key'){const b=keyNode(e.id);if(b)b.classList.add('dn');if(e.id==='edit')P.editHeld++;if(e.id==='tim')timLpStart();}
 else if(st.kind==='free'){RESTPTR.add(ev.pointerId);for(const o of PT.values())if(o.kind==='knob'&&o!==st){st.rest=1;break;}}
 }
 function frMove(ev){
@@ -1276,7 +1228,7 @@ const dx=ev.clientX-st.x0,dy=ev.clientY-st.y0;
 if(st.kind==='knob'){knobMove(st,ev);return;}
 if(st.kind==='lcd'&&!st.moved&&Math.abs(dy)>8&&Math.abs(dy)>Math.abs(dx)&&lcdDrag(st,ev))return;
 if((st.kind==='key'||st.kind==='free'||st.kind==='lcd')&&!st.moved&&Math.hypot(dx,dy)>8){
-st.moved=true;if(st.kind==='key'){const b=keyNode(st.e.id);if(b)b.classList.remove('dn');}
+st.moved=true;if(st.kind==='key'){const b=keyNode(st.e.id);if(b)b.classList.remove('dn');if(st.e.id==='tim')timLpStop();}
 if(!st.rest&&Math.abs(dx)>Math.abs(dy)&&(P.ansicht==='zoom'||!wholeMode())){st.kind='swipe';RESTPTR.delete(st.id);P.el.swipe=st;P.el.hull.style.transition='';P.el.hull.style.willChange='transform';}
 }
 if(st.kind==='swipe'){const T=P.el.T,edge=P.ansicht==='zoom'?(dx>0&&P.halt<=1)||(dx<0&&P.halt>=13):(dx>0&&P.haelfte==='links')||(dx<0&&P.haelfte==='rechts');setHull(T,edge?dx*.35:dx,false);st.dx=dx;st.tl=performance.now();}
@@ -1288,7 +1240,7 @@ function frEnd(st,ev,cancel){
 PT.delete(st.id);if(GEST.has(st.id))gestEnd(st.id);RESTPTR.delete(st.id);
 const dt=performance.now()-st.t0;
 if(st.kind==='knob'){knobEnd(st,cancel);return;}
-if(st.kind==='key'){const b=keyNode(st.e.id);if(b)b.classList.remove('dn');if(st.e.id==='edit')P.editHeld=Math.max(0,P.editHeld-1);clearTimeout(st.lt);if(!cancel&&!st.moved&&!st.long)press(st.e.id);return;}
+if(st.kind==='key'){const b=keyNode(st.e.id);if(b)b.classList.remove('dn');if(st.e.id==='edit')P.editHeld=Math.max(0,P.editHeld-1);const lp=st.e.id==='tim'&&timLpStop();if(!cancel&&!st.moved&&!lp)press(st.e.id);return;}
 if(st.kind==='lcd'){if(!cancel&&!st.moved){firstHint('lcd');lcdTap();}return;}
 if(st.kind==='swipe'){
 const U=P.el;U.swipe=null;const dx=st.dx||0,v=Math.abs(dx)/Math.max(1,dt);
@@ -1363,7 +1315,8 @@ for(const g of[st].concat(run)){
 if(!g.path||g.before==null)continue;
 try{const B=JSON.parse(g.before),sb=B.$==='trk'?B.sound:B,ks=gestLeaf(g.path);let a=sb,b=sc;
 for(let k=0;k<ks.length-1&&a&&b;k++){a=a[ks[k]];b=b[ks[k]];}
-const last=ks[ks.length-1];if(a&&b&&typeof a==='object'&&typeof b==='object'&&last in a)b[last]=a[last];}catch(_){}
+const last=ks[ks.length-1];if(a&&b&&typeof a==='object'&&typeof b==='object'&&last in a)b[last]=a[last];
+if(OG.sync&&/^t\.0\./.test(g.path)){let a2=sb,b2=sc;const k2=gestLeaf('t.1.'+g.path.slice(4));for(let k=0;k<k2.length-1&&a2&&b2;k++){a2=a2[k2[k]];b2=b2[k2[k]];}const l2=k2[k2.length-1];if(a2&&b2&&typeof a2==='object'&&typeof b2==='object'&&l2 in a2)b2[l2]=a2[l2];}}catch(_){}
 }
 return JSON.stringify(cur);
 }
@@ -1389,89 +1342,10 @@ const box=el('div','mkxv');U.fr.appendChild(box);U.xvBox=box;U.hull.hidden=true;
 const land=U.fw>U.fh*1.4;
 if(P.view==='schritte')buildSteps(box,U.fw,U.fh,land);
 else if(P.view==='baender')buildBands(box,U.fw,U.fh,land);
-else if(P.view==='arpst')buildArpSt(box,U.fw,U.fh,land);
 else buildOwn(box,U.fw,U.fh,land);
 }
 function viewOpen(v){P.view=v;if(P.pg&&P.pg.isConnected)build(P.pg,P.i);}
 function viewClose(){P.view=null;P.xv=null;if(P.pg&&P.pg.isConnected)build(P.pg,P.i);if(P.tab==='orig')lcdShow('ORIGINAL','zurück zum Bedienfeld');else lcdShow('GERÄT','zurück zur Platte');}
-MKOWN.onChange=list=>{
-const C=AU.ctx?wvCtx(AU.ctx):null;
-for(const n of list){WV.built.delete(n);WV.part.delete(n);WV.wait.delete(n);if(C)C.sent.delete(n);const q=WV.q.indexOf(n);if(q>=0)WV.q.splice(q,1);}
-for(let i=0;i<AU.synth.length;i++){const E=AU.synth[i],s_=sndOf(i);if(E&&!E.dead&&E.node&&s_&&s_.engine==='mk')try{mkwFeed(E,s_);}catch(e){logErr(e);}}
-renderSoon();
-};
-const wvTxt=()=>{const n=MKOWN.n();return n?n+' eigene Wellen (Aufnahme), '+(64-n)+' nachgezeichnet':'64 nachgezeichnete Wellen (≈ = Nr. 60, nur grob)';};
-KN.arpLen=K('LÄNGE','arp.last',{stp:1,f:v=>{const n=clamp(Math.round(v),1,8);return[String(n),n+(n===1?' Schritt':' Schritte')+' · danach beginnt das Muster neu'];}});
-VIEWS.arpst='SCHRITTE ▸';
-for(const L of[PS,PV]){const p=L.find(x=>x[1]==='ARPEGGIO');if(p&&!p[3].includes('arpLen'))p[3].push('arpLen','@arpst');}
-function buildArpSt(box,w,h,land){
-const one=w>=600,cols=one?8:4,rows=one?1:2,gap=4,top=94;
-const kw=clamp(Math.floor((Math.min(w,one?760:420)-(cols-1)*gap)/cols),44,90),kh=clamp(Math.floor((h-top-(rows-1)*gap)/rows),44,one?96:76);
-const W_=cols*kw+(cols-1)*gap,H=top+rows*kh+(rows-1)*gap;
-const body=el('div','mkbody mkown mkarps');body.style.width=W_+'px';body.style.height=H+'px';
-const wrap=el('div','mkwrap');wrap.style.width=W_+'px';wrap.style.height=H+'px';wrap.appendChild(body);box.appendChild(wrap);
-const ui={body,wrap,arpst:true,keys:[],E:{}};
-const place=(node,x,y,ww,hh)=>{Object.assign(node.style,{left:x+'px',top:y+'px',width:ww+'px',height:hh+'px'});body.appendChild(node);ui.E[node.dataset.k]=[x,y,ww,hh];return node;};
-const key=(k,lab,x,y,ww,hh,led)=>{const b=place(mkEl(k,'mkb '+(k==='back'?'mback':'msqk'),(led?'<i class="mled"></i>':'')+'<span class="mkey">'+lab+'</span>'),x,y,ww,hh);b.setAttribute('role','button');b.tabIndex=0;guardTouch(b);return b;};
-ui.back=key('back',P.tab==='orig'?'◂ ZURÜCK':'◂ GERÄT',0,0,96,44);
-ui.ttl=place(mkEl('ttl','mprog','<span class="mpb"></span><span class="mpn"></span>'),100,0,W_-100,44);
-ui.dn=key('ldn','LÄNGE −',0,46,84,44);ui.up=key('lup','LÄNGE +',W_-84,46,84,44);
-ui.val=place(mkEl('lval','mprog','<span class="mpb"></span><span class="mpn"></span>'),88,46,W_-176,44);
-for(let k=0;k<8;k++){const b=key('a'+(k+1),String(k+1),(k%cols)*(kw+gap),top+Math.floor(k/cols)*(kh+gap),kw,kh,true);ui.keys.push(b);onTap(b,()=>arpStep(k+1));}
-P.xv=ui;onTap(ui.back,viewClose);onTap(ui.dn,()=>arpLenStep(-1));onTap(ui.up,()=>arpLenStep(1));
-arpStPaint();hint('arpst','ARP · SCHRITTE','Tipp auf 1–8 = Schritt an/aus (blinkt = Pause, dunkel = hinter LÄNGE) · ◂ GERÄT = zurück');
-}
-function arpStep(n){
-const i=P.i,a=mk().arp,bit=1<<(n-1),on=!!(a.steps&bit);
-if(n>a.last){lcdShow('ARP · SCHRITT '+n,'liegt hinter LÄNGE '+a.last+' · LÄNGE + erhöhen');return;}
-soundEdit(i,MK_LABEL+' ARP Schritt '+n,()=>mkSetP(i,'arp.steps',on?a.steps&~bit:a.steps|bit,false));haptic('tick');
-lcdShow('ARP · SCHRITT '+n,on?'Pause (LED blinkt)':'spielt (LED an)');renderSoon();
-}
-function arpLenStep(dl){const i=P.i,a=mk().arp,v=clamp(a.last+dl,1,8);if(v===a.last)return;soundEdit(i,MK_LABEL+' ARP LÄNGE',()=>mkSetP(i,'arp.last',v,false));haptic('tick');P.lastKnob=KN.arpLen;lcdOf(KN.arpLen);renderSoon();}
-function arpLedSt(k,a){if(k>a.last)return'dk';return((a.steps>>(k-1))&1?'on':'p1')+(P.arun===k?' run':'');}
-function arpStPaint(){
-const U=P.xv;if(!U||!U.arpst||!U.body.isConnected)return;const a=mk().arp;
-U.keys.forEach((b,j)=>{const st=arpLedSt(j+1,a);if(b._s!==st){b._s=st;b.className='mkx mkb msqk'+(st?' '+st:'');b.setAttribute('aria-label','Schritt '+(j+1)+(st==='dk'?' hinter LÄNGE':/^on/.test(st)?' spielt':' Pause'));}});
-const t=(n,c,s)=>{const e=n.querySelector(c);if(e.textContent!==s)e.textContent=s;};
-t(U.ttl,'.mpb','ARP · SCHRITTE'+(a.on?'':' · ARP AUS'));t(U.ttl,'.mpn',a.on?'Tipp = Schritt an/aus':'erst die ARP-Taste einschalten');
-t(U.val,'.mpb','LÄNGE');t(U.val,'.mpn',a.last+(a.last===1?' Schritt':' Schritte'));
-}
-function arpRun(tA){
-const want=(P.xv&&P.xv.arpst)||(OG.ui&&typeof oStepMode==='function'&&oStepMode());
-if(!want){P.arun=0;return;}
-const now=performance.now();if(now-(P.arunT||0)<33)return;P.arunT=now;
-let k=0;try{if(mk().arp.on&&typeof ARPC!=='undefined'){const c=ARPC.cur(P.i,tA);if(c&&c.s>=0)k=c.s+1;}}catch(e){}
-if(k!==P.arun){P.arun=k;if(P.xv&&P.xv.arpst)arpStPaint();if(OG.ui)oPaint();}
-}
-function timLed(k){
-if(voc())return'';const d=dualOn();
-if(d&&OG.solo)return OG.solo===k+1?'on bl':'';
-if(d&&OG.sync)return'on';
-return ti()===k?'on':'';
-}
-function timSolo(){
-if(voc())return;P.timL=performance.now();
-if(!dualOn()){lcdShow('TIMBRE SOLO','Solo gibt es bei DUAL oder SPLIT (01 COMMON → MODUS)');return;}
-const t=P.tim===2&&!OG.sync?2:1;oSoloSet(OG.solo===t?0:t);
-}
-function timLong(b){
-let tm=0;const off=()=>{clearTimeout(tm);tm=0;};
-b.addEventListener('pointerdown',ev=>{if(ev.button>0)return;off();tm=setTimeout(()=>{tm=0;timSolo();},600);});
-for(const e of['pointerup','pointercancel','pointerleave'])b.addEventListener(e,off);
-}
-function timPress(){
-if(voc())return;if(performance.now()-(P.timL||0)<900)return;
-if(OG.solo){oSoloSet(0);return;}
-if(!dualOn()){P.tim=1;OG.sync=false;lcdShow('TIMBRE SELECT','T2 gibt es bei DUAL oder SPLIT (01 COMMON → MODUS)');return;}
-if(!OG.sync&&P.tim===1)P.tim=2;else if(!OG.sync){P.tim=1;OG.sync=true;}else{OG.sync=false;P.tim=1;}
-P.lastKnob=null;haptic('tick');
-lcdShow('TIMBRE SELECT',OG.sync?'beide: jede Geste ändert T1 und T2 um denselben Wert (Anzeige zeigt T1) · lange halten = Solo':'die Regler bearbeiten Timbre '+P.tim+' · lange halten = Solo');
-}
-function setv(d,v,live){
-if(!(OG.sync&&P.tab!=='orig'&&dualOn()&&d&&typeof d.p==='string'&&d.p.startsWith('t.0.')&&d.sst==null&&P.tim===1)){setv0(d,v,live);return;}
-const a=get(d);setv0(d,v,live);const b=get(d);
-P.tim=2;try{if(d.L||d.wv)setv0(d,b,live);else{const r=range(d);let x=clamp(get(d)+(b-a),r[0],r[1]);if(!live)x=Math.round(x);setv0(d,x,live);}}finally{P.tim=1;}
-}
 function buildOwn(box,w,h,land){
 const cols=land?12:6,rows=land?1:2,kw=clamp(Math.floor((w-(cols-1)*4)/cols),44,64),kh=clamp(Math.floor((h-50-(rows-1)*4)/rows),44,90);
 const Wd=cols*kw+(cols-1)*4,Hd=46+rows*kh+(rows-1)*4;
@@ -1506,7 +1380,8 @@ function buildSpiel(){
 const U=P.el,w=U.fw,h=U.fh,wide=w>=604,sp=el('div','mksp');U.fr.appendChild(sp);
 const S_=P.sp={root:sp,keys:{},leds:{},steps:[],lcd:null,half:false};
 const key=(id,row)=>{const b=el('button','mkspb'+(id==='tim'?' tim':''),`<i class="led"></i><span>${esc(SPK[id])}</span>`+(id==='tim'?'<i class="led l2"></i>':id==='arp.on'?'<i class="led tl"></i>':''));
-b.dataset.k=id;row.appendChild(b);S_.keys[id]=b;onTap(b,()=>press(id));if(id==='tim')timLong(b);return b;};
+b.dataset.k=id;row.appendChild(b);S_.keys[id]=b;onTap(b,()=>{if(id==='tim'&&timLpStop())return;press(id);});
+if(id==='tim'){b.addEventListener('pointerdown',ev=>{if(ev.button>0)return;timLpStart();});b.addEventListener('pointercancel',()=>timLpStop());b.addEventListener('pointerup',()=>{clearTimeout(TLP.t);TLP.t=0;});}return b;};
 const r1=el('div','mkspr');sp.appendChild(r1);
 for(const id of['oct.d','oct.u','bank.d','bank.u'])key(id,r1);
 if(wide)for(const id of['tim','seq.on','seq.rec','arp.on','arp.latch'])key(id,r1);
@@ -1642,11 +1517,12 @@ const U=P.el;if(!U||!U.fr||!U.fr.isConnected||P.i<0)return;
 const s_=sndOf(P.i);if(!s_||s_.engine!=='mk'||!s_.p.mk)return;
 if(typeof pl1Ll==='function'&&!pl1Ll()){ma1Frame();return;}
 const tA=now-(AU.outLat||0),ph=R.playing?bAud:tA*S.bpm/60,led=((ph%1)+1)%1<.5;
-setLed('arp.led',led?'on':'');if(OG.ui)oTempo(led);arpRun(tA);
+setLed('arp.led',led?'on':'');if(OG.ui)oTempo(led);
 if(P.sp&&P.sp.keys['arp.on']){const L=P.sp.keys['arp.on'].querySelector('.tl');if(L&&L._on!==led){L._on=led;L.classList.toggle('on',led);}}
 const want=!voc()&&(ct().seq.on||!!P.rec);try{const E=AU.synth[P.i];if(E&&want&&!E.mksOn)E.mkScope(true);}catch(e){}
 const k=want?runStep(tA):0;P.runTA=tA;
-if(k!==P.run){P.run=k;P.runN=(P.runN||0)+1;const lit=k?0:litOf();if(PL.ui)for(let j=1;j<=16;j++)setLed('s'+j,k?(k===j?'on run':''):stepBase(j,lit));spielPaint();}
+if(k!==P.run){P.run=k;P.runN=(P.runN||0)+1;stepLeds();spielPaint();}
+arpFrame(tA);
 ma1Frame();
 }
 const MA1_KN={1:'o2.tune',2:'o1.c1',3:'mix.n',4:'f.cut',5:'a.lvl',6:'a.pan',7:'k10'};
@@ -1708,7 +1584,7 @@ const pg=curPage(),[a,b]=lcdLines();
 return{fmt:window.innerWidth+'x'+window.innerHeight+(P.land?' quer':' hoch'),rahmen:{x:fr.left,y:fr.top,w:fr.width,h:fr.height},z:+T.z.toFixed(2),zOv:+zOv().toFixed(2),zb:PL.zb,plateMs:+(PL.ms||0).toFixed(1),
 ansicht:P.view?'zusatz':P.tab==='spiel'?'spiel':P.ansicht,haelfte:wholeMode()?undefined:P.haelfte,halt:P.ansicht==='zoom'?P.halt:undefined,view:P.view||undefined,
 halte:HALTE.map(H=>({nr:H[0],station:H[1],x:H[2],y:H[4],w:H[3]-H[2],h:H[5]-H[4],z:+zHalt(H[0]).toFixed(2)})),
-modus:P.mode,seite:pg?pg[0]+' '+pg[1]:'',cursor:P.cur,timbre:ti()+1,fxSel:P.fxSel,patchSel:P.patchSel,seqSel:P.seqSel,chSel:P.chSel,lauf:P.run||undefined,runN:P.runN||0,lcd:[a,b],hit:P.lastHit,rec:P.rec?{k:P.rec.k,started:P.rec.started}:undefined,
+modus:P.mode,seite:pg?pg[0]+' '+pg[1]:'',cursor:P.cur,timbre:ti()+1,fxSel:P.fxSel,patchSel:P.patchSel,seqSel:P.seqSel,chSel:P.chSel,lauf:P.run||undefined,runN:P.runN||0,arpLauf:P.arpRun>=0?P.arpRun+1:undefined,arpLaufN:P.arpRunN||0,sync:OG.sync&&dualOn()||undefined,solo:OG.solo||undefined,lcd:[a,b],hit:P.lastHit,rec:P.rec?{k:P.rec.k,started:P.rec.started}:undefined,
 sections:SEC.map(q=>({id:q[0],title:q[1].replace('|',''),x0:q[4],x1:q[5],y0:q[6],y1:q[7]})),
 elements:ELS.map(e=>{const d=e.act?defOf(e.id):null,z=Z.get(e.id),L=PL.ui&&(PL.ui.led[e.id]);
 return{id:e.id,art:e.art,x:e.x,y:e.y,w:+(e.w/XU).toFixed(3),h:+(e.h/YU).toFixed(3),halt:e.halt,px:plate?scr(e.x0,e.y0,e.w,e.h):undefined,zone:z?scr(z.x0,z.y0,z.x1-z.x0,z.y1-z.y0):undefined,
@@ -1978,12 +1854,12 @@ const WV={built:new Map(),part:new Map(),ctx:new WeakMap(),q:[],wait:new Map(),r
 function wvCtx(c){let o=WV.ctx.get(c);if(!o){o={sent:new Set(),bytes:0,asked:new Map()};WV.ctx.set(c,o);}return o;}
 function wvStep(n){
 if(WV.built.has(n))return true;
-let P=WV.part.get(n);if(!P){const ow=MKOWN.own(n),o_=ow?true:MKTAB.isOct(n);P={d:new Float32Array(MKTAB.SET*(o_?8:1)),j:0,B:null,R:[],ow,oc:o_};WV.part.set(n,P);}
-const oc=P.oc,ns=oc?8:1;
-if(!P.B)P.B=P.ow?P.ow.builder(P.j):MKTAB.builder(oc?{n,oct:P.j}:{n});
+const ow=MKTAB.own(n),oc=MKTAB.isOct(n)||!!ow,ns=oc?8:1;
+let P=WV.part.get(n);if(!P){P={d:new Float32Array(MKTAB.SET*ns),j:0,B:null,R:[]};WV.part.set(n,P);}
+if(!P.B)P.B=MKTAB.builder(oc?{n,oct:P.j}:{n});
 if(P.B.step()){P.d.set(P.B.buf,P.j*MKTAB.SET);P.R.push([P.B.lo,P.B.hi]);P.B=null;P.j++;}
 if(P.j<ns)return false;
-WV.part.delete(n);WV.built.set(n,{n,r:P.ow?P.ow.r:MKTAB.r(n),o:oc?1:0,d:P.d.buffer,L:MKTAB.NL,R:P.R,e:P.ow?null:oc?MKTAB.envMsg(n):null});return true;
+WV.part.delete(n);WV.built.set(n,{n,r:MKTAB.r(n),o:oc?1:0,d:P.d.buffer,L:MKTAB.NL,R:P.R,e:oc&&!ow?MKTAB.envMsg(n):null});return true;
 }
 function wvPost(E,n){
 if(!E||E.dead||!E.node)return;const w=WV.built.get(n);if(!w)return;const C=wvCtx(E.node.context);
@@ -1992,7 +1868,7 @@ C.sent.add(n);C.bytes+=w.d.byteLength;WV.posts++;WV.at[n]=performance.now();
 }
 function wvLive(){const c=AU.ctx;if(!c)return null;for(let i=0;i<AU.synth.length;i++){const E=AU.synth[i],s_=sndOf(i);if(E&&!E.dead&&E.node&&E.node.context===c&&s_&&s_.engine==='mk')return E;}return null;}
 function wvSlice(){
-WV.run=false;try{tickAhead(.3);}catch(e){}
+WV.run=false;if(EW.pend)return;try{tickAhead(.3);}catch(e){}
 const t0=performance.now(),lim=WV.wait.size?6.5:5;
 while(performance.now()-t0<lim){
 const n=WV.wait.size?WV.wait.keys().next().value:WV.q.length?WV.q[0]:0;if(!n)break;
@@ -2011,11 +1887,11 @@ const wv={
 need(E,n){
 if(!E||!E.node||!(n>=1&&n<=64))return;const C=wvCtx(E.node.context);
 if(!C.sent.has(n)){
-if(!WV.built.has(n)&&!MKTAB.isOct(n)&&!MKOWN.has(n)){try{tickAhead(.3);}catch(e){}while(!wvStep(n));}
+if(!WV.built.has(n)&&!MKTAB.isOct(n)&&!MKTAB.own(n)&&!EW.pend){try{tickAhead(.3);}catch(e){}while(!wvStep(n));}
 if(WV.built.has(n))wvPost(E,n);
 else{const a=WV.wait.get(n)||[];if(!a.includes(E))a.push(E);WV.wait.set(n,a);if(WV.run&&WV.wait.size===1)WV.run=false;wvKick();}
 }
-if(!WV.built0&&E.node.context===AU.ctx){WV.built0=1;for(let k=1;k<=64;k++)if(!MKTAB.isOct(k)&&!MKOWN.has(k)&&!WV.built.has(k))WV.q.push(k);wvKick();}
+if(!WV.built0&&E.node.context===AU.ctx){WV.built0=1;for(let k=1;k<=64;k++)if(!MKTAB.isOct(k)&&!MKTAB.own(k)&&!WV.built.has(k))WV.q.push(k);wvKick();}
 },
 pull(E,n){
 if(!E||!E.node||!(n>=1&&n<=64))return;const C=wvCtx(E.node.context),now=performance.now();
@@ -2024,7 +1900,7 @@ const a=C.asked.get(E)||{};if(a[n]&&now-a[n]>600){wvPost(E,n);delete a[n];}else 
 },
 now(E,n){if(!E||!E.node||!(n>=1&&n<=64))return;while(!wvStep(n));WV.wait.delete(n);if(!wvCtx(E.node.context).sent.has(n))wvPost(E,n);},
 info(c){const C=c?wvCtx(c):{sent:new Set(),bytes:0};return{tables:C.sent.size,tableBytes:C.bytes,built:WV.built.size,posts:WV.posts};},
-all(){for(let k=1;k<=64;k++)if(!MKOWN.has(k)&&!WV.built.has(k)&&!WV.q.includes(k))WV.q.push(k);wvKick();},
+all(){for(let k=1;k<=64;k++)if(!WV.built.has(k)&&!WV.q.includes(k))WV.q.push(k);wvKick();},
 WV};
 async function probe(cases,o){
 o=o||{};cases=cases&&cases.length?cases:['kern'];
@@ -2248,7 +2124,7 @@ setv(d,v,live);
 }
 function oSet(d,v,live,G){
 oSetT(d,v,live,G);
-if(OG.sync&&dualOn()&&oTim(d)){const t0=P.tim;P.tim=2;try{oSetT(d,v,live,G);}finally{P.tim=t0;}}
+if(OG.sync&&dualOn()&&d.multi&&oTim(d)){const t0=P.tim;P.tim=2;try{oSetT(d,v,live,G);}finally{P.tim=t0;}}
 }
 function oLcd(d){
 if(!d)return;
@@ -2569,7 +2445,7 @@ if(OG.solo){oSoloSet(0);return;}
 if(!dualOn()){P.tim=1;OG.sync=false;lcdShow('TIMBRE','T2 gibt es bei SCHICHT oder SPLIT (WAHL 1 → STIMME → EINZELN/SCHICHT)');return;}
 if(!OG.sync&&P.tim===1){P.tim=2;}else if(!OG.sync&&P.tim===2){P.tim=1;OG.sync=true;}else{OG.sync=false;P.tim=1;}
 P.lastKnob=null;OG.lastD=null;haptic('tick');
-lcdShow('TIMBRE',OG.sync?'beide: jeder Regler stellt T1 und T2 gleich (Anzeige zeigt T1)':'die Regler bearbeiten Timbre '+P.tim);
+lcdShow('TIMBRE',OG.sync?'beide: ein Zug verschiebt T1 und T2 um denselben Betrag (Anzeige zeigt T1)':'die Regler bearbeiten Timbre '+P.tim);
 }
 function oSoloSet(t){OG.solo=t;try{const E=AU.synth[P.i];if(E&&E.node)E.node.port.postMessage({mkSolo:t|0});}catch(e){logErr(e);}lcdShow('TIMBRE SOLO',t?'nur Timbre '+t+' klingt · TIMBRE = Solo aus':'aus · beide Timbres klingen');haptic('tick');renderSoon();}
 function oSoloOff(){if(!OG.solo)return;OG.solo=0;try{const E=AU.synth[P.i];if(E&&E.node)E.node.port.postMessage({mkSolo:0});}catch(e){}}
@@ -2628,7 +2504,7 @@ if(n.okd)oLed(n.okd,o<0?'on':'');if(n.oku)oLed(n.oku,o>0?'on':'');
 if(n.tim){const Ls=n.tim._ls||(n.tim._ls=n.tim.querySelectorAll('.led'));const t2=P.tim===2&&dualOn();
 const sy=OG.sync&&dualOn();oLedN(Ls[0],vc?(holdOn()?'gn':''):OG.solo===1?'on bl':sy||!t2?'on':'');oLedN(Ls[1],vc?'':OG.solo===2?'on bl':sy||t2?'on':'');}
 for(let k=1;k<=8;k++){const b=n['n'+k];if(!b)continue;let st='';
-if(sm){st=k>a.last?'':((a.steps>>(k-1))&1?'on':'amb bl1')+(P.arun===k?' run':'');}else if(!OG.shift&&oLit(k))st='on';
+if(sm){st=arpLedSt(k);}else if(!OG.shift&&oLit(k))st='on';
 oLed(b,st);
 const sl=b._sl||(b._sl=b.querySelector('.sl'));oTxt(sl,OG.shift?OSHT[vc?'v':'e'][k-1]:sm?(k>a.last?'–':''):'');
 b.classList.toggle('dk',!!OG.shift&&!OSHT[vc?'v':'e'][k-1]||sm&&k>a.last);}
@@ -2757,12 +2633,11 @@ const css=`
 .pop.mkomx .orw b{font-size:12px;letter-spacing:.04em}.pop.mkomx .orw span{font-size:10.5px;opacity:.8;white-space:normal;line-height:1.25}
 .pop.mkomx .orw.gn b{color:#8fdc98}.pop.mkomx .orw.dk{opacity:.4}
 .pop.mkomx .orw .wd{display:inline-block;width:7px;height:7px;border-radius:50%;background:#ffb36b;vertical-align:middle}
-.mkarps .mkx.msqk .mkey{font-size:18px;top:14px}.mkarps .mkx.msqk .mled{top:5px;width:12px;height:6px;margin-left:-6px}
-.mkarps .mkx.mkb.on .mled{background:#ff5a1f;box-shadow:0 0 5px #ff5a1f}.mkarps .mkx.mkb.p1 .mled{background:#a8401c;animation:mkpbl1 1s steps(1) infinite}@keyframes mkpbl1{50%{opacity:.15}}
-.mkarps .mkx.mkb.run .mled{background:#fff0c4;box-shadow:0 0 7px #ffd27a;animation:none}.mkarps .mkx.mkb.run .mkey{box-shadow:inset 0 0 0 2px #ffd27a}.mkarps .mkx.mkb.dk{opacity:.4}
-.mko .led.bl1{animation:oblink 1s steps(1,end) infinite}.mko .led.run{background:#ffe9b0;box-shadow:0 0 calc(7px * var(--s)) rgba(255,214,120,.95);animation:none;opacity:1}
-.pop .mkrecb{width:100%;min-height:44px;margin:0 0 6px;justify-content:center}
-@media (prefers-reduced-motion:reduce){.mkarps .mkx.mkb.p1 .mled,.mko .led.bl1{animation:none;opacity:.6}}
+.mkpl.pz,.mkpb .led.pz{animation:mkpbl 1s steps(1) infinite}
+.mkpl.ar,.mkpb .led.ar{background:#ffe7a8!important;box-shadow:0 0 calc(var(--u) * 4) #ffd27a!important}
+.mko .led.pz{animation:oblink 1s steps(1,end) infinite}
+.mko .led.ar{background:#ffe7a8;box-shadow:0 0 calc(7px * var(--s)) rgba(255,220,140,.95)}
+@media (prefers-reduced-motion:reduce){.mkpl.pz,.mkpb .led.pz,.mko .led.pz{animation:none;opacity:.45}}
 `;
 function ensureCss(){if(document.getElementById('mk-css'))return;const st=document.createElement('style');st.id='mk-css';st.textContent=css;document.head.appendChild(st);}
 ensureCss();
@@ -2777,7 +2652,152 @@ if(e&&e.halt){zoomTo(e.halt,true);P.lastKnob=defOf(e.id);}
 renderSoon();const d=pg?curItem():P.lastKnob;if(d)lcdOf(d);
 return{halt:e?e.halt||null:null,page:pg?pg[0]:null};
 }
-window.MKUI={k1:{jump:k1JumpPath},orig:{set:oSet_,info:oApi,keys:oKeys,press:oPress,OG},mkVowel,build,render,renderSoon,wheels,wheelPaint,panelInfo,probe,probeSheet,arpFrame:frame,arp:ARPC,randomize:randomizeMk,P,KN,fmtv,get,range,setv,wv,MKTAB,
+/*EW{*/
+/* 4.99.0 eigene Speicherwellen (MK10 Abschnitt 1): Datenbank synq-mkwaves, Bezugs-Korrektur, Oktav-Tabellen, sofort hoerbar nur auf diesem Geraet */
+const EW={on:true,pend:null,map:null,sig:{},n:0,ref:false,err:null,at:0,rows:null,cfg:null};
+const EW_DB='synq-mkwaves',EW_KM=512;
+function ewHint(v){try{if(v===undefined)return localStorage.getItem(EW_DB)==='1';localStorage.setItem(EW_DB,v?'1':'0');}catch(e){}return false;}
+function ewOpen(){return new Promise((res,rej)=>{
+if(!window.indexedDB){rej(new Error('kein IndexedDB'));return;}
+let op;try{op=indexedDB.open(EW_DB,1);}catch(e){rej(e);return;}
+op.onupgradeneeded=()=>{const d=op.result;for(const s of['r','k'])if(!d.objectStoreNames.contains(s))d.createObjectStore(s);};
+op.onsuccess=()=>{const d=op.result;d.onversionchange=()=>{try{d.close();}catch(e){}};res(d);};
+op.onerror=()=>rej(op.error);op.onblocked=()=>rej(new Error('Datenbank blockiert'));});}
+async function ewTx(store,fn){const d=await ewOpen();try{return await new Promise((res,rej)=>{const tx=d.transaction(store,'readwrite');let out;try{out=fn(tx.objectStore(store));}catch(e){rej(e);return;}tx.oncomplete=()=>res(out);tx.onerror=()=>rej(tx.error);tx.onabort=()=>rej(tx.error||new Error('abgebrochen'));});}finally{try{d.close();}catch(e){}}}
+const ewPut=(k,v,store)=>{ewHint(true);return ewTx(store||'r',s=>s.put(v,k));};
+const ewDel=(k,store)=>ewTx(store||'r',s=>s.delete(k));
+async function ewAll(){const d=await ewOpen();try{return await new Promise((res,rej)=>{const tx=d.transaction(['r','k'],'readonly'),o={r:{},k:{}};
+for(const s of['r','k'])tx.objectStore(s).openCursor().onsuccess=e=>{const c=e.target.result;if(c){o[s][c.key]=c.value;c.continue();}};
+tx.oncomplete=()=>res(o);tx.onerror=()=>rej(tx.error);});}finally{try{d.close();}catch(e){}}}
+/* Bezug: gemessene Saege / ideale AM-Saege (2/pi)/k, in 1/6-Oktaven geglaettet (Median), dazwischen linear in log f */
+function ewH(ref){
+if(!ref||!ref.oct||!ref.oct.length)return null;
+const B=new Map();
+for(const o of ref.oct){if(!o||!o.a)continue;for(let k=1;k<o.a.length;k++){const f=k*o.f0,m=o.a[k]/(2/Math.PI/k);if(!(m>0)||f<15||f>24000)continue;const b=Math.round(6*Math.log2(f/20));let L=B.get(b);if(!L)B.set(b,L=[]);L.push(Math.log(m));}}
+const P=[...B.keys()].sort((a,b)=>a-b).map(b=>{const L=B.get(b).sort((x,y)=>x-y);return[b,L[L.length>>1]];});
+if(!P.length)return null;
+return f=>{const x=6*Math.log2(Math.max(1,f)/20);if(x<=P[0][0])return Math.exp(P[0][1]);const z=P[P.length-1];if(x>=z[0])return Math.exp(z[1]);
+let j=1;while(P[j][0]<x)j++;const a=P[j-1],b=P[j],t=(x-a[0])/(b[0]-a[0]);return Math.exp(a[1]+(b[1]-a[1])*t);};
+}
+const ewOkOct=o=>!!(o&&o.a&&o.a.length>1&&!o.bad);
+function ewWave(w,H,sc){
+const oc=[];for(let j=0;j<7;j++)oc[j]=w.oct&&ewOkOct(w.oct[j])?w.oct[j]:null;
+if(!oc.some(Boolean))return null;
+const r=w.r||1,s=MKTAB.group(w.n)[2],a=[],p=new Float32Array(EW_KM+1),pr=w.p||new Float32Array(0);
+for(let k=1;k<=EW_KM;k++)p[k]=k<pr.length?pr[k]:-Math.PI*k*(k-1)/1024;
+for(let j=0;j<8;j++){
+let o=null;for(let d=0;d<8&&!o;d++){if(j-d>=0&&oc[j-d])o=oc[j-d];else if(j+d<7&&oc[j+d])o=oc[j+d];}
+const A=new Float32Array(EW_KM+1),K=Math.min(EW_KM,o.a.length-1);let mx=0;
+for(let k=1;k<=K;k++){const f=k*o.f0/r,h=H?H(f):1;A[k]=o.a[k]/(h>1e-9?h:1)*sc;if(A[k]>mx)mx=A[k];}
+let e=0,c=0;for(let k=Math.max(1,K>>1);k<=K;k++){e+=A[k]*A[k];c++;}const ab=Math.sqrt(e/Math.max(1,c));
+if(ab>=mx*Math.pow(10,-50/20)&&K<EW_KM)for(let k=K+1;k<=EW_KM;k++)A[k]=ab*Math.pow(k/(.75*K),s/6.02);
+a.push(A);}
+return{r,a,p};
+}
+function ewCompose(rows){
+const H=ewH(rows.ref),map={};let n=0;
+for(let w=1;w<=64;w++){const x=rows['sw'+w];if(!x||x.st==='bad')continue;
+let sc=1;
+if(!H){/* ohne Bezug: Pegel wie der Platzhalter (RMS bei C4) */try{const hm=MKTAB.harm(w,MKTAB.OCTF[3]),g=MKTAB.norm(w,MKTAB.OCTF[3]);let e0=0;for(let k=1;k<hm.A.length;k++)e0+=hm.A[k]*hm.A[k];const o=x.oct&&(x.oct[3]||x.oct.find(ewOkOct));let e1=0;if(o)for(let k=1;k<o.a.length;k++)e1+=o.a[k]*o.a[k];sc=e1>0?Math.sqrt(e0/e1)*g:1;}catch(e){sc=1;}}
+const m=ewWave(Object.assign({n:w},x),H,sc);if(m){map[w]=m;n++;}}
+return{map,n,ref:!!H};
+}
+function ewSig(m){if(!m)return'';let h=2166136261>>>0;const add=v=>{h^=(Math.round(v*1e5)|0);h=Math.imul(h,16777619)>>>0;};add(m.r);for(const A of m.a)for(let k=1;k<A.length;k+=7)add(A[k]);for(let k=1;k<m.p.length;k+=11)add(m.p[k]);return h.toString(36);}
+function ewApply(){
+const m=EW.on&&EW.map?EW.map:null,sig={},ch=[];
+for(let n=1;n<=64;n++){sig[n]=m&&m[n]?ewSig(m[n]):'';if(sig[n]!==(EW.sig[n]||''))ch.push(n);}
+EW.sig=sig;MKTAB.setOwn(m);if(ch.length)ewInval(ch);
+try{renderSoon();}catch(e){}
+return ch;
+}
+function ewInval(ns){
+for(const n of ns){WV.built.delete(n);WV.part.delete(n);const q=WV.q.indexOf(n);if(q>=0)WV.q.splice(q,1);}
+const c=AU.ctx;if(c){const C=wvCtx(c),L=wvLive();for(const n of ns)if(C.sent.has(n)){C.sent.delete(n);if(L)wv.need(L,n);}}
+wvKick();
+}
+async function ewLoad(){
+try{const o=await ewAll();EW.rows=o.r;EW.cfg=o.k.cfg||{on:true};EW.on=EW.cfg.on!==false;
+const c=ewCompose(o.r);EW.map=c.n?c.map:null;EW.n=c.n;EW.ref=c.ref;EW.err=null;EW.at=Date.now();}
+catch(e){EW.err=String(e&&e.message||e);EW.map=null;EW.n=0;}
+return ewApply();
+}
+function ewBoot(){
+if(EW.pend)return EW.pend;
+EW.pend=(async()=>{
+if(!ewHint()){let L=null;try{L=indexedDB&&indexedDB.databases?await indexedDB.databases():null;}catch(e){L=null;}if(!L||!L.some(x=>x&&x.name===EW_DB))return[];}
+return ewLoad();
+})().catch(e=>{EW.err=String(e&&e.message||e);return[];}).finally(()=>{EW.pend=null;wvKick();});
+return EW.pend;
+}
+async function ewSetOn(on){EW.on=!!on;EW.cfg=Object.assign({},EW.cfg,{on:EW.on});try{await ewPut('cfg',EW.cfg,'k');}catch(e){logErr(e);}return ewApply();}
+const ewActive=()=>!!(EW.on&&EW.map&&EW.n);
+const ewInfo=()=>({on:EW.on,n:EW.n,ref:EW.ref,active:ewActive(),err:EW.err,pend:!!EW.pend,waves:Object.keys(EW.map||{}).map(Number)});
+/*}EW*/
+/*TS{*/
+/* 4.99.0 TIMBRE „beide“ (Edit Sync) und Solo auch auf der Platte; ein Zug verschiebt T1 und T2 um denselben Betrag */
+const TSL=p=>/^t\.0\.(o1\.w|o2\.w|o2\.mod|f\.type|f2\.type|f2\.egs|a\.gate|a\.dist|asg|prio|trig|l[12]\.w|l[12]\.k|l[12]\.sync|p\.\d\.[sd]|seq\.(on|type|run|ks|res|q\.\d\.k|q\.\d\.m)|e[123]\.x|fr)$/.test(p);
+function setv(d,v,live){
+if(!(OG.sync&&dualOn()&&d&&d.p&&d.p.startsWith('t.0.')&&!d.src)){setv0(d,v,live);return;}
+const t0=P.tim;P.tim=1;
+try{
+const a0=get(d);setv0(d,v,live);const a1=get(d);
+P.tim=2;
+const ab=TSL(d.p)||!!(d.L||d.wv||d.stp||d.sst!=null);let w;
+if(ab)w=a1;else{const b0=get(d),[lo,hi]=range(d);w=clamp(b0+(a1-a0),lo,hi);if(!live)w=Math.round(w);}
+if(ab||Math.abs(w-get(d))>1e-9)setv0(d,w,live);
+}finally{P.tim=t0;}
+}
+function tsTag(){return dualOn()?(OG.sync?' T1+2':P.tim===2?' T2':''):'';}
+function timTap(){
+if(voc())return;
+if(OG.solo){oSoloSet(0);renderSoon();return;}
+if(!dualOn()){P.tim=1;OG.sync=false;lcdShow('TIMBRE SELECT','T2 gibt es bei DUAL oder SPLIT (01 COMMON → MODUS)');return;}
+if(!OG.sync&&P.tim===1)P.tim=2;else if(!OG.sync&&P.tim===2){P.tim=1;OG.sync=true;}else{OG.sync=false;P.tim=1;}
+P.lastKnob=null;haptic('tick');
+lcdShow('TIMBRE SELECT',OG.sync?'beide: ein Zug verschiebt T1 und T2 um denselben Betrag · Anzeige zeigt T1':'die Regler bearbeiten Timbre '+P.tim+' · lang drücken = Solo');
+renderSoon();
+}
+function timSolo(){
+if(voc())return;
+if(!dualOn()){lcdShow('TIMBRE SOLO','Solo gibt es bei DUAL oder SPLIT');return;}
+const t=P.tim===2?2:1;oSoloSet(OG.solo===t?0:t);renderSoon();
+}
+function timLed(k){const vc=voc();if(vc)return'';const sy=OG.sync&&dualOn(),t=ti();if(OG.solo===k+1)return'on bl';return sy||t===k?'on':'';}
+const TLP={t:0,done:false};
+function timLpStart(){clearTimeout(TLP.t);TLP.done=false;TLP.t=setTimeout(()=>{TLP.done=true;haptic('snap');timSolo();},550);}
+function timLpStop(){clearTimeout(TLP.t);TLP.t=0;const d=TLP.done;TLP.done=false;return d;}
+/*}TS*/
+/*SA{*/
+/* 4.99.0 Step-Arp auf der Platte: Seite ARPEGGIO, Tasten 1–8 = Schritte (an │ blinkt = Pause │ dunkel = hinter LÄNGE), laufender Schritt hell */
+const arpPg=()=>{if(P.mode!=='edit')return false;const pg=curPage();return!!pg&&pg[1]==='ARPEGGIO';};
+function arpRun(tA){
+const m=mk();if(!m||!m.arp||!m.arp.on||typeof ARPC==='undefined'||!ARPC.cur)return-1;
+let c=null;try{c=ARPC.cur(P.i,tA);}catch(e){c=null;}if(!c)return-1;
+const sd=ARPC.RES[clamp(m.arp.res|0,0,5)]*4*60/S.bpm;return tA-c.t<1.5*sd+.02?c.s:-1;
+}
+function arpLedSt(k){const a=mk().arp;if(k>a.last)return'';const r=P.arpRun===k-1?' ar':'';return((a.steps>>(k-1))&1?'on':'on pz')+r;}
+function stepLeds(){
+if(!PL.ui)return;const ap=arpPg(),lit=P.run?0:litOf();
+for(let k=1;k<=16;k++)setLed('s'+k,ap&&k<=8?arpLedSt(k):P.run?(P.run===k?'on run':''):stepBase(k,lit));
+}
+function arpStepKey(n){
+const i=P.i,a=mk().arp,bit=1<<(n-1),on=!!(a.steps&bit);
+if(n>a.last){lcdShow('ARP · SCHRITT '+n,'liegt hinter LÄNGE '+a.last+' · LÄNGE (25J) erhöhen');haptic('tick');return;}
+soundEdit(i,MK_LABEL+' ARP Schritt '+n,()=>mkSetP(i,'arp.steps',on?a.steps&~bit:a.steps|bit,false));haptic('tick');
+lcdShow('ARP · SCHRITT '+n,on?'Pause (LED blinkt)':'spielt (LED an)');renderSoon();
+}
+function oArpLeds(){
+const ui=OG.ui;if(!ui||!ui.n)return;const sm=oStepMode();if(!sm)return;
+for(let k=1;k<=8;k++){const b=ui.n['n'+k];if(b)oLed(b,arpLedSt(k));}
+}
+function arpFrame(tA){
+const r=arpRun(tA);if(r===P.arpRun)return;P.arpRun=r;P.arpRunN=(P.arpRunN||0)+1;
+if(PL.ui&&arpPg())stepLeds();if(OG.ui)oArpLeds();
+}
+/*}SA*/
+
+try{ewBoot();}catch(e){}
+window.MKUI={ew:{info:ewInfo,load:ewLoad,boot:ewBoot,setOn:ewSetOn,put:ewPut,del:ewDel,all:ewAll,compose:ewCompose,H:ewH,active:ewActive,EW},timTap,timSolo,stepLeds,arpRun,k1:{jump:k1JumpPath},orig:{set:oSet_,info:oApi,keys:oKeys,press:oPress,OG},mkVowel,build,render,renderSoon,wheels,wheelPaint,panelInfo,probe,probeSheet,arpFrame:frame,arp:ARPC,randomize:randomizeMk,P,KN,fmtv,get,range,setv,wv,MKTAB,
 lcdOf,seqInit,seqSwap,seqCopy,seqToolsPop,recArm,recCancel,recDone,knobSim,stepsInfo,stepsPaint,timCopy,timSwap,timInit,timCopyPop,leave,splitArm,splitOff,coverSync,coverOff,viewOpen,viewClose,splitNote,ownInfo,
 press,view,chrome,tabFast,lcdLines,lcdTap,pages,curItem,pageOf,defOf,bindOf,hitAt,haltAt,visRect,panelScript,ELS,SEC,HALTE,PL,mkPanelProg,zoomTo,toOverview,step,compare,note,
 progRefresh:()=>{if(!P.el||!P.el.fr||!P.el.fr.isConnected)return;const s_=sndOf(P.i);if(s_){P.orig=null;P.origKey='';origSync(s_);}renderSoon();}};

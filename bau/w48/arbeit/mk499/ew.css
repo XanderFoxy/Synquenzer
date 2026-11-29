@@ -1,0 +1,5 @@
+.mkpl.pz,.mkpb .led.pz{animation:mkpbl 1s steps(1) infinite}
+.mkpl.ar,.mkpb .led.ar{background:#ffe7a8!important;box-shadow:0 0 calc(var(--u) * 4) #ffd27a!important}
+.mko .led.pz{animation:oblink 1s steps(1,end) infinite}
+.mko .led.ar{background:#ffe7a8;box-shadow:0 0 calc(7px * var(--s)) rgba(255,220,140,.95)}
+@media (prefers-reduced-motion:reduce){.mkpl.pz,.mkpb .led.pz,.mko .led.pz{animation:none;opacity:.45}}
