@@ -730,7 +730,7 @@ addEventListener('pointerdown', () => { langOffen = false; }, true);
 addEventListener('keydown', () => { langOffen = false; }, true);
 addEventListener('click', e => { if (langOffen) { langOffen = false; e.preventDefault(); e.stopImmediatePropagation(); } }, true);
 addEventListener('contextmenu', e => { if (langOffen) e.preventDefault(); }, true);
-// iPhone zeigt das Eindrücken (:active) nur, wenn es irgendwo einen touchstart-Empfänger gibt
+// Manche Handy-Browser zeigen das Eindrücken (:active) nur, wenn es irgendwo einen touchstart-Empfänger gibt
 addEventListener('touchstart', () => {}, { passive: true });
 document.addEventListener('click', e => {
   if (e.target.closest('[data-zu]')) { schliessen(); return; }

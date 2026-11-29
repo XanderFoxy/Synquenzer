@@ -53,7 +53,9 @@ Andere Apps genauso, mit ihrer `id` (`mischpult`, `wall`, `mv`, `atem`, `foto`, 
 - **Wege im Synquenzer** (im Blatt des Synquenzers, zugeklappt): `WEGE_ZEIGEN = false` in index.html blendet den Block aus.
 - **Prüfen:** `nice -n 15 node _test/test.mjs [port]` (startet einen eigenen kleinen Server, Standard-Port 8791):
   hochkant 428×926, quer 926×428, aufgeklappt 760×1000, hell/dunkel, Tippflächen ≥ 44 px, kein seitliches Scrollen,
-  Namen/Plaketten ungekürzt, kein Layout-Sprung, Blätter, Zurück-Geste, Suche, Chips, Kopieren, lange drücken, alte Adressen, Konsole.
+  Namen/Plaketten und alle Texte mit „…“ ungekürzt (auch die Blättern-Knöpfe in jedem Blatt), kein Layout-Sprung, Blätter,
+  Zurück-Geste, Suche, Chips, Kopieren, lange drücken mit Maus und Finger (Loslassen trifft nichts im Blatt), Wischen auf einer
+  Kachel öffnet nichts, alte Adressen, Konsole.
   Fotos (Pixeldichte 2) landen in `fotos/`.
 
 ## Regeln für die Texte

@@ -35,27 +35,53 @@ function h(tag, attr, ...kinder) {
 const ic = (name) => h('span', { html: `<svg class="ic" aria-hidden="true"><use href="#i-${name}"/></svg>`, style: { display: 'contents' } });
 
 // ================================================================ Sitzung: ein AudioContext + Mikrofon für alle Übungen
-const SZ = { ctx: null, strom: null, quelle: null, ana: null, still: null, raf: 0, uhr: 0, hoerer: null, roh: null, klein: null, vorher: 0, vorherT: -9, fehler: '', vf: null, formanten: false, letzte: 0 };
-/** Muss direkt im Tipp aufgerufen werden (iOS): AudioContext anlegen bzw. wecken. */
+const SZ = { ctx: null, strom: null, quelle: null, ana: null, still: null, raf: 0, uhr: 0, hoerer: null, roh: null, klein: null, vorher: 0, vorherT: -9, fehler: '', vf: null, formanten: false, letzte: 0,
+  stoerung: null, tot: false, stillSeit: 0 };
+// Unterbrechungen (iPhone: Mitteilung, Anruf, App-Wechsel, Sperrbildschirm) meldet die Sitzung an den laufenden Spieler.
+const stoere = (grund) => { try { if (SZ.stoerung) SZ.stoerung(grund); } catch (e) { console.warn(e); } };
+/** Muss direkt im Tipp aufgerufen werden (iOS): AudioContext anlegen bzw. wecken (auch aus „interrupted“). */
 export function sitzung() {
   const AC = window.AudioContext || window.webkitAudioContext;
-  if (!SZ.ctx || SZ.ctx.state === 'closed') SZ.ctx = new AC({ latencyHint: 'interactive' });
+  if (!SZ.ctx || SZ.ctx.state === 'closed') {
+    const c = SZ.ctx = new AC({ latencyHint: 'interactive' });
+    c.addEventListener('statechange', () => { if (c === SZ.ctx && (c.state === 'interrupted' || c.state === 'suspended')) stoere('ton'); });
+  }
   try { const p = SZ.ctx.resume(); if (p && p.catch) p.catch(() => {}); } catch (e) { /* egal */ }
   return SZ.ctx;
 }
 const ausgabeLatenz = () => (SZ.ctx ? (SZ.ctx.outputLatency || SZ.ctx.baseLatency || 0) : 0);
+/** Lebt das Mikrofon noch? Nach einer Unterbrechung kann die Spur beendet oder stumm sein – dann neu holen. */
+function mikroLebt() {
+  if (!SZ.strom || !SZ.quelle || SZ.tot || !SZ.ctx || SZ.quelle.context !== SZ.ctx) return false;
+  const spuren = SZ.strom.getAudioTracks();
+  return spuren.length > 0 && spuren.every((t) => t.readyState === 'live' && !t.muted && t.enabled);
+}
+function mikroAbbauen() {
+  cancelAnimationFrame(SZ.raf); clearInterval(SZ.uhr); SZ.raf = 0; SZ.uhr = 0;
+  try { SZ.quelle && SZ.quelle.disconnect(); SZ.ana && SZ.ana.disconnect(); SZ.still && SZ.still.disconnect(); } catch (e) { /* egal */ }
+  if (SZ.strom) for (const tr of SZ.strom.getTracks()) { try { tr.stop(); } catch (e) { /* egal */ } }
+  SZ.strom = SZ.quelle = SZ.ana = SZ.still = null; SZ.tot = false;
+}
 export async function mikrofon() {
-  if (SZ.strom) return true;
+  if (mikroLebt()) return true;
+  mikroAbbauen(); // toter oder stummer Strom (z. B. nach einer Mitteilung): sauber neu verbinden
   const md = navigator.mediaDevices;
   if (!md || !md.getUserMedia) { SZ.fehler = 'Mikrofon ist hier nicht verfügbar (die Seite braucht https und Mikrofon-Zugriff).'; return false; }
   try { if (navigator.audioSession) navigator.audioSession.type = 'play-and-record'; } catch (e) { /* egal */ }
+  let strom;
   try {
-    SZ.strom = await md.getUserMedia({ audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: false, channelCount: 1 } });
+    strom = await md.getUserMedia({ audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: false, channelCount: 1 } });
   } catch (e) {
     const n = e && e.name;
     SZ.fehler = n === 'NotAllowedError' || n === 'SecurityError' ? 'Mikrofon-Zugriff ist nicht erlaubt (iPhone: Einstellungen › Safari › Mikrofon).'
       : n === 'NotFoundError' ? 'Kein Mikrofon gefunden.' : n === 'NotReadableError' ? 'Das Mikrofon wird gerade von einer anderen App benutzt.' : 'Mikrofon ließ sich nicht starten.';
     SZ.strom = null; return false;
+  }
+  if (SZ.strom) { for (const tr of strom.getTracks()) tr.stop(); return mikroLebt(); } // zwei Anfragen gleichzeitig: die erste gewinnt
+  SZ.strom = strom; SZ.tot = false; SZ.stillSeit = 0;
+  for (const tr of strom.getAudioTracks()) {
+    tr.addEventListener('ended', () => { if (SZ.strom === strom) { SZ.tot = true; stoere('mikro'); } });
+    tr.addEventListener('mute', () => { if (SZ.strom === strom) stoere('mikro'); });
   }
   const ctx = SZ.ctx || sitzung();
   // iOS: nach der Mikrofon-Freigabe kann der Ton kurz „unterbrochen“ sein – wecken, aber nie ewig warten
@@ -76,9 +102,13 @@ function messen(ms) {
   const ctx = SZ.ctx, sr = ctx.sampleRate, roh = SZ.roh, N = roh.length;
   SZ.ana.getFloatTimeDomainData(roh);
   const t = ctx.currentTime - 1024 / sr - ausgabeLatenz() - 0.012;
-  let e = 0, z = 0;
-  for (let i = N - 1024; i < N; i++) { e += roh[i] * roh[i]; if ((roh[i] >= 0) !== (roh[i - 1] >= 0)) z++; }
+  let e = 0, z = 0, spitze = 0;
+  for (let i = N - 1024; i < N; i++) { e += roh[i] * roh[i]; if ((roh[i] >= 0) !== (roh[i - 1] >= 0)) z++; const a = roh[i] < 0 ? -roh[i] : roh[i]; if (a > spitze) spitze = a; }
   const p = 10 * Math.log10(e / 1024 + 1e-12);
+  // Ein echtes Mikrofon rauscht immer ein wenig. Reine Nullen über 1,5 s heißen: das System hat es stumm geschaltet.
+  if (spitze > 1e-6 || ctx.state !== 'running') SZ.stillSeit = 0;
+  else if (!SZ.stillSeit) SZ.stillSeit = ms;
+  else if (ms - SZ.stillSeit > 1500 && !SZ.tot) { SZ.tot = true; stoere('mikro'); return; }
   let m = null, F1 = 0, F2 = 0;
   if (p > -72) {
     let buf = roh, srd = sr;
@@ -92,11 +122,8 @@ function messen(ms) {
   try { SZ.hoerer({ t, m, p, z: z / 1024, F1, F2 }); } catch (err) { console.warn(err); }
 }
 export function beendeSitzung() {
-  SZ.hoerer = null;
-  cancelAnimationFrame(SZ.raf); clearInterval(SZ.uhr);
-  try { SZ.quelle && SZ.quelle.disconnect(); SZ.ana && SZ.ana.disconnect(); SZ.still && SZ.still.disconnect(); } catch (e) { /* egal */ }
-  if (SZ.strom) for (const tr of SZ.strom.getTracks()) tr.stop();
-  SZ.strom = SZ.quelle = SZ.ana = SZ.still = null;
+  SZ.hoerer = null; SZ.stoerung = null;
+  mikroAbbauen();
   if (SZ.ctx) { try { SZ.ctx.close(); } catch (e) { /* egal */ } }
   SZ.ctx = null;
   try { if (navigator.audioSession) navigator.audioSession.type = 'auto'; } catch (e) { /* egal */ }

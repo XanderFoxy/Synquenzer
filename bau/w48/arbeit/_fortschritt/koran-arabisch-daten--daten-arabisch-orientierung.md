@@ -19,3 +19,15 @@ Arbeitsordner: religion/v2/arabisch/ (quellen/, app/, werkzeug/, pruef/)
 - Ägypten: Shamarly-Ausgabe (seit 1975) üblich 522 Seiten à 15 Zeilen (Sekundärquelle Blog no-stan.blogspot.com/2024/10/522.html); Medina 604. Keine freie Zuordnung gefunden -> nur Medina-Seiten, ehrlich sagen.
 - khaledhosny/quran-data: keine Lizenz, "nicht formell geprüft" -> NICHT verwenden.
 - tanzil.net per WebFetch nicht erreichbar.
+
+## Entscheidung (02:30)
+- Text: Tanzil Uthmani 1.1 OHNE Pausenzeichen (nur diese Fassung verbatim erreichbar; 2 Spiegel identisch). Mit Pausenzeichen: später von tanzil.net laden (marks=true), Werkzeug nimmt dieselbe Datei-Form.
+- Kopien: quellen/tanzil/quran-uthmani-1.1.txt, quran-data.xml, SHA256SUMS, HERKUNFT-commits.txt, SOURCE-spiegel.json
+- Nächster Schritt: werkzeug/bau_arabisch.py (Basmala wie Tanzil-XML getrennt, Abgleich mit basis/koran-ar.json, app/u/NNN.json + app/meta.json + app/orient.js)
+
+## Baustein 1 fertig (02:40): werkzeug/bau_arabisch.py läuft, FEHLER 0
+- app/u/001..114.json (Uthmani 1.1, Basmala als Feld bas; 95/97 mit Schadda-Form „بِّسْمِ“ unverändert), app/meta.json, app/lizenz-tanzil.txt, pruef/bau-bericht.json
+- Rückprüfung Zeichen für Zeichen = Original; Abgleich mit basis/koran-ar.json: 6236/6236 gleiche Versgrenzen (Gerüst 6233 gleich, 3 nur Schreibweise z. B. 72:16 ألّو/أن لو)
+- Größen: Suren gz gesamt 365 KB (Sure 2: 21,1 KB gz, Sure 112: 0,4 KB), meta.json 27,3 KB roh / 9,4 KB gz; je Juz gz 9-11 KB (Summe 308 KB)
+- Stichproben Juz/Hizb/Seite stimmen (2:142 J2 H3 S22, 2:255 J3 H5 S42, 18:1 J15 H30 S293, 36:1 S440, 67:1 S562, 78:1 S582)
+## Nächster Schritt: app/orient.js (Sprung-Parser, Lage je Vers, arab. Ziffern) + node-Test; dann Schrift-Test Playwright

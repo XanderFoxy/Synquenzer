@@ -1,3 +1,150 @@
+## 4.97.0 — MS 2000: DRIVE und Filter 2 rechnen schneller, Vocoder-Bank klingt ohne Mikrofon, Ensemble so laut wie ohne Effekt · 29.11.2026
+
+- **Schneller mit DRIVE und Filter 2:** Verzerrer und zweites Filter rechnen jetzt in einem Durchgang statt in drei bis vier. Eine Stimme mit DRIVE kostet nur noch etwa 10–20 % mehr als ohne (vorher 25–40 %), mit Filter 2 etwa 6–15 % (vorher rund 45 %). Mit beidem zusammen sind es etwa 35–45 % statt gut 60 %. Das gibt mehr Luft für Stimmen, Spuren und den Chat. Der Klang ist genau derselbe (bitgleich).
+- **Vocoder-Bank klingt ohne Mikrofon:** Die 16 Klänge der Genre-Bank VOCODER blieben ohne Mikrofon stumm. Jetzt hält jeder Klang einen eigenen Vokal fest (a, e, o oder u) und klingt sofort. Für die eigene Stimme den Regler FOLGER bewegen. Alle 16 sind dabei gleich laut (−18 LUFS). Dafür ist der Vocoder-Pegel je Klang angepasst: Mit Mikrofon klingen sie deshalb anders laut als vorher (je nach Klang 17,6 dB leiser bis 3,2 dB lauter).
+- **Ensemble so laut wie ohne Effekt:** Der MOD-FX-Typ Ensemble machte den Klang bei voller TIEFE rund 3 dB leiser. Jetzt bleibt der Pegel gleich (Abweichung höchstens 0,7 dB). **Achtung:** Die 44 Werksklänge mit Ensemble werden dadurch lauter, 41 davon um 1,5 bis 2,6 dB (die übrigen 3 sind Vocoder-Klänge, siehe oben).
+- **Kein Knacks beim Umschalten:** PRIORITÄT, MODUS (Single, Dual, Split) und STIMMEN-ZAHL lassen beim Umschalten die Töne weiterklingen, die auch danach klingen. Nur was wegfällt, blendet aus. Der Knacks ist weg (vorher bis 7,9 dB, jetzt auf dem Grundrauschen der Messung).
+- **8 Stimmen gerechter verteilt:** Wo die Leistungs-Probe die Regel „8 Stimmen nur auf 2 Spuren“ eingeschaltet hat, bekommen jetzt die Spuren die 8 Stimmen, die gerade klingen. Vorher zählte nur die Reihenfolge der Spuren.
+- **Locks für die neuen Regler:** F2-CUTOFF, F2-RESO, F2-HK-INT, F2-KEYTR., F2-ANSCHL., F-BALANCE, DRIVE und HK 3 (A, D, S, R, NEUSTART) lassen sich jetzt je Schritt locken, wie alle anderen MS-2000-Regler.
+- **Ältere Fassungen warnen ehrlich:** Ein Projekt mit Filter 2, DRIVE, HK 3, Formant oder 8 Stimmen öffnet eine ältere Fassung der App (4.96 und älter) jetzt nur zum Ansehen, mit dem Hinweis „Aus einer neueren SYNQUENZER-Version“. Vorher hat sie diese Werte still weggeworfen (8 Stimmen spielte sie nur mit 4), und Autosave oder der Paar-Raum konnten das zurückschreiben. Sound-Dateien und die Online-Bibliothek mit solchen Klängen tragen jetzt Format 3: Ältere Fassungen schreiben die Online-Bibliothek dann nicht mehr zurück.
+- **● REC in SCHRITTE:** Nach dem Tipp auf ● REC springt die Ansicht zurück zur Platte, damit man gleich den Regler drehen kann, der aufgenommen werden soll.
+- **Leistungs-Probe mit Falter-Fall:** Menü → Info → Leistungs-Probe hat den neuen Fall „+Falter“ (Filter 2 und der teuerste Verzerrer Falter, STÄRKE 64 bzw. 127).
+- Unverändert und bitgleich: alle übrigen Klänge und Projekte (MS 2000 ohne Ensemble und außer der Vocoder-Bank, alle anderen Engines) und das Speicherformat 5. Die Oberfläche bleibt, neu sind nur der Probe-Fall „+Falter“ und ein Satz im ⓘ der Vocoder-Klänge.
+
+### Für Prüfer (unsichtbare Lücken aus dem MS-2000-Audit: Bauliste 5, 6, 7, 8, 10, 13 teilweise, 15 und Leistung)
+
+**Bau:** `python3 scratchpad/s4970/apply.py <eingang 4.96.2, md5 37537096ce99b768014f3e6d6aba22bf> <ausgang>` (Teile `perf.py`, `wk_f2.js`, `wk_f2n.js`, `wk_f12.js`, `wk_dc1.js`, `wk_df1.js`, `wk_dq1.js`, `hold8-final.json`), zweimal bitgleich, md5 d9ab356908557a5d57743b7ec099edbe, 7 412 306 B (+21,2 KB, davon ≈ 13 KB für die Ein-Durchlauf-Funktionen). Geändert sind der Worklet-Block `sq-worklet-src`, der MS-2000-Teil (`SQMK`, Werksbank, Bedienfeld, Locks, Test-API), `needCalc`/`KNOWN_NEED`, das Sounds-Dateiformat und `VERSION`. `sw.js` bleibt (kein Versionszähler), `version.json` 4.97.0.
+
+**Leistung (Bauliste „gemeinsamer Weg“, bitgleich):**
+- Bis 4.96.2 lief eine Stimme mit DRIVE oder Filter 2 so: Mixer in drei Puffer, Verzerrer über den Puffer, eine zweite Kopie der Filter-1-Schleife, eine dritte Schleife für Filter 2. Jede Schleife hängt an ihrer eigenen langen Rechenkette (Filter-Leiter mit Divisionen). Hintereinander laufen die Ketten nacheinander, der Prozessor kann sie nicht überlappen.
+- Jetzt: **DRIVE ohne Filter 2** rechnet je Typ eine Funktion alles in einem Durchgang je Abtastwert (`mkDC1` weich/hart, `mkDF1` Falter bis STÄRKE 64, `mkDQ1` Falter mit Klemme). **Filter 2 ohne DRIVE**: `mkF2n` (Mixer, Filter 1, Filter 2 in einem Durchgang). **DRIVE mit Filter 2**: Mixer und Verzerrer wie bisher, dann Filter 1 und Filter 2 in einem Durchgang (`mkF12`). Ein einziger Durchgang auch für DRIVE + Filter 2 war messbar langsamer (zu viele Zustände gleichzeitig, Profil hart+F2 1978 statt 1690 Ticks) und ist deshalb nicht eingebaut.
+- Jeder Abtastwert rechnet dieselben Schritte in derselben Reihenfolge wie 4.96.2. Der Puffer `fbX` entfällt.
+
+| Rechenzeit je Stimme gegen „ohne Filter 2/Drive“ (Hauptkontext wie im Browser, 4 Stimmen, Muster wie MK11-09, Konfigurationen abwechselnd im selben Prozess, 2 × 25 Runden, Median je Lauf) | 4.96.2 | 4.97.0 |
+|---|---|---|
+| DRIVE weich 64 | +26 / +26 % | **+10 / +9 %** |
+| DRIVE hart 64 | +24 / +27 % | **+11 / +15 %** |
+| DRIVE Falter 64 | +29 / +33 % | **+9 / +16 %** |
+| DRIVE Falter 127 | +42 / +40 % | **+19 / +21 %** |
+| Filter 2 seriell | +45 / +50 % | **+12 / +15 %** |
+| Filter 2 parallel | +45 / +38 % | **+6 / +11 %** |
+| Filter 2 individuell | +42 / +42 % | **+6 / +6 %** |
+| hart + Filter 2 seriell | +61 / +61 % | **+35 / +38 %** |
+| Falter + Filter 2 seriell | +67 / +67 % | **+44 / +46 %** |
+| Kern (bitgleicher Weg) | 34,7 / 34,4 ms je 10 s und Stimme | 33,8 / 35,1 ms |
+
+| Chromium, echtes AudioWorklet im OfflineAudioContext (`t/chr2.cjs`, 4 × 4 Runden, 6 s), Aufschlag je Stimme gegen „ohne“: Median der Runden (aus den Minima) | 4.96.2 | 4.97.0 |
+|---|---|---|
+| DRIVE hart 64 | +32,2 % (+21,5 %) | **+14,0 % (+15,4 %)** |
+| DRIVE Falter 64 | +30,6 % (+28,8 %) | **+13,1 % (+7,3 %)** |
+| Filter 2 seriell | +28,8 % (+33,7 %) | **+15,4 % (+12,0 %)** |
+| hart + Filter 2 seriell | +56,0 % (+49,4 %) | **+44,6 % (+30,4 %)** |
+
+| V8-Profil, 20 s Audio je Fall, Selbstzeit von `voice` und den Filter/Verzerrer-Funktionen (0,1-ms-Ticks) | 4.96.2 | 4.97.0 |
+|---|---|---|
+| Kern | 1428 / 1351 | 1397 / 1309 |
+| DRIVE weich 64 | 2197 / 1811 (+54 / +34 %) | 1425 / 1507 (+2 / +15 %) |
+| DRIVE hart 64 | 1795 / 1819 (+26 / +35 %) | 1493 / 1492 (+7 / +14 %) |
+| DRIVE Falter 64 | 2311 / 2141 (+62 / +58 %) | 1522 / 1566 (+9 / +20 %) |
+| DRIVE Falter 127 | 2302 / 2095 (+61 / +55 %) | 1764 / 1589 (+26 / +21 %) |
+| Filter 2 seriell | 2124 / 2092 (+49 / +55 %) | 1837 / 1548 (+31 / +18 %) |
+| Filter 2 parallel | 2199 / 2113 (+54 / +56 %) | 1525 / 1618 (+9 / +24 %) |
+| Filter 2 individuell | 2121 / 2273 (+49 / +68 %) | 1406 / 1453 (+1 / +11 %) |
+| hart + Filter 2 seriell | 2659 / 2476 (+86 / +83 %) | 1976 / 1867 (+41 / +43 %) |
+| Falter + Filter 2 seriell | 2997 / 2627 (+110 / +94 %) | 2356 / 2028 (+69 / +55 %) |
+
+- Die Maschine streut um ±20 % und mehr. Deshalb stehen zwei Läufe nebeneinander. Die Befehlszählung (valgrind) zeigt die Verbesserung kaum: Gespart wird vor allem Wartezeit in den Rechenketten, nicht Befehle.
+
+**Bitgleich (Node-Offline, App-Worklet, max |Δ| 0):** `bt` 80 Klänge (weich/hart/aus, Filter 2, Patch/Seq auf DRIVE, Typwechsel), `bt2` 200 Zufallsklänge mit allen MK11–13-Feldern, Dual/Split, 8 Stimmen, Cho/Flg/Phaser, Delay, EQ und Sprüngen zur Laufzeit, `bt3` 120 Klänge DRIVE ohne Filter 2 (alle Typen, STÄRKE-Sprünge über 64, LFO/HK/Seq auf DRIVE, Rauschen, Sync), `bt4` 96 Klänge jede Kombination DRIVE-Typ × Routing × F2-Typ mit Seq-Zielen 31–36, PATCH auf CUTOFF 2/DRIVE, HK 3, `nt1` 60 Zufallsklänge. Werksklänge in Chromium (A01–H16, Micro 1–8 × 1–16, 40 Klänge anderer Engines, 296 Stück): 238 gleich. Abweichend sind genau die 44 Ensemble-Klänge, die 16 Vocoder-Klänge der Micro-Bank (3 davon auch mit Ensemble) und „f-nass-quietsch“ (analog, schon in 4.96.2 bei jedem Rendern anders).
+
+**Vocoder-Bank (Bauliste 7, MK8-05, roter Test MK8b-04 „k801“):**
+- Je Klang ein eigener synthetischer Vokal (Quelle aus MK7, `mkVowel`, 120 Hz, −20 dBFS, Vibrato 15 ct) an E2. Der Klang mit seinen eigenen Einstellungen analysiert ihn, nach 1,6 s wird HALTEN abgegriffen (wie Singen + HALTEN am Gerät). Danach Vocoder-Pegel auf −18 LUFS (MK8-04, gehaltener Akkord C3-G3-C4-E4, 3,5 s). Gerechnet mit `t/hold8c.cjs`, das Ergebnis steht in `hold8-final.json` und kommt beim Entpacken der Bank 8 dazu (`VH8`). Die Kodierung `SQ_MK_MICRO` bleibt unverändert. DIREKT 0 und HPF ≤ 40 waren schon erfüllt.
+- Ergebnis: k801–k816 ohne Mikrofon −240 dBFS → −11 … −25 dBFS (Akkord C3-G3-C4, RMS 0,5–1,8 s), −18,2 … −17,8 LUFS (gehaltener Akkord C3-G3-C4-E4), True Peak −13,9 … −5,3 dBFS. MK8b-04 „k801“: −240 dBFS → −18,3 dBFS. Vokale: a ×6, e ×5, o ×4, u ×1.
+- Die 3 Klänge mit Ensemble (k801, k802, k806) sind mit dem Ensemble-Ausgleich dieser Fassung nachgestellt (`t/calib.cjs`), sonst wären sie 2,5 dB zu laut.
+- Vocoder-Pegel neu (alt → neu): k801 89→33, k802 127→86, k803 127→110, k804 127→127 (Haltewerte +2 dB), k805 127→90, k806 127→100, k807 127→123, k808 95→87, k809 127→46, k810 117→91, k811 114→83, k812 119→93, k813 105→126, k814 120→93, k815 127→110, k816 124→99. Mit Mikrofon ändert sich der Pegel deshalb um −17,6 dB (k809) bis +3,2 dB (k813); k804 bleibt gleich. Zum Vergleich: Derselbe festgehaltene Vokal war mit den alten Pegeln je nach Klang −21,2 LUFS (k813) bis −0,3 LUFS (k809) laut.
+- ⓘ der 16 Klänge: ein Satz dazu („Ohne Mikrofon klingt ein festgehaltener Vokal („a“). Für die eigene Stimme den Regler FOLGER bewegen.“). FOLGER unter 127 löst HALTEN wie bisher.
+- Vorhören: `pvFix` greift bei diesen Klängen nicht mehr (sie haben schon HALTEN), also auch kein Toast „Probe-Vokal“.
+
+**Ensemble-Pegel (Bauliste 8, MK4-03):**
+- L = Abgriff 1 + ½ Abgriff 2 hat bei unkorreliertem Material die Leistung 1,25. Gesamtpegel jetzt × 1/√((1−w)² + 1,25 w²) mit w = Nass-Anteil (w = 0,5 bei TIEFE 127: × 1,333). Bei w = 0 genau 1 (bitgleich), beim Typwechsel überblendet mit dem Typ.
+
+| Ensemble, Pegel gegen trocken (L/R) | 4.96.2 | 4.97.0 |
+|---|---|---|
+| weißes Rauschen mono, TIEFE 32 / 64 / 96 / 127 | −1,29 / −2,40 / −2,94 / −2,96 dB | −0,04 / −0,19 / −0,38 / −0,46 dB |
+| rosa Rauschen, TIEFE 127 | −1,82 / −1,84 dB | +0,68 / +0,65 dB |
+| Säge-Fläche (Akkord), TIEFE 127 | −2,77 / −2,38 dB | −0,27 / +0,12 dB |
+| Kreuzkorrelation der nassen Signale L/R | 0,205 | unverändert (gleiche Abgriffe) |
+| 44 Werksklänge mit Ensemble | – | 41 × +1,5 … +2,6 dB, 3 Vocoder-Klänge vorher still |
+
+**M-KLICK beim Umschalten (Bauliste 13: MK1-18, MK3-09):**
+- Ursache: PRIORITÄT, MODUS und STIMMEN-ZAHL blendeten alle klingenden Stimmen aus und gleich wieder ein (gleiches Signal doppelt, Leistungs-Blende → Buckel).
+- Jetzt (`ksoft`): Bleibt die Zuweisung (Poly, Mono, Unison) gleich und ist der Begrenzer unter Stufe 2, dann wählt die Zuweisung die neuen Stimmen genauso wie beim Spielen. Stimmen, die bleiben, laufen unberührt weiter. Nur wegfallende Stimmen blenden aus, neue blenden ein. Mono/Unison: Bleibt die Taste gleich, passiert nichts. Wechsel Vocoder ↔ andere Modi, ZUWEISUNG und Laden eines Klangs laufen wie bisher.
+
+| Fall (`t/d7.cjs`, `t/d8.cjs`: Hochpass 4 kHz, 2-ms-Fenster, Umschalten bei 1 s) | 4.96.2 | 4.97.0 |
+|---|---|---|
+| PRIORITÄT Last→High / Last→Low / High→Last (3 Tasten) | 7,9 / 7,9 / 7,9 dB | 4,9 / 4,9 / 4,9 dB |
+| PRIORITÄT Last→High, 5 Tasten bei Poly 4 | 5,4 dB | 4,4 dB |
+| MODUS Single→Dual / Single→Split | 6,4 / 6,6 dB | 4,8 / 4,8 dB |
+| MODUS Dual→Single / Split→Single | 6,6 / 6,8 dB | 4,9 / 4,9 dB |
+| STIMMEN 2+2→1+3 / STIMMEN-ZAHL 8→4 (5 Tasten) | 5,2 / 5,3 dB | 3,8 / 4,4 dB |
+| AUSLÖSUNG Multi→Single (Mono) | 3,2 dB | 0,2 dB |
+| Grundrauschen der Messung (nichts geändert, 3 bzw. 5 Tasten) | 4,9 / 4,4 dB | 4,9 / 4,4 dB |
+
+Grenze ≤ 5 dB erfüllt; die Werte liegen auf dem Grundrauschen. M-EINBRUCH überall ≥ −3,2 dB (Grundrauschen 5 Tasten −3,2 dB). Welle, OSC MOD, Filtertyp, HK|GATE, ZUWEISUNG unverändert (2,4–5,4 dB).
+
+**8-Stimmen-Regel (Bauliste 13, MK13-05):** `mk8Plan` zählt Spuren mit STIMMEN-ZAHL 8 als klingend, wenn sie in den letzten 3 s Stimmen hatten (`E.nv` aus den Last-Berichten). Eine klingende Spur behält ihren Platz; freie Plätze bekommen zuerst klingende, dann stille Spuren in Spur-Reihenfolge. Prüfung: drei Spuren mit 8 Stimmen, nur die dritte klingt → 4.96.2 „0:0 1:0 2:1“ (die klingende spielt 4), 4.97.0 „0:0 1:1 2:0“ (die klingende spielt 8). Die Regel gilt weiter nur, wenn die Leistungs-Probe sie auf dem Gerät eingeschaltet hat.
+
+**Locks (Bauliste 10):** `PV_LAYOUT.M` und die Lock-Liste des Worklets je Timbre um 12 Einträge erweitert (92 → 116): `f2.cut f2.res f2.eg f2.vel f2.kbd fbal drv.amt e3.a e3.d e3.s e3.r e3.rst`. Die Liste bleibt in zwei gleiche Hälften geteilt (T1, T2). Gespeichert werden Locks wie bisher nach Pfad, nicht nach Nummer. Prüfung `t/lk.cjs`: Lock auf einen Wert klingt genau wie derselbe Wert im Klang (|Δ| 0) für alle 12 Einträge, der Lock wirkt (Abstand zu ohne Lock 0,10–0,83), ein T2-Lock nach der Verschiebung (Index 59 → 71) ebenfalls |Δ| 0. In der Seite: `LKT[…].wi` ≥ 0 für alle, keine MS-2000-Pfade mehr in `LKX.miss`. F2-TYP, ROUTING, DRIVE-TYP und F2-HK-Quelle bleiben wie alle Strukturwerte nicht lockbar.
+
+**Datensicherheit (Bauliste 6, L7/EN3-04):**
+- `KNOWN_NEED` + `'mk2'`. `needCalc` setzt `mk2`, wenn ein MS-2000-Klang einer Spur `SQMK.uses2` erfüllt (Filter 2, ROUTING, F-BALANCE, DRIVE oder HK 3 nicht auf Grundwert, Formant, STIMMEN-ZAHL 8, PATCH-Quelle HK 3 oder -Ziel CUTOFF 2/DRIVE, SEQ-Ziel ab 31) oder ein Klanganker solche Werte trägt (`SQMK.stUses2`).
+- Geprüft: INIT ohne `mk2`; Filter 2, HK 3, Formant, 8 Stimmen und PATCH-Ziel DRIVE je mit `mk2`, zurückgestellt wieder ohne. In 4.96.2 geöffnet: `_newer` mit `n: ['mk2']`, Sperre aktiv („Aus einer neueren SYNQUENZER-Version“). 4.94 und 4.95 haben dieselbe Sperre (`nvLockOf`) und dieselbe `KNOWN_NEED`-Liste ohne `mk2`.
+- Sound-Dateien: Format 3, sobald ein Klang `mk2` braucht, sonst weiter 2. Gelesen wird bis 3 ohne Warnung (`SOUNDS_FORMAT_READ`). Ältere Fassungen warnen beim Datei-Import („Datei aus einer neueren Version“) und schicken die Online-Bibliothek nicht mehr zurück (`NV.libNewer`).
+- **Berichtigt:** In 4.96.0 stand, ältere Fassungen machten aus Formant eine Säge und verlören 8 Stimmen. Richtig ist: 4.95 und älter machen aus Formant Welle 7 „Eingang“ (der Wert wird auf 0…7 begrenzt). STIMMEN-ZAHL 8 bleibt dort gespeichert, klingt aber nur mit 4 Stimmen (das Worklet kennt `vmax` erst ab 4.96). Der Satz ist dort berichtigt.
+
+**Kleine Fehler (Bauliste 15):**
+- [● REC] in SCHRITTE ruft vor dem Scharfschalten `viewClose()` auf. Touch-Test 428 × 926: vorher `view: 'schritte'`, jetzt `view: null` und `rec: {k: 0, started: false}`. Ein zweiter Tipp (Abbrechen) bleibt in der Ansicht.
+- Test-API `mkSet(t, pfad, liste)`: Listen gehen, wo der Wert eine Liste ist (z. B. `t.0.seq.q.0.v`, `voc.chl`), als ein Undo. Eine Liste auf einen Einzelwert gibt einen klaren Fehler statt stillschweigend nichts.
+- Test-API `mkGet` zeigt mit Klanganker den Klang, der gerade klingt (wie das Bedienfeld). Fall aus dem Audit (Demo-Projekt): `mkSet t.0.f.cut 40` → `mkGet` vorher 127, jetzt 40.
+
+**Leistungs-Probe (Bauliste 5):** Neuer Fall `f2f` „+Falter“: wie „+Filter 2/Drive“, aber Verzerrer Falter, STÄRKE 64 (Filter 2 seriell) bzw. 127 (Filter 2 parallel). Chromium (Prüfrechner, zwei Läufe): `load_med` 0,116 bzw. 0,166, `frames_ok`. Die Probe hat jetzt 10 Fälle (Fortschritt /10).
+
+**Pflicht:**
+- „MS 2000“ genau 1× (`MK_LABEL`), „  live: true,“ genau 1×, Markenwörter 0, Gerätewörter im AM-Teil 0, Worklet ASCII
+- 38 Skript-Blöcke `node --check` ohne Fehler
+- Rauchtest 428 × 926, 926 × 428 und 760 × 1000: Laden, ▶/■ per Touch, Menü, MS-2000-Platte – keine Konsolenfehler
+- Gesang-Fähnchen: `test494` 428×926 Touch 24/24, 926×428 Touch 24/24, 926×428 Maus 24/24, `adv1` 428×926 13/13, 926×428 13/13, `adv2` 9/9, ohne Konsolenfehler
+- Seiten-Prüfung `t/fn.cjs` (428 × 926 und 926 × 428), `t/anker.cjs`, `t/alt-need.cjs` ohne Konsolenfehler
+
+**Nachtrag: Abnahme-Messwerte MK1–MK6 (aus dem MS-2000-Audit vom 29.11.2026, gemessen an 4.96.1; MK1–MK6 sind seitdem bitgleich, außer dem Ensemble-Pegel und dem Umschalten von PRIORITÄT/MODUS oben)**
+
+| Paket | Messwerte |
+|---|---|
+| MK1 Daten | `normMk` mit 1000 Zufalls-Patches: 0 Werte außerhalb, idempotent. VA → MS → VA ohne Geste hashgleich. Engine-Wechsel = 1 Undo. |
+| MK1 Klangkern | Säge: Teiltöne ±0,13 dB, C7 −50,9 dB. Puls: gerade Teiltöne −129 dB, Tastverhältnis 24,87 %. Dreieck: 3. Teilton −19,10 dB, C7 −68,6 dB. OSZ 2: +1200,00 ct. Sync 130,81 Hz. Rauschen: Terzbänder ±1,5 dB. |
+| MK1-11…13 Filter, Verstärker | Steilheiten richtig, −12/−6 dB an W-01, Resonanzspitze 39 dB, Selbstoszillation 638 Hz bei −20 dBFS, Keytrack ±5 ct, 20 s ohne NaN. Verzerrer: 3. Teilton −43 → −21 dB, Alias −50,9 dB. Anschlag −12,00 dB, Keytrack +3,52 dB. |
+| MK1-14…17 | Hüllkurvenzeiten ±8,4 %. LFO 0,0500/1,6442/51,20 Hz, Sync 1/4 = 1,9999 Hz. Vibrato ±200,0 ct. Portamento 90 % nach 135 ms. Bend +200,00 ct, zurück in 82 ms. Unison −9,99/−3,32/+3,34/+10,01 ct. CPU 1 Stimme 0,82 × VA, 4 Stimmen 3,21 × VA. |
+| MK1 Leistungs-Probe „Kern“ | Chromium: `load_med` 0,057, `frames_ok`, 59,9 fps, 0 longtasks, 0 Netzaufrufe. |
+| MK2 | Sinus×: Klirr −73,6 dB. Stimmwelle: Hülle C2/C4 ±0,24 dB, C7 −59,9 dB. Endlos: Pegelsprung 0,02 dB. Rauschen-Oszillator ≤ 13,5 ct. Patches ±2400 ct. 64 Tabellen, 5,7 MB, keine longtask. |
+| MK3 | Dual = Summe der Timbres (1,2·10⁻⁷). Split bei C4 −600/−204 dB. Stimmungen ±0,04 ct, Gleichstufig bitgleich, Werckmeister-Keytrack 0,00 ct. |
+| MK4 | TIEFE 0/EQ 0 dB bitgleich. Cho/Flg: Kerbtiefe 16,78 dB (TIEFE 100), 4,12 dB (TIEFE 40), Kammabstand wandert 37 %. Phaser: 3 Kerben ≥ 20 dB, 53 Hz … 10,4 kHz. Delay: erstes Echo nach 12000 Samples (±0), TIEFE 64 −5,95 dB, Cross-Trennung ≥ 100 dB, ZEIT 0/64/127 = 1,00/38,48/1398,8 ms. Tempowechsel ohne Knacken (0,1 dB). EQ 25 Hz +11,77 dB, 16 kHz −11,8 dB. Ensemble siehe oben. |
+| MK5 | Alle Arp-Typen und Bereiche richtig, Random mit Seed gleich, 6 Auflösungen exakt, Gate 0 % = 3 ms, Swing ±50 = ±¼ Schritt, erste Note 10 ms nach dem Tastendruck, tick 0,24 ms mit 4 Arp-Spuren (ohne Arp 0,17 ms), 60 fps. |
+| MK6 | Stufen alle 125 ms, Tonhöhe +1200,03 ct nur im Schritt, Schrittlänge +2 = 189 ms, SEQ 1 + SEQ 3 bitgleich zu nur SEQ 3, Seq aus/alle 0 bitgleich, Seq-CPU ≈ +0,2 × VA-Stimme, SCHRITTE mit Song 59,9 fps. |
+| Leistungs-Probe Chromium | Audit (4.96.1): „+FX“ 0,071, „+Arp“ 0,027, „+Seq“ 0,071, „Vocoder“ 0,119, „+Filter 2/Drive“ 0,080, „8 Stimmen“ 0,104 (`load_med`, alle `frames_ok`). Neu in 4.97.0: „+Falter“ 0,116 / 0,166. |
+
+**Offen:**
+- **iPhone-Werte fehlen weiter** (FP-IPHONE, MK13-05): Leistungs-Probe am Handy mit den Fällen „8 Stimmen“, „+Filter 2/Drive“ und jetzt „+Falter“.
+- Lokale Bibliothek: Öffnet eine ältere Fassung auf demselben Gerät die eigene Bibliothek und speichert dort einen Klang, gehen bei MS-2000-Klängen Filter 2, DRIVE und HK 3 weiter verloren. Projekte, Sound-Dateien und die Online-Bibliothek sind geschützt, die lokale Bibliothek hat keinen Versions-Wächter. Das passiert nur, wenn auf dem Gerät eine alte Fassung läuft.
+- DRIVE mit Filter 2 kostet weiter +35…45 %. Ein einziger Durchgang dafür war langsamer (siehe oben).
+- Die Lautheit der Vocoder-Bank mit echtem Mikrofon ist nicht gemessen (im Prüfbrowser gibt es kein Mikrofon). Gemessen ist der festgehaltene Vokal; mit Mikrofon wirkt die Pegeländerung oben.
+- Aus Bauliste 13 nicht gebaut (nicht im Auftrag): 12HPF/12BPF-Sperrdämpfung, Begrenzer-Stufe 2 mit 1 Ensemble-Abgriff, Pegel-Ausreißer der übrigen Werksklänge, Vokal F1 bei i/u.
+- Die sichtbaren Punkte der Bauliste (1–4, 11, 14) warten weiter auf Xanders Okay.
+
+**iPhone (Xander):**
+1. Menü → Info → Leistungs-Probe → **Probe starten** (etwa 2 Minuten, das Handy dabei liegen lassen), dann **Ergebnis kopieren** und in den Funk schicken. Wichtig sind die Fälle „8 Stimmen“, „+Filter 2/Drive“ und „+Falter“.
+2. Bibliothek → MS 2000 → Micro → **VOCODER**: drei, vier Klänge ohne Mikrofon antippen und eine Taste halten. Jeder Klang singt einen Vokal. Dann den Regler FOLGER bewegen und ins Mikrofon sprechen.
+3. Einen MS-2000-Klang mit Akkord halten und PRIORITÄT bzw. MODUS (Single → Dual) umschalten: Es darf nicht knacken.
+
 ## 4.96.2 — MS 2000: Verzerrer „Falter“ braucht nur noch etwa so viel Rechenzeit wie „hart“ · 29.11.2026
 
 - **Falter schneller, gleicher Klang:** Der DRIVE-Typ **Falter** (Seite 07D/07E) rechnet anders, klingt aber gleich: Der Unterschied zum alten Klang liegt bei den Testklängen bei höchstens −104 dB, bei sehr heißem Eingang (Rauschen weit über Vollaussteuerung) bei höchstens etwa −90 dB, also weit unter der Hörschwelle. Beim Aufdrehen wird er weiter stetig heller, der Pegel bleibt gleich, Knacksen und gefaltete Fremdtöne wie bisher.
@@ -131,7 +278,7 @@
 - **Würfel 🎲** kann jetzt auch den Formant-Oszillator wählen.
 - **Hilfe** (Menü → Hilfe): neue Zeilen HK 3, FORMANT und STIMMEN-ZAHL. Beim ersten Antippen der neuen Werte erscheint ein kurzer Hinweis in der Kopfzeile.
 - **Alte Klänge und Projekte** klingen bitgleich. Die neuen Felder sind neutral (HK 3 ohne Zuweisung, `vmax` 4), das Speicherformat bleibt 5.
-  - **Achtung, ältere Fassungen:** Wer einen Klang mit Formant, HK 3 oder 8 Stimmen in 4.95 oder älter öffnet, verliert dort diese Einstellungen. Dort wird z. B. Formant zur Säge und HK 3 fällt weg. Solche Projekte bitte nur in 4.96 oder neuer öffnen.
+  - **Achtung, ältere Fassungen:** Wer einen Klang mit Formant oder HK 3 in 4.95 oder älter öffnet, verliert dort diese Einstellungen: Formant wird dort zur Welle 7 „Eingang“, HK 3 fällt weg. STIMMEN-ZAHL 8 bleibt gespeichert, klingt dort aber nur mit 4 Stimmen. *(Berichtigt in 4.97.0, vorher stand hier „Formant zur Säge“.)* Seit 4.97.0 öffnen ältere Fassungen solche Projekte nur zum Ansehen.
 
 ### Für Prüfer (MK12 und MK13, Nachtrag 3)
 

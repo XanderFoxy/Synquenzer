@@ -1,5 +1,5 @@
 // Bildwerk – Labor (0.6): Mehrband-Schärfe, Licht & Schatten (Abwedeln/Nachbelichten), Bereiche nach Farbe, Haarfarbe,
-// Hintergrund-Fokus. Import ohne Nebenwirkung, kein DOM → läuft im Haupt-Faden und im Rechen-Worker (reine Teile).
+// Hintergrund-Fokus. 0.8: Kunstwerk auf einen Tipp (kunstVorbereiten), Tonwert-Wächter toene(), Schärfe auf einen Tipp. Import ohne Nebenwirkung, kein DOM → läuft im Haupt-Faden und im Rechen-Worker (reine Teile).
 //
 // ================================================================ SCHNITTSTELLE (für die Oberfläche, Teil 2)
 // Laden:     const L = await app.labor();          // lädt dieses Modul einmal und registriert die Stufen
@@ -28,6 +28,11 @@
 //              „Haut, Haare, Kleidung“) – ohne Modell die Auswahl-Werkzeuge Farbe/Pinsel nutzen. Farben: L.HAARFARBEN.
 //  'fokus'     unschaerfe, abdunkeln, entsaettigen, kante, lichter 0…100; maskeArt 'motiv'|'hintergrund'; braucht schritt.maske
 //              (Motiv- oder Hintergrundmaske). Maske: await L.motivMaske(app) (Modell „Haut, Haare, Kleidung“) oder Auswahl „Antippen“.
+//  'kunst'     (0.8) stil 'natuerlich'|'plastisch'|'dramatisch'|'lowkey'|'highkey', staerke 0…150 (Std 100), fein { licht, umgebung,
+//              form, details, farbe } 0…100 (50 = Stil), karte (Raster-ID der Motiv-Karte), mess { eMo, eBg }, kal/kalLicht (eingemessen).
+//              Anlegen: const p = await L.kunstVorbereiten(app, { stil }); push(L.kunstSchritt(p)). Ansicht: L.zeigeKarte = Motiv-Karte.
+// Tonwert-Wächter (0.8): alle Labor-Stufen begrenzen mit toene(l0, e) (weiche Schulter/Fuß), gl.js wendet dieselbe Kurve am Ende
+//              der ganzen Kette an (kein neues Clipping durch irgendeinen Regler). L.schaerfeEinTipp(app) → Werte für mehrbandSchritt.
 // Masken aus Modellen werfen BildwerkFehler(KEIN_MODELL), wenn das Modell nicht im Cache liegt: vorher L.modellBedarf(zweck)
 // prüfen und mit modelle.modellUI fragen (lädt nie still).
 //
@@ -39,7 +44,7 @@
 import { STUFE, ART, STANDARD, neuerSchritt, neueId, BildwerkFehler, FEHLER, KLASSE, gesichtsKopie } from './typen.js';
 import { wbMatrix } from './regler.js';
 
-export const LABOR_ARTEN = Object.freeze([ART.MEHRBAND, ART.PLASTIK, ART.BEREICH, ART.HAARFARBE, ART.FOKUS]);
+export const LABOR_ARTEN = Object.freeze([ART.MEHRBAND, ART.PLASTIK, ART.BEREICH, ART.HAARFARBE, ART.FOKUS, ART.KUNST]);
 
 // ================================================================ Definitionen
 /** Schärfe-Bänder. sigma = Gauß-Stufe in Quellpixeln (Band k = G(k−1) − G(k)); plastizitaet = Kanten-erhaltend (Karte). */
@@ -481,6 +486,48 @@ void main(){ vec4 p = E(); vec3 c = max(p.rgb, 0.0); float ms = smoothstep(0.35,
   bg *= exp2(-dunkel);
   if (entsatt > 0.0){ vec3 q = zuOk(bg); q.yz *= 1.0 - entsatt; bg = max(ausOk(q), 0.0); }
   aus = vec4(mix(bg, c, ms), p.a); }`,
+
+  // ---------------- 6) Kunstwerk (0.8): ein Tipp – Licht lenken, Formen modellieren, Mehrband-Details, Farbe; Tonwert-Wächter
+  // mk = Motiv-Karte (RGBA8, klein, weich): R Motiv, G Akzente (Augen, Brauen, Lippen), B Haut. karte = Licht-/Schatten-Karte.
+  kunst: KOPF + `uniform sampler2D Lt; uniform sampler2D G1; uniform sampler2D G2; uniform sampler2D G3; uniform sampler2D mm; uniform sampler2D karte; uniform sampler2D mk; uniform sampler2D haut;
+uniform int mitKarte; uniform int mitMk; uniform int mitHaut; uniform int zeige; uniform int modus;
+uniform float st; uniform vec3 ev; uniform vec4 kF; uniform vec3 gB; uniform vec3 tau; uniform vec2 tauK; uniform float kKurve; uniform float pv; uniform vec2 lk;
+uniform vec4 reg; uniform float seiten; uniform float ueber;
+void main(){ vec4 p = E(); vec3 c = max(p.rgb, 0.0); float l = F(Lt);
+  vec2 g = reg.xy + uv*reg.zw, d = (g - 0.5)*vec2(seiten, 1.0)/max(seiten, 1.0)*2.0; float rr = length(d)/1.41421, vr = smoothstep(0.4, 1.1, rr);
+  float Mo, Ak, Hs;
+  if (mitMk == 1){ vec4 m4 = texture(mk, uv); Mo = m4.r; Ak = m4.g; Hs = m4.b; }
+  else { vec2 dm = (g - vec2(0.5, 0.45))*vec2(seiten, 1.0)/max(seiten, 1.0)*2.0; Mo = 1.0 - smoothstep(0.15, 0.95, length(dm)); Ak = 0.0; Hs = 0.8*hautTon(c); }
+  if (mitHaut == 1) Hs = max(Hs, M(haut));
+  if (zeige == 1){ aus = vec4(ansicht(c, Mo, vec3(0.96, 0.68, 0.22)), 1.0); return; }
+  float wM = pow(clamp(Mo, 0.0, 1.0), 0.75), wU = pow(1.0 - clamp(Mo, 0.0, 1.0), 1.2);
+  vec4 k = mitKarte == 1 ? F4(karte) : vec4(0.0, 0.0, l, l); float base = k.b;
+  // 1) Licht je Ort, als Belichtung im linearen Licht (wie eine Lampe): Motiv auf, Umgebung ab, zum Rand weich ab
+  float evx = st*(ev.x*wM - ev.y*wU - ev.z*vr*vr*(1.0 - 0.6*wM));
+  if (modus >= 1) evx += st*lk.x*wU;                                           // Low-Key: Umgebung auf Zone I–II · High-Key: auf Zone VII–VIII
+  if (modus == 2) evx += st*lk.y*wM*(1.0 - smoothstep(0.18, 0.62, base))*(1.0 - Ak);   // High-Key: Tiefen im Motiv auf, Augen/Brauen/Lippen bleiben
+  float Y = max(dot(c, LW), 1e-7), e = kod1(Y*exp2(evx));
+  // 2) Formen modellieren: Lichter der Formen heben, Schatten in den Formen vertiefen (kantenerhaltende Bänder), Mitten zuerst
+  float wMi = 0.35 + 0.65*(1.0 - pow(abs(2.0*clamp(e, 0.0, 1.0) - 1.0), 2.0)), wOrt = mix(0.5, 1.0, wM);
+  if (mitKarte == 1){
+    float hk = modus == 2 ? mix(0.5, 1.0, wM) : 1.0;
+    e += st*hk*wOrt*wMi*(kF.x*kern(k.r, tauK.x)*(1.0 - 0.3*Hs) + kF.y*kern(k.g, tauK.y)*(1.0 - 0.55*Hs));
+  }
+  // 3) Mehrband-Details: entkernt unter der Rauschschwelle, Akzente betont, Haut geschont; Überschwinger auf das örtliche Min/Max
+  float a1 = F(G1), a2 = F(G2), a3 = F(G3), d1 = l - a1, d2 = a1 - a2, d3 = a2 - a3;
+  float det = st*kF.z*wOrt*(gB.x*kern(d1, tau.x)*(1.0 + 0.9*Ak)*(1.0 - 0.5*Hs) + gB.y*kern(d2, tau.y)*(1.0 + 0.6*Ak)*(1.0 - 0.7*Hs) + gB.z*kern(d3, tau.z)*(1.0 - 0.85*Hs));
+  vec2 mn = F4(mm).rg; float span = max(mn.y - mn.x, 0.0), dk = 0.002 + ueber*span*(1.0 - 0.65*smoothstep(0.2, 0.6, span));
+  e += clamp(l + det, mn.x - dk, mn.y + dk) - l;
+  // 4) sanfte S-Kurve um die Bildmitte (Tiefe ohne HDR-Look)
+  float ec = clamp(e, 0.0, 1.0), sk = 2.0*ec*(1.0 - ec)*(ec - pv); if (sk < 0.0) sk *= smoothstep(0.02, 0.16, ec); e += kKurve*st*sk*(1.0 - 0.6*Hs);
+  // 5) Tonwert-Wächter: weiche Schulter/Fuß, nie neues Clipping
+  float e2 = toene(l, e);
+  // 6) Farbe: Licht skaliert RGB (Farbton und Sättigungs-Eindruck bleiben); Mitten etwas satter, Lichter neutraler, Haut ruhig;
+  //    Low-/High-Key: Umgebung leiser. Dann in den Farbraum (OKLab: L und Farbton fest)
+  vec3 o = c*(lin1(e2)/Y), q = zuOk(o); float C = length(q.yz), ee = clamp(e2, 0.0, 1.0);
+  float wm = 1.0 - pow(abs(2.0*ee - 1.0), 2.0), wh = smoothstep(0.75, 0.97, ee);
+  q.yz *= max(1.0 + st*kF.w*(0.22*wm*(1.0 - smoothstep(0.08, 0.22, C))*(1.0 - 0.6*Hs) - 0.18*wh - (modus > 0 ? 0.25*wU : 0.0)), 0.0);
+  aus = vec4(gamutOk(q, max(max(c.r, max(c.g, c.b)), KGR)), p.a); }`,
 };
 export const SHADER = Object.freeze(Object.fromEntries(Object.entries(FS).map(([k, v]) => ['labor-' + k, v])));
 const prog = (ctx, n) => ctx.programm('labor-' + n, FS[n]);
@@ -669,6 +716,151 @@ function rendereFokus(ctx, ein, s, maske) {
 }
 function randFokus(s, ks) { const p = FO(s); return Math.ceil(foRadius(p, ks) + 3 * foKante(p, ks)) + 24; }
 
+// ---------------- 6) Kunstwerk (0.8)
+/**
+ * Stile (eigene Startwerte, an künstlichen Testbildern abgestimmt – an echten Fotos zu prüfen):
+ * ev = [Motiv auf, Umgebung ab, Rand ab] in Blenden · form/mitte = Formen-Bänder · fein = feine Bänder · farbe · kurve = S-Kurve
+ * ziel = gewünschter Anstieg des örtlichen Kontrasts im Motiv durch Formen/Details (Kalibrierung beim Antippen)
+ * modus 1 Low-Key (Umgebung → zielUmgebung, kodiert ≈ Zone I–II), 2 High-Key (Umgebung → Zone VII–VIII, Tiefen im Motiv auf).
+ */
+export const KUNST_STILE = Object.freeze({
+  natuerlich: { titel: 'Natürlich', ev: [0.30, 0.35, 0.30], form: 1.4, mitte: 0.9, fein: 0.75, farbe: 0.45, kurve: 0.12, ziel: 1.28, modus: 0 },
+  plastisch: { titel: 'Plastisch', ev: [0.42, 0.50, 0.40], form: 2.0, mitte: 1.2, fein: 0.9, farbe: 0.6, kurve: 0.2, ziel: 1.42, modus: 0 },
+  dramatisch: { titel: 'Dramatisch', ev: [0.50, 0.85, 0.55], form: 2.6, mitte: 1.5, fein: 1.0, farbe: 0.75, kurve: 0.32, ziel: 1.6, modus: 0 },
+  lowkey: { titel: 'Low-Key', ev: [0.18, 0.0, 0.35], form: 1.8, mitte: 1.1, fein: 0.9, farbe: 0.55, kurve: 0.24, ziel: 1.38, modus: 1, zielUmgebung: 0.14 },
+  highkey: { titel: 'High-Key', ev: [0.10, 0.0, 0.0], form: 1.0, mitte: 0.8, fein: 0.9, farbe: 0.4, kurve: 0.04, ziel: 1.18, modus: 2, zielUmgebung: 0.84, tiefenAuf: 0.6 },
+});
+const KUNST_FEIN = [0.45, 0.55, 0.35];   // feine Bänder fein/haare/textur bei Stil-Wert 1 (wie Mehrband-Regler 45/55/35)
+const KU = (s) => ({ ...STANDARD.kunst, ...(s.params || {}) });
+function kunstWerte(p) {
+  const stil = KUNST_STILE[p.stil] || KUNST_STILE.plastisch, st = klemme(zahl(p.staerke, 100) / 100, 0, 1.5);
+  const f = (id) => klemme(zahl(p.fein?.[id], 50) / 50, 0, 2), kal = klemme(zahl(p.kal, 1), 0, 3), kl = klemme(zahl(p.kalLicht, 1), 0.3, 1.2), m = p.mess || {};
+  const eBg = klemme(zahl(m.eBg, 0.45), 0.02, 0.98);
+  let lk = [0, 0];
+  if (stil.modus === 1) lk = [klemme(Math.log2(linear(stil.zielUmgebung) / linear(eBg)), -3.2, -0.5) * f('umgebung'), 0];
+  if (stil.modus === 2) lk = [klemme(Math.log2(linear(stil.zielUmgebung) / linear(eBg)), 0.3, 2.6) * f('umgebung'), stil.tiefenAuf * f('licht')];
+  return { stil, st, modus: stil.modus, lk, ev: [stil.ev[0] * f('licht') * kl, stil.ev[1] * f('umgebung') * kl, stil.ev[2] * f('umgebung') * kl],
+    kF: [stil.form * kal * f('form'), stil.mitte * kal * f('form'), stil.fein * f('details'), stil.farbe * f('farbe')], kurve: stil.kurve };
+}
+function rendereKunst(ctx, ein, s, maske) {
+  const p = KU(s), w = kunstWerte(p), zeige = !!anzeigeFuer(ctx, s, 'karte');
+  if (w.st <= 0 && !zeige) return ein;
+  const px = ctx.pxProQuelle || 1, sg = sigmaEff(px), Lt = luma(ctx, ein);
+  const gB = KUNST_FEIN.map((g, k) => g * G_MAX[k] * sg[k].a);
+  let n = 0; for (let k = 0; k < 3; k++) if (gB[k] * w.kF[2] > 0.01) n = k + 1;
+  if (ctx.qualitaet === 'zieh') n = Math.min(n, 2);            // beim Ziehen: feinstes nur bis „Haare“
+  const G = []; let prev = Lt, ps = 0;
+  for (let k = 0; k < n; k++) { const inc = Math.sqrt(Math.max(sg[k].s * sg[k].s - ps * ps, 0.0625)); const g = ctx.unschaerfe(prev, inc / ctx.kurzeSeite); G.push(g); prev = g; ps = sg[k].s; }
+  for (let k = n; k < 3; k++) gB[k] = 0;
+  while (G.length < 3) G.push(G.length ? G[G.length - 1] : Lt);
+  const mm = minmax(ctx, Lt, klemme(Math.round(2 * px), 1, 4)), karte = ctx.karte('labor-db', dbKarte);
+  const mkT = p.karte ? ctx.raster(p.karte) : null, mk = ist1x1(mkT) ? null : mkT, ht = hautTex(ctx);
+  const sig = rauschJetzt(ctx.analyse, px), tau = RAUSCH_BAND.slice(0, 3).map((f) => Math.max(0.003, 2.2 * 1.9 * sig * f));
+  const reg = ctx.region ? [ctx.region.x, ctx.region.y, ctx.region.b, ctx.region.h] : [0, 0, 1, 1];
+  const gesB = ctx.region ? ctx.b / ctx.region.b : ctx.b, gesH = ctx.region ? ctx.h / ctx.region.h : ctx.h;
+  const o = ctx.pass(prog(ctx, 'kunst'), {
+    mitKarte: karte ? 1 : 0, mitMk: mk ? 1 : 0, mitHaut: ht ? 1 : 0, zeige: zeige ? 1 : 0, modus: w.modus,
+    st: w.st, ev: w.ev, kF: w.kF, gB, tau, tauK: [0.3, 0.6].map((f) => Math.max(0.002, f * sig)), kKurve: w.kurve,
+    pv: klemme(ctx.analyse?.belichtung?.p50 ?? 0.42, 0.25, 0.42), lk: w.lk, reg, seiten: gesB / gesH, ueber: 0.02 + 0.25 * 0.35,
+  }, { ein, Lt, G1: G[0], G2: G[1], G3: G[2], mm, karte: karte || Lt, mk: mk || Lt, haut: ht || Lt });
+  for (const t of new Set([Lt, ...G, mm])) if (t) ctx.frei(t);
+  if (zeige) ctx.anzeigeFertig = true;
+  return maskiere(ctx, ein, o, maske);
+}
+function randKunst(s, ks, probe) { const px = probe?.pxProQuelle ?? 1; return Math.ceil(3 * sigmaEff(px)[2].s) + 8 + 4; }
+
+/**
+ * Motiv-Karte (CPU, klein): wo liegt das Bildwichtige? Gesichter (+ Körper darunter), Personenmaske (falls vorhanden),
+ * sonst Auffälligkeit (Farb-/Helligkeitsabstand zum Bildmittel, frequenz-abgestimmt nach Achanta et al. 2009, plus örtlicher
+ * Kontrast) mit Mittenbetonung. Weich gerechnet (Licht fällt weich ab). bild: linear (BildF32, z. B. Führungsbild 1024).
+ * opts: { gesichter, person: MaskeU8 (beliebige Größe), haut: MaskeU8 } → { b, h, daten RGBA8 (R Motiv, G Akzente, B Haut), mess }
+ */
+export function motivKarte(bild, opts = {}) {
+  const B = bild.b, H = bild.h, k = bild.kanaele || 4, sk = 256 / Math.max(B, H), b = Math.max(8, Math.round(B * Math.min(1, sk))), h = Math.max(8, Math.round(H * Math.min(1, sk)));
+  const n = b * h, L = new Float32Array(n), A = new Float32Array(n), Bc = new Float32Array(n), E = new Float32Array(n), HT = new Float32Array(n);
+  for (let y = 0; y < h; y++) for (let x = 0; x < b; x++) {
+    const x0 = Math.floor(x * B / b), x1 = Math.max(x0 + 1, Math.floor((x + 1) * B / b)), y0 = Math.floor(y * H / h), y1 = Math.max(y0 + 1, Math.floor((y + 1) * H / h));
+    let r = 0, g = 0, bl = 0, c = 0;
+    for (let yy = y0; yy < y1; yy += 1) for (let xx = x0; xx < x1; xx += 1) { const i = (yy * B + xx) * k; r += bild.daten[i]; g += bild.daten[i + 1]; bl += bild.daten[i + 2]; c++; }
+    r = Math.max(0, r / c); g = Math.max(0, g / c); bl = Math.max(0, bl / c);
+    const o = okLab(r, g, bl), i = y * b + x; L[i] = o[0]; A[i] = o[1]; Bc[i] = o[2]; E[i] = kod(Math.min(1, 0.2126 * r + 0.7152 * g + 0.0722 * bl));
+    const C = Math.hypot(o[1], o[2]), hg = ((Math.atan2(o[2], o[1]) * 180 / Math.PI) + 360) % 360;
+    HT[i] = glatt(0.02, 0.045, C) * (1 - glatt(0.15, 0.21, C)) * glatt(18, 35, hg) * (1 - glatt(78, 95, hg)) * glatt(0.28, 0.42, o[0]);
+  }
+  const kurz = Math.min(b, h);
+  // Auffälligkeit
+  let mL = 0, mA = 0, mB = 0; for (let i = 0; i < n; i++) { mL += L[i]; mA += A[i]; mB += Bc[i]; } mL /= n; mA /= n; mB /= n;
+  const Lg = gaussF(L, b, h, 1.2), Ag = gaussF(A, b, h, 1.2), Bg = gaussF(Bc, b, h, 1.2), Lw = gaussF(L, b, h, 0.08 * kurz);
+  const sal = new Float32Array(n);
+  for (let i = 0; i < n; i++) sal[i] = Math.hypot(Lg[i] - mL, 1.6 * (Ag[i] - mA), 1.6 * (Bg[i] - mB)) + 0.9 * Math.abs(Lg[i] - Lw[i]);
+  const so = Float32Array.from(sal).sort(), p95 = Math.max(1e-4, so[Math.floor(n * 0.95)]);
+  const asp = b / h, salC = new Float32Array(n);
+  for (let y = 0; y < h; y++) for (let x = 0; x < b; x++) {
+    const u = ((x + 0.5) / b - 0.5) * (asp >= 1 ? 1 : asp), v = ((y + 0.5) / h - 0.46) * (asp >= 1 ? 1 / asp : 1);
+    const C = Math.exp(-0.5 * (u * u + v * v) / (0.36 * 0.36)), i = y * b + x;
+    salC[i] = Math.pow(klemme(sal[i] / p95), 0.9) * (0.35 + 0.65 * C);
+  }
+  // Gesichter (+ Körper darunter) und Akzente (Augen, Brauen, Lippen)
+  const gs = opts.gesichter || [], F = new Float32Array(n), AK = new Float32Array(n);
+  const blob = (cx, cy, r, w) => { const R = r * b; if (R < 0.5) return; for (let y = Math.max(0, Math.floor(cy * h - 2 * R)); y <= Math.min(h - 1, Math.ceil(cy * h + 2 * R)); y++) for (let x = Math.max(0, Math.floor(cx * b - 2 * R)); x <= Math.min(b - 1, Math.ceil(cx * b + 2 * R)); x++) {
+    const dd = Math.hypot(x + 0.5 - cx * b, y + 0.5 - cy * h) / R, i = y * b + x, v = w * (1 - glatt(0.6, 1.6, dd)); if (v > AK[i]) AK[i] = v; } };
+  for (const g of gs) {
+    const bx = g.box; if (!bx) continue; const cx = bx.x + bx.b / 2, cy = bx.y + bx.h / 2;
+    for (let y = 0; y < h; y++) for (let x = 0; x < b; x++) {
+      const u = (x + 0.5) / b, v = (y + 0.5) / h, i = y * b + x;
+      const dd = Math.hypot((u - cx) / (0.62 * bx.b), (v - cy) / (0.72 * bx.h)); let w = 1 - glatt(0.85, 1.45, dd);
+      if (v > cy) { const t = klemme((v - bx.y - bx.h) / (1.5 * bx.h)), hb = bx.b * (0.85 + 1.5 * t), unten = 1 - glatt(cy + 4.5 * bx.h, cy + 6.5 * bx.h, v);
+        w = Math.max(w, 0.78 * (1 - glatt(0.75, 1.25, Math.abs(u - cx) / hb)) * unten * glatt(cy, cy + 0.6 * bx.h, v)); }
+      if (w > F[i]) F[i] = w;
+    }
+    const lm = g.landmarken, ab = bx.b;   // Gesichtsbreite (Anteil der Bildbreite)
+    if (lm && lm.length >= 478 * 3) { for (const [j, r, w] of [[468, 0.085, 1], [473, 0.085, 1], [13, 0.11, 0.8], [105, 0.07, 0.6], [334, 0.07, 0.6]]) blob(lm[j * 3], lm[j * 3 + 1], r * ab, w); }
+    else { blob(bx.x + 0.3 * bx.b, bx.y + 0.42 * bx.h, 0.09 * ab, 1); blob(bx.x + 0.7 * bx.b, bx.y + 0.42 * bx.h, 0.09 * ab, 1); blob(cx, bx.y + 0.76 * bx.h, 0.11 * ab, 0.8); }
+  }
+  const lies = (m, x, y) => { if (!m?.daten) return 0; const xx = Math.min(m.b - 1, Math.floor((x + 0.5) / b * m.b)), yy = Math.min(m.h - 1, Math.floor((y + 0.5) / h * m.h)); return m.daten[yy * m.b + xx] / 255; };
+  const P = opts.person, hautM = opts.haut, M = new Float32Array(n);
+  for (let y = 0; y < h; y++) for (let x = 0; x < b; x++) {
+    const i = y * b + x;
+    if (P) M[i] = Math.max(0.95 * lies(P, x, y), F[i], 0.35 * salC[i]);
+    else if (gs.length) M[i] = Math.max(F[i], 0.6 * salC[i]);
+    else M[i] = salC[i];
+  }
+  if (!P && !gs.length) { const s2 = Float32Array.from(M).sort(), p90 = Math.max(0.05, s2[Math.floor(n * 0.9)]); for (let i = 0; i < n; i++) M[i] = klemme(M[i] / p90); }
+  let Mw = gaussF(M, b, h, 0.035 * kurz); Mw = gaussF(Mw, b, h, 0.035 * kurz);
+  const akW = gaussF(AK, b, h, 0.6), d = new Uint8Array(n * 4);
+  let sM = 0, sEM = 0, sU = 0, sEU = 0;
+  for (let i = 0; i < n; i++) {
+    const m = klemme(Mw[i] * 1.15), x = i % b, y = (i / b) | 0;
+    const hs = hautM ? lies(hautM, x, y) : HT[i] * (P ? Math.max(0.15, lies(P, x, y)) : gs.length ? Math.max(0.15, F[i]) : 0.6);
+    d[i * 4] = Math.round(m * 255); d[i * 4 + 1] = Math.round(klemme(akW[i]) * 255); d[i * 4 + 2] = Math.round(klemme(hs) * 255); d[i * 4 + 3] = 255;
+    sM += m; sEM += m * E[i]; sU += 1 - m; sEU += (1 - m) * E[i];
+  }
+  const mess = { eMo: +(sEM / Math.max(sM, 1e-6)).toFixed(4), eBg: +(sEU / Math.max(sU, 1e-6)).toFixed(4), anteil: +(sM / n).toFixed(3), person: !!P, gesichter: gs.length };
+  return { b, h, daten: d, mess };
+}
+/** Örtlicher Kontrast (Mittel der Luma-Streuung in 8×8-Blöcken, gewichtet mit gew 0…1 je Pixel) eines RGBA8-Bildes. */
+export function oertlicherKontrast(bild, gew = null, blk = 8) {
+  const { b, h, daten } = bild; let s = 0, sw = 0;
+  for (let by = 0; by + blk <= h; by += blk) for (let bx = 0; bx + blk <= b; bx += blk) {
+    let m = 0, q = 0, w = 0;
+    for (let y = by; y < by + blk; y++) for (let x = bx; x < bx + blk; x++) { const i = (y * b + x) * 4, v = 0.2126 * daten[i] + 0.7152 * daten[i + 1] + 0.0722 * daten[i + 2]; m += v; q += v * v; if (gew) w += gew[y * b + x]; }
+    const N = blk * blk; m /= N; const sd = Math.sqrt(Math.max(0, q / N - m * m)), ww = gew ? w / N : 1; s += sd * ww; sw += ww;
+  }
+  return s / Math.max(sw, 1e-6);
+}
+/** Prüfmaße zweier RGBA8-Bilder gleicher Größe: neue Clip-Pixel (Anteil), mittlere Farbton-Abweichung (°, nur bunte Pixel). */
+export function tonPruefung(vor, nach) {
+  const a = vor.daten, c = nach.daten, LUT = new Float32Array(256); for (let i = 0; i < 256; i++) LUT[i] = linear(i / 255);
+  let clipA = 0, clipB = 0, dh = 0, nh = 0, n = 0;
+  for (let i = 0; i < a.length; i += 8) {
+    const ya = 0.2126 * a[i] + 0.7152 * a[i + 1] + 0.0722 * a[i + 2], yb = 0.2126 * c[i] + 0.7152 * c[i + 1] + 0.0722 * c[i + 2];
+    clipA += (a[i] >= 254 || a[i + 1] >= 254 || a[i + 2] >= 254 || ya <= 1) ? 1 : 0; clipB += (c[i] >= 254 || c[i + 1] >= 254 || c[i + 2] >= 254 || yb <= 1) ? 1 : 0; n++;
+    const oa = okLab(LUT[a[i]], LUT[a[i + 1]], LUT[a[i + 2]]), ob = okLab(LUT[c[i]], LUT[c[i + 1]], LUT[c[i + 2]]);
+    if (Math.hypot(oa[1], oa[2]) > 0.04 && Math.hypot(ob[1], ob[2]) > 0.04) { let d = Math.atan2(ob[2], ob[1]) - Math.atan2(oa[2], oa[1]); d = Math.atan2(Math.sin(d), Math.cos(d)); dh += Math.abs(d) * 180 / Math.PI; nh++; }
+  }
+  return { clipVorher: clipA / n, clipNachher: clipB / n, clipNeu: Math.max(0, clipB - clipA) / n, farbton: dh / Math.max(1, nh) };
+}
+
 // ================================================================ Stufen-Module
 const modul = (name, stufe, arten, aktiv, rendere, rand, braucht = []) => ({ name, stufe, arten, aktiv, rendere, rand, braucht });
 /** StufenModul[] für gl.js (registriereStufen). */
@@ -677,6 +869,7 @@ export const STUFEN = Object.freeze([
   modul('labor-plastik', STUFE.PLASTIK, [ART.PLASTIK], (s, probe) => plAktiv(PL(s)) || zeigtProbe(probe, s), renderePlastik, randPlastik, ['haut', 'gesichter']),
   modul('labor-bereich', STUFE.BEREICH, [ART.BEREICH], (s, probe) => Array.isArray(s.params?.ziel) && (beKorr(BE(s)) || zeigtProbe(probe, s)), rendereBereich, randBereich),
   modul('labor-haarfarbe', STUFE.HAARFARBE, [ART.HAARFARBE], (s, probe) => !!s.maske && (zahl(HF(s).staerke, 80) > 0 || zeigtProbe(probe, s)), rendereHaar, () => 0),
+  modul('labor-kunst', STUFE.KUNST, [ART.KUNST], (s, probe) => zahl(KU(s).staerke, 100) > 0 || zeigtProbe(probe, s), rendereKunst, randKunst, ['haut', 'gesichter']),
   modul('labor-fokus', STUFE.FOKUS, [ART.FOKUS], (s, probe) => { const p = FO(s); return !!s.maske && (zahl(p.unschaerfe) > 0 || zahl(p.abdunkeln) > 0 || zahl(p.entsaettigen) > 0 || zeigtProbe(probe, s)); }, rendereFokus, randFokus),
 ]);
 
@@ -738,8 +931,10 @@ export function sichereRaster(app) {
   for (const s of doc.schritte) {
     if (!s.an) continue;
     if (s.art === ART.BEREICH && Array.isArray(s.params?.ziel) && s.params.modus !== 'ueberall') baueGate(app, s);
-    const hr = s.art === ART.MEHRBAND ? s.params?.hautRaster : null;
-    if (hr && !app.pipeline.hatRaster?.(hr)) app.raster.hole(hr).then((r) => { if (r && !app.pipeline.hatRaster(hr)) { app.pipeline.setzeRaster(hr, r); app.neuZeichnen?.(); } }).catch(() => {});
+    // Raster aus IndexedDB zurückholen (nach Neustart): Hautmaske, Motiv-Karte (Kunstwerk, Akzente der Schärfe)
+    for (const hr of [s.art === ART.MEHRBAND ? s.params?.hautRaster : null, s.art === ART.MEHRBAND ? s.params?.akzentRaster : null, s.art === ART.KUNST ? s.params?.karte : null]) {
+      if (hr && !app.pipeline.hatRaster?.(hr)) app.raster.hole(hr).then((r) => { if (r && !app.pipeline.hatRaster(hr)) { app.pipeline.setzeRaster(hr, r); app.neuZeichnen?.(); } }).catch(() => {});
+    }
   }
 }
 
@@ -789,13 +984,92 @@ export const haarMaske = (app, opts) => maskeAusModell(app, 'haar', opts);
 /** Motiv-/Personenmaske (MaskenRef) aus „Haut, Haare, Kleidung“. */
 export const motivMaske = (app, opts) => maskeAusModell(app, 'motiv', opts);
 
+// ---- 0.8 Kunstwerk: Motiv-Karte + Kalibrierung (Haupt-Faden)
+const mitZeit = (p, ms) => Promise.race([p, new Promise((_, f) => setTimeout(() => f(new Error('zeit')), ms))]);
+/** Personen-/Hautmaske, nur wenn ohne Laden möglich: vorhandene Personenmaske im Dokument, sonst Modell aus dem Cache. */
+async function personFuerKunst(app) {
+  const doc = app.zustand().doc;
+  for (const s of doc?.schritte || []) {
+    const t = s.maske?.teile?.find((x) => x.quelle === 'person' && x.rasterId);
+    if (t) { const r = await app.raster.hole(t.rasterId); if (r?.daten && r.daten.length === r.b * r.h) return { maske: r, haut: null }; }
+  }
+  const bed = await modellBedarf(app, 'motiv'); if (!bed.bereit) return null;
+  const A = await import('./auswahl.js'), kopie = await gesichtsKopie(app.quelleBitmap(), 1280), b = 320, h = Math.max(1, Math.round(320 * kopie.height / kopie.width));
+  const k = await app.ki.rufe('klassen', { bild: kopie, b, h }, { transfer: [kopie] });
+  return { maske: A.maskeAusKlassen(k, [KLASSE.HAAR, KLASSE.KOERPERHAUT, KLASSE.GESICHTSHAUT, KLASSE.KLEIDUNG, KLASSE.SONSTIGES], b, h), haut: A.maskeAusKlassen(k, [KLASSE.KOERPERHAUT, KLASSE.GESICHTSHAUT], b, h) };
+}
+const KARTE = { schl: null, id: null, mess: null, daten: null };
+/** Motiv-Karte des aktuellen Bildes (einmal je Bild/Gesichter), als Raster abgelegt. → { id, mess, b, h, daten } */
+export async function motivKarteFuer(app) {
+  const d = app.zustand().doc; if (!d) throw new BildwerkFehler(FEHLER.UNBEKANNT, 'Kein Bild');
+  const schl = `${d.id}:${d.quelle?.rasterId}:${(d.gesichter || []).length}`;
+  if (KARTE.schl === schl && app.pipeline.hatRaster?.(KARTE.id)) return KARTE;
+  const f = await fuehrungsbild(app);
+  let person = null; try { person = await mitZeit(personFuerKunst(app), 8000); } catch { person = null; }
+  const k = motivKarte(f, { gesichter: d.gesichter || [], person: person?.maske, haut: person?.haut });
+  const r = { b: k.b, h: k.h, daten: k.daten }, id = await app.raster.lege(r, 'maske'); app.pipeline.setzeRaster(id, r);
+  Object.assign(KARTE, { schl, id, mess: k.mess, b: k.b, h: k.h, daten: k.daten });
+  return KARTE;
+}
+function motivGewicht(K, b, h) {   // R-Kanal der Motiv-Karte auf b×h (für die Messung im Motiv)
+  const g = new Float32Array(b * h);
+  for (let y = 0; y < h; y++) for (let x = 0; x < b; x++) { const xx = Math.min(K.b - 1, Math.floor((x + 0.5) / b * K.b)), yy = Math.min(K.h - 1, Math.floor((y + 0.5) / h * K.h)); g[y * b + x] = K.daten[(yy * K.b + xx) * 4] / 255; }
+  return g;
+}
+/** @returns {import('./typen.js').Schritt} */
+export function kunstSchritt(params = {}) { return neuerSchritt(ART.KUNST, { fein: {}, ...params }, { name: 'Kunstwerk' }); }
+/**
+ * Ein Tipp „Kunstwerk“: Motiv-Karte holen und die Stärke der Formen/Details so einmessen, dass die Wirkung sofort sichtbar
+ * ist (Ziel: örtlicher Kontrast im Motiv × stil.ziel gegenüber nur Licht; Bisektion auf einem 512-px-Probebild). Danach Prüfung:
+ * neue Clip-Pixel ≤ 0,05 %, Farbton-Abweichung ≤ 1,5° – sonst nimmt es die Stärke selbst zurück (höchstens 2 Runden).
+ * opts: { stil, staerke, fein } → params für kunstSchritt (+ params.pruefung mit den Messwerten).
+ */
+export async function kunstVorbereiten(app, opts = {}) {
+  const t0 = performance.now(), d = app.zustand().doc; if (!d) throw new BildwerkFehler(FEHLER.UNBEKANNT, 'Kein Bild');
+  const stilId = KUNST_STILE[opts.stil] ? opts.stil : 'plastisch', stil = KUNST_STILE[stilId], K = await motivKarteFuer(app);
+  const basis = { stil: stilId, staerke: zahl(opts.staerke, 100), fein: { ...(opts.fein || {}) }, karte: K.id, mess: K.mess, kalLicht: 1 };
+  const andere = d.schritte.filter((s) => s.art !== ART.KUNST || s.maske), mini = (schritte) => app.pipeline.rendereMini({ doc: { ...d, schritte }, vergleich: 'nachher' }, 512, { roh: true });
+  const probe = (kal, kalLicht = 1) => mini([...andere, kunstSchritt({ ...basis, kal, kalLicht })]);
+  const vorher = await mini(andere), gew = motivGewicht(K, vorher.b, vorher.h);
+  const lc0 = oertlicherKontrast(await probe(0), gew);
+  let lo = 0.25, hi = 3, kal = 1, best = { kal: 1, q: 0, abw: Infinity, bild: null };
+  for (let i = 0; i < 4; i++) {
+    const bild = await probe(kal), q = oertlicherKontrast(bild, gew) / Math.max(lc0, 1e-3), abw = Math.abs(q - stil.ziel);
+    if (abw < best.abw) best = { kal, q, abw, bild };
+    if (q < stil.ziel) lo = kal; else hi = kal; kal = 0.5 * (lo + hi);
+  }
+  let kalLicht = 1, pr = tonPruefung(vorher, best.bild);
+  for (let r = 0; r < 2 && (pr.clipNeu > 0.0005 || pr.farbton > 1.5); r++) { best.kal *= 0.8; kalLicht *= 0.85; best.bild = await probe(best.kal, kalLicht); pr = tonPruefung(vorher, best.bild); }
+  return { ...basis, kal: Math.round(best.kal * 1000) / 1000, kalLicht: Math.round(kalLicht * 1000) / 1000,
+    pruefung: { kontrastFaktor: +best.q.toFixed(3), ziel: stil.ziel, clipNeuProzent: +(pr.clipNeu * 100).toFixed(3), farbtonGrad: +pr.farbton.toFixed(2), ms: Math.round(performance.now() - t0) } };
+}
+/** Punkt mit den meisten feinen Details im Motiv (Quelle normiert): Auge des größten Gesichts, sonst Mitte der Motiv-Karte. */
+export function detailPunkt(app) {
+  const d = app.zustand().doc, g = (d?.gesichter || []).slice().sort((a, c) => c.box.b * c.box.h - a.box.b * a.box.h)[0];
+  if (g) { const lm = g.landmarken; if (lm && lm.length >= 478 * 3) return { x: lm[468 * 3], y: lm[468 * 3 + 1] }; return { x: g.box.x + 0.3 * g.box.b, y: g.box.y + 0.42 * g.box.h }; }
+  if (KARTE.daten && KARTE.schl?.startsWith(`${d?.id}:`)) { let s = 0, sx = 0, sy = 0; for (let y = 0; y < KARTE.h; y++) for (let x = 0; x < KARTE.b; x++) { const w = KARTE.daten[(y * KARTE.b + x) * 4] / 255; const w4 = w * w * w * w; s += w4; sx += w4 * (x + 0.5) / KARTE.b; sy += w4 * (y + 0.5) / KARTE.h; } if (s > 0) return { x: sx / s, y: sy / s }; }
+  return { x: 0.5, y: 0.45 };
+}
+/**
+ * „Schärfe“ als ein Tipp: misst die Bänder (autoSchaerfe) und legt kräftige, aber halo-freie Werte fest – mit Untergrenzen,
+ * damit man es sofort sieht (Kanten/Plastizität schon in der Gesamtansicht, feine Bänder bei 1:1), Haut automatisch geschont,
+ * Augen/Haare/Texturen betont (Motiv-Karte). → Werte für mehrbandSchritt (+ grund).
+ */
+export async function schaerfeEinTipp(app) {
+  const v = await autoSchaerfe(app); let K = null; try { K = await motivKarteFuer(app); } catch { K = null; }
+  const laut = v.rauschSchwelle > 55, u = (wert, min, max) => Math.round(klemme(Math.max(wert * 1.6, min), min, max));
+  const w = { fein: u(v.fein, laut ? 22 : 32, 70), haare: u(v.haare, laut ? 30 : 42, 75), textur: u(v.textur, 26, 60), kanten: u(v.kanten, 28, 55), plastizitaet: u(v.plastizitaet, 30, 55),
+    rauschSchwelle: Math.max(40, v.rauschSchwelle), halo: 65, hautschutz: 80, hautAuto: true, akzentRaster: K?.id || null };
+  return { ...w, grund: v.grund };
+}
+
 /** Alle Labor-Shader einmal übersetzen und die Karten des Bildes vorrechnen (in Ruhe, Mini 48 px). */
 export async function vorwaermen(app) {
   const doc = app.zustand().doc; if (!doc || !app.pipeline.hatQuelle?.()) return;
   const id = '_labor-vw'; app.pipeline.setzeRaster(id, { b: 1, h: 1, daten: new Uint8Array([200]) });
   const ref = { id, rasterId: id, teile: [], weich: 0, verfeinern: false, umkehren: false };
   const schritte = [mehrbandSchritt({ fein: 10, haare: 10, textur: 10, kanten: 10, plastizitaet: 10 }), plastikSchritt({ staerke: 40 }),
-    bereichSchritt({ ziel: [0.5, 0, 0], punkt: { x: 0.5, y: 0.5 }, modus: 'ueberall', belichtung: 0.2, waerme: 10 }), haarfarbeSchritt(ref), fokusSchritt(ref, { unschaerfe: 40 })];
+    bereichSchritt({ ziel: [0.5, 0, 0], punkt: { x: 0.5, y: 0.5 }, modus: 'ueberall', belichtung: 0.2, waerme: 10 }), haarfarbeSchritt(ref), fokusSchritt(ref, { unschaerfe: 40 }), kunstSchritt({ staerke: 60 })];
   try { const bm = await app.pipeline.rendereMini({ doc: { ...doc, schritte }, vergleich: 'nachher' }, 48); bm?.close?.(); } catch (e) { console.warn('Labor vorwärmen', e); }
   app.pipeline.entferneRaster(id);
 }

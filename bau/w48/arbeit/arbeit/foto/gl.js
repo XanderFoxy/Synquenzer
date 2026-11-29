@@ -656,7 +656,8 @@ export function erstellePipeline(canvas, opts = {}) {
       alleFrei(); poolKappen();
       statistik.renders++; statistik.letzteMs = performance.now() - t0;
     },
-    async rendereMini(zustand, kante = 160) {
+    /** o.roh (0.8): Pixel als { b, h, daten: Uint8ClampedArray RGBA } statt ImageBitmap (Messen ohne Umweg über eine Leinwand). */
+    async rendereMini(zustand, kante = 160, o = {}) {
       brauchtQuelle();
       const gm = geometrieMatrix(zustand.doc.geometrie, q.b, q.h);
       const f = kante / Math.max(gm.ausgabeB, gm.ausgabeH); const b = Math.max(1, Math.round(gm.ausgabeB * f)), h = Math.max(1, Math.round(gm.ausgabeH * f));
@@ -664,6 +665,7 @@ export function erstellePipeline(canvas, opts = {}) {
       const ziel = temp('rgba8', b, h);
       ausgabe(ziel, { zielZuAusgabe: new Float32Array([1, 0, 0, 0, 1, 0, 0, 0, 1]), ausgabeZuQuelle: gm.matrix, nach: r, flipY: false, kodiere: 1, zielH: h });
       const px = await leseAsync(ziel, 0, 0, b, h, 'u8'); alleFrei(); poolKappen();
+      if (o.roh) return { b, h, daten: px };
       return createImageBitmap(new ImageData(px, b, h));
     },
     rendereLupe(zustand, mitte, zoom = 1) {
