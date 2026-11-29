@@ -1,0 +1,61 @@
+{
+"land": "Irak", "iso2": "IQ",
+"referenz": {
+ "name_des_gerichts": "Masgouf (am Feuer gegarter Karpfen)",
+ "schon_vorhanden": true,
+ "warum": "Masgouf wird in den Übersichten als erstes Nationalgericht des Irak genannt und ist mit den Fischlokalen am Tigris in Bagdad verbunden. Ehrlich zum Streit: Ebenso werden Dolma, irakischer Kebab und Quzi genannt; im Alltag sind Reis mit Eintopf (Timman wa Marag) und Dolma häufiger als Masgouf. Dolma und Quzi werden hier ergänzt.",
+ "quelle": ["National dish – Wikipedia (englisch), Eintrag Iraq: masgouf, dolma, kebab, quzi|https://en.wikipedia.org/wiki/National_dish", "Masgouf – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Masgouf"]
+},
+"korrekturen": [],
+"neue_gerichte": [
+ {
+  "name": "Irakische Dolma (gefülltes Gemüse und Weinblätter)",
+  "original": "Dolma (دولمة)",
+  "kurz": "Zwiebeln, Auberginen, Paprika, Zucchini, Mangold und Weinblätter mit Reis und Hackfleisch gefüllt und dicht an dicht in einer säuerlichen Brühe gegart – in Mossul mit Granatapfel, in Bagdad mit Tamarinde oder Zitrone.",
+  "herkunft": "Gefülltes Gemüse unter dem türkischen Namen Dolma („Gefülltes“) ist im ganzen früheren Osmanischen Reich verbreitet. Die irakische Dolma ist eine bunte Mischung: Zwiebelschalen, ausgehöhlte Auberginen, Zucchini, Paprika und Tomaten liegen mit gerollten Weinblättern und Mangoldblättern zusammen im Topf, oft auf Lammrippchen. Gesäuert wird mit Zitrone, Tamarinde oder – im Norden um Mossul – mit Granatapfel. Am Ende wird der Topf auf eine große Platte gestürzt. Dolma ist ein typisches Freitags- und Familienessen und wird oft als eines der Nationalgerichte des Irak genannt.",
+  "urrezept": "Reis wird mit Hackfleisch, Zwiebeln, Tomatenmark, Gewürzen wie Baharat und Kräutern gemischt. Ausgehöhltes Gemüse und Blätter werden damit gefüllt, eng in einen Topf geschichtet, mit Brühe, Zitronensaft oder Tamarinde und Öl übergossen, beschwert und langsam gegart.",
+  "heute": "Viele Familien nehmen nur die Gemüse, die gerade Saison haben; es gibt auch vegetarische Dolma ohne Fleisch in der Füllung.",
+  "echt_tipps": ["Zwiebeln halbiert kurz kochen, dann lösen sich die Schichten zum Füllen", "Die Füllung nur zu drei Vierteln einfüllen, der Reis quillt", "Lammrippchen oder Kartoffelscheiben unten in den Topf, damit nichts anbrennt", "Mit einem Teller beschweren und zum Schluss auf eine Platte stürzen"],
+  "beruehmte_versionen": [],
+  "zutaten": ["300|g|Rundkornreis, gewaschen", "300|g|Lamm- oder Rinderhack", "1|Stück|Zwiebel, fein gehackt (Füllung)", "2|EL|Tomatenmark", "1|Bund|Petersilie, gehackt", "2|TL|Baharat (arabische Gewürzmischung)", "2|TL|Salz", "3|Stück|große Zwiebeln (zum Füllen)", "2|Stück|kleine Auberginen", "2|Stück|kleine Zucchini", "2|Stück|grüne Paprika", "20|Stück|Weinblätter (eingelegt), abgespült", "500|g|Lammrippchen (nach Wunsch)", "80|ml|Zitronensaft oder 2 EL Tamarindenpaste", "60|ml|Olivenöl", "600|ml|Brühe oder Wasser"],
+  "portionen": 6,
+  "schritte": [
+   "Reis, Hackfleisch, gehackte Zwiebel, Tomatenmark, Petersilie, Baharat und Salz gut vermengen.",
+   "Füllzwiebeln an einer Seite bis zur Mitte einschneiden, 5 Minuten kochen und die Schichten lösen. Auberginen, Zucchini und Paprika aushöhlen.",
+   "Gemüse zu drei Vierteln füllen, Zwiebelschichten um je einen Löffel Füllung rollen und Weinblätter mit Füllung zu Röllchen wickeln.",
+   "Lammrippchen auf den Boden eines großen Topfes legen, Gemüse und Röllchen eng darauf schichten.",
+   "Brühe mit Zitronensaft oder Tamarinde und Öl mischen, darübergießen, mit einem Teller beschweren und zugedeckt bei kleiner Hitze 75–90 Minuten garen.",
+   "10 Minuten ruhen lassen, Topf auf eine große Platte stürzen und servieren."
+  ],
+  "zeit_min": 150, "schwierigkeit": "mittel",
+  "quellen": ["Dolma – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Dolma", "Iraqi cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Iraqi_cuisine"],
+  "weltberuehmt": false,
+  "weltberuehmt_grund": "Gefüllte Weinblätter sind international bekannt (meist als türkische oder griechische Dolma), die irakische gemischte Dolma aber kaum."
+ },
+ {
+  "name": "Quzi (Lamm mit Gewürzreis, Nüssen und Rosinen)",
+  "original": "Qūzī (قوزي)",
+  "kurz": "Sehr langsam gegartes, zartes Lamm auf einem Berg Gewürzreis mit gerösteten Mandeln und Rosinen – das Festessen für Hochzeiten und große Gäste.",
+  "herkunft": "Quzi gilt als eines der Nationalgerichte des Irak und ist auch am Golf verbreitet. Der Name kommt vom türkischen „kuzu“, Lamm. Ursprünglich bezeichnete er ein ganzes Lamm, gefüllt mit Reis und Hackfleisch und im Ganzen gegart – so beschrieb es schon ein osmanisch-englisches Wörterbuch von 1890. Heute wird das Wort für viele Gerichte mit Lamm oder Huhn auf Gewürzreis verwendet. Verwandt sind das omanische Shuwa und das jordanische Zarb.",
+  "urrezept": "Ein ganzes Lamm wird mit Reis, Gewürzen, Nüssen und Rosinen gefüllt und in einem geschlossenen Ofen oder einer Erdgrube viele Stunden langsam gegart.",
+  "heute": "Im Haushalt nimmt man Lammschulter oder Lammhaxen, schmort sie im Ofen und serviert sie auf Reis, der in der Lammbrühe gekocht wurde.",
+  "echt_tipps": ["Lamm mit Knochen sehr langsam garen, bis es sich vom Knochen löst", "Den Reis in der Lammbrühe mit Baharat, Kardamom und Kurkuma kochen", "Mandeln und Rosinen getrennt in Butter rösten und erst zum Schluss darüberstreuen", "Auf einer großen Platte anrichten, wie zum Fest"],
+  "beruehmte_versionen": [],
+  "zutaten": ["1.8|kg|Lammschulter mit Knochen", "2|TL|Baharat", "1|TL|Kurkuma", "6|Stück|Kardamomkapseln", "2|Stück|getrocknete Limetten (Loomi), angestochen", "1|Stück|Zwiebel, geviertelt", "1|l|Wasser", "500|g|Basmatireis", "3|EL|Butter oder Ghee", "80|g|Mandeln, gehobelt oder ganz", "80|g|Rosinen", "3|TL|Salz"],
+  "portionen": 6,
+  "schritte": [
+   "Lamm mit Baharat, Kurkuma und 2 TL Salz einreiben, mit Kardamom, Limetten, Zwiebel und Wasser in einen Bräter geben, zudecken und bei 160 °C etwa 3,5 Stunden garen, bis es sehr zart ist.",
+   "Reis waschen und 30 Minuten einweichen. 750 ml Schmorflüssigkeit abmessen (mit Wasser auffüllen).",
+   "1 EL Butter erhitzen, Reis darin anschwitzen, Schmorflüssigkeit und restliches Salz zugeben und zugedeckt 15 Minuten garen, dann 10 Minuten ruhen lassen.",
+   "Lamm aufgedeckt bei 220 °C 15 Minuten bräunen.",
+   "Mandeln und Rosinen in der restlichen Butter kurz rösten.",
+   "Reis auf eine große Platte geben, Lamm daraufsetzen und mit Mandeln und Rosinen bestreuen."
+  ],
+  "zeit_min": 250, "schwierigkeit": "mittel",
+  "quellen": ["Quzi – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Quzi", "Iraqi cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Iraqi_cuisine"],
+  "weltberuehmt": false,
+  "weltberuehmt_grund": "Außerhalb der arabischen Welt kaum bekannt."
+ }
+],
+"weltberuehmt_vorhandene": []
+}

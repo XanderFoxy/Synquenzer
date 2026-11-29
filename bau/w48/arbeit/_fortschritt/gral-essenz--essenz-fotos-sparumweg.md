@@ -12,3 +12,6 @@ Start: 2026-11-29
 - Nächster Schritt: imageinfo+extmetadata (q3.json), dann Preise/Sparumwege per WebSearch
 - [x] Fotos geprüft (q3.json) -> Baustein _fortschritt/gral-essenz-fotos.json (13 Bereiche mit Foto, Rest null). Lavazza-Bild = alte Werbung -> null.
 - Nächster Schritt: Preise/Sparumwege (WebSearch) -> Baustein gral-essenz-spar.json
+- [x] Spar-Recherche fertig: _fortschritt/gral-essenz-spar-notizen.md (Ableton Edu = 50 %, D-Ticket Job 44,10 €, RC-505 Thomann 499/459, AirPods ~199, iPhone 17 919, Quest 3 599,99, Wave+ ab 127, Lavazza-Aktionen, CeraVe 14,39/16,85, Duck.ai Abo, 1Password, iPhone 16 849)
+- WICHTIG: _essenz.json darf KEINEN Schlüssel "kategorien" haben (bau_app.py würde es als Bereich lesen) -> Liste unter "bereiche".
+- Nächster Schritt: Bau-Skript _fortschritt/essenz-teil1.py (Bereiche 1-13) und essenz-teil2.py (14-25), dann essenz-zusammen.py -> daten/_essenz.json
