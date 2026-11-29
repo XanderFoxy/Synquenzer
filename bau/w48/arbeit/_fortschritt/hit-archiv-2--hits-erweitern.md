@@ -23,3 +23,4 @@ Start: 2026-11-29
 - Stichproben (Python): 12.03.1960 Banjo Boy (Monatsliste), 01.01.1985 The Wild Boys (keine neue Ausgabe), 15.06.1998 Ein Schwein namens Männer, 01.11.2026 Housewife; Lücken 15.12.1960 / 02.01.1971 leer -> App zeigt Grund
 ## Nächster Schritt
 - App: entdecken.js (lazy) + app.js-Hooks (Router, Start-Kacheln, Suche Interpreten/Stile, Liedkarte-Verweise), stil.css, sw.js hit-archiv-3
+- Stand 2b: nr1-Dateien zusätzlich ls={land:[[liste,von,bis]]}, qs={land:{jahr:quelle}}, Eintrag-Extra q nur bei Abweichung; Liedtabelle Feld 5 = [[kid,name]]

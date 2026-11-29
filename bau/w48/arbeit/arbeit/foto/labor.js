@@ -601,21 +601,27 @@ void main(){ vec4 p = E(); vec3 c = max(p.rgb, 0.0); float l = F(Lt);
   vec2 mn = F4(mm).rg; float span = max(mn.y - mn.x, 0.0);
   // Hautschutz der Details aus der weichen Karte (räumlich glatt → keine Tonwert-Umkehr durch springende Verstärkung); Haare,
   // Stoff, Wimpern (kräftige feine Struktur im 5×5-Fenster) sind keine Haut. Fürs Licht und die Farbe zählt die Hautfarbe je Pixel.
-  float HsK = Hs, HsG = Hs*(1.0 - 0.8*smoothstep(0.06, 0.16, span));
+  // fürs Aufhellen die Haut-Karte geglättet (3×3 Proben im Abstand 1,5 Texel): in kleinen Probebildern ist ein Karten-Texel
+  // sonst ein Pixel, und eine springende Aufhellung vertauscht Nachbarn
+  float HsK = Hs;
+  if (mitMk == 1){ vec2 dt = 1.5/vec2(textureSize(mk, 0)); float a = 0.0; for (int j = -1; j <= 1; j++) for (int i = -1; i <= 1; i++) a += texture(mk, uv + vec2(float(i), float(j))*dt).b; HsK = a/9.0; }
+  float HsG = Hs*(1.0 - 0.8*smoothstep(0.06, 0.16, span));
   { vec3 oh = zuOk(c); float Ch = length(oh.yz), hh = degrees(atan(oh.z, oh.y)); Hs *= smoothstep(0.012, 0.03, Ch)*smoothstep(8.0, 25.0, hh)*(1.0 - smoothstep(90.0, 110.0, hh)); }
   Hs *= 1.0 - smoothstep(0.06, 0.14, span);
   vec4 q4 = mitLf == 1 ? F4(lf) : vec4(l, l, 1.0, Mo); float b2 = q4.r, b3 = q4.g, br = q4.b, mL = smoothstep(0.15, 0.85, mitLf == 1 ? clamp(mix(q4.a, Mo, 0.1), 0.0, 1.0) : Mo);
   if (zeige == 1){ aus = vec4(ansicht(c, mL, vec3(0.96, 0.68, 0.22)), 1.0); return; }
   vec2 ab = K(k1, s1).rg; float b1 = ab.x*l + ab.y, a1 = vBremse(ab.x, eps1);
   // 1) Licht: Motiv-Mitten auf, Umgebung und Ränder ab (Lichter/Himmel geschont), Gegenlicht: Motiv-Tiefen auf (wie ein Aufheller)
-  float auf = smoothstep(0.10, 0.42, b3)*(1.0 - smoothstep(0.72, 0.93, b3)), hiS = 1.0 - 0.6*smoothstep(0.80, 0.97, b3);
+  //    Aufhellen nach der Helligkeit des Pixels selbst (sanfte Flanken → als Tonkurve monoton): hinge es an der kantenerhaltenden
+  //    Basis, würde an einer Kante die dunklere Seite aufgehellt, die hellere nicht – Nachbarn könnten die Reihenfolge tauschen
+  float auf = smoothstep(0.10, 0.42, l)*(1.0 - smoothstep(0.62, 1.0, l)), hiS = 1.0 - 0.6*smoothstep(0.80, 0.97, b3);
   //    Ohne genaue Personenmaske (praez 0) liegt die Motiv-Karte als weicher Fleck auch auf dem Hintergrund: dann wird nur Haut
   //    (und Augen/Lippen) aufgehellt und die Umgebung über den breiten Licht-Spot nachbelichtet – so entsteht kein Schein ums Motiv.
   //    Ohne Maske nur das Gesicht (Kern der Motiv-Karte ≥ 0,8 – der Körper ist dort höchstens 0,78): eine hautfarbene Wand neben
   //    dem Körper würde sonst mit aufgehellt.
   float mB = mix(Lb, mL, praez), wHaut = clamp(1.6*HsK + 0.8*Ak, 0.0, 1.0), mG = smoothstep(0.8, 0.97, Mo)*wHaut;   // glatte Haut-Karte: keine springende Aufhellung (Umkehr)
   float mD = mix(mG, mL, praez), mF = mix(mG, mL, praez);
-  float evx = st*(ev.x*mD*auf - ev.y*(1.0 - mB)*hiS - ev.z*vr*vr*(1.0 - 0.6*mB)*hiS + fuell*mF*(1.0 - smoothstep(0.30, 0.62, b3)));
+  float evx = st*(ev.x*mD*auf - ev.y*(1.0 - mB)*hiS - ev.z*vr*vr*(1.0 - 0.6*mB)*hiS + fuell*mF*(1.0 - smoothstep(0.30, 0.62, l)));
   float eL = kod1(lin1(l)*exp2(evx));
   //    Tonwerte spreizen (punktweise um die Bildmitte, im Motiv etwas mehr; nur so weit Platz ist – die Ränder hält toene())
   { float k = eL > spr.x ? spr.y : spr.z; k = 1.0 + st*(k - 1.0)*(0.6 + 0.4*mB); eL = spr.x + (eL - spr.x)*k; }

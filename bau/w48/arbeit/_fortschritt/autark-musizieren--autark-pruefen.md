@@ -8,3 +8,8 @@ Netz: Herstellerseiten (anker.com, service.anker.com, ugreen.com) gesperrt -> nu
 - (3) Boxen geprüft: Thump GO f/Akku ok, 200 W laut Händler "Spitze", SPL 115 offen; EON ONE Compact alles ok; S1 Pro+ ok, 109 dB = Spitze (Dauer 103); STAGEPAS 1K mkII ok; CUBE Street II Akku ok.
 ## Nächster Schritt
 - weitere Boxen (Soundboks Go, Hyperboom, iLoud MM Pro, Minirig 4, CUBE Street EX, Thump GO SPL), dann Fixes in logik.js/app.js/_bau_powerbanks.py/boxen-Daten, Tests.
+- (3) weitere Boxen geprüft: Soundboks Go (121 dB, 40/10 h, 99 Wh LiFePO4) ok; Hyperboom (45–20k, 100 dBC, 24 h) ok; iLoud MM Pro (50 W RMS/Box, 94 dB Dauer, 50–20k ±2 dB, kein Akku) ok; Minirig 4 (100/30/5 h, 60–18k, 50 W) ok; CUBE Street EX Akkuzeiten = Roland-Support-Tabelle ok; Thump GO 115 dB Spitze ok. => 10/10 Boxen stimmen, keine Datenänderung nötig.
+- (4) Links: 287 URLs, 0 Partner-Parameter; Amazon nur /dp/ angezeigt (Suchlinks nur als Datenfeld, nicht angezeigt). Bilder: 10, alle CC BY/BY-SA mit Urheber+Lizenzlink; thumb.wikimedia.org ist echte API-thumburl, Fallback upload.wikimedia.org vorhanden.
+- [x] ERLEDIGT: _bau_powerbanks.py A1695 12V->1,5A konservativ + USB-A 5/9/12 V + ehrlich-Texte; neu gebaut (daten/powerbanks.json + app/daten via bau/daten.py). Sicherung alt: _fortschritt/powerbanks.vor-pruefen.json, _bau_powerbanks.vor-pruefen.py
+- Sicherung App vor Änderungen: _fortschritt/autark-pruefen-sicherung/app-vorher
+- NÄCHSTER: logik.js (pruefe/kabel/warnungen/portKann KFZ), app.js (Produkte-LED, Fußtext, setupWarnungen, zettel Multimeter, polCheck-Text), signal.js (gestrichelt bis gemessen)

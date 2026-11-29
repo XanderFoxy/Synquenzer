@@ -360,14 +360,14 @@ def wochen_bauen(Zu, kmap):
     for w in a['de']:
         de.append({'ab': w['woche_ab'], 'bis': w['bis'], 'r': {'monatlich': 'm', 'halbmonatlich': 'h'}.get(w['rhythmus'], 'w'),
                    't': w['titel'], 'a': w['interpret'], 'neu': bool(w.get('erste_woche_auf_1')),
-                   'h': w.get('hinweis'), 'liste': w.get('liste'), 'ff': w.get('weitere_fassungen')})
+                   'h': w.get('hinweis'), 'liste': w.get('liste'), 'ff': w.get('weitere_fassungen'), 'q': w.get('quelle')})
     for src in (b, c):
         for w in src['wochen']:
             de.append({'ab': w['woche_ab'], 'bis': None, 'r': 'w', 't': w['titel'], 'a': w['interpret'],
                        'neu': bool(w.get('erste_woche_auf_1')), 'wd': bool(w.get('wieder_auf_1')),
                        'kna': bool(w.get('keine_neue_ausgabe')), 'u': bool(w.get('unsicher')),
-                       'h': w.get('hinweis'), 'qw': w.get('quelle_woche'),
-                       'liste': 'Media Control' if w['woche_ab'] < '2003' else 'GfK'})
+                       'h': w.get('hinweis'), 'qw': w.get('quelle_woche'), 'q': w.get('quelle'),
+                       'liste': 'Media Control' if w['woche_ab'] < '2003' else 'GfK'})  # ab 2003 mit der GfK (2003 Gemeinschaftsfirma, seit 2014 GfK Entertainment)
     de.sort(key=lambda x: x['ab'])
     for i, w in enumerate(de):
         if not w['bis']:
@@ -390,7 +390,7 @@ def wochen_bauen(Zu, kmap):
                     g = ', '.join('„%s“ (%s)' % (x.get('titel'), x.get('interpret')) if isinstance(x, dict) else str(x) for x in g)
                 h = ((h + ' ') if h else '') + 'Gleichstand auf Platz 1 mit ' + str(g) + '.'
             out.append({'ab': w['woche_ab'], 'bis': bis, 'r': 'w', 't': re.sub(r'\s*[†‡]+$', '', w['titel']), 'a': w['interpret'],
-                        'neu': w.get('erste_woche_auf_1'), 'h': h, 'liste': w.get('liste')})
+                        'neu': w.get('erste_woche_auf_1'), 'h': h, 'liste': w.get('liste'), 'q': w.get('quelle')})
         return out
     us = us_uk(a['us'])
     uk = us_uk(a['uk'])
@@ -443,7 +443,7 @@ def lied_tabelle():
                 eintrag.append(d['id'])
                 eintrag.append([k1['s'], k1['u']] if k1 else 0)
                 eintrag.append(d['v'].get('o') or 0)
-                eintrag.append([kk[0] for kk in d.get('ki', [])] or 0)
+                eintrag.append(d.get('ki') or 0)
             pos[k] = len(tab)
             tab.append(eintrag)
         return pos[k]
@@ -534,7 +534,17 @@ def schreiben(alle, reihen):
     for jz in range(1950, 2030, 10):
         tab, ref = lied_tabelle()
 
-        def rec(x, mit_bis=False):
+        QS = {}  # Quelle je Liste und Jahr (häufigste); Abweichungen stehen im Eintrag
+
+        def q_standard(land, lst):
+            z = {}
+            for x in lst:
+                if jz - 1 <= int(x['ab'][:4]) < jz + 10 and x.get('q'):
+                    z.setdefault(x['ab'][:4], {}).setdefault(x['q'], 0)
+                    z[x['ab'][:4]][x['q']] += 1
+            QS[land] = {j: max(v.items(), key=lambda kv: kv[1])[0] for j, v in z.items()}
+
+        def rec(x, mit_bis=False, land='de'):
             r = [x['ab'], ref(x, ZU, None), flags(x), x['n'], x['L'], x['G']]
             extra = {}
             if x['r'] != 'w' or mit_bis:
@@ -548,30 +558,43 @@ def schreiben(alle, reihen):
                     (f.get('interpret') if isinstance(f, dict) else str(f)) for f in x['ff'])
             if x['E'] != x['ab']:
                 extra['e'] = x['E']
+            if x.get('q') and QS.get(land, {}).get(x['ab'][:4]) != x['q']:
+                extra['q'] = x['q']
             if extra:
                 r.append(extra)
             return r
 
-        def teil(lst):
+        def teil(lst, land):
             idx = [i for i, x in enumerate(lst) if jz <= int(x['ab'][:4]) < jz + 10]
             if not idx:
                 return []
+            q_standard(land, lst)
             out = []
             if idx[0] > 0:  # letzte Ausgabe davor (für die ersten Tage des Jahrzehnts)
-                out.append(rec(lst[idx[0] - 1], True))
+                out.append(rec(lst[idx[0] - 1], True, land))
             for i in idx:
-                out.append(rec(lst[i], i == idx[-1] or lst[i]['r'] != 'w'))
+                out.append(rec(lst[i], i == idx[-1] or lst[i]['r'] != 'w', land))
             return out
-        datei = {'jz': jz, 'l': tab, 'de': teil(de)}
+
+        def listen(lst):
+            out = []
+            for i, x in enumerate(lst):
+                if jz - 1 <= int(x['ab'][:4]) < jz + 10 and x.get('liste'):
+                    if out and out[-1][0] == x['liste']:
+                        out[-1][2] = x['bis']
+                    else:
+                        out.append([x['liste'], x['ab'], x['bis']])
+            return out
+        datei = {'jz': jz, 'l': tab, 'de': teil(de, 'de')}
+        ls = {'de': listen(de)}
         if jz == 1950:
-            datei['us'] = teil(us)
-            datei['uk'] = teil(uk)
+            datei['us'] = teil(us, 'us')
+            datei['uk'] = teil(uk, 'uk')
+            ls['us'] = listen(us)
+            ls['uk'] = listen(uk)
         datei['lu'] = [l for l in luecken if jz <= int(l[0][:4]) < jz + 10]
-        listen = {}
-        for x in de:
-            if jz <= int(x['ab'][:4]) < jz + 10 and x.get('liste'):
-                listen.setdefault(x['liste'], [x['ab'], x['ab']])[1] = x['ab']
-        datei['ls'] = listen
+        datei['ls'] = ls
+        datei['qs'] = QS
         jahre = {}
         for j in range(jz, jz + 10):
             if j > 2026:

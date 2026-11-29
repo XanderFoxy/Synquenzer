@@ -3,7 +3,8 @@
  "thema": "Powerbank für ein kleines Musik-Setup (Mischpult 15 V, Effekt 12 V, 1–2 Synths 9–12 V, Handy)",
  "ehrlich": [
   "Preise schwanken stark (Angebote, Aktionstage) – Werte sind Richtwerte aus Herstellerseiten und Tests, keine Live-Preise.",
-  "Die Links sind Amazon-Suchen ohne Partner-Kennung; die genaue Artikelnummer (ASIN) wurde nicht geprüft.",
+  "Kaufen: Modellnamen im Shop suchen. Die genaue Artikelnummer (ASIN) wurde nicht geprüft – darum gibt es hier keine Produktlinks, nur Hersteller- und Testquellen.",
+  "Anker 25K 165 W: Bei 12 V nennen Anker-Seiten mal 3 A, mal 1,5 A – der Rechner nimmt die kleinere Zahl.",
   "Ob eine Bank beim Anstecken eines zweiten Geräts kurz alle Ausgänge abschaltet, ist für keines dieser Modelle gemessen – nur allgemein belegt. Darum: vorher zu Hause testen.",
   "Feste Spannungsstufen sind nur dort als belegt markiert, wo ein Datenblatt oder Testbericht sie nennt."
  ],
@@ -136,7 +137,7 @@
    "name": "Anker Power Bank 25K 165 W mit 2 eingebauten USB-C-Kabeln (A1695)",
    "eignung": "empfohlen_mittel",
    "kapazitaet_wh": 90,
-   "kapazitaet_wh_hinweis": "berechnet: 25.000 mAh × 3,6 V (Hersteller-Wh nicht gefunden)",
+   "kapazitaet_wh_hinweis": "25.000 mAh × 3,6 V = 90 Wh (so auch auf Anker-Seiten, laut Suchauszug)",
    "kapazitaet_mah": 25000,
    "ports": [
     "USB-C-Kabel 1 (eingebaut, einziehbar)",
@@ -149,7 +150,7 @@
      "fest": [
       "5V 3A",
       "9V 3A",
-      "12V 3A",
+      "12V 1,5A",
       "15V 3A",
       "20V 5A"
      ],
@@ -157,22 +158,25 @@
      "hat_12V": true,
      "hat_15V": true,
      "max_w": 100,
-     "hinweis": "Datenblatt-Tabelle ist unsauber beschriftet; Stufen 12 V und 15 V stehen aber drin. Bitte am Gerät/Handbuch gegenprüfen.",
+     "hinweis": "Anker-Seiten widersprechen sich bei 12 V: 12V⎓3A (Datenblatt-Artikel, AU-/NZ-Produktseite) oder 12V⎓1,5A (Produktbeschreibung im Anker-Service). Gerechnet wird vorsichtig mit 1,5 A – für 12-V-Geräte über 1,5 A (z. B. 2 A) andere Bank nehmen oder am Typenschild prüfen. 15 V/3 A ist überall gleich angegeben.",
      "beleg": "https://service.anker.com/au/article-description/Specification-of-Anker-Power-Bank-25K-165W-Built-In-and-Retractable-Cables"
     },
     "USB-A": {
      "fest": [
-      "12V 1,5A (weitere Stufen nicht belegt)"
+      "5V 3A",
+      "9V 2A",
+      "12V 1,5A"
      ],
-     "hat_9V": false,
+     "hat_9V": true,
      "hat_12V": true,
      "hat_15V": false,
      "max_w": 33,
-     "beleg": "https://service.anker.com/au/article-description/Specification-of-Anker-Power-Bank-25K-165W-Built-In-and-Retractable-Cables"
+     "hinweis": "Kein PD: 9/12 V nur über Quick-Charge-Auslöser.",
+     "beleg": "https://www.anker.com/nz/products/a1695"
     }
    },
    "gesamt_w": 165,
-   "gleichzeitig_hinweis": "Drei USB-C-Ausgänge mit 12 V und 15 V: Mischpult, 12-V-Effekt und ein Synth gleichzeitig, USB-A fürs Handy. Leistung wird geteilt (2× USB-C zusammen 165 W, C + A 133 W) – für ~30 W Musik-Last reichlich. Die eingebauten Kabel haben Stecker: dafür braucht man Auslöse-Adapter mit USB-C-BUCHSE (nicht -Stecker).",
+   "gleichzeitig_hinweis": "Drei USB-C-Ausgänge mit 12 V (sicher belegt nur bis 1,5 A) und 15 V: Mischpult, 12-V-Effekt und ein Synth gleichzeitig, USB-A fürs Handy. Leistung wird geteilt (2× USB-C zusammen 165 W, C + A 133 W) – für ~30 W Musik-Last reichlich. Die eingebauten Kabel haben Stecker: dafür braucht man Auslöse-Adapter mit USB-C-BUCHSE (nicht -Stecker).",
    "pass_through": "nicht belegt – selbst testen",
    "luefter": "kein Lüfter bekannt (passiv)",
    "messwert": "techtest: bis 90 W, sinkt bei Dauerlast schnell auf etwa 50 W (für Musik-Setup unkritisch)",

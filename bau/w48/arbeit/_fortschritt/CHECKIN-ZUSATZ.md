@@ -87,3 +87,9 @@ DANACH (Phase C, wenn die laufenden App-Läufe fertig sind, damit nichts kollidi
 - 13:45 Nur das Beste 1.1 LIVE-Push e821b063, neues Projekt nur-das-beste (dest gral), heiliger-gral bleibt; Übersicht umbenannt. deploy-sicher läuft (b8fyoudg0).
 - Xander: Ort war das STAUPITZBAD in DÖBELN (nicht „Staubelsbad“). Kauf-Knöpfe sollen in den iTunes Store (nicht Apple Music): Lauf wf_035afa09-581 (Fanseiten: kaufen.js mit iTunes Search API → trackViewUrl&app=itunes; Bohlen↔Alphaville-Querverweise ENTFERNEN – Xander will keine gegenseitigen Verweise; Staupitzbad belegen). DANACH dasselbe kaufen.js ins Hit-Archiv (nach hits-2) und alle anderen Kauf-Links (Weihnachten, Mein Vorteil Musik?) prüfen.
 - Buchsuche: Top-Kandidat „So geht das! – Das ultimative Anleitungsbuch“ (Show Me How), Moewig/Edel 2008–2014, 22×22 cm Broschur, Kachel-Cover, „500 Dinge“ + „Nochmal 500 Dinge“ (≈80 %). Xander fragen → dann Um-die-Ecke-Buchlook danach ausrichten (wf_115ebbb7-418 läuft schon im allgemeinen Survival-/Piktogramm-Stil).
+
+## 13:27 UTC
+- Um die Ecke 1.1 (Buchlook) veröffentlicht b0332263, deploy-sicher um-die-ecke läuft (bncpsppvq). Xander informiert.
+- Nur das Beste: canonical b0332263 success. Fanseiten 1e9d85ab: alf ok, garfield läuft.
+- Laufend: Hits2 wf_c7943a15, WK7 wf_7e8e94a6, Autark wf_acfb99ee, Buchreihe wf_95a30dd9, Bildwerk1.0 wf_393ba585, Synq4.99.1 wf_3475a19a, kaufen wf_035afa09.
+- Danach: microKORG-Panel (Synq), Welle 2 (Fast-Food, Fotoschule, Cloud-Client, WK-Fotos).
