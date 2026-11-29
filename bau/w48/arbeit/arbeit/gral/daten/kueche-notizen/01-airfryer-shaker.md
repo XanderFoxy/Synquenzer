@@ -15,3 +15,11 @@
 - Vitamix Ascent X (X2/X4/X5): 10 Jahre Vollgarantie, Self-Detect-Behälter, X5 10-11 Programme + Selbstreinigung; US $699/$749. rtings: Vitamix bester Mixer getestet.
 - Vitamix E310 Explorian DE ~444-499 €, 5 Jahre Garantie (DE-Shop) [US 7 Jahre]; finder.com.au kritisch (laut, Behälter wandert).
 - Bianco di Puro Gusto α 599 €
+- Braun PowerBlend 9 JB9040: StiWa 12/2024 gut (1,8), Testsieger Hochleistungsmixer, Haltbarkeit sehr gut (1,0), 1600 W, 2 l, 45.000 U/min; UVP 250, ~125-150 €.
+- Vitamix Ascent X2 US $549, 10 J Vollgarantie.
+## Shaker (Forts.)
+- VOLTRX Gallium: 6000 U/min, Klinge, 700 ml (480 ml Flüssigk. + 3 Scoops), 15 s, IPX5 Basis, Akku "2 Monate" (Hersteller), GGR 4.78. VortexBoost: 450 ml, IPX7, abnehmbare Basis, 30 s.
+- VOLTRX ChillMix (Nov 2025, stack3d): Edelstahl 16 oz isoliert, magnetische abnehmbare Basis, Becher spülmaschinenfest -> Flasche auch als Isolierflasche.
+- Promixx Pro GGR 4.04, Promixx Pursuit (Batterie) 4.6 auf anderer Seite.
+- Helimix: bester manueller Shaker ohne Ball (fitnessvolt 2026).
+- Ninja Blast BC151EU: 530 ml, 1900 mAh, 790 g, ~50-60 €. Ninja Blast Max BC251EU: 570 ml, bis 25 Mixvorgänge/Ladung, Crush-Modus Eis, ~75-100 € (UVP 99,99); rtings: Max viel besser beim Eis; Nachteil: unter Klinge schwer zu reinigen.
