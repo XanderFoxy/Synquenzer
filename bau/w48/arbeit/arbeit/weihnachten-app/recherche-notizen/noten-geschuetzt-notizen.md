@@ -1,0 +1,4 @@
+# Notizen Recherche geschuetzte Weihnachts-Klaviernoten (Stand laufend)
+## Belegt
+- Charlie Brown Christmas Hal Leonard: Piano Solo Songbook HL 00313176 (40 S.) https://www.halleonard.com/product/313176/a-charlie-brown-christmasa-charlie-brown-christmas ; Beginning Piano Solos HL 00311767 https://www.halleonard.com/product/311767/a-charlie-brown-christmas ; Big-Note HL 316068 (nur Haendler); Artist Transcriptions HL 278003 (nur Haendler, 56 S.); Music from Peanuts Holiday Specials https://www.halleonard.com/product/1903928/music-from-peanuts-holiday-specialsmusic-from-peanuts-holiday-specials
+- White Christmas Erstausgabe: Vocal score, New York: Irving Berlin Inc., c1942 (Morgan Library https://www.themorgan.org/music-manuscripts-and-printed-music/157323 ; UW Popular Music https://popularmusic.library.wisc.edu/catalog/pop006005)

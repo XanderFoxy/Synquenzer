@@ -65,7 +65,7 @@ const K=Math.max(1,Math.min(Math.round(64*r),Math.floor(.47*L))),N1=Math.floor(h
 const X1=await dft(x,o.a,N1,L,K),X2=await dft(x,a2,N2,L,K),am=new Float32Array(K+1),ph=new Float32Array(K+1);let ed=0,es=0;
 /* Rest-Drift der Periode aus dem Phasenversatz der Haelften schaetzen (gewichtete Gerade durch 0, schrittweise ueber k) */
 const rot=(k,dl)=>{const w=-2*Math.PI*k*(a2-o.a)/L-k*dl;return[Math.cos(w),Math.sin(w)];};let dl=0;
-for(const kk of[2,4,8,16,32,64,128]){let sn=0,sd=0;for(let k=1;k<=Math.min(K,kk);k++){const[c,s]=rot(k,dl),r2=X2.re[k]*c-X2.im[k]*s,i2=X2.re[k]*s+X2.im[k]*c,ph_=Math.atan2(X1.im[k]*r2-X1.re[k]*i2,X1.re[k]*r2+X1.im[k]*i2),w=Math.hypot(X1.re[k],X1.im[k])*Math.hypot(r2,i2)*k*k;sn+=w*(-ph_)/k;sd+=w;}if(sd>0)dl-=sn/sd;if(kk>=K)break;}
+for(const kk of[2,4,8,16,32,64,128]){let sn=0,sd=0;for(let k=1;k<=Math.min(K,kk);k++){const[c,s]=rot(k,dl),r2=X2.re[k]*c-X2.im[k]*s,i2=X2.re[k]*s+X2.im[k]*c,ph_=Math.atan2(X1.im[k]*r2-X1.re[k]*i2,X1.re[k]*r2+X1.im[k]*i2),w=Math.hypot(X1.re[k],X1.im[k])*Math.hypot(r2,i2)*k*k;sn+=w*(-ph_)/k;sd+=w;}if(sd>0)dl+=sn/sd;if(kk>=K)break;}
 o.drift=dl;
 for(let k=1;k<=K;k++){const[c,s]=rot(k,dl),r2=X2.re[k]*c-X2.im[k]*s,i2=X2.re[k]*s+X2.im[k]*c;
 const re=(X1.re[k]+r2)/2,im=(X1.im[k]+i2)/2;am[k]=Math.hypot(re,im);ph[k]=Math.atan2(im,re)+Math.PI/2;

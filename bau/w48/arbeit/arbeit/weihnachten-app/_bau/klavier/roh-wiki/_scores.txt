@@ -1,0 +1,478 @@
+===== roh-wiki/de__Alle_Jahre_wieder.wiki
+<score sound="1">
+\language "deutsch"
+\relative a' {
+             \key d \major
+             a4. h8 a4 g | fis2 e | d4 e8 fis g4 fis | e2. r4 | 
+             fis4 a h a | d2 cis4( h) | a g8 fis8 g4 a | fis2. r4 \bar "|."
+}
+\addlyrics {
+    Al -- le Jah -- re | wie -- der | kommt das _ Chris -- tus -- | kind | 
+    auf die Er -- de |  nie -- der, | wo wir _ Men -- schen | sind.
+}
+</score>
+===== roh-wiki/de__Ihr_Kinderlein,_kommet.wiki
+<score sound="1">\relative a' { \key d \major \time 2/4 \partial 8 \autoBeamOff a8 a4 fis8 a a4 fis8 a g4 e8 g fis4 r8 \bar "" \break a8 a4 fis8 a a4 fis8 a g4 e8 g fis4 r8
+\bar "" \break fis e4 e8 e g4 g8 g fis4 fis8 fis b4 r8 \bar "" \break b a4 a8 a8 d4 a8 fis g4 e8 cis d4. \bar "|." } \addlyrics {Ihr Kin -- der -- lein, kom -- met, o kom -- met doch all!
+Zur Krip -- pe her kom -- met in Beth -- le -- hems Stall
+und seht, was in die -- ser hoch -- hei -- li -- gen Nacht
+der Va -- ter im Him -- mel für Freu -- de uns macht! }</score>
+===== roh-wiki/de__Leise_rieselt_der_Schnee.wiki
+<score sound="1">
+\relative c'' { \key g \major  \time 6/8 \autoBeamOff
+             b4 b8 a b a | g4.~ g4 r8
+             g4 e8 g fis e | d4.~ d4 r8
+             a'8 gis a c b a | g4.~ g4 r8
+             a8. e16 e8 fis e fis | g4.~ g4 r8 \bar "|."
+
+}
+\addlyrics {
+     Lei -- se rie -- selt der | Schnee,
+     still und starr liegt der | See,
+     weih -- nacht -- lich glän -- zet der | Wald:
+     Freu -- e dich, Christ -- kind kommt bald.
+
+}
+</score>
+===== roh-wiki/de__O_Tannenbaum.wiki
+<score sound="1" raw="1">
+\header { tagline = ##f }
+\paper { paper-width = 200\mm }
+\layout { indent = 0
+  \context { \Score \remove "Bar_number_engraver" }
+  \context { \Voice \remove "Dynamic_engraver" }
+}
+
+global = { \key g \major \time 3/4 \partial 8 }
+
+chordNamesC = \chordmode { \global \set midiInstrument = "acoustic guitar (nylon)"
+  \set chordChanges = ##t \transpose c c, {
+  s8 | g2\pp d4 | g2. | a2:m d4:7~ | d:7 g s8 }
+}
+chordNamesV = \chordmode { \set midiInstrument = "acoustic guitar (nylon)"
+  \set chordChanges = ##t \transpose c c, {
+  s8 | g4:7 c2 | d2.:7 | d:7 | g2 s8 \bar "|." }
+}
+
+sopranoC = \relative c' { \global \autoBeamOff \set midiInstrument = "flute"
+  d8 | g8. g16 g4 a | b8. b16 b4. b8 | a b c4 fis, | a g r8^"Fine" \bar "|." \break
+}
+sopranoV = \relative c' { \autoBeamOff \set midiInstrument = "flute"
+  d'8 | d b e4. d8 | d c c4. c8 | c a d4. c8 | c b b4^"D.C. al fine" r8 \bar "|."
+}
+verse = \lyricmode {
+  O Tan -- nen -- baum, o Tan -- nen -- baum!
+  Wie treu sind dei -- ne Blät -- ter;
+  du grünst nicht nur zur Som -- mer -- zeit,
+  nein, auch im Win -- ter, wenn es schneit.
+  O Tan -- nen -- baum, o Tan -- nen -- baum,
+  wie treu sind dei -- ne Blät -- ter.
+}
+
+rightC = \relative c' { \global
+  d8~\pp | <d b>2 <fis d>4 | <g d> <gis e>2 | e4 <a e> d, | c8. b16 b4 r8
+}
+rightV = \relative c' {
+  g'8~ | g4 <c g>2\pp | <a fis>4 <fis d>2 | <fis d>4 <a fis>2 | <g d>4 q r8 \bar "|."
+}
+leftC = \relative c' { \global
+  d,8 | <b' g>2\p <fis d>4 | f e d | <a' c,>2 <a d,>4 | <fis g,> <g g,> r8
+}
+leftV = \relative c' {
+  r8 | <g g,>4 q q | <a a,> q q | <d, d,> q q | <g g,> q r8 \bar "|."
+}
+\score {
+  <<
+    \new ChordNames { \chordNamesC \chordNamesV }
+    \new Staff { \sopranoC \sopranoV } \addlyrics \verse
+    \new PianoStaff <<
+      \new Staff { \rightC \rightV }
+      \new Staff { \clef bass \leftC \leftV }
+    >>
+  >>
+  \layout { }
+}
+\score { \unfoldRepeats {
+  << \chordNamesC \\ \sopranoC \\ \leftC \\\rightC >>
+  << \chordNamesV \\ \sopranoV \\ \leftV \\\rightV >>
+  << \chordNamesC \\ \sopranoC \\ \leftC \\\rightC >>
+  }
+  \midi {
+    \tempo 4 = 90
+    \context { \Score midiChannelMapping = #'instrument }
+    \context { \Staff \remove "Staff_performer" }
+    \context { \Voice \consists "Staff_performer" }
+  }
+}
+</score>
+===== roh-wiki/de__O_du_fröhliche.wiki
+<score sound="1">
+<<
+  \new Voice \relative c'' {
+    \autoBeamOff
+    \language "deutsch"
+    \tempo 4 = 120 \set Score.tempoHideNote = ##t
+    \time 2/2
+    \repeat unfold 2 {
+      g2 a g4. f8 e4 ( f )
+    }
+    g2 g a h4 c h2 a g1
+    d4. ( e8 ) d4 e f4. ( g8 ) f2
+    e4. ( f8 ) e4 f g4. ( a8 ) g2
+    c4 ( h ) a ( g ) c a g f e2 d c1 \bar "|."
+  }
+  \addlyrics {
+    O du fröh -- li -- che, o du se -- li -- ge,
+    gna -- den -- brin -- gen -- de Weih -- nachts -- zeit!
+    Welt ging ver -- lo -- ren, Christ ist ge -- bo -- ren:
+    Freu -- e, freu -- e dich, o Chris -- ten -- heit!
+  }
+
+>>
+</score>
+===== roh-wiki/de__Stille_Nacht,_heilige_Nacht.wiki
+<score sound="1">
+<<
+\new Staff <<
+  \new Voice="melody" \relative c'' {
+    \autoBeamOff
+\tempo 4 = 60 \set Score.tempoHideNote = ##t
+    \voiceOne
+    \language "deutsch"
+    \key d \major
+    \time 6/8
+    a8. [ h16 ] a8 fis4 h8\rest
+    a8. h16 a8 fis4 h8\rest
+    e8. [ dis16 ] e8 cis4 h8\rest
+    d8. [ cis16 ] d8 a4 h8\rest
+    h4 h8 d8. [ cis16 ] h8
+    a8. h16 a8 fis4 h8\rest
+    h4 h8 d8. [ cis16 ] h8
+    a8. h16 a8 fis4 h8\rest
+    cis8. cis16 cis8 e8. d16 cis8
+    d4. ( fis4 ) h,8\rest
+    d8. a16 fis8 a8. g16 e8
+    d4.~ d4 h'8\rest
+  }
+
+  \new Voice \relative c' {
+    \voiceTwo
+    \autoBeamOff
+    %\omit "Rest_engraver"
+    fis8. [ g16 ] fis8 d4 s8
+    fis8. g16 fis8 d4 s8
+    g8. [ fis16 ] g8 e4 s8
+    fis8. [ e16 ] fis8 fis4 s8
+    g4 g8 h8. [ a16 ] g8
+    fis8. g16 fis8 d4 s8
+    g4 g8 h8. [ a16 ] g8
+    fis8. g16 fis8 d4 s8
+    e8. e16 e8 g8. fis16 e8
+    fis4. ( a4 ) s8
+    fis8. fis16 d8 fis8. e16 cis8
+    d4.~ d4
+  }
+>>
+
+\new Lyrics \lyricsto "melody" {
+  Stil -- le Nacht! Hei -- li -- ge Nacht!
+  Al -- les schläft; ein -- sam wacht
+  Nur das trau -- te hei -- li -- ge Paar.
+  Hol -- der Knab’ im lok -- kig -- ten Haar,
+  schla -- fe in himm -- li -- scher Ruh! __
+  Schla -- fe in himm -- li -- scher Ruh! __
+}
+>>
+</score>
+===== roh-wiki/en__Hark!_The_Herald_Angels_Sing.wiki
+<score raw="1" vorbis="1">
+% There are many different arrangements;
+% this is from https://imslp.org/wiki/File:PMLP576994-Hark_the_Herald_Angels_Sing_Full_Score.pdf
+\header { tagline = ##f }
+\layout { indent = 0 \context { \Score \remove "Bar_number_engraver" } }
+global = { \key f \major \numericTimeSignature \time 4/4 \set Score.tempoHideNote = ##t }
+
+soprano = \relative c' { \global
+  c4 f f4. e8 |
+  f4 a a (g) |
+  c c c4. bes8 |
+  a4 g a2 |
+  c,4 f f4. e8 |
+  f4 a a (g) |
+  c4 g g4. e8 |
+  e4 d c2 |
+  \repeat unfold 2 { c'4 c c f, |
+    bes a a (g) | }
+  d'4 d d c |
+  bes a bes2 |
+  g4 a8 (bes) c4. f,8 |
+  f4 g a2 |
+  d4. d8 d4 c |
+  bes a bes2 |
+  g4 \tempo 4=102 a8 (bes) c4. f,8 |
+  f4 g f2 \bar "|."
+}
+
+alto = \relative c' {
+  \global
+  c4 c c4. c8 |
+  c4 f f (e) |
+  f e d g |
+  f4 e f2 |
+  c4 c c4. c8 |
+  a4 f' f2 |
+  e4 d e4. c8 |
+  c4 b c2 |
+  \repeat unfold 2 { c4 c c f |
+    g f f (e) | }
+  bes'4 bes bes a |
+  g fis g2 |
+  e4 e4 f4. c8 |
+  c4 e f2 |
+  bes4 bes bes a |
+  g fis g2 |
+  c,4 e4 f4. f8 |
+  c4 c c2
+}
+
+tenor = \relative c { \global
+  a'4 a a4. g8 |
+  f4 c' c2 |
+  c4 c d d |
+  c c c2 |
+  a4 a a4. g8 |
+  f4 c' d2 |
+  c4 d c4. g8 |
+  a4 f e2 |
+  \repeat unfold 2 { c'4 c c c | c c c2 } |
+  d4 d d d |
+  d c bes2 |
+  c4 c c4. a8 |
+  a4 c c2 |
+  <d bes>4 q q <c a> |
+  <bes g> <a fis> bes2
+  c4 c c4. a8 |
+  a4 bes a2
+}
+
+bass = \relative c { \global
+  f4 f f4 c |
+  a4 f c'2 |
+  a4 a bes bes |
+  c4 c f2 |
+  f4 f f c |
+  d4 c b4. (g8) |
+  a4 b c4 <e, e'> |
+  f4 g c2 |
+  \repeat unfold 2 { c'4 c c a | e f c2 } |
+  bes4 bes bes bes |
+  bes d g2 |
+  bes4 bes a f |
+  c4 c f2 |
+  bes,1~ | bes4 d g (f)
+  e bes' a f |
+  c4 c f2
+}
+
+verseOne = \lyricmode {
+  \set stanza = "1."
+  Hark! the her -- ald an -- gels sing,
+  "\"Glo" -- ry to the new -- born King;
+  peace on earth, and mer -- cy mild,
+  God and sin -- ners rec -- on -- "ciled!\"" \break
+  Joy -- ful, all ye na -- tions rise,
+  join the tri -- umph of the skies;
+  With th'an -- gel -- ic host pro -- claim
+  "\"Christ" is born in Beth -- le -- "hem!\""
+  Hark! the her -- ald an -- gels sing,
+  "\"Glo" -- ry to the new -- born "king.\""
+}
+
+verseTwo = \lyricmode {
+  \set stanza = "2."
+  Christ, by high -- est heav'n a -- dored,
+  Christ, the ev -- er -- last -- ing Lord!
+  late in time be -- hold him come,
+  Off -- spring of the Vir -- gin's womb:
+  veiled in flesh the God -- head see;
+  hail th'in -- car -- nate De -- i -- ty,
+  pleased as man with men to dwell,
+  Je -- sus, our Em -- man -- u -- el!
+
+===== roh-wiki/en__Joy_to_the_World.wiki
+<score sound raw>
+% Source: Lowell Mason, "The Modern Psalmist" (1839), No. 144
+%   https://archive.org/details/modernpsalmistco00maso/page/143/mode/1up
+% Also: http://cantorion.org/music/3710/Joy-to-the-World-Voice-SATB
+\header { tagline = ##f }
+\layout { indent = 0
+  \context { \Score \remove "Bar_number_engraver" }
+  \context { \Voice \remove "Dynamic_engraver" }
+}
+global = { \key d \major \numericTimeSignature \time 2/4 \autoBeamOff}
+
+soprano = \relative c'' { \global
+  d4 cis8. b16 | a4. g8 | fis4 e | d4.
+  a'8 | b4. b8 | cis4. cis8 | d2~ | d4. \bar "" \break
+  \repeat unfold 2 { d8 | d [cis] b [a] | a8. [g16 fis8] } \bar ""
+  fis8 | fis fis fis fis16 [g] | a4. \bar ""
+  g16 [fis] | e8 e e e16 [fis] | g4.
+  fis16 [e] | fis8\( d'4\) b8 | a8. [g16] fis8 g | fis4 e | d2 \bar "|."
+}
+
+alto = \relative c' { \global
+  fis4 a8. g16 | fis4. e8 | d4 cis | d4.
+  a'8 g4. g8 | e4. e8 | fis2~ | fis4.
+  \repeat unfold 2 { fis8 | fis [a] g [fis] | fis8. [e16 d8] }
+  d8 | d d d d16 [e] | fis4.
+  e16 [d] | cis8 cis cis cis16 [d] | e4.
+  d16 [cis] | d8 \(fis4\) g8 | fis8. [e16] d8 e | d4 cis | d2 \bar "|."
+}
+
+tenor = \relative c' { \global
+  d4 d8. d16 | d4. b8 | a4. g8 | d4.
+  d'8 | d4. d8 | a4. a8 | a2~ | a4.
+  r8 | R2*4 | r4
+  r8 a8-. | a-. a-. a-. a-. | a2~ | a2~ | a4.
+  d8\ppp | d4. b8 | a4 a8 [g] | fis2 \bar "|."
+}
+
+bass = \relative c {
+  \global
+  d4 d8. d16 | d4. g,8 | a4 a | d4.
+  fis8 | g4. g8 | a4. a8 | d,2~ | d4.
+  r8 | d,4 r | d r | d r | d r |
+  r r8 d'8-. | d-. d-. d-. d-. | a'4.
+  a,8-. | a-. a-. a-. a-. | d4.
+  d8 | d4. g,8 | a4 a | d2 \bar "|."
+}
+
+verse = \lyricmode {
+  Joy to the world, the Lord is come!
+  Let earth re -- ceive her King;
+  Let ev' -- ry heart pre -- pare Him room,
+  \repeat unfold 2 { And heav'n and na -- ture sing, }
+  and hea -- ven, and hea -- ven and na -- ture sing.
+}
+
+\score {
+  \new ChoirStaff <<
+    \new Staff \with { midiInstrument = "trumpet" }
+    <<
+      \new Voice = "soprano" { \voiceOne \soprano }
+      \new Voice = "alto" { \voiceTwo \alto }
+    >>
+    \new Lyrics \with { \override VerticalAxisGroup #'staff-affinity = #CENTER }
+      \lyricsto "soprano" \verse
+    \new Staff \with { midiInstrument = "trombone" \consists "Merge_rests_engraver" }
+    <<
+      \clef bass
+      \new Voice = "tenor" { \voiceOne \tenor }
+      \new Voice = "bass" { \voiceTwo \bass }
+    >>
+  >>
+  \layout { }
+  \midi { \tempo 4=102 }
+}
+</score>
+===== roh-wiki/en__O_Come,_All_Ye_Faithful.wiki
+<score sound="1">
+<< <<
+\new Staff { \clef treble \time 4/4 \partial 4 \key g \major \set Staff.midiInstrument = "church organ" \set Score.tempoHideNote = ##t \override Score.BarNumber #'transparent = ##t
+\relative c''
+<< { g4 | g2 d4 g | a2 d, | b'4 a b c | b2 a4 g4 | g2 fis4 e | \break
+fis4( g) a b | fis2( e4.) d8 | d1 | d'2 c4 b | c2 b | \break
+a4 b g a | fis2 d4 \breathe \bar"||" g4 | g fis g a | g2 d4 b' | b a b c | \break
+b2 a4 b | c b a g | fis2 g4( c) | b2( a4.) g8 | g1 \bar"|." } \\
+{ d4 | d2 d4 d | e2 d | d4 d d e | d2 d4 b | b( cis) d cis |
+d2 d4 d | d2( cis4.) d8 | d1 | d2 e8( fis) g4 | g fis g2 |
+d4 d e e | d2 d4 s4 | \small d1~ | d2. \normalsize d4 | d d d d |
+d2 d4 g | fis g d d8( cis) | d2 d4( e) | d2~ d4. b8 | b1 }
+>>
+}
+\new Staff { \clef bass \key g \major \set Staff.midiInstrument = "church organ"
+\relative c'
+<< { b4 | b2 b4 b | c2 a | g4 a g g | g2 fis4 g | g2 a4 a |
+a( g) fis d | a'2( g4.) fis8 | fis1 | b2 c4 d | c2 d |
+d4 g, b c | a2 fis4 \small b4 | b a b c | b2. \normalsize g4 | g fis g a |
+g2 fis4 d' | d d a a | a2 g | g2( fis4.) g8 | g1 } \\
+{ g4 | g2 g4 g | g2 fis | g4 fis g c, | d2 d4 e | e2 d4 a |
+d( b) fis g | a2~ a4. d8 | d1 | b'2 a4 g | a2 g |
+fis4 g e c | d2 d4 r | r1 | r1 | r1 |
+r2 r4 g4 | a g fis e | d( c) b( c) | d2~ d4. g,8 | g1 } >>
+}
+>> >>
+\layout { indent = #0 }
+\midi { \tempo 4 = 90 }
+</score>
+===== roh-wiki/en__Silent_Night.wiki
+<score sound="1">
+<<
+\new Staff <<
+  \new Voice="melody" \relative c'' { \set Staff.midiInstrument = #"acoustic guitar (nylon)"
+    \autoBeamOff
+\tempo 4 = 60 \set Score.tempoHideNote = ##t
+    \voiceOne
+    \language "deutsch"
+    \key d \major
+    \time 6/8
+    a8. [ h16 ] a8 fis4 h8\rest
+    a8. h16 a8 fis4 h8\rest
+    e8. [ dis16 ] e8 cis4 h8\rest
+    d8. [ cis16 ] d8 a4 h8\rest
+    h4 h8 d8. [ cis16 ] h8
+    a8. h16 a8 fis4 h8\rest
+    h4 h8 d8. [ cis16 ] h8
+    a8. h16 a8 fis4 h8\rest
+    cis8. cis16 cis8 e8. d16 cis8
+    d4. ( fis4 ) h,8\rest
+    d8. a16 fis8 a8. g16 e8
+    d4.~ d4 h'8\rest
+  }
+  \new Voice \relative c' {
+    \voiceTwo
+    \autoBeamOff
+    %\omit "Rest_engraver"
+    fis8. [ g16 ] fis8 d4 s8
+    fis8. g16 fis8 d4 s8
+    g8. [ fis16 ] g8 e4 s8
+    fis8. [ e16 ] fis8 fis4 s8
+    g4 g8 h8. [ a16 ] g8
+    fis8. g16 fis8 d4 s8
+    g4 g8 h8. [ a16 ] g8
+    fis8. g16 fis8 d4 s8
+    e8. e16 e8 g8. fis16 e8
+    fis4. ( a4 ) s8
+    fis8. fis16 d8 fis8. e16 cis8
+    d4.~ d4
+  }
+>>
+\new Lyrics \lyricsto "melody" {
+  Stil -- le Nacht! Hei -- li -- ge Nacht!
+  Al -- les schläft; ein -- sam wacht
+  Nur das trau -- te hei -- li -- ge Paar.
+  Hol -- der Knab' im lok -- kig -- ten Haar,
+  schla -- fe in himm -- li -- scher Ruh! __
+  Schla -- fe in himm -- li -- scher Ruh! __
+}
+>>
+</score>
+===== roh-wiki/en__Silent_Night.wiki
+<score sound="1">
+\transpose c d \relative c'' {
+  \key c \major \set Staff.midiInstrument = #"acoustic guitar (nylon)"
+  \time 6/8 \set Score.tempoHideNote = ##t \tempo 4 = 60 \autoBeamOff
+  g8.^"First edition" [a16] g8 e4. | g8. [a16] g8 e4. | d'4 d16. [b32] b4. | c4 c16. [g32] g4. | a4 a8 c8. b16 a8 | g8. a16 g8 e4. |
+  a4 a8 c8. b16 a8 | g8. a16 g8 e4. | d'4 d8 f8.-> d16 b8 | c4. (e4) r8 | c8. [g16] e8 g8. f16 d8 | c4.~ c4 r8 \bar "|."
+}
+</score>
+===== roh-wiki/en__Silent_Night.wiki
+<score sound="1">
+\transpose c d \relative c'' {
+  \key c \major \set Staff.midiInstrument = #"acoustic guitar (nylon)"
+  \time 6/8 \set Score.tempoHideNote = ##t \tempo 4 = 60 \autoBeamOff
+  g8.^"Contemporary" [(a16)] g8 e4. | g8. [a16] g8 e4. | d'4 d8 b4. | c4 c8 g4. | a4 a8 c8. [b16] a8 | g8. [a16] g8 e4. |
+  a4 a8 c8. [b16] a8 | g8. [a16] g8 e4. | d'4 d8 f8.-> [d16] b8 | c4. (e4) r8 | c8. [(g16)] e8 g8. [f16] d8 | c4.~ c4 r8 \bar "|."
+}
+
+</score>
