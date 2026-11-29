@@ -100,6 +100,6 @@
   // ---------- Übergabe an app.js ----------
   window.WZB = {
     welt: zeigeWelt, lieder: zeigeLieder, rezepte: zeigeRezepte, gedichte: zeigeGedichte, suche: zeigeSuche,
-    stoppe: function () { stoppeMelodie(); vorleserStopp(); schrittEnde(); try { if ('speechSynthesis' in window && speechSynthesis.speaking) speechSynthesis.cancel(); } catch (e) { /* egal */ } }
+    stoppe: function () { if (window.WZN) window.WZN.stoppe(); stoppeMelodie(); vorleserStopp(); schrittEnde(); try { if ('speechSynthesis' in window && speechSynthesis.speaking) speechSynthesis.cancel(); } catch (e) { /* egal */ } }
   };
 })();

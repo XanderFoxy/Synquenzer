@@ -1,5 +1,5 @@
 # Fortschritt weltkueche-7 recherche asien-ost
-Stand: Schritt 6 – CN JP KR KP TW VN TH ID fertig (ID +Tumpeng = 5 neu). Weiter mit PH, MY, SG.
+Stand: Schritt 7 – CN JP KR KP TW VN TH ID PH MY SG fertig. Weiter mit MM KH LA BN TL, dann Zusammenbau + URL-Check.
 Bausteine: daten/neu/bau-asien-ost.json/<ISO2>.json  (je Land fertiges Objekt im Zielschema)
 Ziel: daten/neu/asien-ost.json
 
@@ -25,5 +25,5 @@ LA +3: Tam mak hoong, Khao piak sen, Or lam ; BN +1: Nasi katok ; TL +1: Ikan sa
 Kurz-Faktencheck (Chilli crab Jahre, Pho Kulturerbe 2024, PH Adobo Gesetzentwurf), dann Bausteine je Land schreiben.
 - Fakten geprüft: Chilli crab (1956 Karren, 1963 Palm Beach – vorhandener Eintrag stimmt), Bibimbap (Gijae japgi/Hondonban stimmt), Pho Hanoi+Nam Dinh 2024 nationales immat. Kulturerbe, PH Adobo-Gesetzentwurf HB 3926 (2014) nicht verabschiedet (inquirer 581281), Har gow Wufeng, Gruenes Curry 1908–1926, Xiaolongbao Nanxiang (Huang Mingxian nicht in en-wiki -> nicht namentlich)
 - Konvention: referenz.quelle = Liste {titel,url}; korrekturen.quelle = URL-String (wie Geschwister dach-west.json)
-- Fertig: CN JP KR KP TW VN TH ID (je <ISO2>.json)
+- Fertig: CN JP KR KP TW VN TH ID PH MY SG (je <ISO2>.json)
 - Tumpeng: en-wiki sagt 2014 offiziell Nationalgericht (Kemenparekraf), 2013 eine von 30 Ikonen -> in ID referenz.warum eingearbeitet

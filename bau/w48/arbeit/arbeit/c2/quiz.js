@@ -4,7 +4,7 @@ import { esc, speicher, mische } from './speicher.js';
 import { SYM } from './symbole.js';
 import { lade, liste } from './daten.js';
 import { waehle, vermerke } from './wiederholung.js';
-import { kandidatenAus, autoWeiter, weiterZeit } from './ueben.js';
+import { kandidatenAus, autoWeiter, weiterZeit, tippSchutz } from './ueben.js';
 import { wunschLink } from './wunsch-link.js';
 import { buche, bonus, einheit } from './konto.js';
 import { kopf } from './app.js';
@@ -60,6 +60,7 @@ function spiel(view, fragen) {
     view.innerHTML = `<section class="quiz" data-bereich="quiz"><header class="s-kopf"><a class="rund" href="#/quiz" aria-label="Beenden">${SYM.kreuz}</a><div class="s-fort"><span class="s-zahl">Frage ${i + 1} von ${fragen.length}</span></div><span class="quiz-punkte" data-punkte>${punkte}</span></header>
       <div class="karte quiz-frage" data-uid="${esc(f.uid)}"><span class="u-typ">${f.u.typ === 'auswahl' ? (/_{3,}/.test(text) ? 'Was passt in die Lücke?' : 'Welche Antwort stimmt?') : 'Stimmt das?'}</span><p class="frage">${fragHtml}</p>${f.u.hinweis && /_{3,}/.test(text) ? `<p class="hinweis">${esc(f.u.hinweis)}</p>` : ''}<div class="zeitbalken"><i></i></div></div>
       <div class="quiz-kacheln n${opts.length}">${opts.map((o, k) => `<button class="qk q${k % 4}" data-k="${k}">${SYM['form' + (k % 4)]}<span>${esc(o)}</span></button>`).join('')}</div><div class="quiz-rueck"></div></section>`;
+    tippSchutz(view.querySelector('.quiz'))();   // Doppeltipp auf „Nächste Frage“ beantwortet nicht die neue Frage
     view.querySelector('.quiz-kacheln').addEventListener('click', (e) => { const b = e.target.closest('[data-k]'); if (b) antwort(+b.dataset.k); });
     const balken = view.querySelector('.zeitbalken i'); start = performance.now();
     balken.style.transition = 'none'; balken.style.transform = 'scaleX(1)';

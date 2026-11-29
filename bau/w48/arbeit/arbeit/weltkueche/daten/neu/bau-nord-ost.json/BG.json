@@ -1,0 +1,291 @@
+{
+ "land": "Bulgarien",
+ "iso2": "BG",
+ "referenz": {
+  "name_des_gerichts": "Schopska-Salat",
+  "schon_vorhanden": true,
+  "warum": "Der Schopska-Salat ist das Nationalsymbol der bulgarischen Küche und gewann 2014 die Facebook-Aktion ‚A Taste of Europe‘ des Europäischen Parlaments mit großem Abstand vor allen anderen EU-Ländern. Ehrlich: Er wurde erst im 20. Jahrhundert für den Tourismus erfunden; als ältere, alltägliche Nationalgerichte gelten Baniza und die kalte Joghurtsuppe Tarator.",
+  "quelle": "https://en.wikipedia.org/wiki/Shopska_salad ; https://bnr.bg/en/post/100409633/shopska-salad-no-1-in-eu"
+ },
+ "korrekturen": [
+  {
+   "gericht": "Schopska-Salat",
+   "feld": "original",
+   "alt": "Shopska salata",
+   "neu": "Shopska salata (шопска салата)",
+   "grund": "Originalname auch in bulgarischer Schrift angeben.",
+   "quelle": "https://bg.wikipedia.org/wiki/Шопска_салата"
+  },
+  {
+   "gericht": "Baniza (Käse-Teigblätter-Gebäck)",
+   "feld": "original",
+   "alt": "Banitsa",
+   "neu": "Banitsa (баница)",
+   "grund": "Originalname auch in bulgarischer Schrift angeben.",
+   "quelle": "https://bg.wikipedia.org/wiki/Баница"
+  }
+ ],
+ "weltberuehmt_vorhandene": [],
+ "neue_gerichte": [
+  {
+   "name": "Kalte Joghurt-Gurken-Suppe",
+   "original": "Tarator (таратор)",
+   "kurz": "Eiskalte Suppe aus bulgarischem Joghurt, Gurke, Knoblauch, Dill und Walnüssen mit einem Schuss Sonnenblumenöl – die Erfrischung des bulgarischen Sommers.",
+   "herkunft": "Tarator ist eine der bekanntesten bulgarischen Speisen und wird im Sommer fast täglich gegessen. Grundlage ist kiselo mljako, der säuerliche bulgarische Joghurt, verdünnt mit kaltem Wasser. Ähnliche kalte Joghurtsuppen gibt es in der Türkei (cacık), in Nordmazedonien und Albanien.",
+   "urrezept": "Fein gewürfelte oder geraspelte Gurke wird mit zerdrücktem Knoblauch, Dill, gehackten Walnüssen, Sonnenblumenöl und Salz in mit Wasser verdünntem Joghurt verrührt und eiskalt serviert.",
+   "heute": "Als Suppe vor dem Hauptgang oder mit Eiswürfeln als Getränk; manche lassen die Walnüsse weg.",
+   "echt_tipps": [
+    "Vollfetten, säuerlichen Joghurt verwenden (am besten bulgarischer Art)",
+    "Mit eiskaltem Wasser verdünnen, bis die Suppe trinkbar ist",
+    "Knoblauch mit Salz zerreiben",
+    "Sonnenblumenöl obenauf träufeln"
+   ],
+   "beruehmte_versionen": [],
+   "zutaten": [
+    {
+     "menge": 800,
+     "einheit": "g",
+     "zutat": "Joghurt (3,5 % Fett)"
+    },
+    {
+     "menge": 300,
+     "einheit": "ml",
+     "zutat": "eiskaltes Wasser"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stück",
+     "zutat": "Salatgurke"
+    },
+    {
+     "menge": 3,
+     "einheit": "Zehe",
+     "zutat": "Knoblauch"
+    },
+    {
+     "menge": 1,
+     "einheit": "Bund",
+     "zutat": "Dill"
+    },
+    {
+     "menge": 60,
+     "einheit": "g",
+     "zutat": "Walnüsse"
+    },
+    {
+     "menge": 3,
+     "einheit": "EL",
+     "zutat": "Sonnenblumenöl"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "Salz"
+    }
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Die Gurke fein würfeln oder grob raspeln, leicht salzen.",
+    "Knoblauch mit dem restlichen Salz zerreiben, Dill fein hacken, Walnüsse grob hacken.",
+    "Joghurt mit dem kalten Wasser glatt rühren.",
+    "Gurke, Knoblauch, Dill und den größten Teil der Walnüsse einrühren.",
+    "Mindestens 30 Minuten kalt stellen.",
+    "In Schalen füllen, mit restlichen Nüssen bestreuen und mit Sonnenblumenöl beträufeln."
+   ],
+   "zeit_min": 40,
+   "schwierigkeit": "leicht",
+   "quellen": [
+    {
+     "titel": "Wikipedia (en): Tarator",
+     "url": "https://en.wikipedia.org/wiki/Tarator"
+    },
+    {
+     "titel": "Wikipedia (en): Bulgarian cuisine",
+     "url": "https://en.wikipedia.org/wiki/Bulgarian_cuisine"
+    }
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "Außerhalb des Balkans kaum unter diesem Namen bekannt."
+  },
+  {
+   "name": "Fleischtopf im Tongefäß",
+   "original": "Kavarma (каварма)",
+   "kurz": "Schweine- oder Hühnerfleisch mit Zwiebeln, Paprika, Pilzen und Wein im kleinen Tontopf geschmort, oft mit einem Ei obenauf – bulgarisches Gasthausessen.",
+   "herkunft": "Kavarma ist ein altes Schmorgericht, dessen Name vermutlich vom türkischen ‚kavurma‘ (Geröstetes) kommt. Früher wurde Fleisch auf diese Weise gegart und im eigenen Fett haltbar gemacht; heute ist es ein Gericht, das im kleinen Tontopf (gjuvetsche) direkt in den Ofen kommt und darin serviert wird. Fast jede Region hat ihre eigene Fassung.",
+   "urrezept": "Gewürfeltes Schweinefleisch wird mit viel Zwiebel und Lauch angeschmort, mit Paprika, Pilzen, Tomaten, Wein und Gewürzen wie Bohnenkraut und Paprikapulver in Tontöpfen im Ofen fertig gegart.",
+   "heute": "Serviert direkt im Tontopf, oft mit einem aufgeschlagenen Ei oder geriebenem Schafskäse überbacken; dazu Brot.",
+   "echt_tipps": [
+    "Fleisch zuerst in Schmalz anbraten",
+    "Bohnenkraut (tschubriza) ist das typisch bulgarische Gewürz",
+    "Im Tontopf im Ofen fertig garen",
+    "Zum Schluss ein Ei aufschlagen und stocken lassen"
+   ],
+   "beruehmte_versionen": [],
+   "zutaten": [
+    {
+     "menge": 700,
+     "einheit": "g",
+     "zutat": "Schweineschulter, gewürfelt"
+    },
+    {
+     "menge": 2,
+     "einheit": "EL",
+     "zutat": "Schweineschmalz"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stück",
+     "zutat": "Zwiebeln"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stange",
+     "zutat": "Lauch"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stück",
+     "zutat": "Paprikaschoten"
+    },
+    {
+     "menge": 200,
+     "einheit": "g",
+     "zutat": "Champignons"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stück",
+     "zutat": "Tomaten"
+    },
+    {
+     "menge": 150,
+     "einheit": "ml",
+     "zutat": "trockener Rotwein"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "edelsüßes Paprikapulver"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "getrocknetes Bohnenkraut"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "Salz"
+    },
+    {
+     "menge": 4,
+     "einheit": "Stück",
+     "zutat": "Eier"
+    }
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Das Fleisch im Schmalz kräftig anbraten.",
+    "Zwiebeln, Lauch und Paprika in Streifen zugeben und 10 Minuten mitschmoren.",
+    "Pilze in Scheiben und gewürfelte Tomaten zugeben, mit Wein ablöschen und mit Paprikapulver, Bohnenkraut und Salz würzen.",
+    "Zugedeckt 30 Minuten leise schmoren.",
+    "Auf vier Tontöpfe verteilen und zugedeckt bei 200 °C 20 Minuten im Ofen garen.",
+    "Je ein Ei aufschlagen und ohne Deckel noch 5–7 Minuten im Ofen stocken lassen."
+   ],
+   "zeit_min": 90,
+   "schwierigkeit": "leicht",
+   "quellen": [
+    {
+     "titel": "Wikipedia (en): Kavarma",
+     "url": "https://en.wikipedia.org/wiki/Kavarma"
+    },
+    {
+     "titel": "Wikipedia (en): Bulgarian cuisine",
+     "url": "https://en.wikipedia.org/wiki/Bulgarian_cuisine"
+    }
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "Außerhalb Bulgariens kaum bekannt."
+  },
+  {
+   "name": "Bulgarische Hackfleischröllchen",
+   "original": "Kebaptsche (кебапче)",
+   "kurz": "Längliche Röllchen aus gewürztem Hackfleisch mit Kreuzkümmel, über Holzkohle gegrillt – mit Pommes und Schafskäse oder einem Schopska-Salat.",
+   "herkunft": "Kebaptsche gehören wie die runden Kjufteta zur bulgarischen Grillküche und sind in jeder Grillstube (skara) zu haben. Der Name ist eine Verkleinerung von ‚kebap‘. Typisch bulgarisch ist der Kreuzkümmel in der Masse, die meist aus Schwein und Rind gemischt wird.",
+   "urrezept": "Fein gewolftes Schweine- und Rindfleisch wird mit Salz, Pfeffer und Kreuzkümmel lange geknetet, über Nacht gekühlt, zu Röllchen geformt und über Holzkohle gegrillt.",
+   "heute": "Klassisch ‚mit Garnitur‘: Pommes mit geriebenem Schafskäse (sirene), dazu Ljuteniza (Paprika-Tomaten-Paste) oder ein Schopska-Salat und Bier.",
+   "echt_tipps": [
+    "Die Masse sehr lange kneten und über Nacht kühlen",
+    "Kreuzkümmel ist das Hauptgewürz",
+    "Keine Zwiebel und kein Brot in die Masse",
+    "Ein Schuss kaltes Mineralwasser macht sie saftig"
+   ],
+   "beruehmte_versionen": [],
+   "zutaten": [
+    {
+     "menge": 400,
+     "einheit": "g",
+     "zutat": "Schweinehack"
+    },
+    {
+     "menge": 300,
+     "einheit": "g",
+     "zutat": "Rinderhack"
+    },
+    {
+     "menge": 1.5,
+     "einheit": "TL",
+     "zutat": "Salz"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "gemahlener Kreuzkümmel"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "TL",
+     "zutat": "schwarzer Pfeffer"
+    },
+    {
+     "menge": 50,
+     "einheit": "ml",
+     "zutat": "kaltes Mineralwasser"
+    },
+    {
+     "menge": 600,
+     "einheit": "g",
+     "zutat": "Pommes frites"
+    },
+    {
+     "menge": 100,
+     "einheit": "g",
+     "zutat": "Schafskäse (sirene oder Feta), gerieben"
+    }
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Hackfleisch mit Salz, Kreuzkümmel, Pfeffer und dem Mineralwasser 5–10 Minuten kräftig kneten.",
+    "Abgedeckt über Nacht (mindestens 4 Stunden) kühlen.",
+    "Mit nassen Händen fingerdicke Röllchen von etwa 12 cm formen.",
+    "Den Grill sehr heiß werden lassen und die Röllchen unter Wenden 8–10 Minuten grillen.",
+    "Pommes frites zubereiten und mit geriebenem Schafskäse bestreuen.",
+    "Kebaptsche mit den Pommes und nach Wunsch einem Schopska-Salat servieren."
+   ],
+   "zeit_min": 40,
+   "schwierigkeit": "leicht",
+   "quellen": [
+    {
+     "titel": "Wikipedia (en): Kebapche",
+     "url": "https://en.wikipedia.org/wiki/Kebapche"
+    },
+    {
+     "titel": "Wikipedia (en): Bulgarian cuisine",
+     "url": "https://en.wikipedia.org/wiki/Bulgarian_cuisine"
+    }
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "Außerhalb des Balkans kaum bekannt."
+  }
+ ]
+}

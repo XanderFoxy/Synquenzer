@@ -253,6 +253,7 @@ export function sitzung(view, { titel = 'Üben', bereich = 'grammatik', eintraeg
       <span class="modus-chip">${modus === 'pruefung' ? 'Prüfung' : 'Üben'}</span></header>
     <h2 class="s-titel">${esc(titel)}</h2><div class="s-karte karte"></div><div class="s-fuss"></div></section>`;
   const karte = view.querySelector('.s-karte'), fuss = view.querySelector('.s-fuss');
+  const neuGezeigt = tippSchutz(view.querySelector('.sitzung'));
   const fort = () => { view.querySelector('.balken i').style.width = `${(i / eintraege.length) * 100}%`; view.querySelector('.s-zahl').textContent = `${Math.min(i + 1, eintraege.length)} / ${eintraege.length}`; };
   const buchen = (k, erg) => { const e = eintraege[k]; vermerke(e.uid, e.pool, erg.richtig); buche({ bereich: e.bereich || bereich, thema: e.thema, richtig: erg.richtig }); };
   function zeige() {
@@ -269,7 +270,7 @@ export function sitzung(view, { titel = 'Üben', bereich = 'grammatik', eintraeg
     });
     karte.dataset.uid = e.uid;
     fuss.innerHTML = modus === 'pruefung' ? `<button class="knopf haupt breit" data-weiter>${i < eintraege.length - 1 ? 'Weiter' : 'Abgeben'}</button>` : '';
-    view.querySelector('.sitzung').scrollIntoView?.({ block: 'start' });
+    view.querySelector('.sitzung').scrollIntoView?.({ block: 'start' }); neuGezeigt();
   }
   fuss.addEventListener('click', (ev) => {
     if (ev.target.closest('[data-auch]') && ergebnisse[i]) {   // Selbsteinschätzung: nur bei offenen Antworten, die eine Lösungsliste nicht vorhersehen kann
@@ -301,7 +302,7 @@ export function sitzung(view, { titel = 'Üben', bereich = 'grammatik', eintraeg
     karte.innerHTML = `<div class="ergebnis-kopf"><div class="ring" style="--w:${quote}">${quote} %</div><div><h3>${richtig} von ${eintraege.length} richtig</h3><p class="leise">+${richtig * 10} Punkte${modus === 'pruefung' ? ` · ${quote >= 60 ? 'Prüfungsziel (60 %) erreicht' : 'Ziel in der Prüfung: 60 %'}` : ''}</p></div></div>
       ${liste ? `<h4>${modus === 'pruefung' ? 'Korrektur' : 'Zum Nachlesen'}</h4><ul class="uebersicht">${liste}</ul>` : '<p class="lob">Alles richtig. Stark.</p>'}`;
     fuss.innerHTML = `${nochmal ? '<button class="knopf haupt breit" data-nochmal>Noch eine Runde</button>' : ''}<a class="knopf breit zweit" href="${esc(zurueck)}">Fertig</a>${wunschLink(zurueck === '#/heute' ? 'heute' : bereich)}`;
-    fuss.querySelector('[data-nochmal]')?.addEventListener('click', nochmal);
+    fuss.querySelector('[data-nochmal]')?.addEventListener('click', nochmal); neuGezeigt();
     onEnde?.(ergebnisse, eintraege);
   }
   if (!eintraege.length) { karte.innerHTML = '<p>Hier gibt es gerade nichts zu üben.</p>'; fuss.innerHTML = `<a class="knopf breit" href="${esc(zurueck)}">Zurück</a>`; return; }
@@ -321,7 +322,7 @@ export function autoWeiter(knopf, bereich, ms, los) {
     bereich.removeEventListener('pointerdown', tipp, true); removeEventListener('fs-weg', halt);
     document.removeEventListener('visibilitychange', sicht); removeEventListener('pagehide', halt); removeEventListener('blur', halt);
   };
-  const tipp = (e) => { if (!knopf.contains(e.target)) halt(); };
+  const tipp = () => halt();   // auch der Druck auf Weiter selbst: sonst könnte die Uhr zwischen Aufsetzen und Loslassen umschalten
   const sicht = () => { if (document.visibilityState === 'hidden') halt(); };
   bereich.addEventListener('pointerdown', tipp, true); addEventListener('fs-weg', halt);
   document.addEventListener('visibilitychange', sicht); addEventListener('pagehide', halt); addEventListener('blur', halt);
@@ -330,6 +331,14 @@ export function autoWeiter(knopf, bereich, ms, los) {
   requestAnimationFrame(() => requestAnimationFrame(() => { if (aus) return; balken.style.transition = `transform ${ms}ms linear`; balken.style.transform = 'scaleX(0)'; }));
   t = setTimeout(() => { if (aus || !knopf.isConnected) return; halt(); los(); }, ms);
   return { halt };
+}
+// 0.7.1: Schutz gegen Geistertipps. Nach dem Umschalten (Weiter, Uhr, Ergebnis) trifft ein Tipp, der noch vorher begann
+// (Finger lag schon auf Weiter) oder gleich danach kommt (Doppeltipp, < 400 ms), nicht die neue Aufgabe. Tastatur (detail 0) bleibt frei.
+export function tippSchutz(bereich, ms = 400) {
+  let seit = 0, druck = 0;
+  bereich.addEventListener('pointerdown', () => { druck = performance.now(); }, true);
+  bereich.addEventListener('click', (e) => { if (!seit || e.detail === 0) return; if (druck < seit || performance.now() - seit < ms) { e.preventDefault(); e.stopPropagation(); } }, true);
+  return () => { seit = performance.now(); };
 }
 // Kandidaten aus einer Grammatik-Datei
 export const kandidatenAus = (d, bereich = 'grammatik') => (d.uebungen || []).map((u) => ({ u, uid: `${bereich}/${d.id}/${u.id}`, pool: `${bereich}/${d.id}`, bereich, thema: `${bereich}/${d.id}`, typ: mischTyp(u) }));

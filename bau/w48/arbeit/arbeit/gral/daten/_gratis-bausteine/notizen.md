@@ -52,3 +52,20 @@
 ## audio-reinigen
 - Adobe Podcast Enhance Speech free: 30 min/Datei, 500 MB, 1 h/Tag (podcast.adobe.com/en/plans); Premium ab 30.08.2026 nicht mehr einzeln -> Firefly Pro
 - Auphonic Free: 2 h/Monat, Jingle im Ergebnis (auphonic.com/pricing)
+## uebersetzen
+- DeepL: ohne Konto 1.500 Zeichen je Übersetzung (Wikipedia), Konto hebt Web-Grenze evtl. auf (1 Quelle); Dokumente gratis widersprüchlich (Pro-only vs. 1 Datei/Monat 5 MB)
+## chat
+- Duck.ai: gratis, kein Konto, anonymisiert, kein Training; Modelle 2026 u. a. Claude Haiku 4.5, GPT-5.x mini/nano, Mistral Small, gpt-oss-120b, Gemma; Tagesgrenze vage; Sprachchat seit Feb 2026; Plus 9,99 $ (duckduckgo help, techradar)
+- ChatGPT: seit Aug 2026 unbegrenzte Text-Chats für Free (GPT-5.6 Luna), Logged-out ohne GPT-5.6 Sol; help.openai.com/en/articles/9275245 (ohne Login nutzbar); techcrunch 2026/08/06
+- Gemini free: Grenzen wechseln (5 bis 30 Prompts/Tag fürs Pro-Modell je Quelle)
+## pdf
+- PDF24 Tools: gratis, ohne Limits, Werbung, Dateien nach 1 h gelöscht (tools.pdf24.org/en/faq, terms), PDF24 Creator offline Windows (borncity)
+- iLovePDF gratis 100 MB Dateigrenze (borncity)
+- BentoPDF: Browser-lokal (JS/WASM), AGPL, 100+ Werkzeuge, v1.0 (heise -10793260); Stirling PDF self-host Docker
+## praesentation
+- Gamma Free: 400 Credits einmalig, "Made with Gamma" Wasserzeichen, 10 Karten/Generierung; Canva Free KI 20 Nutzungen/Monat; Google Slides unbegrenzt ohne KI
+## logo
+- Recraft Free: 30 Credits/Tag, Gratis-Bilder öffentlich, gehören Recraft, nicht kommerziell (recraft.ai docs, AGB 21.10.2026)
+- Ideogram: 30 Credits/Woche nur bei Google/Apple-Anmeldung, öffentlich (docs.ideogram.ai)
+- Zarla: gratis PNG+SVG in 6 Farbvarianten, evtl. E-Mail nötig, Geld über Websites (logo.com Vergleich Juni 2026)
+- Canva Free: transparenter Hintergrund nur Pro (canva.com/help/transparent-background), SVG Pro; Pro ca. 18 $/Monat (Okt 2026)
