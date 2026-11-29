@@ -1,3 +1,10 @@
 # Fortschritt: Gral Bücher – Sachbuch Natur & Technik
 - Start 29.11.2026. Ziel: arbeit/gral/daten/buecher-natur-technik.json
 - Schritt 1: Format der Nachbardateien ansehen (läuft)
+- Schritt 1 erledigt: Format = wie daten/buecher-weltliteratur.json (bereich, stand, hinweise[], kategorien[] mit gral/preis_leistung/geheimtipp/alternativen/quellen/sicherheit/neu_pruefen/worauf_achten/vermeiden). 
+- Plan: 11 Kategorien; je Kategorie gral = bestes populäres Buch, ZUSÄTZLICH Feld fach_standardwerk (gleiche Struktur wie gral).
+  physik(Hawking / Feynman Lectures), kosmos(Sagan Unser Kosmos / Unsöld-Baschek), chemie(Levi Periodisches System / Mortimer), biologie(Darwin? Dawkins / Campbell),
+  medizin(Bryson Körper? / Pschyrembel), mathe(Singh / Bronstein), informatik(Petzold Code / CLRS), technik(Macaulay Mammut-Buch / Dubbel),
+  klima(Carson / IPCC AR6), wissgesch(Bryson Fast alles / Kuhn), gehirn(Sacks / Kandel)
+- Notizen-Bausteine: scratchpad/arbeit/gral/notizen/buecher-nt-*.md bzw. Bausteine bau-nt/*.json
+- Schritt 2: Recherche (läuft)
