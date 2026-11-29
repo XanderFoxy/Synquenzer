@@ -3,7 +3,7 @@
 // und die App startet trotzdem offline.
 // VERSION und DATEIEN trägt skripte/bau_app.py ein (Fassung + Prüfsumme aller App-Dateien). Nicht von Hand ändern:
 // neue Fassung = FASSUNG in skripte/bau_app.py hochzählen und das Skript laufen lassen.
-const VERSION = 'rom-1-6d50db25';
+const VERSION = 'rom-2-253517ab';
 const DATEIEN = ['./', './index.html', './stil.css', './app.js', './manifest.webmanifest', './icon.svg', './icon-180.png', './icon-192.png', './icon-512.png', './daten/app/geschichte.json', './daten/app/orte.json'];
 const PREFIX = 'rom-';
 

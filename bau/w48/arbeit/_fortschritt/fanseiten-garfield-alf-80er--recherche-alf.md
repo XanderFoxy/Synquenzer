@@ -7,3 +7,4 @@ Start: 2026-11-29
 - [ ] alf.json schreiben + prüfen (python json.load)
 Nächster Schritt: alf.json per Generator notizen-alf/baue_alf.py schreiben (Teil 1: steckbrief..besetzung, Teil 2: Rest)
 - [x] Episoden-Überblick, Presse-Belege Wright/Gregory, Bilder Alf (Mosel) -> websuche-notizen.md, info2.json
+- [x] teil1.py (Q, steckbrief, zeitleiste, macher, besetzung, set_stimmung) geschrieben

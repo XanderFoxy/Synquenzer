@@ -63,7 +63,6 @@ Q = {
   "fs_alf": {"titel": "fernsehserien.de: ALF (Episodenführer, Sendetermine)", "url": "https://www.fernsehserien.de/alf"},
   "giga_stream": {"titel": "GIGA: ALF im Stream", "url": "https://www.giga.de/artikel/alf-im-stream--xgwf7fp55x"},
   "flix": {"titel": "FlixPatrol: ALF – Streaming", "url": "https://flixpatrol.com/title/alf/streaming/"},
-  "twitch_alf": {"titel": "ALF bei Twitch (offizieller Kanal)", "url": "https://www.twitch.tv/alf"},
 }
 
 steckbrief = {
@@ -151,7 +150,7 @@ besetzung = [
    "was_wurde_aus_ihr": "Schedeen beschrieb die Dreharbeiten offen als technischen Albtraum – eine halbstündige Folge habe 20 bis 25 Stunden Drehzeit gebraucht. Ihre echte Schwangerschaft wurde zur Geburt des Serienbabys Eric. Nach ALF spielte sie u. a. in „Heaven's Prisoners“ (1996) und wiederkehrend in „Judging Amy“ (2001). 2015 wurde sie Botschafterin einer bulgarischen Hilfsorganisation für benachteiligte Familien. Sie starb im Juni 2026 mit 77 Jahren; ihre Familie gab den Tod bekannt.",
    "quellen": ["w_schedeen", "w_en", "tvline_schedeen", "fox_schedeen"]},
   {"name": "Andrea Elson", "rolle": "Lynn Tanner, ältere Tochter", "lebensdaten": "geboren 6. März 1969",
-   "was_wurde_aus_ihr": "Vorher bekannt aus „Whiz Kids“. Nach ALF hatte sie Gastrollen, etwa in „Eine schrecklich nette Familie“, „Verrückt nach dir“ und „Step by Step“. 1993 heiratete sie Scott Hopper, den Bühnenmanager von ALF; die beiden haben zwei Kinder. Laut Wikipedia führte sie (Stand 2016) ein Yoga-Studio. Über die Dreharbeiten sagte sie, noch ein Jahr länger hätte niemand durchgehalten.",
+   "was_wurde_aus_ihr": "Vorher bekannt aus „Whiz Kids“. Nach ALF hatte sie Gastrollen, etwa in „Eine schrecklich nette Familie“, „Verrückt nach dir“ und „Eine starke Familie“ (Step by Step). 1993 heiratete sie Scott Hopper, den Bühnenmanager von ALF; die beiden haben zwei Kinder. Laut Wikipedia führte sie (Stand 2016) ein Yoga-Studio. Über die Dreharbeiten sagte sie, noch ein Jahr länger hätte niemand durchgehalten.",
    "quellen": ["w_elson", "w_en"]},
   {"name": "Benji Gregory", "rolle": "Brian Tanner, Sohn", "lebensdaten": "26. Mai 1978 – 13. Juni 2024",
    "was_wurde_aus_ihm": "Nach ALF sprach er noch eine Rolle im Zeichentrickfilm „Once Upon a Forest“ (1993) – das war seine letzte. 2003 ging er zur US-Marine (Wetterdienst, Flugzeugträger USS Carl Vinson) und wurde 2005 ehrenhaft aus gesundheitlichen Gründen entlassen. Er starb im Juni 2024 mit 46 Jahren in Arizona; die Gerichtsmedizin stufte den Tod als Unfall ein (große Hitze bei vorgeschädigter Leber).",

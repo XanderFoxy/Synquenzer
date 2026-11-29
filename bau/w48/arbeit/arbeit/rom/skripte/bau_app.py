@@ -23,7 +23,7 @@ import re
 import sys
 import unicodedata
 
-FASSUNG = 1
+FASSUNG = 2
 WURZEL = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATEN = os.path.join(WURZEL, 'daten')
 AUS = os.path.join(DATEN, 'app')
