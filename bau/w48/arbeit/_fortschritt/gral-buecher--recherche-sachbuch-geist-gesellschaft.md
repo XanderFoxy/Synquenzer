@@ -7,3 +7,5 @@ Nächster Schritt: Recherche per WebSearch
 - [x] Recherche großteils fertig (Notizen arbeit/gral/notizen/bgg-recherche.md). Offen nur: Berger Sehen dt. Ausgabe
 - Plan Bausteine: arbeit/gral/notizen/bgg_teil1.py (Philosophie 2, Psychologie, Ökonomie 2), bgg_teil2.py (Geschichte 3, Politik, Soziologie, Religion), bgg_teil3.py (Rechtschreibung, Stil, Rhetorik, Recht, Kunst, Musik), bgg_bau.py (Zusammenbau+Prüfung, nach bd_bau.py)
 Nächster Schritt: bgg_teil1.py schreiben
+- [x] bgg_hilfe.py + bgg_teil1.py (5 Kat.: philosophie-einstieg, philosophie-grundwerke, psychologie, wirtschaft-einstieg, wirtschaft-klassiker) fertig + importierbar
+Nächster Schritt: bgg_teil2.py (geschichte-welt, geschichte-deutschland, antike-rom, politik-staat, soziologie, religionen)
