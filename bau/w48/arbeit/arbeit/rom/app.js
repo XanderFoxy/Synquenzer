@@ -868,7 +868,7 @@
         const box = $('#kk');
         // gesperrt: während die Karte hinausfliegt, zählt kein weiterer Tipp (Doppeltipp auf „Gewusst“ zählt nur einmal)
         let gesperrt = false, ruheBis = 0;
-        const zeige = () => {
+        const zeige = (nachTipp) => {
           gesperrt = false;
           if (!stapel.length) {
             box.innerHTML = `<section class="karte ergebnis rein">${sterneHtml(deckSterne(deck), true)}<h2>Stapel geschafft!</h2>
@@ -888,7 +888,8 @@
               <div class="kk-hinten">${k.hinten}</div></div></div></div>
             <div class="knopf-reihe"><button type="button" class="knopf zweit" data-kk="nochmal" disabled>${ic('drehen')}Nochmal</button>
               <button type="button" class="knopf" data-kk="gewusst" disabled>${ic('haken')}Gewusst</button></div></div>`;
-          ruheBis = performance.now() + AUTO.sperre;   // frische Karte: kurz unempfindlich gegen den zweiten Tipp eines Doppeltipps
+          // frische Karte nach „Gewusst“/„Nochmal“: kurz unempfindlich gegen den zweiten Tipp eines Doppeltipps (beim Öffnen nicht)
+          ruheBis = nachTipp ? performance.now() + 300 : 0;
         };
         const drehen = () => {
           const kk = $('#kkarte');
@@ -912,9 +913,9 @@
             const bue = $('.kk-buehne', box);
             if (bue && !ruhig()) {
               bue.classList.add(was === 'gewusst' ? 'raus-rechts' : 'raus-links');
-              const t = setTimeout(() => { if (ctx.aktiv()) zeige(); }, 200);
+              const t = setTimeout(() => { if (ctx.aktiv()) zeige(true); }, 200);
               ctx.aufraeumen.push(() => clearTimeout(t));
-            } else zeige();
+            } else zeige(true);
             return;
           }
           if (was === 'alle') { alleGewusst = true; stapel = mischen(karten); }

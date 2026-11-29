@@ -14,3 +14,6 @@ Bausteine: /tmp/claude-0/-home-user-Deutsch-Mit-Xander/9f6e2ea9-5438-5564-bb39-6
 - Skripte: charts80-bau/hole_seite.py (lang titel ziel), suche.py (lang query)
 - jahr_11_20.txt: Plätze 11-20 je Jahr (1980: 11-15 drin, Rest folgt)
 - jahr_11_20.txt: 1980-1986 komplett (Top10 der WebSearch stimmt mit Wikipedia überein -> verlässlich). Offen 1987-1989
+- jahr_11_20.txt komplett 1980-1989. 1989: Wikipedia-Top10 fehlte Swing the Mood (Jahr 7) -> korrigiert in baue_basis.py
+- nr1_alle.json (parse_nr1.py): 113 Nr.-1-Zeilen; lieder_basis.json (baue_basis.py): 218 Lieder (112 Nr.1 + 106 nur Top 20)
+- Nächster Schritt: batch-Abruf de-Artikel (Inhalt+langlinks en) -> de_art/, dann en-Artikel -> en_art/; Infobox parsen
