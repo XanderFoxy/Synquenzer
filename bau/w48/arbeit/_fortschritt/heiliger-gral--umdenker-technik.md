@@ -63,3 +63,7 @@ Ziel: arbeit/gral/daten/umdenker-technik.json (art:"umdenker", stand:"Nov 2026",
 - Instant Pot: Prime Day 2016 215.000 Stueck, keine TV-Werbung, Facebook-Gruppe (npr 2017/01/18, cnbc 2018/11/26)
 - GoPro: 2002 gegr., 35mm HERO Sep 2004 Handgelenk, Umsatz 2004 150.000$ (wikipedia GoPro, IEEE hall of fame gopro hero)
 NAECHSTER SCHRITT: restl. Kurzchecks (Find My 2019, E-Scooter DE 2019, Galaxy Ring?), dann JSON schreiben
+- Find My offline 2019, P-224, Finder anonym (support.apple.com/guide/security/sec6cbc80fd0/web, arxiv 2103.02282 TU Darmstadt)
+- E-Scooter DE 2025: 16.496 Unfaelle Personenschaden +38,1%, 38 Tote (destatis PD26_N049_462)
+- Kindle Whispernet gratis Sprint EVDO, kein PC noetig (gizmodo 324310, mobileread Kindle_1)
+- 3DS: 249,99 -> 169,99$ ab 12.08.2011, Iwata-Entschuldigung, Ambassador 20 Gratisspiele (engadget 2011-07-28)
