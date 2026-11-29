@@ -4,10 +4,10 @@
 :root{
   --papier:#f6f1e4; --papier2:#f6f1e4; --karte:#fffdf6; --karte2:#f3ecda;
   --tinte:#1a1a1a; --tinte2:#3b3831; --tinte3:#655f52; --linie:rgba(26,26,26,.22); --linie2:#1a1a1a;
-  --signal:#ffc400; --orange:#ff7a00; --gefahr:#d7261e; --gut:#1e7f4f;
-  --gelb:#ffc400; --gelbbg:#fff2c2; --rot:#d7261e; --rotbg:#fbe4e1; --gruen:#1e7f4f; --gruenbg:#dcefe3;
+  --signal:#ffc400; --orange:#ff7a00; --gefahr:#d7261e; --gut:#1a7346;
+  --gelb:#ffc400; --gelbbg:#fff2c2; --rot:#d7261e; --rotbg:#fbe4e1; --gruen:#1a7346; --gruenbg:#dcefe3;
   --serif:"HelveticaNeue-CondensedBlack","HelveticaNeue-CondensedBold","AvenirNextCondensed-Heavy","Arial Narrow","Roboto Condensed",-apple-system,BlinkMacSystemFont,system-ui,sans-serif;
-  --rad:6px; --hart:3px 3px 0 var(--tinte); --leiste:62px; --c:#1a1a1a; --ct:#ffc400;
+  --rad:6px; --hart:3px 3px 0 var(--tinte); --leiste:66px; --c:#1a1a1a; --ct:#ffc400;
 }
 body{background:var(--papier);background-image:none;padding-bottom:calc(var(--leiste) + env(safe-area-inset-bottom))}
 h1,h2,h3{font-weight:800;letter-spacing:-.2px;font-stretch:condensed}

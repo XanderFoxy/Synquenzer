@@ -83,7 +83,7 @@ function tonSvg(plan) {
   const pY = OBEN; const pH = hoeheRack - (ZH - NH);
   s += `<rect x="${PX}" y="${pY}" width="${PW}" height="${pH}" rx="10" fill="#14171b" stroke="${plan.haupt ? 'var(--xlr)' : '#4a515a'}" ${plan.haupt ? '' : 'stroke-dasharray="4 4"'} stroke-width="2"/>`;
   s += `<svg x="${PX + 10}" y="${pY + 8}" width="48" height="30" viewBox="0 0 64 40" style="color:var(--xlr)">${geraetSymInner('mischpult')}</svg>`;
-  const pn = zeilen(plan.haupt ? plan.haupt.modell : 'Mischpult', 15);
+  const pn = zeilen(plan.haupt ? plan.haupt.modell : 'Mischpult', 12);
   pn.forEach((z, i) => { s += `<text x="${PX + 10}" y="${pY + 54 + i * 12}" class="kt">${esc(z)}</text>`; });
   if (!plan.haupt) s += `<text x="${PX + 10}" y="${pY + 80}" class="kl">nicht im Setup</text>`;
   s += `<circle cx="${PX + PW - 12}" cy="${pY + 12}" r="4" fill="var(--led)" class="puls"/>`;
@@ -143,8 +143,8 @@ function stromSvg(reihen) {
     const y0 = OBEN + pbReihen[0] * ZH; const y1 = OBEN + pbReihen[pbReihen.length - 1] * ZH + NH;
     s += `<rect x="${PX}" y="${y0}" width="${PW}" height="${Math.max(y1 - y0, NH)}" rx="10" fill="#14171b" stroke="var(--strom)" stroke-width="2"/>`;
     s += `<svg x="${PX + 10}" y="${y0 + 6}" width="44" height="28" viewBox="0 0 64 40" style="color:var(--strom)">${geraetSymInner('powerbank')}</svg>`;
-    s += `<text x="${PX + 10}" y="${y0 + 48}" class="kt">Powerbank /</text><text x="${PX + 10}" y="${y0 + 60}" class="kt">USB-C-Ladegerät</text>`;
-    if (y1 - y0 > 90) s += `<text x="${PX + 10}" y="${y0 + 76}" class="kl">ein Ausgang</text><text x="${PX + 10}" y="${y0 + 88}" class="kl">je Gerät</text>`;
+    s += `<text x="${PX + 10}" y="${y0 + 48}" class="kt">Powerbank /</text><text x="${PX + 10}" y="${y0 + 61}" class="kt">Ladegerät</text><text x="${PX + 10}" y="${y0 + 74}" class="kl">USB-C PD</text>`;
+    if (y1 - y0 > 110) s += `<text x="${PX + 10}" y="${y0 + 92}" class="kl">ein Ausgang</text><text x="${PX + 10}" y="${y0 + 105}" class="kl">je Gerät</text>`;
   }
   const acY = OBEN + n * ZH + 12;
   reihen.forEach((r, i) => {

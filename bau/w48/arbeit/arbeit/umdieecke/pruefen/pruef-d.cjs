@@ -11,7 +11,7 @@ const srv = http.createServer((q, a) => { let f = decodeURIComponent(q.url.split
 const U = 'http://127.0.0.1:' + srv.address().port + '/';
 const SEITEN = [['start', '#/', '.heute'], ['kapitel', '#/k/kueche', '.kapkopf'], ['karte', '#/n/kueche/k01', '.schritte'], ['fingerweg', '#/n/experimente/fw01', '.fw-karte'],
   ['vorsicht', '#/n/lieblinge/churros', '.k-kopf'], ['finder', '#/finder', '#ffq'], ['rechner', '#/rechner/k01', '#reerg strong'], ['kombinator', '#/kombinator', '#kbchips .chip'],
-  ['suche', '#/suche', '#suchfeld'], ['merk', '#/merk', '.seite'], ['not', '#/k/not', '.erz'], ['cookies', '#/k/cookies', '.kapkopf']];
+  ['suche', '#/suche', '#suchfeld'], ['merk', '#/merk', '.seite'], ['not', '#/k/not', '.erz'], ['cookies', '#/k/cookies', '.kapkopf'], ['experimente', '#/k/experimente', '.kapkopf']];
 const nurFehler = process.argv.includes('--kurz');
 (async () => {
   const b = await chromium.launch(); let ok = true; const bericht = [];
@@ -91,7 +91,7 @@ const nurFehler = process.argv.includes('--kurz');
     for (const h of ['#/k/kueche', '#/n/kueche/k01', '#/finder', '#/rechner/k01']) { await p.evaluate(x => { location.hash = x; }, h); await p.waitForTimeout(700); }
     await ctx.setOffline(true);
     const o = [];
-    await p.reload(); try { await p.waitForSelector('.heute', { timeout: 5000 }); o.push('Start ok'); } catch (e) { o.push('FEHL Start offline'); }
+    await p.evaluate(() => { location.hash = '#/'; }); await p.reload(); try { await p.waitForSelector('.heute', { timeout: 5000 }); o.push('Start ok'); } catch (e) { o.push('FEHL Start offline'); }
     for (const [h, sel] of [['#/n/kueche/k01', '.schritte'], ['#/finder', '#ffq'], ['#/rechner/k01', '#reerg strong'], ['#/k/zweck', '.fehler, .kapkopf'], ['#/kombinator', '.fehler, #kbchips'], ['#/suche', '#suchfeld']]) {
       await p.evaluate(x => { location.hash = x; }, h);
       try { await p.waitForSelector(sel, { timeout: 5000 }); const t = await p.evaluate(() => document.querySelector('main').textContent.trim().slice(0, 60)); o.push(h + ' ok (' + t.replace(/\s+/g, ' ') + ')'); }

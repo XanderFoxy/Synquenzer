@@ -6,7 +6,7 @@ import * as speicher from './speicher.js';
 export const VERSION = '1.0.0';
 
 // ---------- Zustand ----------
-export const Z = { ids: [], gem: {}, box: null, tab: 'setup', w: {}, aus: {}, stunden: 3, handy: false, einkauf: '', eigen: {}, ruhig: false, haupt: null, bf: {} };
+export const Z = { ids: [], gem: {}, box: null, tab: 'setup', w: {}, aus: {}, stunden: 3, handy: false, einkauf: '', eigen: {}, ruhig: false, haupt: null, bf: {}, vorher: null };
 const $ = (s, el = document) => el.querySelector(s);
 export const esc = (t) => String(t ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 export { IC, L };
@@ -256,6 +256,8 @@ export function zeigeSetup() {
   el.innerHTML = `
     <h2>Mein Setup</h2>
     <p class="unter">Geräte wählen – sofort siehst du Kabel, Polarität und Warnungen.</p>
+    ${Z.vorher ? `<div class="warn info" id="vorher">${IC.info}<div>Dieses Setup kommt aus einem Link. Dein vorheriges Setup (${Z.vorher.ids.length} ${Z.vorher.ids.length === 1 ? 'Gerät' : 'Geräte'}) ist noch gemerkt.
+      <div class="knopfreihe"><button type="button" class="btn klein" data-aktion="vorher-zurueck">Mein Setup zurückholen</button><button type="button" class="btn klein rand" data-aktion="vorher-weg">Dieses behalten</button></div></div></div>` : ''}
     <div class="karte case">
       <div class="suchfeld">${IC.such}<input class="feld" id="suche" type="search" inputmode="search" autocomplete="off" enterkeyhint="search" placeholder="Gerät suchen, z. B. Mischpult oder Modellname" value="${esc(suchText)}" aria-label="Gerät suchen"></div>
       <div id="treffer-platz">${trefferHtml()}</div>
@@ -360,6 +362,10 @@ async function klick(e) {
       Z.ids = ['rodecaster-pro-2', 'tc-helicon-perform-vk', 'korg-microkorg-2002', 'kodamo-essencefm'].filter((x) => BYID[x]);
       geaendert(); zeigeSetup(); toast('Beispiel geladen – frei änderbar'); break;
     case 'polcheck': polCheck(id); break;
+    case 'vorher-zurueck':
+      if (Z.vorher) { Z.ids = Z.vorher.ids.filter((x) => BYID[x]); Z.gem = Z.vorher.gem || {}; Z.box = Z.vorher.box || null; Z.vorher = null; geaendert(); zeigeSetup(); toast('Dein Setup ist zurück'); }
+      break;
+    case 'vorher-weg': Z.vorher = null; merken(); zeigeSetup(); break;
     case 'gemessen':
       if (t.dataset.w) Z.gem[id] = t.dataset.w; else delete Z.gem[id];
       geaendert(); polCheck(id); if (Z.tab === 'setup') zeigeSetup(); else zeigeBereich(Z.tab, { scroll: false });
@@ -399,6 +405,8 @@ function ausHash(meldung) {
   if (!s.gefunden) return false;
   const bekannt = s.ids.filter((id) => BYID[id]);
   const fremd = s.ids.length - bekannt.length;
+  // Eigenes Setup nicht stillschweigend verlieren, wenn ein fremder Link geöffnet wird
+  if (Z.ids.length && Z.ids.join() !== bekannt.join()) Z.vorher = { ids: Z.ids.slice(), gem: { ...Z.gem }, box: Z.box };
   Z.ids = bekannt; Z.gem = Object.fromEntries(Object.entries(s.gem).filter(([id]) => BYID[id])); Z.box = s.box;
   merken();
   if (meldung) toast(`Setup aus dem Link: ${bekannt.length} ${bekannt.length === 1 ? 'Gerät' : 'Geräte'}${fremd ? `, ${fremd} unbekannt` : ''}`);

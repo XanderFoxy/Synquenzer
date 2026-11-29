@@ -121,10 +121,10 @@ E1 = {
 'buecher-sachbuch-bestseller': {
   'begruendung': 'Geschichte, Literatur, Kunst, Musik und Philosophie in einem Band – genau das „alles, was man wissen muss“ für Menschen, die nur ein Buch für die Allgemeinbildung lesen wollen.',
   'hersteller_foto_link': None,
-  'guenstigste_quelle': {'wo': 'Buchhandel (Goldmann-Taschenbuch; Buchpreisbindung)', 'preis_ca_eur': 14,
-      'stand': 'Gral-Daten Nov 2026, Schätzung', 'link': 'https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Bildung%20Alles%20was%20man%20wissen%20muss'},
+  'guenstigste_quelle': {'wo': 'Buchhandel (Goldmann-Taschenbuch; Buchpreisbindung)', 'preis_ca_eur': 16,
+      'stand': 'Verlagsseite penguin.de: Taschenbuch 16,00 € (geprüft Nov 2026)', 'link': 'https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Bildung%20Alles%20was%20man%20wissen%20muss'},
   'spar_umweg': {'text': 'Wegen der sehr hohen Auflage gibt es das Buch gebraucht in großer Zahl; in Bibliotheken fast immer vorhanden.',
-      'ersparnis': 'gebraucht oft ab ca. 3–5 € statt ca. 14 € (rund 65–80 %)',
+      'ersparnis': 'gebraucht oft ab ca. 3–5 € statt 16 € (rund 70–80 %)',
       'quelle': 'https://www.booklooker.de/B%C3%BCcher/Angebote/titel=Bildung%20Alles%20was%20man%20wissen%20muss', 'belegt': 'nein – Schätzung aus den Gral-Daten'},
   'wie_es_dazu_kam': 'Dietrich Schwanitz, Professor für Anglistik in Hamburg und Autor des Romans „Der Campus“, schrieb das Buch als lockeren Gang durch die europäische Kultur. Es erschien 1999 und stand im Jahr 2000 auf Platz 1 der Spiegel-Bestsellerliste. Es wurde zum Symbol der Bildungsdebatte jener Jahre – auch weil es die Naturwissenschaften bewusst ausklammerte, was eine eigene Gegen-Veröffentlichung auslöste.',
   'aehnliche_konzepte': [

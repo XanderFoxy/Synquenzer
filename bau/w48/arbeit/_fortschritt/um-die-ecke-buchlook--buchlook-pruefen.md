@@ -9,3 +9,6 @@ Arbeitsordner: scratchpad/arbeit/umdieecke/ (App: app/, Bau: bau-app/bau-c.py, B
 - [x] Keine Marken/Buchtitel in UI-Dateien (nur paypal-Link im Fuß, vorher schon da, Test verlangt ihn)
 - Auffällig: --leiste 62px, Leiste ist aber ~65px hoch (prüfen); SW registriert nur bei https (Offline-Test: manuell registrieren)
 - [ ] Eigene Prüfung pruefen/pruef-d.cjs (Tippflächen breit, Kontrast, Verdeckung unten, Offline, Leiste auf allen Seiten)
+- [x] pruef-d.cjs Lauf 1 (Log pruefen/pruef-d-1.log): Befund Kontrast Grün „geprüft“/„Sichere Alternative“ 4,16 < 4,5 → bau-app/c/stil-c.css --gut/--gruen #1e7f4f → #1a7346 (4,88). Tippflächen ok (nur 1 Fließtext-Link), Leiste überall im Bild, Fuß nicht verdeckt. Offline: Startfehler war Testfehler (Reload auf #/rechner) → Test korrigiert.
+- [x] --leiste 62px → 66px (Leiste ist 65 px hoch)
+- [ ] Neu bauen (python3 bau-app/bau-c.py) + alle Tests
