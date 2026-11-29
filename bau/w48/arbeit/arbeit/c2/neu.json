@@ -2,6 +2,14 @@
   "hinweis": "Bei jedem Update oben eine neue Version eintragen (punkte: id, bereich, titel, text). Wird in „Wünsche“ angezeigt und kann dort bewertet werden.",
   "versionen": [
     {
+      "version": "0.7.0",
+      "datum": "2026-11-29",
+      "punkte": [
+        { "id": "v070-weiter", "bereich": "allgemein", "titel": "Von selbst weiter", "text": "Nach einer Antwort geht es allein zur nächsten Übung – richtig nach gut einer Sekunde, daneben etwas später, damit die Erklärung Zeit hat. Der Balken im Weiter-Knopf zeigt die Zeit. Einmal irgendwo tippen hält an." },
+        { "id": "v070-pause", "bereich": "allgemein", "titel": "Unterbrechung ohne Verlust", "text": "Kommt eine Mitteilung, ein Anruf oder wechselst du kurz die App, bleibt die Quiz-Zeit stehen und läuft beim Zurückkommen an derselben Stelle weiter. Eine laufende Sprech-Aufnahme wird sauber beendet und bleibt zum Anhören." }
+      ]
+    },
+    {
       "version": "0.6.0",
       "datum": "2026-11-17",
       "punkte": [

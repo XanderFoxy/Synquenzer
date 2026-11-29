@@ -89,7 +89,9 @@ function aufnahme(view) {
   addEventListener('fs-weg', () => { document.removeEventListener('visibilitychange', sicht); removeEventListener('pagehide', unterbrich); try { if (rec?.state === 'recording') rec.stop(); strom?.getTracks().forEach((t) => t.stop()); } catch { /* egal */ } }, { once: true });   // Mikrofon aus beim Verlassen
   k.addEventListener('click', async () => {
     if (rec && rec.state === 'recording') { rec.stop(); return; }
-    try { strom = await navigator.mediaDevices.getUserMedia({ audio: true }); } catch { st.textContent = 'Kein Zugriff auf das Mikrofon. Erlaube es in den Einstellungen.'; return; }
+    if (k.dataset.holt) return; k.dataset.holt = '1';   // doppeltes Tippen startet nicht zwei Aufnahmen
+    try { strom = await navigator.mediaDevices.getUserMedia({ audio: true }); } catch { st.textContent = 'Kein Zugriff auf das Mikrofon. Erlaube es in den Einstellungen.'; return; } finally { delete k.dataset.holt; }
+    if (!k.isConnected) { strom.getTracks().forEach((t) => t.stop()); return; }   // inzwischen weggetippt: Mikrofon gleich wieder aus
     stuecke = []; unterbrochen = false; const r = new MediaRecorder(strom), str = strom; rec = r; t0 = Date.now();
     for (const t of str.getAudioTracks()) { t.addEventListener('ended', unterbrich); t.addEventListener('mute', unterbrich); }
     r.ondataavailable = (e) => { if (e.data.size) stuecke.push(e.data); };

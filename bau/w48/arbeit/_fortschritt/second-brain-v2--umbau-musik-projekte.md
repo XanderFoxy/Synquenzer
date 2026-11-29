@@ -4,3 +4,4 @@ Auftrag: 20-bereiche/musik/* (7 + _moc) und 20-bereiche/apps/* (25 Dateien, _moc
 Erledigt: alle 32 Quelldateien gelesen (musik/7, projekte/25). Noch nichts geschrieben.
 Vorgehen: Python-Skript $S/_fortschritt/sb2-musik-apps-bau.py kopiert Text wortgleich, setzt Frontmatter, "Teil von", Links (relativ), Kurzlinks klickbar, "## Verwandt".
 Nächster Schritt: Skript schreiben und ausführen, dann _moc.md für musik und apps.
+- 04:3x Entscheidungen: Text wortgleich; H1 ohne "(Stand …)" (Stand-Zeile darunter); Kurzlinks in Backticks -> [x.pages.dev](https://x.pages.dev), falsche alte Namen (atem/bildwerk/feinschliff/the-wall/uebersicht.pages.dev) bleiben Code; CLAUDE.md/SPIELSYSTEM.md/PFLEGE.md (App-Repos) bleiben Code; quellen = Zeitstempel, die als Überschrift in _quellen existieren; summary enthält Ziel; mocs von Hand (lange Zeilen, <=80).
