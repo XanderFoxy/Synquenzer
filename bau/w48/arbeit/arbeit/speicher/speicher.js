@@ -345,7 +345,7 @@
     if (!ST || !LS || ST.setItem !== ORIG.set) return;
     ST.setItem = function (k, v) {
       var f = null; try { ORIG.set.call(this, k, v); } catch (e) { f = e; } // Gerät voll? Die Cloud bekommt es trotzdem.
-      if (this === LS && spiegelt(k = String(k))) speichere(k, String(v)).catch(noop);
+      if (this === LS && spiegelt(k = String(k))) speichere(k, String(v)).catch(function (e) { sende('fehler', { name: k, text: e.message, fehler: e.fehler }); });
       if (f) throw f;
     };
     ST.removeItem = function (k) { var war = this === LS && spiegelt(k = String(k)) && ORIG.get.call(this, k) !== null; ORIG.rem.call(this, k); if (war) loesche(k).catch(noop); };

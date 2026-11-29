@@ -63,3 +63,15 @@ Andere Apps genauso, mit ihrer `id` (`mischpult`, `wall`, `mv`, `atem`, `foto`, 
 Sehr kurz, ohne Fachwörter, keine Markennamen, keine Namen, keine persönlichen Daten, keine Emojis.
 Die Seite ist öffentlich. Eine Wortliste außerhalb dieses Ordners kann mitgeprüft werden:
 `python3 einbetten.py --verboten /pfad/ausserhalb/liste.txt`
+
+## Speicher-Code (Cloud-Speicher, seit 29.11.2026 im Bau)
+
+- **Wolke oben** (vor Hell/Dunkel) → Blatt `#speicher`: Code erzeugen oder eingeben, Code groß mit „Kopieren“, „Alle Apps
+  gesichert?“ (eine Anfrage `liste` an den Speicher), Abmelden auf diesem Gerät. Punkt an der Wolke: grün = alle gesichert,
+  gelb = einige fehlen, lila = eingerichtet, aber noch keine App angeschlossen.
+- **Zeile „Speicher einrichten“** erscheint nur ohne Code und nur, wenn mindestens eine App angeschlossen ist.
+- **App anschließen:** in `APPS` beim Eintrag `sync: '<Name im Speicher>'` ergänzen (z. B. `sync: 'weltkueche'`). Nur dann
+  hängen Kachel, Öffnen-Knopf und Enter in der Suche `#sync=CODE` an den Link. Erst setzen, wenn die App den Baustein
+  `speicher.min.js` wirklich hat (sonst bliebe der Code in ihrer Adresszeile). „Kopieren“ gibt nie den Code mit.
+- Der Code liegt im localStorage als `speicher-code` (derselbe Schlüssel wie im Baustein der Apps).
+- Quelle des Bereichs: `arbeit/speicher/bau/` (sp-stil.css, sp-block.js, uebersicht_einbauen.py), Anleitung `arbeit/speicher/EINBAU.md`.

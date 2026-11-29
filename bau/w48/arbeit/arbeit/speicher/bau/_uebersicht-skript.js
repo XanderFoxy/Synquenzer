@@ -494,7 +494,8 @@ if (/(^|&)sync=/.test(location.hash.slice(1))) {
 }
 function linkVon(a) {
   if (!a.sync || !spCode || a.extern) return a.link;
-  return a.link + (a.link.includes('#') ? '&' : '#') + 'sync=' + spCode;
+  const l = /^https?:\/\/[^/#?]+$/.test(a.link) ? a.link + '/' : a.link; // „https://x.pages.dev“ → „…/“ vor dem #
+  return l + (l.includes('#') ? '&' : '#') + 'sync=' + spCode;
 }
 async function spRufe(b) {
   const ab = new AbortController(), t = setTimeout(() => ab.abort(), 20000);
@@ -535,7 +536,7 @@ function spPruefe() {
   return spLaeuft;
 }
 const spGesichert = () => (spStand && spStand.je ? SYNC.filter(a => spStand.je[a.sync]) : []);
-const spGroesse = n => (n < 1024 ? `${n} B` : n < 1048576 ? `${Math.max(1, Math.round(n / 1024))} KB` : `${(n / 1048576).toLocaleString('de-DE', { maximumFractionDigits: 1 })} MB`);
+const spGroesse = n => (n < 1000 ? `${n} B` : n < 1e6 ? `${Math.round(n / 1000)} KB` : `${(n / 1e6).toLocaleString('de-DE', { maximumFractionDigits: n < 1e8 ? 1 : 0 })} MB`); // wie der Server: 1 MB = 1.000.000 Byte
 function spWann(ms) {
   const d = new Date(ms), h = new Date(), tag = x => Date.UTC(x.getFullYear(), x.getMonth(), x.getDate());
   const t = Math.round((tag(h) - tag(d)) / TAG), uhr = d.toLocaleTimeString('de-DE', { hour: '2-digit', minute: '2-digit' });
@@ -590,7 +591,7 @@ function spMitCode(s) {
   const st = spStand || {}, je = st.je || {};
   const zeile = a => {
     const x = je[a.sync];
-    const tx = x ? `gesichert · ${spGroesse(x.groesse)} · ${spWann(x.zuletzt)}` : st.je ? 'noch nichts in der Cloud – einmal öffnen' : '…';
+    const tx = x ? `gesichert · ${spGroesse(x.groesse)} · ${spWann(x.zuletzt)}` : st.je ? 'noch nichts in der Cloud – einmal öffnen' : st.fehler ? 'gerade nicht prüfbar' : 'wird geprüft …';
     return `<li style="${farbStil(a)}"><a class="sp-app" href="${esc(linkVon(a))}">${mini(a)}<span class="sp-app-tx"><b>${esc(a.name)}</b><small>${esc(tx)}</small></span>${st.je ? `<span class="sp-marke ${x ? 'ok' : 'fehlt'}" aria-hidden="true">${svg(x ? S.haken : S.pfeil)}</span>` : ''}</a></li>`;
   };
   const fremd = st.je ? Object.keys(je).filter(n => !SYNC.some(a => a.sync === n)) : [];
@@ -650,7 +651,11 @@ bInhalt.addEventListener('submit', async e => {
 });
 // Anderer Tab hat den Code geändert
 addEventListener('storage', e => { if (e.key === SP_K) { spCode = spNorm(e.newValue); spStand = null; spNeuZeichnen(); if (spCode) spPruefe(); } });
-$('#sp-knopf').addEventListener('click', () => { geh('speicher'); if (spCode && !spLaeuft && (!spStand || spStand.fehler || Date.now() - (spStand.zeit || 0) > 60000)) spPruefe(); });
+// Beim Öffnen des Blatts und bei der Rückkehr aus einer App (Zurück-Geste, App-Wechsel) frisch nachsehen
+const spAlt = ms => spCode && !spLaeuft && (!spStand || spStand.fehler || Date.now() - (spStand.zeit || 0) > ms);
+$('#sp-knopf').addEventListener('click', () => { geh('speicher'); if (spAlt(5000)) spPruefe(); });
+addEventListener('pageshow', e => { if (e.persisted && spAlt(0)) spPruefe(); });
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && spAlt(15000)) spPruefe(); });
 spKnopf();
 if (spCode) spaeterSp(() => spPruefe());
 

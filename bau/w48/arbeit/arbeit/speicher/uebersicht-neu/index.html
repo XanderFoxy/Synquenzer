@@ -1026,7 +1026,7 @@ function spMitCode(s) {
   const st = spStand || {}, je = st.je || {};
   const zeile = a => {
     const x = je[a.sync];
-    const tx = x ? `gesichert · ${spGroesse(x.groesse)} · ${spWann(x.zuletzt)}` : st.je ? 'noch nichts in der Cloud – einmal öffnen' : '…';
+    const tx = x ? `gesichert · ${spGroesse(x.groesse)} · ${spWann(x.zuletzt)}` : st.je ? 'noch nichts in der Cloud – einmal öffnen' : st.fehler ? 'gerade nicht prüfbar' : 'wird geprüft …';
     return `<li style="${farbStil(a)}"><a class="sp-app" href="${esc(linkVon(a))}">${mini(a)}<span class="sp-app-tx"><b>${esc(a.name)}</b><small>${esc(tx)}</small></span>${st.je ? `<span class="sp-marke ${x ? 'ok' : 'fehlt'}" aria-hidden="true">${svg(x ? S.haken : S.pfeil)}</span>` : ''}</a></li>`;
   };
   const fremd = st.je ? Object.keys(je).filter(n => !SYNC.some(a => a.sync === n)) : [];

@@ -83,6 +83,7 @@
     const d = await r.json();
     S.index = d;
     S.kontName = Object.fromEntries(d.kontinente.map((k) => [k.id, k.name]));
+    d.laender.forEach((l, i) => { l.idx = i; });   // Länder kommen schon alphabetisch – die Suche sortiert danach ohne localeCompare
     for (const l of d.laender) {
       l.lf = falten(l.l); S.byIso[l.i] = l;
       l.g.forEach((g, i) => {
@@ -234,7 +235,8 @@
 
   function zeile(g, zusatz = '', kl = 'merk-zeile', beinote = '') {
     const [t, u] = teile(g.n);
-    const unter = [g.land.l, u || (falten(g.o) !== falten(t) ? g.o : ''), beinote ? `auch „${beinote}“` : ''].filter(Boolean).join(' · ');
+    if (g.ou == null) g.ou = u || (falten(g.o) !== falten(t) ? g.o : '');   // einmal rechnen, nicht bei jedem Tastendruck
+    const unter = [g.land.l, g.ou, beinote ? `auch „${beinote}“` : ''].filter(Boolean).join(' · ');
     return `<li class="${zusatz ? kl : ''}"><a class="zeile" href="#/g/${esc(g.id)}" data-k="${g.land.k}">${symbol(g.y, 'klein')}<span class="zeile-text"><b>${esc(t)}</b><small>${esc(unter)}${g.w ? ' · weltberühmt' : ''}</small></span><svg aria-hidden="true"><use href="#i-weiter"/></svg></a>${zusatz}</li>`;
   }
 
@@ -259,14 +261,14 @@
       const p = bewerte(g);
       if (p) (passt(g) ? drin : draussen).push([p, g]);
     }
-    drin.sort((a, b) => b[0] - a[0] || a[1].land.lf.localeCompare(b[1].land.lf) || a[1].nr - b[1].nr);
+    drin.sort((a, b) => b[0] - a[0] || a[1].land.idx - b[1].land.idx || a[1].nr - b[1].nr);
     // Traf nur eine Beinote, steht sie in der Zeile (sonst wüsste man nicht, warum „Dumplings“ Jiaozi findet)
     const notiz = (g) => { if (woerter.every((w) => g.tf.includes(w) || g.land.lf.includes(w))) return ''; const b = g.bf.find(([, f]) => woerter.some((w) => f.includes(w))); return b ? b[0] : ''; };
     const z = ([, g]) => zeile(g, herz(g, 'herz zeile-herz'), 'mit-herz', notiz(g));
     const wo = [S.welt ? 'weltberühmt' : '', S.filter !== 'alle' ? `in ${esc(S.kontName[S.filter])}` : ''].filter(Boolean).join(', ');
     let h = `<p class="treffer-info">${drin.length ? `${drin.length} Treffer` : 'Nichts gefunden'}${wo ? ` ${wo}` : ''}</p>`;
     // Erst die ersten Zeilen (mehr als ein Bildschirm), den Rest gleich danach in kleinen Stücken – so stockt das Tippen nicht
-    if (drin.length) { h += `<ul class="zeilen">${drin.slice(0, 24).map(z).join('')}</ul>`; S.suchRest = drin.slice(24, 120).map(z); }
+    if (drin.length) { h += `<ul class="zeilen">${drin.slice(0, 24).map(z).join('')}</ul>`; S.suchRest = drin.slice(24, 120); S.suchZeile = z; }
     if (S.welt && draussen.length) {
       h += `<div class="leer"><p>${draussen.length} weitere Treffer, die nicht als weltberühmt markiert sind.</p><button type="button" class="knopf zweit" data-welt-aus>Alle Gerichte durchsuchen</button></div>`;
     } else if (S.filter !== 'alle' && draussen.length) {
@@ -285,7 +287,7 @@
     box.innerHTML = q ? suchErgebnis(q) : uebersicht();
     const stueck = () => {
       const ul = $('.zeilen', box); if (!ul || !S.suchRest.length) return;
-      ul.insertAdjacentHTML('beforeend', S.suchRest.splice(0, 24).join(''));
+      ul.insertAdjacentHTML('beforeend', S.suchRest.splice(0, 24).map(S.suchZeile).join(''));
       if (S.suchRest.length) restTakt = setTimeout(stueck, 40);
     };
     if (S.suchRest.length) restTakt = setTimeout(stueck, 40);
