@@ -119,7 +119,7 @@ def saetze(text):
             continue
         wort = re.search(r'([\wÄÖÜäöüß]+)$', t[start:i])
         w = wort.group(1) if wort else ''
-        if ch == '.' and (w.isdigit() or (len(w) == 1 and w.isalpha()) or w.lower() in ABKUERZUNGEN):
+        if ch == '.' and ((w.isdigit() and len(w) <= 2) or (len(w) == 1 and w.isalpha()) or w.lower() in ABKUERZUNGEN):
             continue
         out.append(t[start:i + 1].strip())
         start = i + 1
@@ -127,7 +127,7 @@ def saetze(text):
         out.append(t[start:].strip())
     return out
 
-def kurz_text(text, ziel=300, hart=380):
+def kurz_text(text, ziel=280, hart=340):
     """Ganze Sätze bis etwa `ziel` Zeichen (mindestens ein Satz); nur ein überlanger Einzelsatz wird hart gekürzt."""
     t = re.sub(r'\s+', ' ', (text or '').strip())
     if len(t) <= hart:

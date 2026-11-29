@@ -37,3 +37,7 @@ Arbeitsordner: arbeit/koran/. Prüf-Bausteine: arbeit/koran-pruef-bausteine/ (Sk
   Seite 604, Sprungfeld neu, Netz 12/12 + Rückweg, Start/Offline). Zusätzlich gefixt: .ref-knopf 44, Tipp-Rand legende-knopf/nz-link/lg-kat a,
   Über: Sprung-Beispiele DE + AR (الانتقال). Test-Wackler 3:141 war nur Timing (p4_debug3.cjs: gleich).
 ## Nächster Schritt: Fotos 926x428 ansehen (Schiene rechts), Leistungszahlen gz, Privatsphäre-grep, FASSUNG 1.3.1, alle 3 Tests, Bericht
+## Sitzung 2 (nach Neustart) 
+- Geprüft: sw.js-Prüfsummen == aktuelle app.js/stil.css/index.html/orient.js (bau.py lief nach letzten Fixes). Foto 926x428 arabisch: Schiene rechts ok.
+- Lizenz: u/*.json haben q-Hinweis, Über DE+AR nennen Tanzil+OFL, lizenz-tanzil.txt == Original. LÜCKE: s/*.json (einfacher Tanzil-Text) ohne Hinweis -> Fix: 'q' in bau.py (s-Dateien ändern sich in 1.3 ohnehin).
+## Nächster Schritt: q-Fix s-Dateien, Privatsphäre religion/notiz, gz-Zahlen, FASSUNG 1.3.1, bau.py, Tests

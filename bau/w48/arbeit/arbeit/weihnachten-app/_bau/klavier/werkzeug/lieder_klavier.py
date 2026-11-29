@@ -200,6 +200,6 @@ L(id='stille-nacht-original', titel='Stille Nacht – Originalmelodie, zweistimm
   ly2="fis8. g16 fis8 d4 r8 fis8. g16 fis8 d4 r8 g8. fis16 g8 e4 r8 fis8. e16 fis8 fis4 r8 g4 g8 h8. a16 g8 "
       "fis8. g16 fis8 d4 r8 g4 g8 h8. a16 g8 fis8. g16 fis8 d4 r8 e8. e16 e8 g8. fis16 e8 fis4. a4 r8 "
       "fis8. fis16 d8 fis8. e16 cis8 d4.~ d4 r8",
-  text='Stil -- _ le Nacht! Hei -- li -- ge Nacht! Al -- _ les schläft; ein -- _ sam wacht nur das trau -- te hei -- li -- ge Paar. '
-       'Hol -- der Knab im lo -- cki -- gen Haar, schlaf in himm -- li -- scher Ruh! _ Schlaf _ in himm -- li -- scher Ruh!',
+  text='Stil -- _ le Nacht! Hei -- li -- ge Nacht! Al -- _ les schläft; ein -- _ sam wacht nur das trau -- _ te hei -- li -- ge Paar. '
+       'Hol -- der Knab _ im lo -- ckig -- ten Haar, schla -- fe in himm -- li -- scher Ruh! _ Schla -- fe in himm -- li -- scher Ruh!',
   akkorde='D | D | A7 | D | G | D | G | D | A7 | D | D:6 A7:6 | D')

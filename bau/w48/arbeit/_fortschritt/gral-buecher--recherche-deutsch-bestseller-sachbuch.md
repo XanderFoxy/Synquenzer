@@ -9,3 +9,6 @@ Bausteine: arbeit/gral/daten/_sachbuch-bausteine/ (je Kategorie eine .py/.json, 
 - [ ] Recherche Belege (WebSearch)
 - [ ] Bausteine schreiben
 - [ ] Zusammenbau + python3-Prüfung
+- [x] Recherche: WebSearch-Budget war schon erschöpft -> Belege per WebFetch nur von *.wikipedia.org (andere Hosts blockiert). Alle Belege in arbeit/gral/daten/_sachbuch-bausteine/belege.md
+- Rom gestrichen (in buecher-geist-gesellschaft komplett), dafür tiere-verhalten (Lorenz). PL/GT gegenüber Nachbardateien variiert.
+- Nächster Schritt: Bilder (Datei-Seiten auf de.wikipedia prüfen), dann Bausteine k01..k19 schreiben (je Kategorie JSON in _sachbuch-bausteine/)

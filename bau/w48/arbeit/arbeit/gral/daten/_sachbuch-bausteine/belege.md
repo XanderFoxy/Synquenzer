@@ -30,3 +30,10 @@
 - Klemperer LTI (de.wikipedia): 1947 Aufbau Berlin; Reclam Leipzig 1966 (RUB 278); 2010 Ausg. hg. Elke Fröhlich; 36 Kapitel; Sprache des NS durch ständige Wiederholung
 - Watzlawick Anleitung zum Unglücklichsein (de.wikipedia): 1983 Piper; >1 Mio in D; Parodie auf Ratgeber; Motto "Unglücklich sein kann jeder; sich unglücklich machen aber will gelernt sein." (kurzes Zitat ok); engl. The Situation Is Hopeless, but Not Serious
 - Riemann Grundformen der Angst (de.wikipedia): 1961 Ernst Reinhardt; >1 Mio bis 2026; 48. Aufl. 2026 (Artikel uneinheitlich); 4 Typen schizoid, depressiv, zwanghaft, hysterisch
+- Lorenz (de.wikipedia): Er redete mit dem Vieh... 1949; dtv 1998 (Bd. 20225); Royal Institution 2006 Shortlist bestes Wissenschaftsbuch aller Zeiten (Sieger Levi); Nobel 1973 mit Frisch & Tinbergen; NSDAP-Antrag 28.6.1938, aufgenommen rückwirkend 1.5.1938
+- Renz-Polster (de.wikipedia): Kinder verstehen. Born to be wild, 2009 Kösel, "Bestseller"; Kinderarzt, Wissenschaftler
+- Gigerenzer (de.wikipedia): Das Einmaleins der Skepsis 2002 Berlin Verlag, Piper TB 2015, bdw Wissenschaftsbuch 2002; Bauchentscheidungen 2007 Bertelsmann (bdw 2007); Risiko 2013 Bertelsmann; Klick 2021; MPI Bildungsforschung (Dir. bis 2017), Harding-Zentrum für Risikokompetenz (Uni Potsdam seit 2020)
+- Büscher (de.wikipedia Wolfgang_Büscher_(Journalist)): Berlin – Moskau. Eine Reise zu Fuß, 2003 Rowohlt (9. Aufl. 2012); Johann-Gottfried-Seume-Literaturpreis 2003
+- Kandel (de.wikipedia): In Search of Memory, Norton 2006; dt. Auf der Suche nach dem Gedächtnis. Die Entstehung einer neuen Wissenschaft des Geistes, Pantheon 4. Aufl. 2013 (ISBN 978-3-570-55039-7), Hainer Kober; Nobel 2000 mit Carlsson, Greengard; Bild Eric_Kandel_01.JPG
+- Tenhagen (de.wikipedia): Das Finanztip-Buch. Wie Sie mit wenig Aufwand viel Geld sparen, 2017 Berlin; Chefredakteur/GF Finanztip seit 10/2014
+- Frie (de.wikipedia): Ein Hof und elf Geschwister, 2023 C.H.Beck (ISBN 978-3-406-79717-0); Deutscher Sachbuchpreis 2023; Friedrich-Schiedel-Literaturpreis 2025

@@ -32,3 +32,6 @@ Bausteine: /tmp/claude-0/-home-user-Deutsch-Mit-Xander/9f6e2ea9-5438-5564-bb39-6
 - hand.json: 8 Handeinträge aus Artikeltexten (Kincade, Gaucho Mexicano, Zug nach Nirgendwo, Kleiner Prinz, Bianca, Rudern, Miezekatze, Herzlichst); disko.py: Doppeltitel in umgekehrter Reihenfolge
 - pruefe.py (Strukturprüfung) geschrieben; Ausgabe 476 Lieder, 464 geprüft; Fehler behoben (&nbsp;)
 - 05:1x Neustart/Fortsetzung: pruefe.py erneut -> 476 Lieder, 0 Fehler, 464 geprüft / 12 aus_wissen. Nächster Schritt: Stichproben (Inhalt), dann Bericht
+- baue_json.py: Autor-Satz eingedeutscht ("and"->"und", (music)->(Musik) usw., "*"-Listenzeichen weg); neu gebaut, 0 Fehler. Sicherung alter Ausgabe: bau/ausgabe_vorher.json
+- Lücke gefunden: 52 US-Einträge ohne Hot-100-Höchstplatz (Charttabelle im Artikel nicht parsbar). Plan: listen/us_nr1_titel.txt (Hot-100-Nr.-1-Listen 1960-79) -> art/us_nr1.json -> us_nr1.py ergänzt platz=1 + Wochen
+- Auch prüfen: A Fifth of Beethoven (Album falsch = SNF-Soundtrack), Satisfaction ohne Album (US: Out of Our Heads)

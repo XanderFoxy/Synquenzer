@@ -5,6 +5,7 @@ import json, os, sys, shutil, hashlib, subprocess, re, html
 HIER = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HIER)
 from normalisiere import normalisiere
+from fs_hilfe import wusstest_aufbereiten
 
 KERN_VERSION = '1.0'
 
@@ -32,6 +33,7 @@ def baue(F, thema, alle_themen):
     norm, fehlt = normalisiere(F, thema)
     if fehlt:
         raise SystemExit('%s: %d Texte gingen verloren, z. B. %s' % (thema, len(fehlt), fehlt[:3]))
+    wusstest_aufbereiten(norm)  # jede Wusstest-du-Karte: Überschrift + ganzer Text + Quelle (29.11.)
     out = os.path.join(F, thema)
     if os.path.isdir(out):
         shutil.rmtree(out)
@@ -73,7 +75,7 @@ def baue(F, thema, alle_themen):
     start = {'id': thema, 'titel': norm['titel'], 'untertitel': norm['untertitel'], 'stand': norm['stand'], 'hinweis': norm['hinweis'],
              'anzahl': gesamt, 'bereiche': bereiche_meta, 'kacheln': kacheln, 'wusstest': norm['wusstest'], 'geschwister': geschwister,
              'kachelfarben': T['kachelfarben'], 'genrefarben': T.get('genrefarben'), 'genresymbole': T.get('genresymbole'),
-             'vorschlaege': T.get('vorschlaege', []), 'anzahl_wort': T.get('anzahl_wort'), 'ueber': T.get('ueber', []), 'version': ''}
+             'symbole': T.get('symbole'), 'vorschlaege': T.get('vorschlaege', []), 'anzahl_wort': T.get('anzahl_wort'), 'ueber': T.get('ueber', []), 'version': ''}
     # CSS
     vars_ = ''.join('--%s:%s;' % (k, v) for k, v in T['farben'].items())
     css = ':root{%scolor-scheme:%s}\n' % (vars_, T['color_scheme']) + open(os.path.join(F, 'kern', 'kern.css')).read() + '\n' + T.get('extra_css', '') + '\n'

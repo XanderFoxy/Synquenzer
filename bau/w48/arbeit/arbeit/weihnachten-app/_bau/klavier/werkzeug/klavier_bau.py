@@ -230,6 +230,12 @@ def baue(lied):
         if 0 < i < len(laengen) - 1 and L != voll:
             raise ValueError(f'{lied["id"]}: Takt {i} hat {L} statt {voll}')
     akk = akkorde_lesen(lied['akkorde'], laengen)
+    takte2 = None
+    if lied.get('ly2'):  # zweite Stimme der rechten Hand (ohne Text)
+        noten2 = ly_noten(lied['ly2'], lied.get('bezug2', "c'"), lied.get('sprache', 'nederlands'))
+        takte2 = in_takte(noten2, voll, lied.get('auftakt', 0))
+        if [sum(s['d'] for s in t) for t in takte2] != laengen:
+            raise ValueError(f'{lied["id"]}: zweite Stimme passt nicht zu den Takten')
 
     # Liedtext
     sil = silben(lied['text']) if lied.get('text') else None
@@ -291,6 +297,15 @@ def baue(lied):
                 pruef['rh_noten'] += 1
                 rh_zeit.append((pos, pos + s['d'], s['m']))
             pos += s['d']
+        if takte2:
+            z.append(f'      <backup><duration>{L}</duration></backup>')
+            pos2 = 0
+            for s in takte2[i]:
+                z.append('      ' + note_xml(s['m'], s['ton'], s['d'], 1, 2, tie_start=s.get('ts'), tie_stop=s.get('te')))
+                if s['m'] is not None:
+                    pruef['rh_noten'] += 1
+                    rh_zeit.append((pos2, pos2 + s['d'], s['m']))
+                pos2 += s['d']
         z.append(f'      <backup><duration>{L}</duration></backup>')
         # linke Hand
         segs = akk[i]
