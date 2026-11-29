@@ -1,0 +1,177 @@
+{
+ "land": "Montenegro",
+ "iso2": "ME",
+ "referenz": {
+  "name_des_gerichts": "Kačamak (Maisbrei mit Kartoffeln und Kajmak)",
+  "schon_vorhanden": true,
+  "warum": "Die Zuordnung ist nicht eindeutig: Mehrere Quellen nennen den Bergbauern-Brei Kačamak das Nationalgericht Montenegros, die Wikipedia-Liste nennt dagegen den Njeguši-Schinken (Njeguški pršut). Weil der Schinken ein Erzeugnis und kein gekochtes Gericht ist, bleibt Kačamak das Referenzgericht; der Schinken ist als typische Vorspeisenplatte ergänzt.",
+  "quelle": "https://en.wikipedia.org/wiki/National_dish ; https://en.wikipedia.org/wiki/Montenegrin_cuisine ; https://en.wikipedia.org/wiki/Njeguški_pršut"
+ },
+ "korrekturen": [
+  {
+   "gericht": "Kačamak (Maisbrei mit Kartoffeln und Kajmak)",
+   "feld": "dublette",
+   "alt": "‚Kačamak (Maisbrei mit Kartoffeln und Kajmak)‘ (europa_nord_ost.json) und ‚Maisbrei mit Kartoffeln und Kajmak‘ (europa_west_sued.json)",
+   "neu": "Nur einen Eintrag behalten (Texte zusammenführen)",
+   "grund": "Doppelter Eintrag desselben Gerichts im selben Land.",
+   "quelle": "Datenabgleich europa_nord_ost.json / europa_west_sued.json"
+  }
+ ],
+ "weltberuehmt_vorhandene": [],
+ "neue_gerichte": [
+  {
+   "name": "Njeguši-Schinken mit Käse",
+   "original": "Njeguški pršut i njeguški sir",
+   "kurz": "Hauchdünn geschnittener, luftgetrockneter und leicht geräucherter Schinken aus dem Bergdorf Njeguši, dazu würziger Käse, Oliven und Brot – die montenegrinische Begrüßungsplatte.",
+   "herkunft": "Njeguši liegt hoch oben am Lovćen-Gebirge über der Bucht von Kotor. Dort wird der Schinken traditionell trocken gesalzen, über Buchenholz leicht geräuchert und in der Luft getrocknet, in der Bergluft und Meeresbrise zusammentreffen. Zusammen mit dem Käse aus demselben Dorf ist er das bekannteste Erzeugnis des Landes und steht in der Wikipedia-Liste als Nationalgericht Montenegros.",
+   "urrezept": "Der Schinken selbst reift monatelang; serviert wird er in dünnen Scheiben mit Njeguški sir (einem festen, in Öl gereiften Käse), Oliven und Brot.",
+   "heute": "In Gaststätten in Njeguši und an der Küste als Vorspeise, oft mit Wein oder Traubenschnaps; der Schinken steckt auch in Gerichten wie dem Njeguški-Steak.",
+   "echt_tipps": [
+    "Den Schinken so dünn wie möglich schneiden",
+    "Käse in Würfeln oder dicken Scheiben dazu",
+    "Raumtemperatur: 20 Minuten vor dem Servieren aus dem Kühlschrank",
+    "Ehrlich: Den Schinken selbst herzustellen dauert viele Monate – hier geht es ums richtige Anrichten"
+   ],
+   "beruehmte_versionen": [
+    {
+     "wer": "Njeguši",
+     "was": "Bergdorf am Lovćen, Herkunft von Schinken und Käse."
+    }
+   ],
+   "zutaten": [
+    {
+     "menge": 200,
+     "einheit": "g",
+     "zutat": "Njeguški pršut (oder anderer luftgetrockneter Rohschinken)"
+    },
+    {
+     "menge": 200,
+     "einheit": "g",
+     "zutat": "Njeguški sir (oder fester, würziger Schafs- oder Kuhmilchkäse)"
+    },
+    {
+     "menge": 100,
+     "einheit": "g",
+     "zutat": "schwarze Oliven"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stück",
+     "zutat": "Weißbrot oder Fladenbrot"
+    },
+    {
+     "menge": 2,
+     "einheit": "EL",
+     "zutat": "Olivenöl"
+    }
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Schinken und Käse 20 Minuten vor dem Servieren aus dem Kühlschrank nehmen.",
+    "Den Schinken in hauchdünne Scheiben schneiden und locker auf einer Platte anrichten.",
+    "Den Käse in Würfel oder dicke Scheiben schneiden und danebenlegen.",
+    "Oliven dazugeben und den Käse mit etwas Olivenöl beträufeln.",
+    "Mit frischem Brot servieren."
+   ],
+   "zeit_min": 15,
+   "schwierigkeit": "leicht",
+   "quellen": [
+    {
+     "titel": "Wikipedia (en): Njeguški pršut",
+     "url": "https://en.wikipedia.org/wiki/Njeguški_pršut"
+    },
+    {
+     "titel": "Wikipedia (en): Montenegrin cuisine",
+     "url": "https://en.wikipedia.org/wiki/Montenegrin_cuisine"
+    }
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "Außerhalb Montenegros und der Adria kaum bekannt."
+  },
+  {
+   "name": "Lamm in Milch",
+   "original": "Jagnjetina u mlijeku (brav u mlijeku)",
+   "kurz": "Lammfleisch mit Kartoffeln, Knoblauch und Kräutern langsam in Milch geschmort, bis es zart und die Milch zu einer sämigen Soße eingekocht ist.",
+   "herkunft": "Lamm in Milch ist ein traditionelles Gericht der Bergregionen Montenegros, wo Schafzucht und Milchwirtschaft das Leben bestimmten. ‚Brav‘ heißt im Montenegrinischen Schaf oder Lamm. Das Fleisch wird oft unter der Peka (Glocke) oder im Ofen gegart; in Gaststätten im Landesinneren gehört es zu den bekanntesten Spezialitäten.",
+   "urrezept": "Lammstücke werden mit Kartoffeln, Knoblauch, Lorbeer und Rosmarin in Milch gelegt und zugedeckt sehr langsam geschmort, bis die Milch eingekocht ist.",
+   "heute": "Serviert mit den mitgeschmorten Kartoffeln; manche geben am Ende etwas Kajmak in die Soße.",
+   "echt_tipps": [
+    "Lamm mit Knochen (Schulter oder Keule) nehmen",
+    "Vollmilch verwenden und nur leise schmoren lassen",
+    "Knoblauch großzügig, Rosmarin sparsam",
+    "Am Ende ohne Deckel bräunen lassen"
+   ],
+   "beruehmte_versionen": [],
+   "zutaten": [
+    {
+     "menge": 1.2,
+     "einheit": "kg",
+     "zutat": "Lammschulter mit Knochen, in Stücken"
+    },
+    {
+     "menge": 800,
+     "einheit": "g",
+     "zutat": "festkochende Kartoffeln"
+    },
+    {
+     "menge": 1,
+     "einheit": "l",
+     "zutat": "Vollmilch"
+    },
+    {
+     "menge": 6,
+     "einheit": "Zehe",
+     "zutat": "Knoblauch"
+    },
+    {
+     "menge": 2,
+     "einheit": "Blatt",
+     "zutat": "Lorbeer"
+    },
+    {
+     "menge": 1,
+     "einheit": "Zweig",
+     "zutat": "Rosmarin"
+    },
+    {
+     "menge": 3,
+     "einheit": "EL",
+     "zutat": "Olivenöl"
+    },
+    {
+     "menge": 2,
+     "einheit": "TL",
+     "zutat": "Salz"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "TL",
+     "zutat": "schwarzer Pfeffer"
+    }
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Ofen auf 170 °C vorheizen.",
+    "Das Lamm salzen, pfeffern und im Olivenöl in einem Bräter rundum anbraten.",
+    "Kartoffeln in grobe Stücke schneiden und mit Knoblauch, Lorbeer und Rosmarin um das Fleisch verteilen.",
+    "Die Milch angießen, bis das Fleisch zu drei Vierteln bedeckt ist.",
+    "Zugedeckt etwa 1 ½ Stunden im Ofen schmoren.",
+    "Den Deckel abnehmen und weitere 30 Minuten garen, bis die Milch sämig eingekocht und die Oberfläche gebräunt ist."
+   ],
+   "zeit_min": 140,
+   "schwierigkeit": "mittel",
+   "quellen": [
+    {
+     "titel": "Wikipedia (en): Montenegrin cuisine",
+     "url": "https://en.wikipedia.org/wiki/Montenegrin_cuisine"
+    },
+    {
+     "titel": "Wikipedia (en): Peka (cooking)",
+     "url": "https://en.wikipedia.org/wiki/Peka_(cooking)"
+    }
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "Ein regionales Gericht, im Ausland kaum bekannt."
+  }
+ ]
+}
