@@ -17,3 +17,13 @@ Rezepte schreiben (rezepte_bau.py -> rezepte.json), eigene Worte.
 - Wikipedia hat Volltext: Anna Ritter "Vom Christkind", Claudius "Ein Lied hinterm Ofen zu singen", Rossetti "In the Bleak Midwinter"; Teile: Storm KR (Handschrift-Fassung), Hoffmann "Der Traum" (10 Zeilen), Moerike Christblume (1 Strophe).
 - Wikisource-Seitentitel belegt via Interwiki: "Advent (Es treibt der Wind im Winterwalde)", "Ein Lied hinterm Ofen zu singen", en: "A Visit from St. Nicholas", "In the Bleak Midwinter"; Gutenberg eText 17135 (Night before Christmas 1912).
 - Plan Gedichte (18): Storm KR, Eichendorff, Rilke Advent, Rilke wunderweisse Naechte, Ritter, Moore, Hoffmann Traum, Heine Drei Koenige, Fontane Noch einmal, Busch Der Stern, Goethe Christgeschenk, Morgenstern Advent, Claudius, Rossetti, Longfellow Christmas Bells, Storm Weihnachtslied, Hardy The Oxen, Tennyson Ring out.
+
+## Notiz 2 (Rezepte-Fakten, Wikipedia-Auszuege in bau/ex/)
+- Stollen: "Dresdner Stollen" g.g.A. seit 2010; Butterbrief 1491 (Legende); Zeithainer Lustlager 1731.
+- Nuernberger Lebkuchen g.g.A. seit 1.7.1996; Elisen = feinste Oblatenlebkuchen.
+- Bethmaennchen: Legende 1838 Gautenier, umstritten (Bethmann +1826). Zimtstern: Schwaben, >=25% Mandeln, <=10% Mehl.
+- Vanillekipferl: Wien, Legende 1683. Spekulatius: NL/BE, Nikolaustag. Pfeffernuss: "Pfeffer"=exot. Gewuerze, Offenbach.
+- Feuerzangenbowle: Roman Spoerl 1933, Film 1944. Gluehwein: Conditum paradoxum, Rezept Wackerbarth 1834.
+- Gans: von Martinsgans, Advent frueher Fastenzeit. Christmas Pudding: Stir-up Sunday erst spaetviktorianisch; 13 Zutaten = Mythos; Silbermuenze.
+- Eggnog: Wort 1775 (Boucher), evtl. aus Posset. Gingerbread men: Hof Elisabeth I. Buche: 1879 erstmals erwaehnt. Lussekatt: 13.12., S-Form julgalt. Roscon: 6.1.
+- Rezepte-Baustein: bau/rezepte_bau.py -> rezepte.json (22 Stueck geplant inkl. Butterplaetzchen)

@@ -21,3 +21,4 @@ DE: Pumuckl, Schwarzwaldklinik, Traumschiff, Lindenstraße, Kir Royal, Monaco Fr
 
 ## Nächster Schritt
 - a1.json fertig (7: KR, MacGyver, A-Team, Colt, Airwolf, Magnum, Miami Vice). Weiter: Trio (Wiki-URL Trio_mit_vier_Fäusten), Duke, Chips, Baywatch, Model, Remington, Hart aber herzlich, Mord, Agentin, 21 Jump, Engel -> a2.json
+- a2.json fertig (6: Trio, Duke, Baywatch, Model, Remington, Mord). Engel auf Erden + 21 Jump Street gestrichen (Zeit). Weiter: Drama-Block d.json (Dallas, Denver, Falcon Crest, Fackeln, Dornenvögel, Fame, Schöne&Biest)
