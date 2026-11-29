@@ -62,3 +62,4 @@ EssenceFM, Elektron P-Locks, Ableton Session View, OP-1, OP-Z, ROLI Seaboard/MPE
 - [x] Teil 1 (Kat. 1-10) geschrieben: arbeit/gral/notizen/umdenker_musik_teil1.py
 - [x] Teil 2 (Kat. 11-20) geschrieben: umdenker_musik_teil2.py; als naechstes Teil 3 (Atmos, Spleeter, djay, Kemper, Shazam, Spotify, Vocaloid, V-Drums) + bau.py
 - [x] JSON geschrieben + json.tool OK (28 Kat.); naechster Schritt: geratene URLs pruefen
+- [x] Format an umdenker-technik.json angeglichen (erhaeltlich, ergebnis, erbe_kauf, sicherheit_hinweis, Kopf-Felder); Links Kodamo/Crypton korrigiert

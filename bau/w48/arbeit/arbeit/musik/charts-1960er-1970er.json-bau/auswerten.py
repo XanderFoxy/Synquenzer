@@ -19,21 +19,55 @@ def jahr(s):
     m = re.search(r'\b(19[4-9]\d)\b', s or ''); return int(m.group(1)) if m else None
 def link_ziel(raw):
     m = re.search(r'\[\[([^|\]#]+)', raw or ''); return m.group(1).strip() if m else None
+import unicodedata
+STOP = {'the', 'and', 'his', 'her', 'orchestra', 'band', 'singers', 'with', 'feat', 'featuring', 'und', 'die', 'der', 'orchester', 'chor', 'group', 'their', 'starring', 'von', 'los', 'les'}
+def toks(s):
+    s = unicodedata.normalize('NFKD', (s or '').lower()).encode('ascii', 'ignore').decode()
+    return {t for t in re.split(r'[^a-z0-9]+', s) if len(t) >= 3 and t not in STOP}
+def passt(a, b):
+    return bool(toks(a) & toks(b))
+def alle_vorlagen(w, namen):
+    out = []
+    for m in re.finditer(r'\{\{\s*(?:' + '|'.join(namen) + r')\s*[|\n]', w or '', re.I):
+        i = m.start(); tiefe = 0; j = i
+        while j < len(w):
+            if w.startswith('{{', j): tiefe += 1; j += 2; continue
+            if w.startswith('}}', j):
+                tiefe -= 1; j += 2
+                if tiefe == 0: out.append(w[i:j]); break
+                continue
+            j += 1
+    return out
+INTERPRET = ''
 def en_box(w):
-    v = finde_vorlage(w, ['Infobox song', 'Infobox single', 'Infobox Song'])
-    f = felder(v)
-    if not f: return None
+    boxen = [felder(v) for v in alle_vorlagen(w, ['Infobox song', 'Infobox single'])]
+    boxen = [b for b in boxen if b]
+    if not boxen: return None
+    f = next((b for b in boxen if passt(klar(b.get('artist', '')), INTERPRET)), None)
+    erste = boxen[0]
+    if f is None:
+        return {'passt': False, 'vorlage': {k: klar(erste.get(k, '')) for k in ['name', 'artist', 'released', 'album', 'label']}}
     r = {k: klar(f.get(k, '')) for k in ['name', 'type', 'artist', 'album', 'from album', 'ep', 'released', 'label', 'b-side', 'format', 'a-side']}
     raw_alb = f.get('album') or f.get('from album') or ''
     r['album_link'] = link_ziel(raw_alb)
     r['misc_raw'] = f.get('misc', '')
+    r['passt'] = True; r['boxnr'] = boxen.index(f)
+    if f is not erste: r['vorlage'] = {k: klar(erste.get(k, '')) for k in ['name', 'artist', 'released', 'album', 'label']}
     return r
 def de_box(w):
-    v = finde_vorlage(w, ['Infobox Song', 'Infobox Single'])
-    f = felder(v)
-    if not f: return None
+    boxen = [felder(v) for v in alle_vorlagen(w, ['Infobox Song', 'Infobox Single'])]
+    boxen = [b for b in boxen if b]
+    if not boxen: return None
+    f = next((b for b in boxen if passt(klar(b.get('interpret', '')), INTERPRET)), None)
+    if f is None:
+        b0 = boxen[0]
+        r = {'passt': False, 'vorlage': {k: klar(b0.get(k, '')) for k in ['titel', 'interpret', 'veröffentlichung', 'album', 'label']}}
+        for n in range(1, 30):
+            cv = klar(b0.get(f'coverversion{n}', ''))
+            if cv and passt(cv, INTERPRET): r['cover_jahr'] = jahr(b0.get(f'jahr{n}', '')); r['cover_name'] = cv
+        return r
     r = {k: klar(f.get(k, '')) for k in ['titel', 'interpret', 'veröffentlichung', 'label', 'album', 'autor', 'musik', 'text']}
-    r['album_link'] = link_ziel(f.get('album', ''))
+    r['album_link'] = link_ziel(f.get('album', '')); r['passt'] = True
     return r
 def video(w):
     for m in re.finditer(r'External music video', w or '', re.I):
@@ -75,16 +109,16 @@ def de_label_text(w):
 alben = {'en': set(), 'de': set()}
 res = {}
 for l in L:
-    k = str(l['nr']); d = art(DE, l['de_t']); e = art(EN, l['en_t'])
+    k = str(l['nr']); d = art(DE, l['de_t']); e = art(EN, l['en_t']); INTERPRET = l['interpret']
     r = {'de_titel': d['titel'] if d else None, 'de_url': d['url'] if d else None, 'en_titel': e['titel'] if e else None, 'en_url': e['url'] if e else None}
     if e:
         b = en_box(e['wikitext']); r['en_box'] = b; r['video'] = video(e['wikitext']); r['en_charts'] = charts_en_art(e['wikitext'])
-        if b and b.get('album_link'): alben['en'].add(b['album_link'])
+        if b and b.get('passt') and b.get('album_link'): alben['en'].add(b['album_link'])
     if d:
         b = de_box(d['wikitext']); r['de_box'] = b; r['de_charts'] = charts_de_art(d['wikitext']); r['de_charts_us'] = charts_de_art(d['wikitext'], 'USA-S')
         r['de_label_text'] = de_label_text(d['wikitext'])
         r['de_lead'] = re.sub(r'\s+', ' ', klar(d['wikitext'][d['wikitext'].find("'''"):][:900]))[:500] if "'''" in d['wikitext'] else ''
-        if b and b.get('album_link'): alben['de'].add(b['album_link'])
+        if b and b.get('passt') and b.get('album_link'): alben['de'].add(b['album_link'])
     if e: r['en_lead'] = re.sub(r'\s+', ' ', klar(e['wikitext'][e['wikitext'].find("'''"):][:900]))[:500] if "'''" in e['wikitext'] else ''
     res[k] = r
 json.dump(res, open('fakten.json', 'w'), ensure_ascii=False, indent=1)
