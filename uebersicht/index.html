@@ -145,6 +145,8 @@ h1 { flex: 1; min-width: 0; margin: 0; font-size: 30px; line-height: 1.1; letter
 .plak { min-width: 0; padding: 0 6px; border-radius: 10px; font-size: 11.5px; line-height: 19px; font-weight: 750; font-variant-numeric: tabular-nums;
   white-space: nowrap; overflow: hidden; text-overflow: ellipsis; background: rgb(0 0 0 / 20%); } /* dunkle Pille: weiße Schrift Kontrast ≥ 6 */
 .plak.neu { flex: none; background: #fff; color: hsl(var(--h) 75% 28%); }
+.k-plak:has(.neu) .plak[data-ver] { padding: 0 4px; font-size: 10.5px; letter-spacing: -0.15px; } /* Fassung + Neu passen nebeneinander */
+.k-plak:has(.neu) .plak.neu { padding: 0 5px; }
 .k-info { position: absolute; top: 0; right: 0; z-index: 1; width: 48px; height: 48px; padding: 0; border: 0; border-radius: 0 22px 0 18px;
   background: transparent; display: grid; place-items: center; color: #fff; }
 .k-info span { width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; background: rgb(255 255 255 / 22%);

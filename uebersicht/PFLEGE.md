@@ -51,12 +51,12 @@ Andere Apps genauso, mit ihrer `id` (`mischpult`, `wall`, `mv`, `atem`, `foto`, 
 - **Werkzeug nicht mehr gebraucht:** aus `werkzeuge` nach `weg` verschieben (mit Grund).
 - **Die Namen der Wochen** („Dieses Wochenende“, „Voriges“, „Vorvoriges“, „Vor 3 Wochen“ …, „Älter“) rechnet die Seite selbst aus dem Datum. Die 5 neuesten Wochen haben einen Knopf, alles davor steht unter „Älter“.
 - **Wege im Synquenzer** (im Blatt des Synquenzers, zugeklappt): `WEGE_ZEIGEN = false` in index.html blendet den Block aus.
-- **Prüfen:** `nice -n 15 node _test/test.mjs [port]` (startet einen eigenen kleinen Server, Standard-Port 8791):
+- **Prüfen:** `nice -n 15 node _test/test.mjs [port] [ordner]` (Test liegt im Arbeitsordner, nicht im Repo; prüft standardmäßig diesen veröffentlichten Ordner, anderer Ordner über das 2. Argument oder `UEBERSICHT_ORT`; alle Erwartungen kommen aus den Daten der Seite selbst; startet einen eigenen kleinen Server, Standard-Port 8791):
   hochkant 428×926, quer 926×428, aufgeklappt 760×1000, hell/dunkel, Tippflächen ≥ 44 px, kein seitliches Scrollen,
   Namen/Plaketten und alle Texte mit „…“ ungekürzt (auch die Blättern-Knöpfe in jedem Blatt), kein Layout-Sprung, Blätter,
   Zurück-Geste, Suche, Chips, Kopieren, lange drücken mit Maus und Finger (Loslassen trifft nichts im Blatt), Wischen auf einer
   Kachel öffnet nichts, alte Adressen, Konsole.
-  Fotos (Pixeldichte 2) landen in `fotos/`.
+  Fotos (Pixeldichte 2) landen im Arbeitsordner unter `fotos/` (oder `UEBERSICHT_FOTOS`), nie im geprüften Ordner.
 
 ## Regeln für die Texte
 
