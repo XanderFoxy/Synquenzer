@@ -87,7 +87,7 @@
 .zl-punkt.aktiv { color: var(--gold-hell); }
 .zl-punkt.aktiv i { background: var(--gold); border-color: var(--gold-hell); transform: scale(1.45); box-shadow: 0 0 10px rgba(255, 207, 122, .6); }
 .zl-spur { --zlb: min(80vw, 340px); display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; -webkit-overflow-scrolling: touch; overscroll-behavior-x: contain;
-  padding: 2px calc(50% - var(--zlb) / 2) 10px; margin: 0 calc(-1 * var(--rand)) 0 calc(-1 * var(--rand-r)); position: relative; outline: none; }
+  padding: 2px calc(50% - var(--zlb) / 2) 10px; margin: 0 calc(-1 * var(--rand-r)) 0 calc(-1 * var(--rand)); position: relative; outline: none; }
 .zl-spur::-webkit-scrollbar { display: none; }
 .zl-karte { flex: 0 0 var(--zlb); scroll-snap-align: center; display: flex; flex-direction: column; }
 .zl-schiene { position: relative; height: 58px; display: grid; place-items: center; }

@@ -34,3 +34,5 @@ Arbeitsordner Prüfung: religion/v2/_pruef_neu/ (dump.py, *.txt = lesbare Fassun
 - vorgeschichte A15–A23 gelesen. Korrektur A17: Jabal Usays nicht christlich; al-ʾilāh nur für Zabad belegt -> umformulieren
 - ALLE 4 Dossiers gelesen. Weitere Korrektur vorgeschichte: Tabelle "al-ʾilāh christlich | Zabad, Jabal Usays, Harran" -> nur Zabad.
 - NÄCHSTER SCHRITT: Patch-Skript _pruef_neu/patch.py schreiben (Ersetzungen mit assert genau 1 Treffer), Backup dossiers-neu -> _pruef_neu/backup/, dann JSON-Check, Spaltenzahl-Check, Verse-Check.
+- ERLEDIGT: patch.py gelaufen (Log: _pruef_neu/patch-log.txt), Backups in _pruef_neu/backup/, alle 4 JSON gültig, Format indent=1 wie dossiers/. Sicherung gelaufen.
+- NÄCHSTER: Verse-Check gegen basis/suren.json, Zählung Abschnitte/Quellen, Bericht.

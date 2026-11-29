@@ -185,3 +185,13 @@
 - dm: Zitronensäure Pulver 350 g 3,65 € (~1,04 €/100 g; 1 EL ~15 g Schätzung -> 2 EL ~0,30 €); Rossmann Essigessenz 25 % 400 g ~1,49 €
   https://www.rossmann.de/de/haushalt-heitmann-pure-reine-citronensaeure/p/4062196347037
   https://www.rossmann.de/de/lebensmittel-surig-essigessenz/p/4003387005008
+## Kaffeemaschine
+- Zitronensäure heiß -> Calciumcitrat/Citratablagerungen (Utopia, Kaufland-Ratgeber, max ~60 °C); Milchsäure milder, bei starkem Kalk schwächer (netzwelt); StiWa: Hersteller empfehlen Milch-/Zitronensäure-Entkalker
+  https://www.hausjournal.net/kaffeemaschine-entkalken-zitronensaeure
+  https://utopia.de/ratgeber/senseo-entkalken-darauf-musst-du-achten
+  https://www.netzwelt.de/kuechenmaschinen/kaufberatung-kaffeemaschinen-entkalker-vergleich-2026-8-guenstige-produkte-maschinen.html
+## Duschdampf Knitter
+- Kleidung auf Bügel ins Bad beim Duschen; leichte–mittlere Falten; Seide nicht nass
+  https://www.zdfheute.de/ratgeber/buegeln-ohne-buegeleisen-kleidung-faltenfrei-100.html
+  https://www.dm.de/tipps-und-trends/haushaltstipps/waschtipps/richtig-buegeln-2826964
+  https://www.blick.ch/life/mode/buegeln-ohne-buegeleisen-tipps-fuer-faltenfreie-kleidung-id16063195.html

@@ -14,7 +14,7 @@ KATEGORIEN = [
    "deutsche_ausgabe": "Neuübersetzung von Uda Strätling mit Vorwort von Chimamanda Ngozi Adichie (S. Fischer 2012; Fischer-Taschenbuch 2014, ISBN 978-3-596-90574-4); früher unter dem Titel „Okonkwo oder Das Alte stürzt“",
    "preis_ca_eur": 12,
    "preis_hinweis": "ca., Taschenbuch (nicht neu geprüft)",
-   "warum": "Okonkwo ist ein angesehener, harter Mann in einem Igbo-Dorf im heutigen Nigeria – bis Missionare und Kolonialverwaltung kommen und seine Welt Stück für Stück zerbricht. Achebe zeigt eine afrikanische Gesellschaft mit eigener Ordnung, Religion und Sprache, nicht als exotische Kulisse. Das Buch gilt als Gründungswerk der modernen afrikanischen Literatur und ist der meistgelesene afrikanische Roman.",
+   "warum": "Okonkwo ist ein angesehener, harter Mann in einem Igbo-Dorf im heutigen Nigeria – bis Missionare und Kolonialverwaltung kommen und seine Welt Stück für Stück zerbricht. Achebe zeigt eine afrikanische Gesellschaft mit eigener Ordnung, Religion und Sprache, nicht als exotische Kulisse. Das Buch gilt als Gründungswerk der modernen afrikanischen Literatur und als einer der meistgelesenen afrikanischen Romane überhaupt.",
    "einzigartig": {
     "was_nur_er_kann": "Erzählt den Kolonialismus von innen – aus der Sicht derer, die er überrollt –, in einer Sprache voller Igbo-Sprichwörter.",
     "gegenueber": "Joseph Conrads Herz der Finsternis zeigt Afrika aus europäischer Sicht als dunkle Kulisse; Achebe hat ausdrücklich dagegen angeschrieben.",
@@ -42,7 +42,7 @@ KATEGORIEN = [
    "deutsche_ausgabe": "Übersetzt von Irmgard Rathke (zuerst 1980er-Jahre; Taschenbuch bei List, 141 Seiten, ISBN 978-3-548-60273-8)",
    "preis_ca_eur": 5,
    "preis_hinweis": "ca., meist nur noch gebraucht erhältlich",
-   "warum": "Eine senegalesische Lehrerin schreibt nach dem Tod ihres Mannes einer Freundin einen langen Brief: über die Ehe, die er heimlich mit einer zweiten, viel jüngeren Frau einging, über Polygamie, Bildung und Selbstbestimmung. Ein schmales, sehr persönliches Buch, das in Afrika Schullektüre ist und in Europa kaum jemand kennt. Es erhielt als erstes Buch den Noma-Preis für in Afrika veröffentlichte Literatur.",
+   "warum": "Eine senegalesische Lehrerin schreibt nach dem Tod ihres Mannes einer Freundin einen langen Brief: über die Ehe, die er heimlich mit einer zweiten, viel jüngeren Frau einging, über Polygamie, Bildung und Selbstbestimmung. Ein schmales, sehr persönliches Buch, das in Westafrika oft in der Schule gelesen wird und in Europa kaum bekannt ist. Es erhielt als erstes Buch den Noma-Preis für in Afrika veröffentlichte Literatur.",
    "einzigartig": {
     "was_nur_er_kann": "Zeigt in Briefform den Blick einer afrikanischen muslimischen Frau auf Ehe und Moderne – leise, aber unerbittlich.",
     "gegenueber": "Achebe erzählt vom Zusammenstoß der Kulturen aus männlicher Sicht im Dorf; Bâ aus weiblicher Sicht in der Großstadt Dakar nach der Unabhängigkeit.",
@@ -100,9 +100,9 @@ KATEGORIEN = [
    "hersteller": "Übersetzung Gustav Weil (19. Jh.)",
    "preis_ca_eur": 0,
    "preis_hinweis": "kostenlos bei Projekt Gutenberg-DE (mehrere Bände)",
-   "warum": "Weil war einer der ersten, die direkt aus dem Arabischen übersetzten; seine Ausgabe ist gemeinfrei und enthält auch die berühmten späteren Geschichten wie Aladin. Sprachlich älter und nach dem Geschmack des 19. Jahrhunderts geglättet – aber gratis und umfangreich.",
+   "warum": "Weil übersetzte im 19. Jahrhundert direkt aus dem Arabischen; seine Ausgabe ist gemeinfrei und enthält auch viele Geschichten, die erst in späteren Sammlungen hinzukamen. Sprachlich älter und nach dem Geschmack des 19. Jahrhunderts geglättet – aber gratis und umfangreich.",
    "einzigartig": {
-    "was_nur_er_kann": "Riesige Geschichtensammlung kostenlos, inklusive der bekannten Märchen.",
+    "was_nur_er_kann": "Riesige Geschichtensammlung kostenlos.",
     "gegenueber": "Ott ist genauer, aber auf die älteste Handschrift beschränkt.",
     "beleg": "Projekt Gutenberg-DE (Tausend und eine Nacht, Übersetzer Gustav Weil)."
    },
