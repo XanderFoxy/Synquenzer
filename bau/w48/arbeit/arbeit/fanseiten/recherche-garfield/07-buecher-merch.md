@@ -1,0 +1,12 @@
+# Bücher & Merch (en-wiki Garfield_merchandise)
+- Ballantine-Sammelbände seit 1980 (Garfield at Large), Titel als Wortspiele aufs Gewicht; ab Band 37 farbig/größer; "Garfield Classics" seit 2001 (erste 36 neu, farbig); Garfield Complete Works (Hardcover); Fat Cat 3-Packs; 10 Treasuries (erste 12.06.1984 ... zehnte 05.10.1999)
+- UK: Ravette >60 Pocket Books (Hochformat – Davis mochte gestapelte Panels nicht)
+- Sonstige: His 9 Lives (1984); 20 Years & Still Kicking! (1998, 20th Anniversary Collection – Halloween-1989-Kommentar); Garfield at 25 (2003); 30 Years of Laughs & Lasagna (2008); Garfield from the Trash Bin (2010, verworfene Strips); Age Happens: Garfield Hits the Big 4-0 (2018, Vorwort Lin-Manuel Miranda); How to Draw Garfield and the Gang (2004)
+- KOCHBÜCHER: "I'm in the Mood for Food: In the Kitchen with Garfield" (2003); "Garfield…Recipes with Cattitude!" (2013)
+- Kinderbücher: Pet Force 1997-1999 (5), Garfield Extreme (2002-03), Early-reader 1988-2002
+- Spielzeug: Dakin-Plüsch 1980er; "Stuck on You" Saugnapf-Plüsch (Fad USA, Nachfrage jahrelang nicht gedeckt); Danbury Mint Figuren/Weihnachtsdorf; Ertl & Esci Druckguss
+- McDonald's 1987: Happy-Meal-Spielzeug, Sammeltassen; 2019: Farbe enthält Blei über Grenzwert + Cadmium -> NICHT zum Trinken benutzen!
+- Tyco Garfield-Telefon 1978(?) – die Bretagne-Telefone
+- Kennywood Dark Ride "Garfield's Nightmare" 2004-2020; Silverwood Maskottchen; Windows 98 Plus! Desktop-Thema; Cub Scouts 2000
+- Werbung: Alpo, Embassy Suites, Cadbury (AUS 1989), Kellogg's, Campbell's ...
+- Album "Am I Cool or What?" 1991 (GRP)

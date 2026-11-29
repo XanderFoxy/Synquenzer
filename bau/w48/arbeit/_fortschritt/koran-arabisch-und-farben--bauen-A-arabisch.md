@@ -3,3 +3,15 @@ Arbeitsordner: arbeit/koran/ (Stand 1.1). Daten/Plan: religion/v2/arabisch/ (PLA
 
 ## Start 
 - Fortschrittsdatei angelegt, lese Plan + App.
+
+## Gelesen + Entwurf (Schritt 0, fertig)
+- Sicherung Stand 1.1: arbeit/koran-ar-bausteine/{app-1.1.js, stil-1.1.css, bau-1.1.py, sw-1.1.js, index-1.1.html}
+- Entscheidungen:
+  - bau.py: FASSUNG 1.2; Kopierschritt aus religion/v2/arabisch/app: u/*.json->daten/u/, meta.json->daten/ar-meta.json,
+    orient.js->koran/orient.js, schrift/*->koran/schrift/, lizenz-tanzil.txt->koran/. index.json-Suren bekommen 'arn' (Tanzil-Name)
+    und 'ou':1 wenn App-Ort != Tanzil-Ort (nur Sure 55). orient.js/woff2/OFL/lizenz NICHT in Schale, sondern in DATEN
+    (lazy, Prüfsumme) -> sw.js fetch-Bedingung `DATEN[rel]` statt nur ./daten/.
+  - App: einst.uth (Mushaf), einst.arUI (العربية, Pille im Kopf), einst.mk (Marken, nur sichtbar wenn uth||arUI).
+    Standard unverändert. Ortszeile als 2. Zeile im Kopftitel (Sure), Tipp -> Sprung-Blatt (deute). Randmarken im
+    Vers-Artikel (nicht als eigene Kinder von #verse, weil weiter() children.length zählt). Start-Reiter Suren/Juz/Hizb/Seiten
+    nur wenn uth||arUI. Suche versteht deute() auch im Standard. #2:255 Kurzlink. Über: Abschnitt Arabisch + Lizenzen.

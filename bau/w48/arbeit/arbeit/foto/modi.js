@@ -201,14 +201,19 @@ const KUNST_DEFS = [
 ];
 const kunstSchrittVon = (app) => app.zustand().doc?.schritte.filter((s) => s.art === ART.KUNST && !s.maske).pop() || null;
 /** Kunstwerk anwenden bzw. Stil wechseln (misst neu ein). → Schritt-ID oder null */
-async function kunstAnwenden(ctx, B, stil) {
+let kunstNr = 0;
+async function kunstAnwenden(ctx, B, stil, nachVorlauf) {
   const { app, L, ui } = ctx, alt = kunstSchrittVon(app), m = MERK.kunst; stil = stil || alt?.params?.stil || m.stil; m.stil = stil;
-  ui.status('Kunstwerk', 'wird eingemessen …');
+  const titel = L.KUNST_STILE[stil]?.titel || stil, schl = `kunst-anwenden:${++kunstNr}`, opts = { stil, staerke: alt?.params?.staerke ?? 100, fein: alt?.params?.fein || {} };
+  const setze = (p) => { let id = null; app.aendere((d) => { let s = d.schritte.find((x) => x.art === ART.KUNST && !x.maske); if (!s) { s = L.kunstSchritt({}); d.schritte.push(s); } s.params = { ...s.params, ...p }; id = s.id; return d; }, { name: `Kunstwerk ${titel}`, zusammenfassen: schl }); return id; };
+  ui.status('Kunstwerk', `${titel} …`);
   try {
-    const p = await L.kunstVorbereiten(app, { stil, staerke: alt?.params?.staerke ?? 100, fein: alt?.params?.fein || {} });
-    const titel = L.KUNST_STILE[stil]?.titel || stil;
-    const id = B.setzeViele(kunstSchrittVon(app)?.id, () => L.kunstSchritt({}), p, `Kunstwerk ${titel}`);
-    ui.status('Du bearbeitest', `Kunstwerk: ${titel} ${Math.round(p.staerke)} %`);
+    // 1) sofort sichtbar (Motiv-Karte + übliche Stärke), 2) danach eingemessen – beides EIN Rückgängig-Schritt
+    const id = setze(await L.kunstVorlaeufig(app, opts)); nachVorlauf?.();
+    ui.status('Kunstwerk', `${titel} – wird eingemessen …`);
+    const p = await L.kunstVorbereiten(app, opts);
+    if (kunstSchrittVon(app)?.id === id && kunstSchrittVon(app)?.params?.stil === stil) setze({ kal: p.kal, kalLicht: p.kalLicht, pruefung: p.pruefung });
+    ui.status('Du bearbeitest', `Kunstwerk: ${titel} ${Math.round(kunstSchrittVon(app)?.params?.staerke ?? 100)} %`);
     return id;
   } catch (e) { ctx.fehler(e); ui.status('Kunstwerk', 'nicht möglich'); return null; }
 }
@@ -239,7 +244,7 @@ function kunstFeld(ctx, el, opts = {}) {
   }
   const klick = async (e) => {
     const st = e.target.closest('[data-kstil]'), k = e.target.closest('[data-k]')?.dataset.k;
-    if (st && !laeuft) { laeuft = true; for (const b of box.querySelectorAll('[data-kstil]')) b.disabled = true; await kunstAnwenden(ctx, B, st.dataset.kstil); laeuft = false; baue(); return; }
+    if (st && !laeuft) { laeuft = true; for (const b of box.querySelectorAll('[data-kstil]')) b.disabled = true; await kunstAnwenden(ctx, B, st.dataset.kstil, () => { baue(); for (const b of box.querySelectorAll('[data-kstil]')) b.disabled = true; }); laeuft = false; baue(); return; }
     if (k === 'eins') lupe.klick(e.target.closest('[data-k]'));
     if (k === 'weg') { const s = kunstSchrittVon(app); if (s) { B.entferne(s.id, 'Kunstwerk entfernen'); ui.maske(null); baue(); opts.onWeg?.(); } }
   };
@@ -247,7 +252,7 @@ function kunstFeld(ctx, el, opts = {}) {
   B.aus.push(app.on('zustand', () => { const s = kunstSchrittVon(app); if (s) for (const g of griffe) g.setze(s.params); }));
   B.aus.push(() => { box.removeEventListener('click', klick); L.ansichtAus(app); box.remove(); });
   baue();
-  return { ...B, baue, anwenden: async (stil) => { if (laeuft) return; laeuft = true; await kunstAnwenden(ctx, B, stil); laeuft = false; baue(); } };
+  return { ...B, baue, anwenden: async (stil) => { if (laeuft) return; laeuft = true; await kunstAnwenden(ctx, B, stil, () => { baue(); for (const b of box.querySelectorAll('[data-kstil]')) b.disabled = true; }); laeuft = false; baue(); } };
 }
 /** Für den Auto-Modus (app.js): Kunstwerk sofort anwenden und das Bedienfeld oben in el zeigen. */
 export function kunstAuto(ctx, el, sofort = false) {

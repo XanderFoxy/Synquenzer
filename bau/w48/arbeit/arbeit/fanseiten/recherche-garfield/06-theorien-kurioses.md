@@ -1,0 +1,27 @@
+# Theorien, Easter Eggs, Kurioses
+- Halloween 1989 (23.-28.10.1989; Bild "Garfield 1989-10-27 right panel"): Garfield erwacht in Zukunft, Haus verlassen; nicht witzig gemeint. Davis im "Twentieth Anniversary Collection" zur Entstehung. Fan-Theorie: Garfield ist tot/verhungert, Jon nur Einbildung -> Davis soll gelacht und verneint haben (Zweithand-Berichte: boingboing 2006, retrojunk). Davis: Familie/Freunde gefragt, was am meisten Angst macht -> "allein sein". Quellen: https://boingboing.net/2006/08/09/death-of-garfield-my.html ; https://www.retrojunk.com/article/show/417/the-death-of-garfield ; https://fantheories.fandom.com/wiki/Garfield
+- Lost 1986 (25.08.-28.09.1986) längste Story; Weihnachten 1984 (03.-23.12.) Garfield trifft Mutter
+- Erstes "I hate Mondays": angeblich 18.09.1978 (Screen Rant) / Fandom: 02.10.1978 -> widersprüchlich, als "um 1978" angeben. https://screenrant.com/garfield-best-quote-all-time-comic-strip/ ; https://garfield.fandom.com/wiki/Monday
+- Jon ist Cartoonist (erster Strip 19.06.1978 stellt ihn so vor) -> Beleg Primärquelle GoComics 1978/06/19
+- "Garfield Arbuckle" Dez 1980 (Snippet, unsicher)
+- Davis: keine Politik ("OPEC sei ein Gebisshaftmittel" Witz)
+- Schulz ärgerte sich über Garfields Erfolg (en-wiki)
+- Chicago Sun-Times warf Strip nach Testlauf raus, Leserproteste -> zurück (en-wiki)
+- Garfield-Format (Querformat-Bücher) von Davis erfunden, von Far Side u.a. übernommen
+- Garfield Randomizer 2005; Realfield; Garfield Minus Garfield; Square Root of Minus Garfield (mezzacotta.net, Parodien/Mashups, tägl., Name Anspielung auf GMG); Lasagna Cat
+- Creepy Garfield / Gorefield / "I'm sorry Jon": Dubblebaby-Comic "Hungry" 22.10.2013 (KnowYourMeme, Fanlore); SCP-3166 Feb 2018; 2018 Welle Horror-Fanart; r/imsorryjon Subreddit. https://knowyourmeme.com/memes/creepy-garfield-gorefield ; https://fanlore.org/wiki/Gorefield
+- Smithsonian 2013: "Garfield Is Not Meant to Be Funny" (Rose Eveleth) – Davis' Marketing-Ansatz
+- GarfieldEATS Geisterrestaurant Dubai 2018, Toronto 2019, 2020 geschlossen (COVID + Mietstreit)
+- Motel 6 "Chief Pet Officer" April 2024
+- Garfield Live Musical: Premiere 18.01.2011 Muncie, Buch Davis, Musik Michael Dansicker & Bill Meade; Asien-Tour nach 2012; Joseph Papp-Idee gescheitert
+- Boom! Studios Comic ab Mai 2012 (Mark Evanier/Gary Barker)
+- Art book: The Art of Jim Davis' Garfield (Hermes Press, Juli 2016, Essay R.C. Harvey)
+- ProfessorGarfield.org (Ball State + Pearson), MindWalker Kinder-Browser
+- Garfield-Telefone Bretagne: jahrzehntelang angespült, März 2019 Container in Meereshöhle gefunden (de-wiki; Presse 2019 prüfen)
+- Kennywood "Garfield's Nightmare" Fahrgeschäft
+- Statuen Indiana: ~12 Statuen ab 2005 (Fairmount "James Dean"-Garfield 2005 usw.), Garfield Trail
+- Macy's-Ballon: erster 1984-1989, zurück 1992, neuer 2003-2006 (Fandom, unsicher)
+- Signatur "JPM DAVIS": Bedeutung nicht belegt -> weglassen
+- Schulz-Rat Neudesign
+- 1995 "Cool Cat" Song (Rachel Wallace) dt. Charts Platz 28
+- Garfield's Wild Ride 2013 Bandai Namco

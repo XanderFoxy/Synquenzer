@@ -1040,6 +1040,11 @@ function motivGewicht(K, b, h) {   // R-Kanal der Motiv-Karte auf b×h (für die
 }
 /** @returns {import('./typen.js').Schritt} */
 export function kunstSchritt(params = {}) { return neuerSchritt(ART.KUNST, { fein: {}, ...params }, { name: 'Kunstwerk' }); }
+/** Sofort sichtbarer Start (vor dem Einmessen): Motiv-Karte + Stil mit üblicher Stärke. → params für kunstSchritt */
+export async function kunstVorlaeufig(app, opts = {}) {
+  const stilId = KUNST_STILE[opts.stil] ? opts.stil : 'plastisch', K = await motivKarteFuer(app);
+  return { stil: stilId, staerke: zahl(opts.staerke, 100), fein: { ...(opts.fein || {}) }, karte: K.id, mess: K.mess, kal: 0.9, kalLicht: 1, pruefung: null };
+}
 /**
  * Ein Tipp „Kunstwerk“: Motiv-Karte holen und die Stärke der Formen/Details so einmessen, dass die Wirkung sofort sichtbar
  * ist (Ziel: örtlicher Kontrast im Motiv × stil.ziel gegenüber nur Licht; Bisektion auf einem 512-px-Probebild). Danach Prüfung:
@@ -1055,7 +1060,7 @@ export async function kunstVorbereiten(app, opts = {}) {
   const vorher = await mini(andere), gew = motivGewicht(K, vorher.b, vorher.h);
   const lc0 = oertlicherKontrast(await probe(0), gew, 16);
   let lo = 0.3, hi = 2.4, kal = 1, best = { kal: 1, q: 0, abw: Infinity, bild: null };
-  for (let i = 0; i < 4; i++) {
+  for (let i = 0; i < 3; i++) {
     const bild = await probe(kal), q = oertlicherKontrast(bild, gew, 16) / Math.max(lc0, 1e-3), abw = Math.abs(q - stil.ziel);
     if (abw < best.abw) best = { kal, q, abw, bild };
     if (q < stil.ziel) lo = kal; else hi = kal; kal = 0.5 * (lo + hi);
