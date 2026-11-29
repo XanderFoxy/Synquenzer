@@ -21,3 +21,4 @@ Bausteine fertig bis BG
 Bausteine fertig bis GE
 Bausteine fertig bis AZ; fehlt nur noch TR, dann URL-Pruefung und --final
 Bausteine fertig: alle 29 Laender (TR zuletzt). Naechste: URL-Pruefung, dann bau.py --final
+URL-Pruefung erledigt (en/de geprueft via API; nicht-en/de-Wikis durch en ersetzt, da nicht erreichbar). Naechste: Inhalts-Stichprobe, --final
