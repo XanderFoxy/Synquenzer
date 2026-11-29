@@ -1152,8 +1152,9 @@
     }
     if (THEMA.art === 'dossier') {
       if (akt && akt.i != null) {
-        const gel = Sp.get('gelesen', {}) || {};
-        if (!(gel[THEMA.key] >= akt.i)) { gel[THEMA.key] = akt.i; Sp.set('gelesen', gel); }
+        const gel = Sp.get('gelesen', {}) || {};           // angesehene Abschnitte je Dossier (Haken im Inhalt)
+        const l = Array.isArray(gel[THEMA.key]) ? gel[THEMA.key] : [];
+        if (!l.includes(akt.i)) { l.push(akt.i); gel[THEMA.key] = l; Sp.set('gelesen', gel); }
       }
       Sp.set('zuletzt-dossier', { key: THEMA.key, id, t: KURZ_T[THEMA.key] || '', o: akt ? akt.ort.split(' · ')[0] : 'Anfang' });
     }
@@ -1168,11 +1169,12 @@
     const d = THEMA;
     if (!d || ansicht.typ !== 'thema') return;
     dossierOrt();
-    const gel = (Sp.get('gelesen', {}) || {})[d.key];
+    const gel0 = (Sp.get('gelesen', {}) || {})[d.key];
+    const gel = Array.isArray(gel0) ? gel0 : [];
     const akt = dosAktEintrag();
     const HAKEN = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
     const zeile = (x, nr, titel, extra) => `<li><a class="inhalt-zeile${x.id === dosAkt ? ' an' : ''}" href="#/t/${esc(d.key)}/${x.id}" data-act="inhalt-sprung" data-id="${x.id}"${x.id === dosAkt ? ' aria-current="location"' : ''}>
-        <span class="nr">${nr}</span><span class="mitte"><b>${esc(titel)}</b>${extra || ''}</span>${x.i != null && gel >= x.i && x.id !== dosAkt ? `<span class="gelesen" title="gelesen">${HAKEN}</span>` : ''}</a></li>`;
+        <span class="nr">${nr}</span><span class="mitte"><b>${esc(titel)}</b>${extra || ''}</span>${x.i != null && gel.includes(x.i) && x.id !== dosAkt ? `<span class="gelesen" title="schon angesehen">${HAKEN}</span>` : ''}</a></li>`;
     const abs = dosAnker.filter((x) => x.i != null).map((x) => { const a = d.abschnitte[x.i]; return zeile(x, x.i + 1, a.titel, `<small>${statusHTML(a.status)}${a.verse.length ? `<span>${a.verse.length} Verse</span>` : ''}</small>`); }).join('');
     const rest = dosAnker.filter((x) => x.i == null).map((x) => zeile(x, x.id.startsWith('tab') ? 'T' + (+x.id.slice(3) + 1) : '·', x.ort.replace(/^Tabelle \d+ von \d+ · /, ''))).join('');
     blattAuf(`
