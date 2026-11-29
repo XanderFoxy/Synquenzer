@@ -20,9 +20,11 @@ Arbeitsordner: scratchpad/arbeit/foto/  · Tests: scratchpad/bw-test/masken/
   (Toleranz, Weiche Kante, Pinselgröße…), Kante verfeinern, Weichheit, Umkehren, Löschen. Auto-Masken mit passender Start-Vorlage (sofort sichtbar)
   + rote Maske blitzt 1,4 s. Bildleiste „Maske“ = rote Überlagerung ein/aus.
 ## Schritte
-- [ ] masken.js (rein) + Node-Test mit synthetischem Bild (bw-test/masken/rein-test.mjs)
+- [x] masken.js (rein) + Node-Test bw-test/masken/rein-test.mjs (+testbild.mjs, fehlerbild.mjs→fehler.png, png.mjs)
+      Ergebnis: Haut mit (ungenauem) Modell Treffer 0,986 / Fehlgriff 0 (Modell allein 0,771), Himmel 0,998/0, Person 0,994/0,001;
+      auswahl.js verfeinereKante: Führungs-Statistik-Cache (WeakMap) → 2. Aufruf 160 statt 400 ms
 - [ ] regler.js lokal (menge/temp/schärfe−), auswahl.js Delegation, wk-rechnen Aufträge
 - [ ] maskenui.js + app.js + CSS
 - [ ] Version 0.9.0, sw.js v12, README
 - [ ] Playwright 428x926 / 926x428 / 760x1000 (Modell-Attrappe für klassen)
-Nächster Schritt: masken.js schreiben
+Nächster Schritt: regler.js lokal (menge/temp/schärfe−), auswahl.js baueMaske v2-Delegation, wk-rechnen Aufträge

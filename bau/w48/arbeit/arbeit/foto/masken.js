@@ -174,7 +174,7 @@ function teilHaut(c, p) {
   if (ns < 40) {   // ohne Modell (oder Modell fand keine Haut): Gesichter bzw. Tipp
     const pkt = []; if (p.punkt) pkt.push([p.punkt.x, p.punkt.y, 0.012, 0.012]);
     const gs = p.punkt ? (c.gesichter || []).filter((g) => imGesicht(g, p.punkt, 0.4)) : (c.gesichter || []);
-    for (const g of gs) { const x = g.box; for (const [ux, uy] of [[0.3, 0.58], [0.7, 0.58], [0.5, 0.25]]) pkt.push([x.x + x.b * ux, x.y + x.h * uy, x.b * 0.08, x.h * 0.05]); }
+    for (const g of gs) { const x = g.box; for (const [ux, uy] of [[0.3, 0.6], [0.7, 0.6], [0.5, 0.56]]) pkt.push([x.x + x.b * ux, x.y + x.h * uy, x.b * 0.07, x.h * 0.04]); }   // Wangen + Nase (Stirn nicht: Pony)
     for (const [px, py, rx, ry] of pkt) { const cx = px * b, cy = py * h, RX = Math.max(2, rx * b), RY = Math.max(2, ry * h);
       for (let y = Math.max(0, Math.floor(cy - RY)); y <= Math.min(h - 1, Math.ceil(cy + RY)); y++) for (let x = Math.max(0, Math.floor(cx - RX)); x <= Math.min(b - 1, Math.ceil(cx + RX)); x++) {
         if (((x - cx) / RX) ** 2 + ((y - cy) / RY) ** 2 <= 1 && !saat[y * b + x]) { saat[y * b + x] = 1; ns++; } } }
