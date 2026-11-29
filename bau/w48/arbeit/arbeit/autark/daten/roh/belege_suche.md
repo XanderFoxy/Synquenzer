@@ -28,3 +28,4 @@
 - Yamaha SEQTRAK (usa.yamaha.com specs, selbst gelesen): Li-Ion 2100 mAh 7,6 Wh; USB PD 4,8–5,2 V >=1,5 A; 6 W; 3–4 h; Laden 3–5 h
 - Roland TR-8S: PSD-Netzteil (PSD-120 u. a.) 5,7 V 2000 mA (Händler, Roland-Support nennt PSD). myVolts 5,7 V für TR-8S/MC-707 „centre negative“ (Händler). MC-707: Roland JP nennt PSD-100, Spannung nicht belegt
 - KA-350: Thomann „4,8 / 1,7 mm“, Mitte +, 9 V 1700 mA; Thomann-Liste nennt microKORG 2 und minilogue; Sweetwater-Rezension: für minilogue xd genutzt. drumlogue: nichts
+- 7. Einkaufslink B07HVQVPYS (amazon.de, 29.11. einmal normal abgerufen, gespeichert arbeit/autark/dl_amz/B07HVQVPYS.html): „TOP CHARGEUR * Netzteil Netzadapter Ladekabel Ladegerät 12V für Ersatz Korg DSA-42D-12“, Marke TopChargeur, Eingang 100–240 V AC, „Polarität: + in der Mitte, – an der Seite“, Kabel 110 cm, Strom und Steckermaß NICHT angegeben, 3,8/5 (4 Bewertungen); Rezension FR 26.10.2026: Stecker passt nicht in Korg VT-20X. Versand aus Frankreich.

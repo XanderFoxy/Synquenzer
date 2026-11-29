@@ -462,6 +462,26 @@ def baue(r, info):
         if ziel is None:
             raise SystemExit('Wusstest-du ohne Ziel: ' + titel)
         S.wusst(text, ziel, titel=titel, eigen=True)
+
+    # =================== Kacheln auf der Startseite ===================
+    def posten_von(bereich):
+        for b in S.d['bereiche']:
+            if b['id'] == bereich:
+                return [e for blk in b['bloecke'] for e in blk.get('posten', [])]
+        return []
+    eigen = posten_von('diskografie')
+    zahl = lambda tag: sum(1 for e in eigen if tag in e['f'])
+    S.d['kacheln'] = [
+        {'titel': 'Diskografie', 'kurz': 'Alle Lieder, Alben, Videos', 'symbol': 'disc', 'ziel': 'diskografie', 'anzahl': len(eigen)},
+        {'titel': 'Modern Talking', 'kurz': 'Singles, Alben, jeder Titel', 'symbol': 'figuren', 'ziel': 'diskografie?p=mt', 'anzahl': zahl('p:mt')},
+        {'titel': 'Blue System', 'kurz': 'Singles, Alben, jeder Titel', 'symbol': 'note', 'ziel': 'diskografie?p=bs', 'anzahl': zahl('p:bs')},
+        {'titel': 'Nummer-eins-Hits', 'kurz': 'Platz 1 in Deutschland', 'symbol': 'stern', 'ziel': 'diskografie?h=eins', 'anzahl': zahl('h:eins')},
+        {'titel': 'Für andere', 'kurz': 'Lieder & Produktionen', 'symbol': 'stift', 'ziel': 'produktionen', 'anzahl': len(posten_von('produktionen'))},
+        {'titel': 'Auftritte & Termine', 'kurz': 'TV, Konzerte, Karte', 'symbol': 'mikro', 'ziel': 'auftritte', 'anzahl': len(posten_von('auftritte'))},
+        {'titel': 'Zeitleiste', 'kurz': 'Von Berne bis heute', 'symbol': 'uhr', 'ziel': 'zeitleiste', 'anzahl': len(L['zeitleiste'])},
+        {'titel': 'Steckbrief', 'kurz': 'Leben, Firmen, Jury', 'symbol': 'ausweis', 'ziel': 'steckbrief'},
+        {'titel': 'Frühe Bands & Pseudonyme', 'kurz': 'Monza, Steve Benson …', 'symbol': 'maske', 'ziel': 'namen', 'anzahl': len(L['fruehe_bands_und_veroeffentlichungen']) + len(ld['pseudonyme'])},
+        {'titel': 'Quellen', 'kurz': 'Alles nachprüfen', 'symbol': 'kette', 'ziel': 'quellen'}]
     return S
 
 def karten_id(S, bereich, titel):

@@ -1,0 +1,31 @@
+{
+"land": "Tonga", "iso2": "TO",
+"referenz": {
+ "name_des_gerichts": "ʻOta ʻika (roher Fisch in Zitrussaft und Kokosmilch)",
+ "schon_vorhanden": false,
+ "warum": "Die englische Wikipedia schreibt zu ʻOta ʻika: „This is the national dish of Tonga“, und auch die Liste der Nationalgerichte nennt es für Tonga. Bisher stand diese Gerichtsfamilie nur als Kokoda bei Fidschi. Ehrlich zum Streit: Ähnliche Rohfischgerichte gibt es im ganzen Pazifik; als Festessen sind in Tonga Spanferkel und Lū aus dem Erdofen (Lū pulu, vorhanden) ebenso wichtig.",
+ "q": ["ʻOta ʻika – Wikipedia (englisch)|https://en.wikipedia.org/wiki/%27Ota_%27ika", "National dish – Wikipedia (englisch)|https://en.wikipedia.org/wiki/National_dish"]
+},
+"korrekturen": [
+ {"gericht": "Lū pulu (Corned Beef in Taroblättern mit Kokoscreme)", "feld": "herkunft", "alt": "Als Nationalgericht Tongas wird oft auch ʻota ʻika genannt, roher Fisch in Kokosmilch; diese Gerichtsfamilie steht in der Sammlung bei Fidschi (Kokoda).", "neu": "Als Nationalgericht Tongas gilt ʻota ʻika, roher Fisch in Kokosmilch; es steht jetzt in der Sammlung bei Tonga.", "grund": "ʻOta ʻika wird für Tonga neu aufgenommen (englische Wikipedia: „This is the national dish of Tonga“).", "quelle": "https://en.wikipedia.org/wiki/%27Ota_%27ika"}
+],
+"weltberuehmt_vorhandene": [],
+"neue_gerichte": [
+{
+ "name": "ʻOta ʻika (roher Fisch in Zitrussaft und Kokosmilch)",
+ "original": "ʻOta ʻika",
+ "kurz": "Würfel von frischem rohem Fisch, kurz in Limettensaft gezogen, bis sie außen weiß werden, dann mit Kokosmilch, Gurke, Tomate, Zwiebel und Chili vermischt – Tongas Nationalgericht, kühl und frisch.",
+ "herkunft": "„ʻOta“ bedeutet in polynesischen Sprachen „roh“, „ʻika“ Fisch. Laut englischer Wikipedia ist ʻOta ʻika das Nationalgericht Tongas; die tongaische, samoanische (oka iʻa) und tahitianische (poisson cru) Fassung sind fast gleich: Der Fisch wird nur kurz in Zitronen- oder Limettensaft mariniert, bis die Oberfläche undurchsichtig wird, dann mit Kokosmilch und klein geschnittenem Gemüse gemischt. In Fidschi heißt die nahe Verwandte Kokoda. Statt Fisch nimmt man in Tonga auch Muscheln, Krebse, Oktopus oder Seeigel.",
+ "urrezept": "Frischer Fisch wird gewürfelt, mit Salz und Zitrussaft kurz mariniert, abgegossen und mit frisch gepresster Kokosmilch, Zwiebel, Tomate, Gurke und Chili vermischt.",
+ "heute": "Bei Sonntagsessen, Festen (kaipola) und als Vorspeise in Restaurants, oft in einer halben Kokosschale serviert.",
+ "echt_tipps": ["Nur fangfrischen Fisch in Sushi-Qualität nehmen (z. B. Thun, Wahoo, Mahi-Mahi)", "Nur kurz marinieren (10–15 Minuten), bis der Fisch außen weiß ist – innen bleibt er glasig", "Den Saft abgießen, bevor die Kokosmilch dazukommt, damit sie nicht gerinnt", "Kalt servieren und sofort essen"],
+ "bv": [],
+ "z": ["500|g|sehr frisches Fischfilet in Sushi-Qualität (Thun, Mahi-Mahi oder Wahoo)", "1|TL|Salz", "4|Stk|Limetten oder Zitronen (Saft)", "250|ml|dicke Kokosmilch", "1|Stk|kleine rote Zwiebel, fein gewürfelt", "1|Stk|Tomate, entkernt und gewürfelt", "0.5|Stk|Salatgurke, gewürfelt", "1|Stk|Möhre, fein gerieben", "2|Stk|Frühlingszwiebeln, in Ringen", "1|Stk|rote Chili, fein gehackt"],
+ "portionen": 4,
+ "schritte": ["Fisch in 1,5 cm große Würfel schneiden, salzen und in einer Glasschüssel mit dem Zitrussaft mischen.", "Kalt stellen und 10–15 Minuten ziehen lassen, bis die Würfel außen weiß sind; einmal umrühren.", "Den Saft weitgehend abgießen.", "Zwiebel, Tomate, Gurke, Möhre, Frühlingszwiebeln und Chili zugeben.", "Kokosmilch unterrühren, mit Salz abschmecken und sofort gekühlt servieren."],
+ "zeit_min": 25, "schwierigkeit": "leicht",
+ "q": ["ʻOta ʻika – Wikipedia (englisch)|https://en.wikipedia.org/wiki/%27Ota_%27ika", "National dish – Wikipedia (englisch)|https://en.wikipedia.org/wiki/National_dish"],
+ "wb": false, "wbg": "Außerhalb des Pazifiks kaum unter diesem Namen bekannt."
+}
+]
+}

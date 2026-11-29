@@ -7,4 +7,4 @@ Start 2026-11-29. Arbeitsordner: scratchpad/arbeit/autark/daten/
 - [ ] wissen.json
 - [ ] JSON prüfen
 Netz: en.wikipedia.org, korg.com, roland.com per curl OK; boss.info, teenage.engineering, arturia, elektron, behringer, zoomcorp per curl gesperrt (000) -> WebFetch/WebSearch testen.
-Nächster Schritt: werkzeug/bilder.py (en.wikipedia pageimages+images, pilicense free, imageinfo extmetadata) -> daten/roh/bilder.json
+Nächster Schritt: produkte.json bauen (werkzeug/produkte_bau.py); Bilder laufen im Hintergrund (daten/roh/bilder.json, Cache wiki_cache.json, Log bilder_log.txt)

@@ -16,3 +16,5 @@ Werkzeug api.py (1 Anfrage/s, 429-Retry, Cache), Artikel-Titel je Gericht zuordn
 - [x] Sichtung Artikelbilder 0-99 fertig -> fotos-an/urteile_vorlaeufig.md. Nächster: Suchergebnisse (suche.json) für offene/aehnlich prüfen
 - API-Suche zu langsam (429 ~1/min) -> abgebrochen; neu: werkzeug/schritt3b_suche.py über index.php Special:Search (ns6, enthält Commons, kein 429) -> fotos-an/suche2.json
 - [x] Suche fertig (suche2.json, suche3.json); neue Kandidaten in fotos-an/kandidaten_neu.txt; nächster: Metadaten holen (schritt2_info.py mit Dateinamen)
+- [x] Entscheidungen 0-99 fertig (urteile_vorlaeufig.md, Abschnitt "Nach Suche" überschreibt frühere). Kapana -> 'Roasting beef at Single Quoters in Windhoek "Kapana".jpg' genau; 69 -> Machboos (cropped).JPG aehnlich
+- NEU entdeckt: daten/neu/asien-sued-nahost.json fertig (06:23) mit 45 neuen Gerichten für Nahost-Länder -> ebenfalls bearbeiten (Index 100-144, fotos-an/gerichte_neu.json). daten/neu/bau-afrika.json/ (leer, läuft) am Ende nochmal prüfen.

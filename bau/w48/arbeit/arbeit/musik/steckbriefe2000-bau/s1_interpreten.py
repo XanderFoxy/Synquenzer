@@ -32,6 +32,8 @@ KANON = {
     'Snoop Dogg vs. David Guetta': ['Snoop Dogg'],
     'Schnappi, das kleine Krokodil': ['Schnappi, das kleine Krokodil'],
     'Santana feat. The Product G&B': ['Santana'],
+    'Tones and I': ['Tones and I'],
+    'Macklemore & Ryan Lewis': ['Macklemore & Ryan Lewis'],
 }
 GAST = re.compile(r'\s+(?:feat\.|featuring|ft\.|with|vs\.|presents|starring|und Freunde)\s+.*$', re.I)
 
