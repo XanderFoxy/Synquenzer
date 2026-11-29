@@ -3,7 +3,7 @@
 import re
 from fs_hilfe import Seite
 from musik_hilfe import (SUCH, SORTIERUNG, JAHRZEHNTE, CHARTS, datum, jahr_aus, jahrzehnt, chart_tags, charts_text, zeilen, posten,
-                         sortkey, beleg, BELEG)
+                         sortkey, beleg, BELEG, MARKE, marken_raus)
 from musik_orte import orte_aus, karte_fuer
 
 ALPHAVILLE_SEITE = 'https://alphaville-archiv.pages.dev/'
@@ -31,6 +31,8 @@ def auslassen(pfad, text):
         return True          # Zoll-Zeichen/Tabulator werden im JSON maskiert; der Text steht unter „Formate & Versionen“
     if re.match(r'^/produktionen/meta/quellen\[\d\]/stand$', pfad) or pfad == '/auftritte/titel':
         return True          # Fassungsdatum steht als Datum im Quellentitel; Titel der Recherche-Datei
+    if MARKE.search(text):
+        return True          # Markennamen werden in Fließtexten umschrieben (marken_raus); der übrige Text steht unverändert da
     if pfad.endswith('/songtext_link/dienst'):
         return True          # Songtext-Link wird einheitlich als Suche beim lizenzierten Anbieter gebaut (ohne Markennamen in der Oberfläche)
     if re.search(r'/(sicherheit|art|typ|albumtyp|umfang|beleg|kuenstler_kurz)$', pfad) and len(text) < 40:
@@ -482,6 +484,8 @@ def baue(r, info):
         {'titel': 'Steckbrief', 'kurz': 'Leben, Firmen, Jury', 'symbol': 'ausweis', 'ziel': 'steckbrief'},
         {'titel': 'Frühe Bands & Pseudonyme', 'kurz': 'Monza, Steve Benson …', 'symbol': 'maske', 'ziel': 'namen', 'anzahl': len(L['fruehe_bands_und_veroeffentlichungen']) + len(ld['pseudonyme'])},
         {'titel': 'Quellen', 'kurz': 'Alles nachprüfen', 'symbol': 'kette', 'ziel': 'quellen'}]
+    S.d['bereiche'] = marken_raus(S.d['bereiche'])
+    S.d['wusstest'] = marken_raus(S.d['wusstest'])
     return S
 
 def karten_id(S, bereich, titel):
