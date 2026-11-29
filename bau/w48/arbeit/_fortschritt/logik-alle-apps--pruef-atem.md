@@ -10,3 +10,5 @@ Nächster Schritt: Bauer-Tests summ-test/unterbrechung erneut; dann Hypnose/Klan
 - Befund: Doppeltipp-Zoom (iOS) in den Vollbild-Spielern Klang-Atem/Summ/Hypnose + allen Seiten (nur #sitzung,#blatt,#leiste hatten touch-action:manipulation; Viewport zoombar) → schnelles Mehrfachtippen zoomt die Seite. FIX: index.html html,body touch-action:manipulation (unsichtbar, Pinch bleibt).
 - Version: push/HEAD hat 0.2.4 schon veröffentlicht → meine Fassung 0.2.5 / atem-schale-v13
 Nächster Schritt: Version 0.2.5 + Prüfsummen, README-Zeile, dann Hypnose/Übung/Meditation Gegentests
+- Befund: Selbsthypnose zeigeBlatt ohne tippSperre → 5× schnell auf Pause: 2. Tipp trifft „Beenden“, 3. „Fertig“ → Hypnose weg (nachgewiesen). FIX hypnose.js zeigeBlatt + weiter tippSperre; klang.js/summ-mikro.js weiter (Blatt schließen) ebenfalls tippSperre (wie sitzung.js). gegen-spieler.js 17/17 grün.
+Nächster Schritt: Version 0.2.5/v13 + Prüfsummen + README, dann alle Tests hoch/quer
