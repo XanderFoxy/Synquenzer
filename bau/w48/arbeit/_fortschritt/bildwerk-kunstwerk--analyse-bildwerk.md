@@ -13,5 +13,5 @@
       Licht plastisch 50: dY 1,46/255, lokal x1,10, fein x1,05 | malerisch 100: dY 4,4, lokal x1,09, fein x0,75, clip 0,1 %
       Auto-Schärfe (synth.): haare 6/textur 11 -> dY 0,19, fein x1,01 | Bereich EV+1 überall: 0,96 % an 254 gedrückt
       Vorschau 428 px bei 12 MP: Bänder fein/haare/textur nur 9/16/27 % sichtbar | Farbtondrift <=0,4° | gl.js rendereLupe vorhanden, ungenutzt
-- [ ] PLAN-KUNSTWERK.md schreiben (arbeit/foto/)
-Nächster Schritt: PLAN-KUNSTWERK.md schreiben
+- [x] PLAN-KUNSTWERK.md geschrieben: /tmp/claude-0/-home-user-Deutsch-Mit-Xander/9f6e2ea9-5438-5564-bb39-64bc754f0143/scratchpad/arbeit/foto/PLAN-KUNSTWERK.md
+Nächster Schritt: FERTIG – Kurzfassung an Hauptsitzung (Handback)
