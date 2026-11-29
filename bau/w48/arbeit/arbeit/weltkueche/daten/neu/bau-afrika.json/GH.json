@@ -1,0 +1,61 @@
+{
+"land": "Ghana", "iso2": "GH",
+"referenz": {
+ "name_des_gerichts": "Fufu mit scharfer Tomatensuppe",
+ "schon_vorhanden": true,
+ "warum": "Die Wikipedia-Liste der Nationalgerichte nennt für Ghana Fufu und Jollof-Reis. Fufu – das Wort stammt aus dem Twi – ist das in Ghana selbst und international bekannteste typische Gericht; Jollof steht in der Sammlung bei Nigeria (beide Länder streiten freundschaftlich um den besten Jollof).",
+ "q": ["National dish – Wikipedia (englisch)|https://en.wikipedia.org/wiki/National_dish", "Fufu – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Fufu", "Jollof rice – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Jollof_rice"]
+},
+"korrekturen": [],
+"weltberuehmt_vorhandene": [],
+"neue_gerichte": [
+{
+ "name": "Banku mit gegrilltem Tilapia",
+ "original": "Banku ne tilapia (Ga: ba mi ku)",
+ "kurz": "Leicht säuerliche Klöße aus vergorenem Mais- und Maniokteig, dazu ein ganzer gegrillter Tilapia und eine rohe, scharfe Pfeffersauce – Abendessen an den Grillständen Accras.",
+ "herkunft": "Banku ist laut Wikipedia ein traditionelles Gericht der Ga-Dangme aus der Region Greater Accra: Kugeln aus leicht vergorenem Mais- und Maniokteig, die in heißem Wasser gerührt werden, bis eine glatte, weißliche Masse entsteht. Gegessen wird es mit Okra-Eintopf, Suppen oder – sehr beliebt – mit gegrilltem Fisch und Pfeffersauce. Die Ewe im Osten kennen eine festere Variante namens Akple.",
+ "urrezept": "Maisteig wird zwei bis drei Tage vergoren, mit Maniokteig und Wasser glatt gerührt und unter ständigem Rühren mit einem Holzspatel gegart, bis er fest und elastisch ist; dann formt man Kugeln. Der Tilapia wird gesalzen, gewürzt und über Holzkohle gegrillt; die Sauce wird aus Chili, Zwiebeln und Tomaten im Tonmörser (asanka) zerrieben.",
+ "heute": "Abends an ‚Chop bars‘ und Grillständen; fertige Banku-Mischung gibt es in Afrika-Läden auch in Europa.",
+ "echt_tipps": ["Fertige Banku-Mischung oder Maismehl, das 2 Tage mit Wasser gesäuert wurde", "Kräftig und ohne Pause rühren, sonst wird Banku klumpig", "Fisch mehrmals einschneiden und mit Ingwer, Knoblauch und Zwiebel einreiben", "Pfeffersauce roh zerreiben, nicht kochen"],
+ "bv": [],
+ "z": ["300|g|Maismehl (fein)", "150|g|Maniokmehl oder Maniokteig", "700|ml|Wasser", "1|TL|Salz", "2|Stk|ganze Tilapia (je ca. 500 g)", "1|Stk|Zwiebel", "3|Zehen|Knoblauch", "1|EL|frischer Ingwer", "2|EL|Öl", "3|Stk|scharfe Chilischoten", "2|Stk|Tomaten", "0.5|Stk|Zwiebel (für die Sauce)"],
+ "portionen": 4,
+ "schritte": ["Maismehl mit 300 ml Wasser zu einem Teig verrühren, abdecken und 2 Tage bei Zimmertemperatur säuern lassen (entfällt bei fertiger Banku-Mischung).", "Fische säubern und mehrmals einschneiden. Zwiebel, Knoblauch, Ingwer, Öl und Salz pürieren, die Fische damit einreiben und 30 Minuten ziehen lassen.", "Gesäuerten Maisteig mit Maniokmehl, restlichem Wasser und Salz glatt rühren und in einem schweren Topf bei mittlerer Hitze unter ständigem kräftigen Rühren 15–20 Minuten garen, bis die Masse fest, glatt und elastisch ist.", "Mit einer nassen Schale zu 4 Kugeln formen und in Folie warm halten.", "Fische über Holzkohle oder im Backofengrill je Seite 8–10 Minuten grillen.", "Für die Sauce Chilis, Tomaten und Zwiebel im Mörser fein zerreiben und salzen. Banku mit Fisch und Sauce servieren."],
+ "zeit_min": 75, "schwierigkeit": "anspruchsvoll",
+ "q": ["Banku (dish) – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Banku_(dish)", "Ghanaian cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Ghanaian_cuisine"],
+ "wb": false, "wbg": "Außerhalb Ghanas und Togos kaum bekannt."
+},
+{
+ "name": "Gewürzte gebratene Kochbananen",
+ "original": "Kelewele",
+ "kurz": "Würfel aus reifer Kochbanane, mit Ingwer, Chili und Zwiebel gewürzt und knusprig frittiert, dazu geröstete Erdnüsse – Ghanas abendlicher Straßensnack.",
+ "herkunft": "Kelewele zählt die englische Wikipedia zu den beliebten frittierten Speisen Ghanas: gewürfelte, gewürzte reife Kochbananen, manchmal mit Erdnüssen. Anders als einfach gebratene Kochbananen werden sie vorher in einer Paste aus frischem Ingwer, Chili und Zwiebel mariniert. Verkauft wird Kelewele vor allem abends an Straßenständen, in Zeitungspapier oder Tüten.",
+ "urrezept": "Reife Kochbananen werden geschält, in Würfel geschnitten, mit einer zerstoßenen Mischung aus Ingwer, Chili, Zwiebel und Salz gewürzt und in heißem Öl knusprig ausgebacken.",
+ "heute": "Als Snack mit gerösteten Erdnüssen, als Beilage zu Bohnen oder Red red; manche würzen zusätzlich mit Gewürznelke oder Anis.",
+ "echt_tipps": ["Kochbananen mit gelb-schwarzer Schale nehmen – süß, aber noch fest", "Marinade mindestens 15 Minuten einziehen lassen", "Nicht zu viele Würfel auf einmal ins Öl, sonst werden sie nicht knusprig", "Mit gerösteten Erdnüssen servieren"],
+ "bv": [],
+ "z": ["4|Stk|reife Kochbananen", "30|g|frischer Ingwer", "1|Stk|scharfe Chilischote", "0.5|Stk|Zwiebel", "1|TL|Salz", "1|Prise|gemahlene Gewürznelke (nach Belieben)", "500|ml|Öl zum Ausbacken", "100|g|geröstete Erdnüsse"],
+ "portionen": 4,
+ "schritte": ["Ingwer, Chili, Zwiebel und Salz mit einem Schuss Wasser im Mörser oder Mixer zu einer Paste verarbeiten.", "Kochbananen schälen und in 2 cm große Würfel schneiden.", "Würfel mit der Paste (und nach Belieben Nelke) mischen und 15–30 Minuten ziehen lassen.", "Öl auf 175 °C erhitzen und die Würfel portionsweise 4–5 Minuten knusprig braun ausbacken.", "Auf Küchenpapier abtropfen lassen und warm mit gerösteten Erdnüssen servieren."],
+ "zeit_min": 40, "schwierigkeit": "leicht",
+ "q": ["Ghanaian cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Ghanaian_cuisine", "Fried plantain – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Fried_plantain"],
+ "wb": false, "wbg": "Außerhalb Ghanas kaum unter diesem Namen bekannt."
+},
+{
+ "name": "Augenbohnen in Palmöl mit Kochbananen",
+ "original": "Red red (auch: yɔ kɛ gari)",
+ "kurz": "Augenbohnen, in rotem Palmöl mit Tomaten, Zwiebeln, Chili und Fisch geschmort, dazu gebratene reife Kochbananen und Gari – ‚rot-rot‘ wegen Palmöl und Bananen.",
+ "herkunft": "Red red ist laut Wikipedia ein beliebtes ghanaisches Bohnengericht. Seinen Namen hat es von der Farbe: Das rote Palmöl färbt den Bohneneintopf, die gebratenen reifen Kochbananen leuchten orange. In Ghana heißt es auch ‚yɔ kɛ gari‘ (Bohnen und Gari). Oft kommt Dosenmakrele oder Sardine hinein; es gibt das Gericht aber auch vegetarisch.",
+ "urrezept": "Augenbohnen werden weich gekocht und in Palmöl mit Zwiebeln, Tomaten, Chili und Fisch zu einem dicken Eintopf geschmort. Dazu gibt es frittierte reife Kochbananen und geröstetes Maniokmehl (Gari) zum Bestreuen.",
+ "heute": "Mittags in Chop bars und zu Hause; manchmal mit gekochtem Ei oder Avocado.",
+ "echt_tipps": ["Unraffiniertes rotes Palmöl ist Pflicht – es gibt Farbe und Geschmack", "Bohnen weich, aber nicht zerfallen kochen", "Dosenmakrele mit dem Öl aus der Dose zugeben", "Gari direkt über den Teller streuen"],
+ "bv": [],
+ "z": ["300|g|getrocknete Augenbohnen", "100|ml|rotes Palmöl", "2|Stk|Zwiebeln", "1|EL|frischer Ingwer, gerieben", "1|Stk|scharfe Chilischote", "3|Stk|Tomaten", "1|EL|Tomatenmark", "1|Dose|Makrele in Tomatensauce (ca. 125 g)", "1|TL|Salz", "3|Stk|reife Kochbananen", "300|ml|Öl zum Braten", "80|g|Gari (geröstetes Maniokmehl)"],
+ "portionen": 4,
+ "schritte": ["Bohnen 4 Stunden oder über Nacht einweichen, dann in frischem Wasser 45–60 Minuten weich kochen und abgießen.", "Palmöl erhitzen, gehackte Zwiebeln darin 5 Minuten braten, Ingwer und Chili zugeben.", "Gehackte Tomaten und Tomatenmark einrühren und 10 Minuten einkochen.", "Bohnen und Makrele zugeben, salzen und 10 Minuten sanft schmoren; einige Bohnen am Topfrand zerdrücken, damit es sämig wird.", "Kochbananen schälen, schräg in Scheiben schneiden und in Öl goldbraun braten.", "Red red mit den Kochbananen anrichten und mit Gari bestreuen."],
+ "zeit_min": 90, "schwierigkeit": "leicht",
+ "q": ["Red red – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Red_red", "Ghanaian cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Ghanaian_cuisine"],
+ "wb": false, "wbg": "Außerhalb Ghanas und der ghanaischen Diaspora kaum bekannt."
+}
+]
+}

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Autark musizieren – Strom und Sound ohne Netzteil</title>
+<meta name="description" content="Musik-Setup ohne Steckdose: welches Kabel, welche Polarität, welche Powerbank, welche Box – mit Polaritäts-Check und Signalweg.">
+<meta name="theme-color" content="#0b0c0e">
+<meta name="color-scheme" content="dark">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Autark">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="stylesheet" href="app.css">
+<link rel="modulepreload" href="app.js">
+<link rel="modulepreload" href="logik.js">
+<link rel="modulepreload" href="symbole.js">
+<link rel="modulepreload" href="speicher.js">
+<link rel="preload" href="daten/geraete.json" as="fetch" crossorigin="anonymous">
+<link rel="preload" href="daten/produkte.json" as="fetch" crossorigin="anonymous">
+</head>
+<body>
+<header id="kopf">
+  <div class="kopf-zeile">
+    <span id="logo"></span>
+    <div class="kopf-text"><h1>Autark musizieren</h1><p>Strom und Sound ohne Netzteil</p></div>
+    <button class="knopf-ic" id="teilen-knopf" type="button" aria-label="Setup als Link teilen"></button>
+  </div>
+</header>
+<div id="update" role="status"><span>Neue Fassung bereit.</span> <button class="btn klein" id="update-jetzt" type="button">Jetzt laden</button></div>
+<main id="haupt" tabindex="-1">
+  <section id="b-setup" class="bereich" data-b="setup" aria-label="Mein Setup"><p class="leise lade">Daten werden geladen …</p></section>
+  <section id="b-einkauf" class="bereich" data-b="einkauf" aria-label="Einkaufsliste prüfen" hidden></section>
+  <section id="b-rechner" class="bereich" data-b="rechner" aria-label="Powerbank-Rechner" hidden></section>
+  <section id="b-boxen" class="bereich" data-b="boxen" aria-label="Boxen-Vergleich" hidden></section>
+  <section id="b-signal" class="bereich" data-b="signal" aria-label="Signalweg" hidden></section>
+  <section id="b-wissen" class="bereich" data-b="wissen" aria-label="Wissen kurz" hidden></section>
+</main>
+<nav id="nav" aria-label="Bereiche">
+  <button type="button" data-b="setup" aria-current="page"><span data-i="setup"></span><b>Setup</b></button>
+  <button type="button" data-b="einkauf"><span data-i="einkauf"></span><b>Einkauf</b></button>
+  <button type="button" data-b="rechner"><span data-i="akku"></span><b>Strom</b></button>
+  <button type="button" data-b="boxen"><span data-i="box"></span><b>Boxen</b></button>
+  <button type="button" data-b="signal"><span data-i="signal"></span><b>Signal</b></button>
+  <button type="button" data-b="wissen"><span data-i="wissen"></span><b>Wissen</b></button>
+</nav>
+<div id="toast" role="status" aria-live="polite"></div>
+<dialog id="dlg" aria-labelledby="dlg-titel"></dialog>
+<noscript><p style="padding:90px 16px;color:#e9edf1">Diese App braucht JavaScript.</p></noscript>
+<script type="module" src="app.js"></script>
+</body>
+</html>

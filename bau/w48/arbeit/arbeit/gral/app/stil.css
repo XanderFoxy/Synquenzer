@@ -59,7 +59,7 @@ li { margin: .25em 0; }
 .kelch.gross { width: 64px; height: 64px; }
 .kopf-nav { display: flex; gap: 6px; }
 .nav-knopf {
-  display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 0 12px;
+  display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 12px;
   border: 1px solid var(--linie); border-radius: 999px; color: var(--text); text-decoration: none; font-size: .9rem; white-space: nowrap;
 }
 .nav-knopf:hover, .nav-knopf[aria-current="page"] { border-color: var(--gold); color: var(--gold-hell); }
@@ -88,18 +88,18 @@ main { display: block; max-width: 1180px; margin: 0 auto; padding: 0 var(--rand)
 .suche input:focus { outline: none; border-color: var(--gold); box-shadow: 0 0 0 4px rgba(212, 175, 55, .18); }
 .suche input::-webkit-search-cancel-button { -webkit-appearance: none; appearance: none; }
 .suche .lupe { position: absolute; left: 18px; top: 50%; width: 20px; height: 20px; transform: translateY(-50%); color: var(--gold); pointer-events: none; }
-.suche .leeren { position: absolute; right: 6px; top: 50%; transform: translateY(-50%); width: 42px; height: 42px; border: 0; border-radius: 50%; background: transparent; color: var(--text-2); cursor: pointer; }
+.suche .leeren { position: absolute; right: 6px; top: 50%; transform: translateY(-50%); width: 44px; height: 44px; border: 0; border-radius: 50%; background: transparent; color: var(--text-2); cursor: pointer; }
 .suche .leeren svg { width: 18px; height: 18px; }
 
 .filter { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: center; margin: 14px auto 4px; max-width: 900px; }
 .filter select {
-  min-height: 40px; max-width: 100%; padding: 0 34px 0 14px; border-radius: 999px; border: 1px solid var(--linie);
+  min-height: 44px; max-width: 100%; padding: 0 34px 0 14px; border-radius: 999px; border: 1px solid var(--linie);
   background: var(--karte) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23d4af37' stroke-width='1.6'/%3E%3C/svg%3E") no-repeat right 12px center / 12px 8px;
   color: var(--text); font: .92rem var(--sans); -webkit-appearance: none; appearance: none;
 }
 .chips { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; }
 .chip {
-  min-height: 40px; padding: 0 14px; border-radius: 999px; border: 1px solid var(--linie); background: transparent;
+  min-height: 44px; padding: 0 14px; border-radius: 999px; border: 1px solid var(--linie); background: transparent;
   color: var(--text-2); font: .9rem var(--sans); cursor: pointer;
 }
 .chip:hover { color: var(--text); border-color: var(--linie-stark); }
@@ -173,7 +173,7 @@ main { display: block; max-width: 1180px; margin: 0 auto; padding: 0 var(--rand)
 .bereich-werkzeug { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 0 0 14px; }
 .bereich-werkzeug .chips { justify-content: flex-start; }
 .sprungliste { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; padding: 10px 0 2px; margin: 0; }
-.sprungliste a { display: inline-flex; align-items: center; min-height: 36px; padding: 0 12px; border: 1px solid var(--linie); border-radius: 999px; color: var(--text); text-decoration: none; font-size: .86rem; }
+.sprungliste a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 12px; border: 1px solid var(--linie); border-radius: 999px; color: var(--text); text-decoration: none; font-size: .86rem; }
 .sprungliste a:hover { border-color: var(--gold); color: var(--gold-hell); }
 
 details.klapp { border: 1px solid var(--linie); border-radius: 12px; background: rgba(10, 18, 38, .6); margin: 8px 0; }
@@ -255,7 +255,7 @@ details.klapp > summary .anz { color: var(--text-3); font-weight: 400; margin-le
 .fakten dd { margin: 0; color: var(--text-2); overflow-wrap: anywhere; }
 .knoepfe { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 10px; }
 .knopf {
-  display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 42px; padding: 0 14px;
+  display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 44px; padding: 0 14px;
   border-radius: 10px; border: 1px solid var(--linie-stark); color: var(--text); text-decoration: none; font-size: .9rem; font-weight: 600; background: rgba(5, 7, 13, .35);
 }
 .knopf:hover { border-color: var(--gold); color: var(--gold-hell); }
@@ -321,10 +321,10 @@ td { color: var(--text-2); min-width: 90px; }
 /* Fuß */
 .fuss { max-width: 1180px; margin: 30px auto 0; padding: 22px var(--rand) calc(28px + env(safe-area-inset-bottom)); border-top: 1px solid var(--linie); text-align: center; color: var(--text-3); font-size: .85rem; }
 .fuss-zeile { margin: 0 0 8px; }
-.unterstuetzen { display: inline-flex; align-items: center; min-height: 40px; padding: 0 16px; border-radius: 999px; border: 1px solid var(--linie); color: var(--gold); text-decoration: none; }
+.unterstuetzen { display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 999px; border: 1px solid var(--linie); color: var(--gold); text-decoration: none; }
 .unterstuetzen:hover { border-color: var(--gold); }
 .fuss .klein { font-size: .75rem; }
-.fuss .leise { color: var(--text-3); text-decoration: none; display: inline-block; padding: 8px; }
+.fuss .leise { color: var(--text-3); text-decoration: none; display: inline-flex; align-items: center; min-height: 44px; padding: 0 12px; }
 .fuss .leise:hover { color: var(--text-2); }
 .hinweis-leiste {
   position: fixed; left: 50%; bottom: calc(16px + env(safe-area-inset-bottom)); transform: translateX(-50%); z-index: 40;

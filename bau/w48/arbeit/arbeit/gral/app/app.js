@@ -340,7 +340,7 @@
     const preis = euro(e.preis);
     const katLink = idOk(e.k) && b.kategorien.some((k) => k.id === e.k) ? `${ab18 ? '#/ab18/b/' : '#/b/'}${b.id}/${e.k}` : '';
     let h = `<section class="essenz" aria-labelledby="ess-titel"><div class="essenz-band"><span class="nr1-abzeichen">` +
-      `<span class="nr">Nr. 1</span>${svg('kelch')}Beste Wahl im Bereich</span></div>`;
+      `<span class="nr">Nr. 1</span>${svg('merk', ' fill="currentColor"')}Beste Wahl im Bereich</span></div>`;
     h += `<div class="essenz-koerper">${essenzBildHtml(e, b.symbol)}<div class="essenz-text">`;
     if (txt(e.kn)) h += `<p class="essenz-kat">${esc(e.kn)}</p>`;
     h += `<h2 id="ess-titel">${esc(e.produkt)}</h2>`;
