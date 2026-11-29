@@ -7,3 +7,4 @@ Ziel-Datei: arbeit/fastfood/daten/dessert-getraenke.json (+ quellen-notizen.md a
 - [x] Ordner angelegt, quellen-notizen.md begonnen (Netz: nur WebSearch)
 ## Nächster Schritt
 - Recherche offizielle Zutaten (Softeis-Mix, Shakes, Apfeltasche, Sundae-Saucen)
+- [x] Grundfakten Softeis/Maschine/McFlurry/Apfeltasche/Sundae gesammelt (quellen-notizen.md)

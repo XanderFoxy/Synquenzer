@@ -32,3 +32,7 @@ Start: 2026-11-29
 - ERLEDIGT bau.py: such_url() kodiert alle Suchlinks (0 kaputte), quelle_url http->https, TikTok->Kurzvideo-Plattform, Remix-Hinweise, mischen(): Sammlung aus Nebenquelle nie Stufe 2 (Original bau.py in hits-pruef/sicherung/)
 - ERLEDIGT app.js: Karte je Stufe ein Knopf (2 und 3); sw.js VERSION hit-archiv-2; node --check ok
 - NÄCHSTER: Playwright-Test (hits-bau/test.js ansehen/anpassen), 44px, offline, Startdatengröße, Bericht
+## Stand 5 – FERTIG
+- test.js (hits-bau): 0 Fehler in 428x926, 926x428, 760x1000; ui-extra.js (hits-pruef): 0 Fehler (Remix-Karte s2+s3, Sonderzeichen-Suche, kaputter Speicher, unbekanntes Lied, Links)
+- Startseite: index+css+app+merk+meta = 90,1 KB roh / 25,6 KB gzip; keine Jahrzehnt-Datei; SW holt suche.json (116 KB / 42 KB gz) im Hintergrund
+- Bericht an Hauptsitzung geschickt

@@ -1,0 +1,60 @@
+{
+"land": "Kuwait", "iso2": "KW",
+"referenz": {
+ "name_des_gerichts": "Mutabbaq Samak (Fisch auf Gewürzreis)",
+ "schon_vorhanden": true,
+ "warum": "Mutabbaq Samak wird als Nationalgericht Kuwaits bezeichnet und spiegelt die Seefahrer- und Fischertradition des Landes. Ehrlich zum Streit: Ebenso oft wird Machboos (besonders mit Hammel, „Machboos Laham“) genannt; das steht in dieser Sammlung bei Bahrain (Huhn) und Katar (Lamm).",
+ "quelle": ["Kuwaiti cuisine – Wikipedia (englisch): Mutabbaq samak als Nationalgericht|https://en.wikipedia.org/wiki/Kuwaiti_cuisine", "National dish – Wikipedia (englisch), Eintrag Kuwait: Machboos laham|https://en.wikipedia.org/wiki/National_dish"]
+},
+"korrekturen": [],
+"neue_gerichte": [
+ {
+  "name": "Murabyan (Garnelenreis)",
+  "original": "Murabyān (مربين)",
+  "kurz": "Reis, gegart mit frischen Garnelen, Zwiebeln, Tomaten, getrockneter Limette und Gewürzen – das Garnelengericht der kuwaitischen Küste.",
+  "herkunft": "Murabyan ist ein Reisgericht mit frischen oder getrockneten Garnelen und gehört zu den typischen Gerichten Kuwaits, dessen Küche stark von Fisch und Meeresfrüchten aus dem Golf geprägt ist. Wie beim Machboos gart der Reis in einer kräftig gewürzten Brühe, hier zusammen mit den Garnelen. Dazu reicht man oft Daqqus, eine scharfe Tomatensoße.",
+  "urrezept": "Zwiebeln werden in Fett gebräunt, Garnelen mit Knoblauch, Gewürzen, Tomaten und getrockneten Limetten kurz mitgebraten, mit Wasser aufgegossen, und darin gart der Reis.",
+  "heute": "Meist mit frischen, geschälten Garnelen; getrocknete Garnelen geben einen kräftigeren, salzigeren Geschmack.",
+  "echt_tipps": ["Garnelen nur kurz anbraten, herausnehmen und erst zum Schluss wieder unterheben, damit sie zart bleiben", "Zwiebeln tief goldbraun braten – sie färben den Reis", "Getrocknete Limette und Kurkuma gehören dazu", "Mit Daqqus (Tomaten-Chili-Soße) servieren"],
+  "beruehmte_versionen": [],
+  "zutaten": ["600|g|rohe Garnelen, geschält und entdarmt", "400|g|Basmatireis, eingeweicht", "3|EL|Ghee oder Öl", "2|Stück|Zwiebeln, in Streifen", "4|Zehen|Knoblauch, gehackt", "2|Stück|Tomaten, gewürfelt", "2|Stück|getrocknete Limetten (Loomi), angestochen", "1|TL|Kurkuma", "2|TL|Baharat oder Bizar", "700|ml|Wasser oder Fischbrühe", "1|Bund|Koriandergrün, gehackt", "2|TL|Salz"],
+  "portionen": 4,
+  "schritte": [
+   "Ghee erhitzen, Zwiebeln 10 Minuten tief goldbraun braten.",
+   "Knoblauch, Kurkuma und Baharat 1 Minute mitrösten, Garnelen zugeben und 2 Minuten braten, bis sie rosa sind; herausnehmen.",
+   "Tomaten, Limetten und Salz in den Topf geben und 5 Minuten schmoren. Wasser zugießen und aufkochen.",
+   "Reis einrühren, zugedeckt bei kleinster Hitze 18 Minuten garen.",
+   "Garnelen und Koriander unterheben, 5 Minuten zugedeckt ziehen lassen und servieren."
+  ],
+  "zeit_min": 50, "schwierigkeit": "leicht",
+  "quellen": ["Kuwaiti cuisine – Wikipedia (englisch), Abschnitt Dishes|https://en.wikipedia.org/wiki/Kuwaiti_cuisine"],
+  "weltberuehmt": false,
+  "weltberuehmt_grund": "Außerhalb Kuwaits und des Golfs kaum bekannt."
+ },
+ {
+  "name": "Gers Ogaily (Safran-Kardamom-Kuchen)",
+  "original": "Gurṣ ʿogaili (قرص عقيلي)",
+  "kurz": "Ein lockerer, goldgelber Rührkuchen mit Safran und Kardamom, mit Sesam bestreut – in Kuwait der klassische Kuchen zum Tee.",
+  "herkunft": "Gers Ogaily ist ein traditioneller Kuchen aus Eiern, Mehl, Zucker, Kardamom und Safran, der in Kuwait und anderen Golfstaaten zu Tee oder arabischem Kaffee gereicht wird. Die Gewürze verraten, wie sehr der Seehandel mit Persien und Indien die Küche am Golf geprägt hat.",
+  "urrezept": "Eier werden mit Zucker schaumig geschlagen, mit Safran und Kardamom gewürzt, Mehl wird untergehoben, und der Teig wird in einer runden Form gebacken, oft mit Sesam bestreut.",
+  "heute": "Viele geben etwas Backpulver, Öl oder Rosenwasser dazu; fertige Mischungen gibt es in Supermärkten am Golf.",
+  "echt_tipps": ["Eier und Zucker sehr lange schlagen, bis die Masse hell und dick ist – sie trägt den Kuchen", "Safran in wenig warmem Wasser oder Rosenwasser einweichen", "Mehl nur vorsichtig unterheben", "Mit Sesam bestreuen und zu Tee servieren"],
+  "beruehmte_versionen": [],
+  "zutaten": ["4|Stück|Eier", "180|g|Zucker", "1|Prise|Safranfäden in 2 EL warmem Wasser", "1|TL|Kardamom, gemahlen", "180|g|Weizenmehl", "1|TL|Backpulver", "60|ml|Öl oder geschmolzene Butter", "1|EL|Sesam"],
+  "portionen": 8,
+  "schritte": [
+   "Backofen auf 175 °C vorheizen und eine runde Form (24 cm) fetten.",
+   "Eier mit Zucker 8–10 Minuten schaumig schlagen, bis die Masse hell und dick ist.",
+   "Safranwasser, Kardamom und Öl kurz unterrühren.",
+   "Mehl mit Backpulver darübersieben und vorsichtig unterheben.",
+   "Teig in die Form füllen, mit Sesam bestreuen und 30–35 Minuten backen, bis ein Holzstäbchen sauber herauskommt.",
+   "Abkühlen lassen und zu Tee servieren."
+  ],
+  "zeit_min": 55, "schwierigkeit": "leicht",
+  "quellen": ["Kuwaiti cuisine – Wikipedia (englisch), Abschnitt Desserts|https://en.wikipedia.org/wiki/Kuwaiti_cuisine"],
+  "weltberuehmt": false,
+  "weltberuehmt_grund": "Außerhalb des Golfs kaum bekannt."
+ }
+],
+"weltberuehmt_vorhandene": []
+}
