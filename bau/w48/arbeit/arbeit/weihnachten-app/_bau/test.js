@@ -141,7 +141,7 @@ function pruef(bed, text) { (bed ? ok : fehler).push(text); if (!bed) console.lo
   }
   // 4) Offline: Service Worker installiert, dann ohne Netz neu laden
   {
-    const ctx = await browser.newContext({ viewport: VPS[0], deviceScaleFactor: 1 });
+    const ctx = await browser.newContext({ viewport: VPS[0], deviceScaleFactor: 1, hasTouch: true });
     const page = await ctx.newPage(); const log = [];
     page.on('pageerror', (e) => log.push(e.message));
     await page.goto(BASIS);

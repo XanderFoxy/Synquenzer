@@ -20,3 +20,4 @@ Eigener Bauordner: scratchpad/arbeit/musik/charts90-mo-bau/
 ## Nächster Schritt
 - korrekturen.py (Cover/Sonderfälle von Hand), dann Abgleich mit Fremd-Ergebnis bzw. eigener Bau
 - texte/hg_A.json: Hintergrund 1-93 fertig
+- texte/hg_B.json: Hintergrund 94-201 fertig; art/en_raten.json fertig (131 Titel)

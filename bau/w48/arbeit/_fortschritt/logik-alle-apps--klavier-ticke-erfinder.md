@@ -21,3 +21,5 @@ Nächster Schritt: uebungen-test.cjs (Doppel-Weiter, Akkord hängt, Auto-Weiter,
   Geänderte Dateien: js/wiedergabe.js, js/app.js, js/uebungen.js, js/tastatur.js, stil.css. Keine Versionsnummer/kein SW in der App.
   VORSCHLAG (nicht gebaut): Pause-Knopf von Hand = auch „an der Stelle weiter“ (heute: von vorn im Bereich).
 Nächster Schritt: Ticke analysieren (arbeit/ticke)
+- 04:10 TICKE Analyse: Fragebogen (ui.js) mit Doppeltipp-Sperre + Auto-Weiter 220 ms (Selbstauskunft, kein richtig/falsch – passt); Schnelle Wahl (spiel) zählt Reaktionszeit nicht, wenn verdeckt; Training-Timer per Endzeit (läuft bewusst im Hintergrund weiter: Fokus/Mini-Pause). Ohne Einwilligung nur Arbeitsspeicher (bewusst, steht in der App). Kein Ton/Mikro.
+  Test arbeit/ticke-test/unterbrechung.cjs 10/10 ok (Server 8783 = arbeit/ticke). Rundgang läuft (ticke-test/rundgang.cjs).
