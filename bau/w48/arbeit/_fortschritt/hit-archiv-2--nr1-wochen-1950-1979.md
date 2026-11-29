@@ -24,3 +24,7 @@ Vorhanden (wiederverwendbar): ../charts-1960er-1970er.json-bau/listen/de_listen.
 - baue_json.py geschrieben + Probelauf -> daten/nr1-wochen-1950-1979.json: DE 740 Ausgaben (129 monatl., 144 halbmonatl., 467 wöchentl.), US 522 Wochen, UK 372 Wochen (4 geteilt). Offen: 1978 Wiki-Fehler (Konflikt 2./9.1.1978, Lücke 18.9.–8.10.1978) -> Korrektur über de_korrekturen.json nach en-Gegenprüfung
 - Gegenprüfung 1971–1979 mit en-Wiki (gegenpruef_en.py -> en_de_wochen.json, gegenpruef2.py): en 1971–75 mit Freitagsdaten (= Freitag vor dem Montag), danach Montag; 442 Wochen gleich, 19 nur Schreibweise (Block Buster!/Blockbuster, SOS/S.O.S., El Lute Doppel-A-Seite), 6 ohne en-Datum. en-Listen vor 1971 = interpolierte Wochenlisten (Ehnert) -> nicht vergleichbar.
 - 1978 bestätigt: You're the One That I Want 18.9.–8.10.1978 -> de_korrekturen.json
+- parse_us.py: songs() trennt Gleichstände (<hr>), <sup> entfernt; baue_json: US geteilt_mit (2 Wochen 1952), de_luecken + 1.–3.1.1971
+- pruefe.py geschrieben: 0 Fehler (DE lückenlos bis auf 2 dokumentierte Lücken, Wochen Mo–So, US/UK 7-Tage-Folge, keine Doppelten)
+- Stand: DE 743 Ausgaben (129 monatl./144 halbmonatl./470 wöchentl., 228 verschiedene Nr.1), US 522 Wochen (123 Nr.1), UK 372 Wochen (94 Nr.1)
+- Nächster Schritt: Stichproben DE vor 1971 (Mehrfach-Fassungen, Titel), Abschluss-Bericht
