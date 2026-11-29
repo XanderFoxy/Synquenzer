@@ -9,6 +9,11 @@ texte = {}
 for f in ('roh/alben-artikel.json', 'roh/interpreten-artikel.json', 'roh/interpreten-artikel-2.json'):
     texte.update(json.load(open(B + '/' + f, encoding='utf-8')))
 mit = json.load(open(B + '/teil-mitautoren.json', encoding='utf-8'))
+liste = json.load(open(B + '/teil-liste.json', encoding='utf-8'))
+def listen_anteil(ip, j):
+    ip0 = ip.split(' (')[0].split(' & ')[0]
+    rows = [r for r in liste if r['interpret'] == ip0 and r['jahr'] == j]
+    return len(rows), sum(1 for r in rows if r['autor']), sum(1 for r in rows if r['produzent'])
 
 def norm(s):
     s = unicodedata.normalize('NFKD', (s or '').lower()); s = ''.join(c for c in s if not unicodedata.combining(c))
@@ -100,6 +105,9 @@ for ip, ti, j, typ, umfang, rolle, art, q, s, hw in A:
     if not ch:
         ch, k = chart_aus_disko(ti, j)
         if k and (WP + k.replace(' ', '_')) not in qq: qq.append(WP + k.replace(' ', '_'))
+    n, na, np_ = listen_anteil(ip, j)
+    if n:
+        hw = ((hw + '; ') if hw else '') + f'Wikipedia-Liste: {n} Titel {j}, davon {na} mit Bohlen als Autor, {np_} als Produzent'
     suche = (ip.split(' (')[0] + ' ' + ti.split(' (')[0]).strip()
     out.append(dict(interpret=ip, titel=ti, jahr=j, art='Album', albumtyp=typ, umfang=umfang, rolle=rolle,
                     mitautoren=(mitautoren_album(art) or None) if art else None, chart_de=ch,

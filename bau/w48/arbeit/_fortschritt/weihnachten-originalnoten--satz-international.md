@@ -38,3 +38,7 @@ Naechster Schritt: pruefen.py (Taktfuellung/Ties/Tonart) + Node-Parsertest + Sic
 - Joy: Wikipedia: erste Fassung 1836 (andere Harmonisierung), 1839 nah an heute, heute meist 1848 -> Titel/Etikett korrigiert
 - international.json geschrieben (werkzeug/json_int.py): 8 Lieder, 9 Dateien; ohne Original: jingle, o-holy-night, hark, deck, we-wish, first-noel; o-holy-night auch ohne Standard
 Naechster Schritt: Endpruefung, Bericht
+## Stand 8 – FERTIG
+- Endpruefung: pruefen.py 0 Fehler (pruef/xml-pruefung.txt), einlesen.js 0 Fehler (pruef/parser-test-ergebnis.txt)
+- Offen (braucht Netzfreigabe imslp.org + upload.wikimedia.org): Originale Jingle 1857, O Holy Night 1847 (+Standard), Hark (Festgesang/Cummings), Deck 1794/1862, We Wish (Warrell 1935), First Noel (1823/1833, Stainer 1871)
+- sw.js / App NICHT angefasst (Hauptsitzung)

@@ -57,6 +57,16 @@ def anwenden(D):
     k = kat(D, W, 'fantasy')
     ersetze(k['geheimtipp'], 'deutsche_ausgabe', '592 Seiten', '587 Seiten laut DNB', log, "Erdsee: Seitenzahl 587 (DNB) statt 592")
 
+    # Darwin: Übersetzer der Gutenberg-DE-Fassung ungeprüft -> sicher gemeinfreie Carus-Übersetzung als zweiten Link angeben
+    k = kat(D, N, 'biologie-evolution')
+    k['preis_leistung']['kostenlos_alternativ_url'] = "https://darwin-online.org.uk/converted/pdf/1872_OriginGerman_F676.pdf"
+    k['preis_leistung']['kostenlos_alternativ_hinweis'] = ("Sicher gemeinfrei: Übersetzung von J. Victor Carus (1823–1903), 5. deutsche Auflage 1872, "
+                                                         "als PDF bei Darwin Online (Link laut Wikipedia ‚Über die Entstehung der Arten‘).")
+    k['gemeinfrei_hinweis'] = ("Darwins Text und die alten Übersetzungen (Bronn 1860, Carus ab 1867) sind gemeinfrei. Bei der Böhme-Fassung auf "
+                               "Projekt Gutenberg-DE wurden die Lebensdaten des Übersetzers nicht geprüft – sicher frei ist die Carus-Fassung "
+                               "(zweiter Link). Neuübersetzungen sind geschützt.")
+    log.append("Darwin: sicher gemeinfreie Carus-Übersetzung (1872, Darwin Online) als zweiter Gratis-Link ergänzt")
+
     # Links auf https umstellen, wo die Seite https sicher anbietet (zeno.org, soundonsound.com)
     import json as _j
     for datei in D:

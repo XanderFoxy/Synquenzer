@@ -42,10 +42,25 @@ SPRACHE = {
     'https://gutenberg.net.au/ebooks01/0100021.txt': 'Englisch',
     'https://imslp.org/wiki/Category:Beyer,_Ferdinand': 'Noten',
 }
-EXTRA_HINWEIS = {
-    'https://gutenberg.net.au/ebooks01/0100021.txt': "In der EU seit 2021 gemeinfrei, in den USA noch geschützt.",
+HINWEIS_STATT = {  # ersetzt den automatisch gebildeten Hinweis
+    'https://projekt-gutenberg.org/authors/charles-darwin/books/die-entstehung-der-arten-durch-naturauslese/':
+        "Deutsche Fassung von Richard Böhme; dessen Lebensdaten sind nicht geprüft. Sicher gemeinfrei ist die Carus-Übersetzung (url_alternativ).",
+    'https://gutenberg.net.au/ebooks01/0100021.txt': "Englisches Original. In der EU seit 2021 gemeinfrei, in den USA noch geschützt.",
     'https://www.gutenberg.org/ebooks/4300': "Englisches Original; deutsche Übersetzungen sind geschützt.",
     'https://www.gutenberg.org/ebooks/3300': "Englisches Original; die deutsche Recktenwald-Übersetzung ist geschützt.",
+    'https://www.gutenberg.org/ebooks/39816': "Alte Übersetzung von A. W. Rehberg (‚Macchiavellis Buch vom Fürsten‘).",
+    'https://projekt-gutenberg.org/authors/pedro-caldern-de-la-barca/books/pedro-caldern-de-la-barca-das-leben-ein-traum': "Übersetzung von Johann Diederich Gries (19. Jahrhundert).",
+    'https://www.gutenberg.org/ebooks/25332': "Chinesisches Original.",
+    'https://www.gutenberg.org/ebooks/16659': "Englische Übersetzung von Arthur W. Ryder.",
+    'https://www.gutenberg.org/ebooks/19116': "Englische Übersetzung von Richard Aldrich (1902).",
+    'https://archive.org/details/von-der-kuerze-des-lebens-seneca': "Übersetzung von Otto Apelt (1923).",
+    'https://www.ssoar.info/ssoar/handle/document/59864': "Enthalten in den Gesammelten Aufsätzen zur Religionssoziologie, Band 1 (1920).",
+}
+URL_ALTERNATIV = {
+    'https://projekt-gutenberg.org/authors/charles-darwin/books/die-entstehung-der-arten-durch-naturauslese/':
+        "https://darwin-online.org.uk/converted/pdf/1872_OriginGerman_F676.pdf",
+}
+EXTRA_HINWEIS = {
     'https://www.projekt-gutenberg.org/schopenh/eristik/index.html': "Alter Link der Gutenberg-DE-Seite; kann umgeleitet werden.",
 }
 
@@ -109,11 +124,16 @@ def bau():
                     hinweis = pl['produkt'].split(' – ')[0]
                     if s == 'preis_leistung' and platz == 'preis_leistung':
                         hinweis = ''
+                if hinweis and not any(w in hinweis for w in ('Übersetzung', 'Nachdichtung')):
+                    hinweis = ''
                 hinweis = ' '.join(x for x in (hinweis, EXTRA_HINWEIS.get(url, '')) if x)
+                hinweis = HINWEIS_STATT.get(url, hinweis)
                 titel = titel.split(' – kostenlos')[0]
                 frei.append({"titel": titel, "autor": autor, "sprache": SPRACHE.get(url, 'Deutsch'), "url": url,
                              "datei": f, "kategorie": k['id'], "platz": platz, "hinweis": hinweis,
                              "link_geprueft": False})
+                if url in URL_ALTERNATIV:
+                    frei[-1]['url_alternativ'] = URL_ALTERNATIV[url]
     index = {
         "stand": "Nov 2026",
         "hinweise": [
