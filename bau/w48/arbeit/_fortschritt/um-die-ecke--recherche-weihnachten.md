@@ -17,3 +17,4 @@ kranz_kerzen: k26 kranz-ohne-rohling, k27 wachsfleck-buegeleisen, k28 finger_weg
 
 ## Nächster Schritt
 WebSearch: BfR roher Teig, Alkohol-Rest beim Erhitzen, Adventskranz-Brände, §39 BNatSchG, Geschenkpapier-Entsorgung, Preise. Dann Bausteine schreiben.
+- Belege gesammelt in arbeit/umdieecke/belege-weihnachten.md (29.11.)

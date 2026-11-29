@@ -17,3 +17,7 @@ Nächster Schritt: app.js Quiz/Zeitreise/Karteikarten lesen
 - ERLEDIGT Punkt 5 Rom: FASSUNG=2, Version rom-2-7caa56d2 (ändert sich mit jedem Bau). pruefung.js erweitert (Auto-Weiter 4/4, Tippen hält an, Doppeltipp, Zeitreise neue Runde von selbst, Karten-Doppeltipp). Prüflauf: Alles ok, 182 ok, 2 min.
   Karten: Sperre nach frischer Karte nur nach Gewusst/Nochmal (300 ms), nicht beim Öffnen (war toter erster Tipp).
 - Nächster Schritt: Rom Logik 1–4 (Knöpfe abtasten, Unterbrechung, Longtasks), dann Weltküche.
+- ERLEDIGT Rom Unterbrechung: laufende Quiz-Runde in sessionStorage 'roma-laufend' (Frage, Punkte, Fehler); nach Seiten-Wegwurf weiter bei derselben Frage + Meldung; in der App verlassen = neu. Test in pruefung.js (185 ok).
+- Rom Knopf-Abtastung (skripte/knoepfe.js, neu): keine toten Knöpfe (nur „Zum Inhalt“-Sprunglink, ist für Tastatur), 284 interne Links alle gültig.
+  Longtasks bei Reiterwechsel 55–146 ms unter 4× Drossel (Layout/Paint der langen Listen mit vielen SVG); content-visibility getestet: halbiert Layout, aber Zurück-Scroll-Position würde springen -> NICHT eingebaut.
+- Nächster Schritt: Rom Orte-Liste stückweise zeichnen (optional), dann Weltküche (Kochmodus-Timer, Wake Lock, Unterbrechung).
