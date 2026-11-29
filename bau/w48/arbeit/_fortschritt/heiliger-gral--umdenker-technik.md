@@ -46,3 +46,7 @@ Ziel: arbeit/gral/daten/umdenker-technik.json (art:"umdenker", stand:"Nov 2026",
 - Walkman: 01.07.1979 TPS-L2, ohne Aufnahme/Lautsprecher, Vertrieb 5000/Monat erwartet, Juli nur 3000 (IEEE spectrum hall of fame), 385 Mio alle Formate bis 2009 (wikipedia), 200 Mio Kassette (time)
 - Kindle Okt 2026: Neuaufstellung 01.10.2026, flache Front, Alu; IT-Preise Kindle 154,99/194,99, Paperwhite 209,99, Colorsoft 299,99; US 149,99-319,99$ (aboutamazon new-kindle-color-scribe-paperwhite-entry)
 - Roborock Saros Z70 Arm: 1799 £ / 1999-2599 $, rtings 7,8, Saros 10R besser; test.de Saugroboter Datenbank (Paywall)
+- Switch-Joy-Con: Magnet-Idee bei Iwata, Schienen fuer Switch 1, Magnet in Switch 2 (nintendo.com ask-the-developer-vol-16 part 2; vgc)
+- Framework 13: AI 300 Board Feb 2025, Board einzeln ab 449$, passt ins alte Gehaeuse mit DDR5-5600+RZ717 (frame.work/blog/introducing-the-framework-laptop-13-powered-by-amd-ryzen-ai-300-series)
+- Fairphone 6: 599 € UVP, Updates bis 2033, 8 Jahre; Shop 519 €; Fairphone 6+ 649 € (notebookcheck 1044176, tvmovie 160943)
+- (Kodamo EssenceFM: 7" Multitouch, 300 Stimmen, 6-OP, Prototyp SynthFest 2019 - Musikteil, nur Querverweis)

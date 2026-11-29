@@ -35,3 +35,11 @@ EssenceFM, Elektron P-Locks, Ableton Session View, OP-1, OP-Z, ROLI Seaboard/MPE
 - iPod Okt 2001 Scrollrad mechanisch, 2002 Touch, 2004 Clickwheel (iPod mini) (Wikipedia click wheel, Macworld timeline)
 - Atmos: Brave Juni 2012 El Capitan, Objekte mit XYZ-Metadaten, bis 128 Spuren; DTS:X 2015 (Wikipedia)
 - Vocaloid 2004 MEIKO schwach; Miku 31.08.2007 Hit (Wikipedia Hatsune Miku, Yamaha Kenmochi-Seite, RBMA)
+- V-Drums TD-10 1997, Mesh mit Remo, Weltneuheit (Roland innovation_of_v-drums, Wikipedia)
+- Spotify: Gruendung 2006, Start Okt 2008, Freemium, "besser als Piraterie" (Britannica)
+- Spleeter Nov 2019 MIT, 2/4/5 Stems (MusicRadar, CDM, JOSS); Demucs Meta
+- AirPods 07.09.2016 (Apple Newsroom), W1, verspottet, 14–16 Mio 2017 (IEEE Spectrum Hall of Fame)
+- Kodamo gegr. 2019 (Frankreich), Superbooth 20HE Apr 2020, MKII Juni 2021, 1390 EUR damals; VFM37/61 Keyboard (bonedo, matrixsynth)
+- MPC Live III: 1649 EUR / 1699 $ (MusicRadar review, SoS); 
+- Quad Cortex ~1599–1850 $, Kemper Player ~598–698 EUR, Tonex One ~158–244 EUR
+- ANC: rtings 2026 bestes XM6 (~459 $), Bose QC Ultra 2 (449 $) Komfort; Engadget Bose
