@@ -18,8 +18,8 @@
     'Musikmarkt (Hitparade)': 'Hitparade des „Musikmarkts“',
     'Media Control': 'Offizielle Single-Charts, ermittelt von Media Control',
     'GfK': 'Offizielle Deutsche Charts, ermittelt mit der GfK',
-    'Billboard Best Sellers in Stores': 'US-Liste „Best Sellers in Stores“ (Verkäufe im Handel)',
-    'Billboard Hot 100': 'US-Liste „Hot 100“',
+    'Best Sellers in Stores': 'US-Liste „Best Sellers in Stores“ (Verkäufe im Handel)',
+    'Hot 100': 'US-Liste „Hot 100“',
     'NME-Chart (offizielle UK-Single-Chart der 1950er)': 'Britische Single-Charts (damals im „New Musical Express“)'
   };
   var LAND_LANG = { de: 'Deutschland', us: 'USA', uk: 'Großbritannien' };
