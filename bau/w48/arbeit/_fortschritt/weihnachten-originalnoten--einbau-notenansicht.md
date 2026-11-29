@@ -11,3 +11,7 @@ Start: 2026-11-29 05:54 UTC. Arbeitsordner: scratchpad/arbeit/weihnachten-app/
   Wiedergabe über vorhandenes lesen()+neuerSpieler(), OSMD-Cursor folgt. Daten: _bau/originalnoten/fassungen-bauen.py -> daten/noten-fassungen.json.
 - Sicherung wz-4: _bau/originalnoten/vorher-wz4/ ; OSMD lokal (nur Test): _bau/originalnoten/lib/opensheetmusicdisplay-1.8.9.min.js (1,17 MB, 300 KB gzip), SRI in lib/osmd-1.8.9.sri.txt
 - jsdelivr/unpkg/cdnjs aus der Umgebung gesperrt (403) -> im Test per context.route lokal ausliefern.
+- [06:10] FERTIG Baustein 1 (Daten): _bau/originalnoten/fassungen-bauen.py -> daten/noten-fassungen.json (37 KB, 15 Lieder; Knopf „Original/Urtext/Frühe Fassung/Schlichter Satz“ ehrlich nach Art).
+  _bau/noten/daten-bauen.py um TONART (5 geschützte Lieder, nur aus Rohdaten) ergänzt -> daten/noten-original.json hat Feld „tonart“. noten-frei.json unverändert.
+  OSMD-Probe: drawingParameters 'compact' am saubersten; Zoom ~0.75 hochkant. Probe: _bau/originalnoten/probe/osmd.html + probe.js (Server :8951)
+- Nächster: _bau/noten/teile/4-blatt.js (OSMD laden, Ansicht, Spieler-Kopplung), dann 4-ansicht.js-Anbindung, noten.css, sw.js wz-5
