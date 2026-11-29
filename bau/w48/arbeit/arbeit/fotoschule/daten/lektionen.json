@@ -1,0 +1,1991 @@
+{
+  "format": "fotoschule-lektionen",
+  "version": 1,
+  "stand": "2026-11-29",
+  "sprache": "de",
+  "beschreibung": "Lektionen, wie man mit jedem Smartphone professionelle Fotos macht – ohne teure Technik, nur durch Können. Reihenfolge: Grundlagen, Bildaufbau, Licht, Kamera ausreizen, Motive, Bearbeitung, Ausrüstung, Abschluss.",
+  "hinweise": {
+    "texte": "Alle Texte sind eigene Formulierungen; keine Inhalte aus Büchern oder Kursen kopiert.",
+    "geraete": "Menüs und Bezeichnungen unterscheiden sich je nach Gerät, Hersteller und Systemversion. Die Hinweise sind allgemein gehalten; Zahlen wie Belichtungswerte sind Richtwerte.",
+    "quellen": "Alle Quellen-Links wurden am 29.11.2026 automatisch auf Erreichbarkeit und Seitentitel geprüft (Wikipedia). Hersteller-Handbücher waren aus der Prüfumgebung nicht erreichbar und stehen deshalb nur unten als allgemeiner, ungeprüfter Verweis.",
+    "interaktiv": "Die Felder interaktiv sind Vorschläge für Übungen in der App: gezeichnete Szenen (SVG), Animationen nur mit transform und opacity, keine Foto-Uploads nötig.",
+    "recht": "Die Lektion Straßenfotografie gibt nur einen allgemeinen Hinweis zum Recht am eigenen Bild, keine Rechtsberatung."
+  },
+  "hersteller_handbuecher_ungeprueft": [
+    {
+      "titel": "Benutzerhandbuch des Herstellers (iOS-Geräte)",
+      "url": "https://support.apple.com/de-de/guide/iphone/welcome/ios"
+    },
+    {
+      "titel": "Hilfe-Seiten für Android",
+      "url": "https://support.google.com/android"
+    }
+  ],
+  "kapitel": [
+    {
+      "id": "grundlagen",
+      "titel": "Grundlagen",
+      "kurz": "Sauber, ruhig, richtig belichtet",
+      "lektionen": [
+        "linse-und-halten",
+        "raster-und-wasserwaage",
+        "fokus-belichtung-sperren",
+        "belichtungskorrektur",
+        "objektiv-statt-digitalzoom"
+      ]
+    },
+    {
+      "id": "bildaufbau",
+      "titel": "Bildaufbau",
+      "kurz": "Wohin das Auge schaut",
+      "lektionen": [
+        "drittelregel",
+        "goldener-schnitt",
+        "horizont-gerade",
+        "fuehrende-linien",
+        "rahmen-im-bild",
+        "symmetrie",
+        "vordergrund-tiefe",
+        "negativraum",
+        "blickrichtung",
+        "perspektive-wechseln"
+      ]
+    },
+    {
+      "id": "licht",
+      "titel": "Licht",
+      "kurz": "Mit Licht zeichnen",
+      "lektionen": [
+        "licht-ueber-den-tag",
+        "goldene-blaue-stunde",
+        "lichtrichtung",
+        "weiches-hartes-licht",
+        "gegenlicht",
+        "fensterlicht-portraet",
+        "reflektor-alltag"
+      ]
+    },
+    {
+      "id": "kamera",
+      "titel": "Kamera ausreizen",
+      "kurz": "Was die Handykamera kann – und wo sie trickst",
+      "lektionen": [
+        "portraetmodus-grenzen",
+        "nachtmodus",
+        "hdr",
+        "raw-formate",
+        "serienbild"
+      ]
+    },
+    {
+      "id": "genres",
+      "titel": "Motive",
+      "kurz": "Porträt bis Haustier",
+      "lektionen": [
+        "genre-portraet",
+        "genre-gruppenfoto",
+        "genre-landschaft",
+        "genre-strasse",
+        "genre-essen",
+        "genre-produkt",
+        "genre-nacht",
+        "genre-bewegung",
+        "genre-haustiere"
+      ]
+    },
+    {
+      "id": "bearbeitung",
+      "titel": "Bearbeitung",
+      "kurz": "Feste Reihenfolge, klare Grenzen",
+      "lektionen": [
+        "bearbeitung-reihenfolge",
+        "bearbeitung-licht",
+        "bearbeitung-farbe",
+        "bearbeitung-lokal",
+        "bearbeitung-dodge-burn",
+        "bearbeitung-schaerfe",
+        "bearbeitung-export"
+      ]
+    },
+    {
+      "id": "ausruestung",
+      "titel": "Ausrüstung für wenig Geld",
+      "kurz": "Stativ, Auslöser, Licht",
+      "lektionen": [
+        "ausruestung-stativ-ausloeser",
+        "ausruestung-licht-guenstig"
+      ]
+    },
+    {
+      "id": "abschluss",
+      "titel": "Abschluss",
+      "kurz": "Auswählen und eigene Serie",
+      "lektionen": [
+        "abschluss-auswahl-serie"
+      ]
+    }
+  ],
+  "interaktiv_bausteine": {
+    "vergleich": {
+      "beschreibung": "Zwei oder mehr gezeichnete Zustände, per Trennschieber, Wischen oder Umschalter verglichen (Opacity/transform).",
+      "typen": [
+        "vorher-nachher",
+        "wisch-vergleich",
+        "overlay-vergleich"
+      ]
+    },
+    "regler": {
+      "beschreibung": "Gezeichnete Szene mit Reglern oder Schaltern; vorbereitete Ebenen blenden ein und aus, Warnmarkierungen an Grenzen.",
+      "typen": [
+        "regler-sim",
+        "zeit-regler",
+        "perspektiv-regler",
+        "skalier-spiel",
+        "farb-spiel",
+        "ebenen-spiel",
+        "checkliste-szene"
+      ]
+    },
+    "ziehen": {
+      "beschreibung": "Elemente per Finger verschieben oder drehen, mit Einrasten und Rückmeldung.",
+      "typen": [
+        "raster-spiel",
+        "spiegel-spiel",
+        "aufstell-spiel",
+        "draufsicht-planer",
+        "aufbau-baukasten"
+      ]
+    },
+    "tippen": {
+      "beschreibung": "Antippen oder Auswählen in gezeichneten Szenen, als Quiz, Fehlersuche oder Auswahl.",
+      "typen": [
+        "tipp-spiel",
+        "fehlersuche",
+        "licht-quiz",
+        "auswahl-spiel",
+        "winkel-wahl",
+        "material-wahl"
+      ]
+    },
+    "timing": {
+      "beschreibung": "Bewegte Szene (nur transform) oder Countdown; Treffer im richtigen Moment bzw. ruhiges Halten.",
+      "typen": [
+        "timing-spiel",
+        "ruhig-halten"
+      ]
+    },
+    "zeichnen": {
+      "beschreibung": "Mit dem Finger auf einer gezeichneten Szene malen: Linie nachziehen, Maske legen, Licht und Schatten auftragen.",
+      "typen": [
+        "linien-zeichnen",
+        "masken-spiel",
+        "mal-uebung"
+      ]
+    },
+    "sortieren": {
+      "beschreibung": "Karten in die richtige Reihenfolge ziehen.",
+      "typen": [
+        "schritt-sortieren"
+      ]
+    },
+    "assistent": {
+      "beschreibung": "Kurzer Frage-Antwort-Ablauf mit Empfehlung am Ende.",
+      "typen": [
+        "export-assistent"
+      ]
+    }
+  },
+  "lektionen": [
+    {
+      "id": "linse-und-halten",
+      "nr": 1,
+      "kapitel": "grundlagen",
+      "titel": "Linse putzen und ruhig halten",
+      "ziel": "Klare, scharfe Bilder ohne Schleier – die billigste Qualitätssteigerung, die es gibt.",
+      "erklaerung": "Das Handy steckt in Taschen, Finger berühren ständig die kleine Linse. Schon ein dünner Fettfilm wirkt wie ein Weichzeichner: Lampen bekommen Höfe und Strahlen, der Kontrast sinkt. Dazu kommt Bewegung: Bei wenig Licht belichtet die Kamera länger, und jedes Zittern wird zu Unschärfe. Der eingebaute Stabilisator hilft, ersetzt aber keine ruhige Haltung.",
+      "so_gehts": [
+        "Vor jedem wichtigen Foto die Linse mit einem weichen, sauberen Tuch abwischen (Brillentuch oder weiches Baumwollshirt).",
+        "Das Handy mit zwei Händen halten, die Ellbogen an den Körper drücken.",
+        "Ausatmen, kurz still halten, sanft auslösen – nicht auf den Bildschirm hämmern.",
+        "Wenn möglich anlehnen oder das Handy auf einer Mauer, Flasche oder Tasche abstützen.",
+        "Bei wenig Licht die Lautstärketaste oder den Selbstauslöser (3 Sekunden) nutzen."
+      ],
+      "profi_trick": "Linsen-Test in einer Sekunde: Halte die Kamera kurz gegen eine Lampe. Siehst du auf dem Bildschirm Nebel oder Lichtstrahlen um die Lampe, ist die Linse schmutzig.",
+      "typischer_fehler": "Abends mit einer Hand und ausgestrecktem Arm fotografieren – das Bild wirkt dann weich und verwackelt, obwohl die Kamera gut ist.",
+      "uebung": "Fotografiere am Abend eine Lampe oder Straßenlaterne zweimal: einmal ohne Putzen, einmal nach dem Putzen. Vergleiche die Lichthöfe in der Vergrößerung.",
+      "interaktiv": {
+        "typ": "vorher-nachher",
+        "baustein": "vergleich",
+        "beschreibung": "Gezeichnete Abendszene mit Lampen, über der ein Schleier liegt. Mit einer Wischgeste putzt man die „Linse“ frei (Schleier blendet per Opacity aus). Danach ein Ruhig-halten-Spiel: Eine Wasserwaagen-Blase soll drei Sekunden in der Mitte bleiben – mit Bewegungssensor nur nach Erlaubnis, sonst als Tipp-Variante."
+      },
+      "geraete_hinweise": {
+        "ios": "Die Lautstärketasten lösen aus. Der Selbstauslöser (3 oder 10 Sekunden) liegt hinter dem Pfeil oben in der Kamera-App. Auch kabelgebundene Kopfhörer mit Lautstärketaste funktionieren als Auslöser.",
+        "android": "Bei den meisten Kamera-Apps lösen die Lautstärketasten aus (in den Kamera-Einstellungen wählbar). Den Selbstauslöser findest du in der oberen Leiste oder in den Einstellungen; manche Geräte lösen auch per Handfläche oder Sprachbefehl aus."
+      },
+      "quellen": [
+        {
+          "titel": "Bildstabilisator (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Bildstabilisator"
+        },
+        {
+          "titel": "Schärfe (Fotografie) (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Sch%C3%A4rfe_(Fotografie)"
+        },
+        {
+          "titel": "Lens flare (Wikipedia, englisch)",
+          "url": "https://en.wikipedia.org/wiki/Lens_flare"
+        }
+      ]
+    },
+    {
+      "id": "raster-und-wasserwaage",
+      "nr": 2,
+      "kapitel": "grundlagen",
+      "titel": "Raster und Wasserwaage einschalten",
+      "ziel": "Hilfslinien auf dem Bildschirm haben, die beim Bildaufbau und beim geraden Halten helfen.",
+      "erklaerung": "Das Raster teilt das Sucherbild in neun gleich große Felder. Es ist nur auf dem Bildschirm zu sehen, nicht im Foto. So erkennst du sofort, ob ein Horizont schief ist und wo die Drittel-Punkte liegen. Die Wasserwaage zeigt, ob das Handy gerade gehalten wird – auch dann, wenn du von oben auf einen Tisch fotografierst.",
+      "so_gehts": [
+        "Die Kamera-Einstellungen öffnen und Raster bzw. Gitternetz einschalten.",
+        "Falls angeboten, zusätzlich die Wasserwaage einschalten.",
+        "Vor dem Auslösen eine waagerechte Linie im Motiv (Horizont, Tischkante) parallel zu einer Rasterlinie bringen.",
+        "Für Draufsichten das Handy flach halten, bis die Markierungen der Wasserwaage übereinanderliegen."
+      ],
+      "profi_trick": "Nutze das Raster auch für senkrechte Linien: Türrahmen und Hauswände parallel zu den senkrechten Rasterlinien ausrichten – so wirkt Architektur ruhig und gerade.",
+      "typischer_fehler": "Das Raster als Pflicht sehen und jedes Motiv auf einen Kreuzungspunkt quetschen. Es ist eine Hilfe zum Sehen, kein Gesetz.",
+      "uebung": "Fotografiere mit eingeschaltetem Raster fünf Dinge, bei denen eine Linie genau waagerecht oder senkrecht sein muss: Tischkante, Türrahmen, Regal, Fensterbank, Horizont.",
+      "interaktiv": {
+        "typ": "raster-spiel",
+        "baustein": "ziehen",
+        "beschreibung": "Gezeichnete, leicht schiefe Szene mit Raster-Overlay. Man dreht das Bild mit einem Drehregler, bis Horizont und Kanten parallel zum Raster liegen. Eine Gradanzeige zeigt die Abweichung; unter einem halben Grad gibt es eine Erfolgs-Animation."
+      },
+      "geraete_hinweise": {
+        "ios": "Einstellungen > Kamera > Raster. In neueren Systemversionen gibt es dort zusätzlich die Wasserwaage. Bei Draufsicht erscheinen zwei Kreuze, die sich decken, wenn das Gerät waagerecht ist.",
+        "android": "Kamera-App > Einstellungen (Zahnrad) > Rasterlinien oder Gitternetz. Viele Geräte bieten zusätzlich eine Wasserwaage oder Neigungsanzeige; der Name ist je nach Hersteller unterschiedlich."
+      },
+      "quellen": [
+        {
+          "titel": "Drittel-Regel (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Drittel-Regel"
+        },
+        {
+          "titel": "Bildausschnitt (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Bildausschnitt"
+        }
+      ]
+    },
+    {
+      "id": "fokus-belichtung-sperren",
+      "nr": 3,
+      "kapitel": "grundlagen",
+      "titel": "Fokus und Belichtung festhalten",
+      "ziel": "Die Kamera stellt dort scharf und misst dort das Licht, wo du es willst – nicht, wo sie rät.",
+      "erklaerung": "Die Automatik sucht sich selbst ein Motiv und richtet die Helligkeit nach einem Durchschnitt aus. Bei Gegenlicht, hellem Himmel oder kleinen Motiven liegt sie oft daneben. Ein Tipp auf den Bildschirm legt Schärfe und Messpunkt fest. Langes Drücken sperrt beides, damit sich nichts mehr ändert, wenn du den Ausschnitt neu wählst.",
+      "so_gehts": [
+        "Auf das wichtigste Motiv tippen – bei Menschen auf das Auge, das näher an der Kamera ist.",
+        "Den Finger lange halten, bis eine Sperr-Anzeige erscheint.",
+        "Jetzt den Bildausschnitt in Ruhe wählen; Schärfe und Helligkeit bleiben gleich.",
+        "Zum Lösen der Sperre erneut auf eine Stelle im Bild tippen."
+      ],
+      "profi_trick": "Bei Serien im gleichen Licht (Produktfotos, Panorama-Teile, Tischreihe) einmal sperren und dann alle Bilder machen – so sehen alle Aufnahmen gleich hell aus und passen zusammen.",
+      "typischer_fehler": "Antippen und dann das Handy weit schwenken, ohne zu sperren. Die Kamera misst neu und das Ergebnis ist wieder zufällig.",
+      "uebung": "Stelle eine Tasse vor ein helles Fenster. Mache drei Fotos: ohne Tippen, mit Tipp auf die Tasse, und gesperrt mit anschließend verändertem Ausschnitt. Vergleiche Schärfe und Helligkeit.",
+      "interaktiv": {
+        "typ": "tipp-spiel",
+        "baustein": "tippen",
+        "beschreibung": "Gezeichnete Szene: Person vor hellem Fenster. Man tippt auf verschiedene Stellen; die Szene zeigt je nach Tipp-Ort andere Helligkeit und Schärfe (vorbereitete Ebenen, die per Opacity überblenden). Ziel: Gesicht scharf und richtig hell, Fenster nicht komplett weiß."
+      },
+      "geraete_hinweise": {
+        "ios": "Tippen setzt Fokus und Belichtung. Langes Drücken zeigt die Anzeige für die Fokus- und Belichtungssperre. Danach den Finger nach oben oder unten ziehen, um heller oder dunkler zu werden.",
+        "android": "Tippen stellt scharf. Die Sperre funktioniert je nach Gerät über langes Drücken oder ein Schloss-Symbol neben dem Fokuskreis. Im Pro- oder Manuell-Modus lassen sich Fokus und Belichtung getrennt einstellen."
+      },
+      "quellen": [
+        {
+          "titel": "Autofokus (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Autofokus"
+        },
+        {
+          "titel": "Belichtungsmessung (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Belichtungsmessung"
+        }
+      ]
+    },
+    {
+      "id": "belichtungskorrektur",
+      "nr": 4,
+      "kapitel": "grundlagen",
+      "titel": "Belichtungskorrektur – heller, dunkler, aber mit Grenze",
+      "ziel": "Bilder gezielt heller oder dunkler machen, ohne dass helle Stellen ausbrennen oder dunkle Stellen zu reinem Schwarz werden.",
+      "erklaerung": "Die Kamera möchte jedes Bild auf eine mittlere Helligkeit bringen. Schnee wird so grau, eine dunkle Bühne zu hell. Mit der Belichtungskorrektur sagst du: etwas heller oder etwas dunkler. Wichtig ist die Grenze: Was im Foto reines Weiß (ausgefressen) oder reines Schwarz (abgesoffen) ist, enthält keine Zeichnung mehr und lässt sich später nicht zurückholen. Deshalb gilt: Lieber eine Spur zu dunkel als zu hell – Schatten kann man aufhellen, ausgebrannte Lichter nicht.",
+      "so_gehts": [
+        "Das Motiv antippen.",
+        "Den Helligkeitsregler (Sonnen-Symbol oder Plus-Minus-Skala) langsam verschieben.",
+        "Auf die hellsten wichtigen Stellen schauen: Haben Wolken, Haut und weiße Kleidung noch Struktur? Dann passt es.",
+        "Erst dann auslösen. Im Zweifel ein zweites Bild eine Stufe dunkler machen."
+      ],
+      "profi_trick": "Viel Weiß im Bild (Schnee, Strand, weiße Wand) braucht meist etwas Plus, viel Dunkles (Konzert, Nacht, schwarzes Fell) etwas Minus – genau umgekehrt, als man denkt. Für Stimmung und Silhouetten bewusst dunkler belichten.",
+      "typischer_fehler": "Ein helles Fenster oder den Himmel einfach weiß ausbrennen lassen, weil das Gesicht hell genug aussieht. Die weißen Flächen sind dann für immer leer.",
+      "uebung": "Fotografiere ein weißes Blatt Papier bildfüllend einmal ohne Korrektur und einmal mit etwa +0,7 bis +1. Dann eine schwarze Jacke ohne Korrektur und mit etwa −0,7 bis −1. Welche Version sieht wie in echt aus?",
+      "interaktiv": {
+        "typ": "regler-sim",
+        "baustein": "regler",
+        "beschreibung": "Gezeichnete Szene mit Himmel, Gesicht und Schatten und einem Helligkeitsregler. Bereiche, die über die Grenze ausbrennen, bekommen ein Streifenmuster; Bereiche, die zu reinem Schwarz werden, eine blaue Markierung. Ein kleines Histogramm darunter zeigt, wann die Tonwerte an den Rand stoßen. Ziel: keine Warnflächen auf wichtigen Bildteilen."
+      },
+      "geraete_hinweise": {
+        "ios": "Nach dem Antippen am Fokusrahmen den Finger nach oben oder unten ziehen (Sonnen-Symbol). Alternativ über den Pfeil oben das Plus-Minus-Symbol öffnen und am Rad einstellen. Unter Einstellungen > Kamera > Einstellungen beibehalten lässt sich der Wert dauerhaft speichern.",
+        "android": "Nach dem Antippen erscheint meist ein Sonnen- oder Helligkeitsregler neben dem Fokuskreis. Im Pro-Modus heißt der Wert oft EV. Manche Geräte zeigen im Pro- oder Video-Modus eine Überbelichtungswarnung mit Streifen."
+      },
+      "quellen": [
+        {
+          "titel": "Belichtungskorrektur (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Belichtungskorrektur"
+        },
+        {
+          "titel": "Exposure compensation (Wikipedia, englisch)",
+          "url": "https://en.wikipedia.org/wiki/Exposure_compensation"
+        },
+        {
+          "titel": "Clipping (photography) (Wikipedia, englisch)",
+          "url": "https://en.wikipedia.org/wiki/Clipping_(photography)"
+        }
+      ]
+    },
+    {
+      "id": "objektiv-statt-digitalzoom",
+      "nr": 5,
+      "kapitel": "grundlagen",
+      "titel": "Objektiv wählen statt Digitalzoom",
+      "ziel": "Mit den echten Kameras des Handys arbeiten und den Qualitätsverlust durch Hineinzoomen vermeiden.",
+      "erklaerung": "Viele Handys haben mehrere Kameras: Ultraweitwinkel, Hauptkamera und oft ein Tele. Die festen Tasten wie 0,5×, 1×, 2× oder 3× schalten zwischen ihnen um. Werte dazwischen oder darüber hinaus sind meist digital: ein Ausschnitt, dessen Pixel hochgerechnet werden. Manche Geräte bieten auf der Hauptkamera eine Zwischenstufe, die einen Ausschnitt aus dem hochauflösenden Sensor nimmt – die ist meist noch gut. Die Hauptkamera hat in der Regel den besten Sensor, vor allem bei wenig Licht.",
+      "so_gehts": [
+        "Statt mit zwei Fingern zu spreizen, die festen Zoomstufen antippen.",
+        "Ist das Motiv zu klein: ein paar Schritte näher gehen.",
+        "Bei wenig Licht lieber die Hauptkamera nehmen und später leicht zuschneiden; die Tele-Kamera ist oft lichtschwächer, und manche Geräte schalten dann ohnehin auf die Hauptkamera mit Ausschnitt um.",
+        "Ultraweitwinkel für Räume, Architektur und weite Landschaften – nicht für Gesichter aus der Nähe."
+      ],
+      "profi_trick": "Für Porträts die Tele-Stufe (etwa 2× bis 3×) wählen und einen Schritt zurückgehen. Durch den größeren Abstand wirken Nase und Gesicht natürlicher als mit dem Weitwinkel aus kurzer Distanz.",
+      "typischer_fehler": "Beim Konzert oder bei einem Tier auf 10× und mehr digital zoomen – das Ergebnis ist matschig. Besser die stärkste echte Stufe wählen und später zuschneiden.",
+      "uebung": "Fotografiere dasselbe Schild aus derselben Entfernung mit jeder festen Zoomstufe und einmal mit dem stärksten Digitalzoom. Vergrößere alle Bilder am Bildschirm und vergleiche die Details.",
+      "interaktiv": {
+        "typ": "wisch-vergleich",
+        "baustein": "vergleich",
+        "beschreibung": "Zwei Ausschnitte einer gezeichneten Szene nebeneinander, getrennt durch einen Schieber: links echte Optik mit feinen Linien, rechts Digitalzoom mit grob hochgerechneten Kanten. Danach ein Zuordnungs-Quiz: Welche Stufe passt zu Porträt, Wohnzimmer, Berglandschaft, Konzert?"
+      },
+      "geraete_hinweise": {
+        "ios": "Die Zoomtasten über dem Auslöser antippen (je nach Modell 0,5×, 1×, 2×, 3× oder 5×). Gedrückthalten öffnet ein Zoomrad; alles zwischen den Tasten ist teilweise digital.",
+        "android": "Feste Stufen erscheinen als Zahlen oder Symbole über dem Auslöser. Hohe Werte wie 10× oder mehr sind bei vielen Geräten nur zum Teil optisch. Welche Stufen echte Linsen haben, steht im Datenblatt des Geräts."
+      },
+      "quellen": [
+        {
+          "titel": "Digitalzoom (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Digitalzoom"
+        },
+        {
+          "titel": "Camera phone (Wikipedia, englisch)",
+          "url": "https://en.wikipedia.org/wiki/Camera_phone"
+        }
+      ]
+    },
+    {
+      "id": "drittelregel",
+      "nr": 6,
+      "kapitel": "bildaufbau",
+      "titel": "Drittelregel",
+      "ziel": "Das Hauptmotiv so platzieren, dass das Bild Spannung bekommt und nicht langweilig mittig wirkt.",
+      "erklaerung": "Teile das Bild gedanklich mit zwei waagerechten und zwei senkrechten Linien in neun Felder. Wichtige Dinge auf diese Linien oder ihre Schnittpunkte zu legen, wirkt oft lebendiger als die exakte Mitte. Der Horizont liegt dann auf dem oberen oder unteren Drittel – je nachdem, ob Himmel oder Boden spannender ist. Die Regel ist ein Startpunkt, den Profis bewusst auch brechen.",
+      "so_gehts": [
+        "Raster einschalten.",
+        "Das wichtigste Element (Auge, Person, Baum, Boot) auf einen der vier Schnittpunkte legen.",
+        "Den Horizont auf die obere oder untere Linie legen, nicht in die Mitte.",
+        "Dem Motiv in Blick- oder Bewegungsrichtung mehr Platz lassen.",
+        "Zum Vergleich dasselbe Motiv einmal mittig fotografieren und beide Bilder nebeneinander ansehen."
+      ],
+      "profi_trick": "Bei Porträts das vordere Auge auf das obere Drittel legen – egal, ob das Bild hoch oder quer ist. Das wirkt fast immer natürlich.",
+      "typischer_fehler": "Ein Motiv an den Rand schieben, ohne dass auf der anderen Seite etwas passiert. Dann wirkt das Bild leer statt spannend.",
+      "uebung": "Fotografiere zehn Motive deines Alltags (Tasse, Fahrrad, Baum, Person) je einmal mittig und einmal nach der Drittelregel. Markiere die Version, die dir besser gefällt, und überlege, warum.",
+      "interaktiv": {
+        "typ": "raster-spiel",
+        "baustein": "ziehen",
+        "beschreibung": "Ein gezeichnetes Motiv (zum Beispiel ein Leuchtturm am Meer) lässt sich per Ziehen über ein 3×3-Raster schieben. Rastet es auf einem Schnittpunkt ein, leuchtet der Punkt auf, und eine kurze Erklärung erscheint. Zusatzrunde: Horizont auf die richtige Linie ziehen."
+      },
+      "geraete_hinweise": {
+        "ios": "Raster unter Einstellungen > Kamera > Raster. Beim Zuschneiden in der Fotos-App erscheint ebenfalls ein Drittel-Raster, mit dem man nachträglich korrigieren kann.",
+        "android": "Rasterlinien in den Kamera-Einstellungen einschalten. Auch die Zuschneiden-Funktion der Galerie- oder Foto-App zeigt meist ein Drittel-Raster."
+      },
+      "quellen": [
+        {
+          "titel": "Drittel-Regel (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Drittel-Regel"
+        },
+        {
+          "titel": "Rule of thirds (Wikipedia, englisch)",
+          "url": "https://en.wikipedia.org/wiki/Rule_of_thirds"
+        }
+      ]
+    },
+    {
+      "id": "goldener-schnitt",
+      "nr": 7,
+      "kapitel": "bildaufbau",
+      "titel": "Goldener Schnitt",
+      "ziel": "Eine feinere Variante der Drittelregel kennen und gezielt einsetzen.",
+      "erklaerung": "Beim goldenen Schnitt wird eine Strecke so geteilt, dass sich der kleine Teil zum großen verhält wie der große zum Ganzen – etwa 38 zu 62. Die Linien liegen damit etwas näher an der Mitte als bei der Drittelregel. Viele empfinden das als harmonisch; dass es messbar schöner ist, ist allerdings umstritten. Im Alltag reicht die Drittelregel als Näherung. Der goldene Schnitt hilft, wenn ein Motiv mit Drittelregel schon zu weit am Rand wirkt.",
+      "so_gehts": [
+        "Mit Drittel-Raster fotografieren und das Motiv leicht zur Mitte hin von der Linie versetzen.",
+        "Oder später beim Zuschneiden eine Hilfslinie mit goldenem Schnitt nutzen, falls die Bearbeitungs-App sie anbietet.",
+        "Bei der goldenen Spirale das Hauptmotiv in die enge Windung legen und Linien im Bild dem Bogen folgen lassen."
+      ],
+      "profi_trick": "Nicht beim Fotografieren rechnen. Lieber großzügig fotografieren und beim Zuschneiden zwischen Drittel- und Goldener-Schnitt-Linien vergleichen – die Bildwirkung entscheidet.",
+      "typischer_fehler": "In jedes Bild eine Spirale hineininterpretieren. Wenn man sie suchen muss, trägt sie das Bild nicht.",
+      "uebung": "Nimm drei deiner Fotos und schneide jedes zweimal zu: einmal nach Drittelregel, einmal nach goldenem Schnitt. Frage jemanden, welche Version ruhiger wirkt.",
+      "interaktiv": {
+        "typ": "overlay-vergleich",
+        "baustein": "vergleich",
+        "beschreibung": "Ein gezeichnetes Bild mit umschaltbaren Hilfslinien: Mitte, Drittel, goldener Schnitt, goldene Spirale. Die Linien blenden weich über (Opacity). Der Nutzer verschiebt das Motiv und bekommt angezeigt, auf welchem System es gerade liegt."
+      },
+      "geraete_hinweise": {
+        "ios": "Die Kamera zeigt nur das Drittel-Raster. Für Linien im goldenen Schnitt braucht es eine Bearbeitungs-App mit entsprechender Zuschneide-Hilfe.",
+        "android": "Die meisten Kamera-Apps zeigen nur Drittel. Einige Hersteller und viele Bearbeitungs-Apps bieten beim Zuschneiden weitere Hilfslinien, darunter goldener Schnitt oder Spirale."
+      },
+      "quellen": [
+        {
+          "titel": "Goldener Schnitt (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Goldener_Schnitt"
+        },
+        {
+          "titel": "Komposition (bildende Kunst) (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Bildkomposition"
+        }
+      ]
+    },
+    {
+      "id": "horizont-gerade",
+      "nr": 8,
+      "kapitel": "bildaufbau",
+      "titel": "Horizont gerade, Linien senkrecht",
+      "ziel": "Bilder ohne schiefe Horizonte und ohne kippende Häuser.",
+      "erklaerung": "Ein schiefer Horizont ist der häufigste Grund, warum ein Foto unruhig wirkt – das Auge merkt schon ein Grad Abweichung. Bei Gebäuden kommt etwas anderes hinzu: Kippt man das Handy nach oben, laufen senkrechte Kanten zusammen, die Häuser scheinen nach hinten zu fallen. Das nennt man stürzende Linien. Beides lässt sich beim Fotografieren vermeiden oder später korrigieren.",
+      "so_gehts": [
+        "Wasserwaage und Raster einschalten.",
+        "Den Horizont exakt an einer waagerechten Rasterlinie ausrichten.",
+        "Bei Gebäuden das Handy senkrecht halten (nicht nach oben kippen) und lieber ein paar Schritte zurückgehen.",
+        "Passt das Haus dann nicht ganz drauf: Ultraweitwinkel nehmen und später unten zuschneiden.",
+        "Beim Bearbeiten mit Begradigen und Perspektive nachbessern."
+      ],
+      "profi_trick": "Am Meer hilft der Horizont, in der Stadt nicht: Dort richtet man nach senkrechten Kanten aus (Hausecke, Laterne) – die sind verlässlicher als eine schräge Straße.",
+      "typischer_fehler": "Eine leicht schiefe Aufnahme lassen, weil es „fast gerade“ ist. Gerade das Fast wirkt wie ein Versehen. Wenn schräg, dann deutlich und gewollt.",
+      "uebung": "Fotografiere ein hohes Gebäude dreimal: nach oben gekippt, gerade gehalten aus größerem Abstand, und nachträglich mit Perspektivkorrektur. Vergleiche, welches am professionellsten wirkt.",
+      "interaktiv": {
+        "typ": "fehlersuche",
+        "baustein": "tippen",
+        "beschreibung": "Fünf gezeichnete Szenen, einige minimal schief (0,5 bis 3 Grad), einige mit stürzenden Linien. Der Nutzer tippt an, ob das Bild gerade ist; danach kann er es mit Dreh- und Perspektivregler begradigen und sieht die Gradzahl."
+      },
+      "geraete_hinweise": {
+        "ios": "Wasserwaage unter Einstellungen > Kamera. In der Fotos-App unter Bearbeiten > Zuschneiden gibt es Regler für Begradigen sowie senkrechte und waagerechte Perspektive; oft richtet ein Automatik-Knopf den Horizont selbst aus.",
+        "android": "Wasserwaage je nach Hersteller in den Kamera-Einstellungen. Die Foto- oder Galerie-App bietet beim Zuschneiden einen Drehregler; Perspektivkorrektur ist je nach App vorhanden."
+      },
+      "quellen": [
+        {
+          "titel": "Stürzende Linien (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/St%C3%BCrzende_Linien"
+        },
+        {
+          "titel": "Horizon (Wikipedia, englisch)",
+          "url": "https://en.wikipedia.org/wiki/Horizon"
+        }
+      ]
+    },
+    {
+      "id": "fuehrende-linien",
+      "nr": 9,
+      "kapitel": "bildaufbau",
+      "titel": "Führende Linien",
+      "ziel": "Den Blick des Betrachters gezielt durch das Bild zum Motiv lenken.",
+      "erklaerung": "Wege, Zäune, Geländer, Bahngleise, Flussufer oder Schatten sind Linien, denen das Auge automatisch folgt. Beginnen sie unten oder in einer Ecke und laufen zum Motiv, führt das Bild den Betrachter wie an der Hand. Linien, die in die Tiefe laufen, erzeugen außerdem räumliche Tiefe. Kurven und S-Formen wirken ruhig, gerade Diagonalen dynamisch.",
+      "so_gehts": [
+        "Nach Linien suchen, die zum Motiv zeigen: Weg, Mauer, Treppe, Steg.",
+        "Tief in die Knie gehen, damit die Linie groß im Vordergrund beginnt.",
+        "Die Linie in einer Ecke oder unten im Bild starten lassen.",
+        "Das Ziel der Linie (Person, Haus, Sonne) auf einen Drittel-Punkt legen.",
+        "Mit Ultraweitwinkel werden Linien länger und dramatischer."
+      ],
+      "profi_trick": "Linien müssen nicht echt sein: Auch eine Reihe Laternen, Fußspuren im Sand oder ein Lichtstreifen wirken als Linie, wenn sie hintereinander liegen.",
+      "typischer_fehler": "Linien, die aus dem Bild herausführen oder ins Leere laufen. Dann führen sie den Blick weg statt hin.",
+      "uebung": "Suche drei verschiedene Linien in deiner Umgebung (Weg, Geländer, Gleis oder Gehwegkante) und mache jeweils ein Foto, bei dem die Linie in einer Ecke beginnt und auf ein Motiv zuläuft.",
+      "interaktiv": {
+        "typ": "linien-zeichnen",
+        "baustein": "zeichnen",
+        "beschreibung": "Gezeichnete Landschaft mit Weg, Zaun und Fluss. Der Nutzer zieht mit dem Finger die Linie nach, der sein Auge folgt; die App hebt danach die wirklichen Leitlinien hervor und zeigt, wo sie hinführen. Zweite Runde: Motiv so verschieben, dass es am Ende der Linie steht."
+      },
+      "geraete_hinweise": {
+        "ios": "Das Ultraweitwinkel (0,5×) verlängert Linien im Vordergrund stark. Für tiefe Perspektiven das Handy auf den Kopf drehen – dann sitzt die Linse näher am Boden.",
+        "android": "Ultraweitwinkel über das entsprechende Symbol oder 0,5× bzw. 0,6× wählen. Auch hier hilft es, das Handy umzudrehen, um die Linse näher an den Boden zu bringen."
+      },
+      "quellen": [
+        {
+          "titel": "Leading lines (Wikipedia, englisch)",
+          "url": "https://en.wikipedia.org/wiki/Leading_lines"
+        },
+        {
+          "titel": "Fluchtpunkt (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Fluchtpunkt"
+        }
+      ]
+    },
+    {
+      "id": "rahmen-im-bild",
+      "nr": 10,
+      "kapitel": "bildaufbau",
+      "titel": "Rahmen im Bild",
+      "ziel": "Das Motiv mit natürlichen Rahmen einfassen, damit es hervorsticht und das Bild Tiefe bekommt.",
+      "erklaerung": "Ein Torbogen, ein Fenster, Äste, ein Tunnelausgang oder zwei Menschen im Vordergrund können das eigentliche Motiv einrahmen. Der Rahmen lenkt den Blick nach innen und erzählt, wo man steht. Er muss nicht geschlossen sein – schon zwei Seiten reichen. Meist ist der Rahmen dunkler als das Motiv, dann wirkt es wie ein Lichtfenster.",
+      "so_gehts": [
+        "Motiv suchen und dann einen möglichen Rahmen davor finden: Tür, Fenster, Brücke, Blätter.",
+        "So weit zurück- oder vorgehen, bis der Rahmen das Motiv umschließt.",
+        "Auf das Motiv tippen, damit dieses scharf ist und nicht der Rahmen.",
+        "Belichtung auf das Motiv einstellen; ein dunklerer Rahmen ist gewollt."
+      ],
+      "profi_trick": "Halte unscharfe Blätter oder einen Glasrand direkt vor die Linse. Das ergibt einen weichen, farbigen Rahmen – ein günstiger Effekt, den viele Profis für Porträts nutzen.",
+      "typischer_fehler": "Den Rahmen scharf und hell fotografieren, das Motiv dagegen klein und dunkel. Dann wird der Rahmen zum Hauptmotiv.",
+      "uebung": "Fotografiere ein Motiv durch drei verschiedene Rahmen: durch ein Fenster, durch Äste und durch einen Torbogen oder Durchgang.",
+      "interaktiv": {
+        "typ": "ebenen-spiel",
+        "baustein": "regler",
+        "beschreibung": "Ein gezeichnetes Motiv und verschiedene Rahmen-Ebenen (Fenster, Bogen, Blätter) zum Durchtippen. Der Nutzer wählt den Rahmen, der das Motiv am besten einfasst; per Schieber lässt sich die Rahmen-Ebene abdunkeln oder weichzeichnen, um zu sehen, wann das Motiv am stärksten wirkt."
+      },
+      "geraete_hinweise": {
+        "ios": "Antippen und gedrückt halten sperrt Fokus und Belichtung auf das Motiv, damit die Kamera nicht auf den Rahmen springt.",
+        "android": "Fokus und Belichtung auf das Motiv antippen und – wenn möglich – sperren. Im Pro-Modus kann man manuell auf die Ferne fokussieren, damit nahe Rahmen weich werden."
+      },
+      "quellen": [
+        {
+          "titel": "Composition (visual arts) (Wikipedia, englisch)",
+          "url": "https://en.wikipedia.org/wiki/Composition_(visual_arts)"
+        },
+        {
+          "titel": "Photographic composition (Wikipedia, englisch)",
+          "url": "https://en.wikipedia.org/wiki/Photographic_composition"
+        }
+      ]
+    },
+    {
+      "id": "symmetrie",
+      "nr": 11,
+      "kapitel": "bildaufbau",
+      "titel": "Symmetrie und Spiegelungen",
+      "ziel": "Symmetrische Motive so fotografieren, dass sie ruhig, kraftvoll und exakt wirken.",
+      "erklaerung": "Symmetrie ist die große Ausnahme von der Drittelregel: Hier gehört das Motiv genau in die Mitte. Brücken, Kirchen, Treppenhäuser, Alleen und Spiegelungen auf Wasser wirken am stärksten, wenn beide Hälften gleich sind. Schon kleine Abweichungen fallen dann auf, darum braucht Symmetrie Genauigkeit.",
+      "so_gehts": [
+        "Exakt in die Mitte des Motivs stellen – Schritt für Schritt seitlich korrigieren.",
+        "Das Handy gerade halten; die Mittellinien des Rasters helfen.",
+        "Bei Spiegelungen die Kamera tief halten, nah an die Wasseroberfläche.",
+        "Bei Spiegelungen auf windstille Momente warten; die Wasserlinie kann dann in die Bildmitte.",
+        "Später beim Zuschneiden die Mitte genau prüfen."
+      ],
+      "profi_trick": "Ein kleiner Bruch macht Symmetrie lebendig: eine Person, ein Vogel oder ein rotes Fahrrad außerhalb der Achse fängt den Blick.",
+      "typischer_fehler": "Fast symmetrisch: einen halben Schritt neben der Mitte stehen. Das wirkt nicht gewollt, sondern ungenau.",
+      "uebung": "Finde drei symmetrische Motive (Tür, Fenster, Pfütze mit Spiegelung) und fotografiere jedes exakt mittig. Prüfe am Raster, ob links und rechts wirklich gleich sind.",
+      "interaktiv": {
+        "typ": "spiegel-spiel",
+        "baustein": "ziehen",
+        "beschreibung": "Gezeichnetes Bauwerk, dessen linke Hälfte gespiegelt über die rechte gelegt werden kann. Der Nutzer verschiebt den Standpunkt mit einem Regler, bis beide Hälften deckungsgleich sind; Abweichungen werden farbig markiert."
+      },
+      "geraete_hinweise": {
+        "ios": "Das Raster hat keine Mittellinie; nutze das mittlere Feld: Die Symmetrieachse muss genau durch seine Mitte laufen. Mit der Wasserwaage bleibt das Bild gerade.",
+        "android": "Manche Kamera-Apps bieten ein quadratisches Raster oder ein Fadenkreuz mit Mittellinie. Sonst das Drittel-Raster nutzen und auf das mittlere Feld achten."
+      },
+      "quellen": [
+        {
+          "titel": "Komposition (bildende Kunst) (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Bildkomposition"
+        },
+        {
+          "titel": "Symmetry (Wikipedia, englisch)",
+          "url": "https://en.wikipedia.org/wiki/Symmetry"
+        }
+      ]
+    },
+    {
+      "id": "vordergrund-tiefe",
+      "nr": 12,
+      "kapitel": "bildaufbau",
+      "titel": "Vordergrund und Tiefe",
+      "ziel": "Flache Fotos in räumliche Bilder verwandeln, in die man hineinschauen kann.",
+      "erklaerung": "Ein Foto ist flach – Tiefe entsteht nur durch Ebenen. Gibt es etwas Nahes (Steine, Blumen), etwas in der Mitte (Weg, See) und etwas Fernes (Berge, Skyline), fühlt sich das Bild dreidimensional an. Ohne Vordergrund wirken weite Landschaften oft leer. Das Weitwinkel des Handys verstärkt diesen Effekt, weil Nahes groß und Fernes klein wird.",
+      "so_gehts": [
+        "Vor dem Auslösen fragen: Was ist vorne, was in der Mitte, was hinten?",
+        "Einen interessanten Vordergrund suchen und in die Knie gehen, bis er im unteren Bilddrittel groß wird.",
+        "Ultraweitwinkel oder Hauptkamera nehmen und nah an den Vordergrund gehen.",
+        "Scharf auf einen Punkt etwa im ersten Drittel der Tiefe stellen.",
+        "Prüfen, ob der Vordergrund zum Motiv passt und nicht ablenkt."
+      ],
+      "profi_trick": "Handyhauptkameras haben eine große Schärfentiefe. Nutze das: Bei Landschaften wird von vorne bis hinten alles scharf, wenn du nicht zu nah (mindestens etwa eine Armlänge) an den Vordergrund gehst.",
+      "typischer_fehler": "Ein Gegenstand im Vordergrund, der nichts mit dem Bild zu tun hat, oder ein Vordergrund so nah, dass er unscharf und riesig das Motiv verdeckt.",
+      "uebung": "Fotografiere dieselbe Aussicht zweimal: einmal im Stehen ohne Vordergrund und einmal in der Hocke mit Steinen, Gras oder einem Geländer vorne. Welches Bild hat mehr Tiefe?",
+      "interaktiv": {
+        "typ": "ebenen-spiel",
+        "baustein": "regler",
+        "beschreibung": "Gezeichnete Landschaft aus drei Ebenen (vorne, Mitte, hinten). Der Nutzer schaltet Ebenen an und aus und verschiebt den Kamera-Standpunkt nach unten; durch Parallax-Bewegung (nur transform) sieht er sofort, wie Tiefe entsteht."
+      },
+      "geraete_hinweise": {
+        "ios": "Ultraweitwinkel mit 0,5× wählen. Neuere Modelle wechseln bei sehr nahen Motiven automatisch in einen Makro-Bereich; das lässt sich in den Kamera-Einstellungen steuern.",
+        "android": "Ultraweitwinkel wählen; viele Geräte haben einen eigenen Makro- oder Nahaufnahme-Modus. Bei sehr nahen Vordergründen auf die Fokus-Anzeige achten."
+      },
+      "quellen": [
+        {
+          "titel": "Schärfentiefe (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Sch%C3%A4rfentiefe"
+        },
+        {
+          "titel": "Landschaftsfotografie (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Landschaftsfotografie"
+        }
+      ]
+    },
+    {
+      "id": "negativraum",
+      "nr": 13,
+      "kapitel": "bildaufbau",
+      "titel": "Negativraum – Mut zur Leere",
+      "ziel": "Mit viel freier Fläche ein Motiv groß wirken lassen, obwohl es klein im Bild ist.",
+      "erklaerung": "Negativraum ist die ruhige Fläche um das Motiv: Himmel, Wasser, eine Wand, Nebel. Viel Leere lässt ein kleines Motiv besonders stark wirken und gibt dem Bild Ruhe. Wichtig ist, dass die Fläche wirklich ruhig ist – ohne störende Details – und dass das Motiv sich farblich oder in der Helligkeit klar abhebt.",
+      "so_gehts": [
+        "Eine große, ruhige Fläche suchen: Himmel, Wasser, Schnee, einfarbige Wand.",
+        "Das Motiv klein auf einen Drittel-Punkt setzen.",
+        "Den Rest des Bildes bewusst leer lassen.",
+        "Belichtung so einstellen, dass die Fläche nicht ausbrennt.",
+        "Platz in Blick- oder Bewegungsrichtung des Motivs lassen."
+      ],
+      "profi_trick": "Negativraum ist auch ein Werkzeug für Werbung und Social Media: Die freie Fläche lässt Platz für Text, darum lieben Gestalter solche Bilder.",
+      "typischer_fehler": "Leer mit langweilig verwechseln: Ein winziges Motiv ohne Kontrast zur Fläche verschwindet einfach.",
+      "uebung": "Fotografiere einen einzelnen Gegenstand (Vogel, Baum, Person, Laterne) vor einer großen ruhigen Fläche. Das Motiv darf höchstens ein Zehntel des Bildes einnehmen.",
+      "interaktiv": {
+        "typ": "skalier-spiel",
+        "baustein": "regler",
+        "beschreibung": "Gezeichnetes Motiv vor einer leeren Fläche. Mit einem Regler wird das Motiv kleiner, mit einem zweiten Regler kommen störende Details dazu. Der Nutzer sieht, wann das Bild stark und wann es leer oder unruhig wirkt; kurze Bewertung als Hinweis, nicht als Note."
+      },
+      "geraete_hinweise": {
+        "ios": "Antippen und gedrückt halten auf die große Fläche sperrt die Belichtung so, dass Himmel oder Wand nicht ausbrennen; danach das Motiv in den Ausschnitt nehmen.",
+        "android": "Belichtung über den Regler nach dem Antippen leicht absenken, wenn die Fläche hell ist. Viele Geräte haben eine Szenenerkennung, die Himmel stark verändert; bei Bedarf in den Einstellungen abschalten."
+      },
+      "quellen": [
+        {
+          "titel": "Negative space (Wikipedia, englisch)",
+          "url": "https://en.wikipedia.org/wiki/Negative_space"
+        }
+      ]
+    },
+    {
+      "id": "blickrichtung",
+      "nr": 14,
+      "kapitel": "bildaufbau",
+      "titel": "Blick- und Bewegungsrichtung",
+      "ziel": "Menschen, Tieren und Fahrzeugen Raum geben, damit das Bild natürlich wirkt.",
+      "erklaerung": "Wir folgen im Bild automatisch Blicken und Bewegungen. Schaut eine Person nach rechts, will das Auge wissen, was dort ist. Steht sie am rechten Rand und blickt hinaus, fühlt sich das eingeengt an. Darum lässt man vor dem Gesicht und vor einem fahrenden Rad mehr Platz als dahinter. Wer das bewusst umkehrt, erzeugt Spannung oder Unbehagen – das ist ein Stilmittel, kein Zufall.",
+      "so_gehts": [
+        "Erkennen, wohin das Motiv schaut oder sich bewegt.",
+        "Das Motiv auf die Seite setzen, von der es weg schaut – also mehr Raum davor.",
+        "Bei Bewegung das Motiv früh im Bild auf die Seite setzen, von der es kommt.",
+        "Bei Porträts von der Seite ebenfalls Platz vor der Nase lassen."
+      ],
+      "profi_trick": "Blicke sind auch Linien: Wenn zwei Menschen sich anschauen oder eine Person auf etwas zeigt, verbindet ihr Blick die Bildteile – so kann man zwei Motive in einem Bild verknüpfen.",
+      "typischer_fehler": "Eine Person am Bildrand, deren Nase fast die Kante berührt. Dann scheint sie gegen eine Wand zu laufen.",
+      "uebung": "Fotografiere eine Person im Profil zweimal: einmal mit Raum vor dem Gesicht, einmal mit Raum hinter dem Kopf. Zeige beide Bilder jemandem und frage, welches ruhiger wirkt.",
+      "interaktiv": {
+        "typ": "raster-spiel",
+        "baustein": "ziehen",
+        "beschreibung": "Gezeichnete Silhouetten (Läufer, Radfahrer, Kopf im Profil) lassen sich im Bild verschieben. Ein Pfeil zeigt die Blickrichtung; sobald genug Raum davor ist, wird der Pfeil grün. Anschließend Quiz mit Bildpaaren: Welches wirkt beengt?"
+      },
+      "geraete_hinweise": {
+        "ios": "Bei Bewegung das Serienbild nutzen (Auslöser nach links schieben oder Lautstärke lauter, falls in den Einstellungen aktiviert) und später das Bild mit der besten Position wählen.",
+        "android": "Serienbild meist durch Gedrückthalten oder Herunterziehen des Auslösers. Danach das Foto auswählen, in dem das Motiv am richtigen Ort steht."
+      },
+      "quellen": [
+        {
+          "titel": "Komposition (bildende Kunst) (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Bildkomposition"
+        },
+        {
+          "titel": "Photographic composition (Wikipedia, englisch)",
+          "url": "https://en.wikipedia.org/wiki/Photographic_composition"
+        }
+      ]
+    },
+    {
+      "id": "perspektive-wechseln",
+      "nr": 15,
+      "kapitel": "bildaufbau",
+      "titel": "Perspektive wechseln",
+      "ziel": "Aus Alltagsmotiven besondere Bilder machen, indem man nicht aus Augenhöhe im Stehen fotografiert.",
+      "erklaerung": "Die meisten Fotos entstehen aus 1,60 Metern Höhe im Stehen – genau so, wie jeder die Welt sieht. Darum wirken sie gewöhnlich. Wer in die Hocke geht, sich hinlegt, von oben fotografiert oder durch etwas hindurch schaut, zeigt eine neue Sicht. Von unten wirkt ein Motiv groß und mächtig, von oben klein und übersichtlich. Kinder und Tiere wirken auf ihrer eigenen Augenhöhe am natürlichsten.",
+      "so_gehts": [
+        "Vor dem ersten Foto um das Motiv herumgehen.",
+        "Mindestens drei Höhen ausprobieren: Bodennähe, Hüfthöhe, über Kopf.",
+        "Für Draufsichten genau senkrecht von oben fotografieren (Wasserwaage).",
+        "Für Bodennähe das Handy umdrehen, damit die Linse unten ist.",
+        "Erst danach entscheiden, welche Sicht die Geschichte am besten erzählt."
+      ],
+      "profi_trick": "Die Linse liegt oben am Handy. Drehst du es auf den Kopf, kommst du einige Zentimeter tiefer – bei Pfützen, Blumen und Spielzeug macht das einen großen Unterschied.",
+      "typischer_fehler": "Kinder, Haustiere und Essen von oben herab aus dem Stand fotografieren. Das wirkt distanziert und klein.",
+      "uebung": "Wähle ein einziges Motiv (Fahrrad, Blume, Tasse) und mache zehn Fotos aus zehn verschiedenen Perspektiven. Behalte nur das beste.",
+      "interaktiv": {
+        "typ": "perspektiv-regler",
+        "baustein": "regler",
+        "beschreibung": "Eine einfache gezeichnete Szene (Hund, Baum, Bank), die sich mit einem Höhenregler von Froschperspektive bis Vogelperspektive umschalten lässt (vorgezeichnete Ansichten, Übergang per Opacity). Kurze Notiz, wie das Motiv jeweils wirkt."
+      },
+      "geraete_hinweise": {
+        "ios": "Mit dem Selbstauslöser lassen sich Perspektiven direkt am Boden fotografieren, ohne dass du dich hinlegen musst. Der Bildschirm bleibt lesbar, wenn du ihn schräg kippst.",
+        "android": "Selbstauslöser, Sprachauslöser oder ein Bluetooth-Auslöser helfen bei Bodenperspektiven. Manche Geräte erlauben das Auslösen durch eine Handgeste."
+      },
+      "quellen": [
+        {
+          "titel": "Perspektive (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Perspektive"
+        },
+        {
+          "titel": "Photographic composition (Wikipedia, englisch)",
+          "url": "https://en.wikipedia.org/wiki/Photographic_composition"
+        }
+      ]
+    },
+    {
+      "id": "licht-ueber-den-tag",
+      "nr": 16,
+      "kapitel": "licht",
+      "titel": "Licht über den Tag lesen",
+      "ziel": "Erkennen, welches Licht gerade herrscht, und das passende Motiv dafür wählen.",
+      "erklaerung": "Fotografieren heißt mit Licht zeichnen – und das Licht ändert sich ständig. Mittags steht die Sonne hoch: Das Licht ist hart, Schatten sind kurz und tief, Augen liegen im Dunkeln. Morgens und abends kommt es flach von der Seite und ist warm. Bei bedecktem Himmel wird die ganze Wolkendecke zu einer riesigen weichen Lampe. Wer das Licht liest, wählt zur Tageszeit das passende Motiv, statt gegen das Licht zu kämpfen.",
+      "so_gehts": [
+        "Vor dem Fotografieren auf die Schatten schauen: Sind sie scharf und dunkel (hartes Licht) oder weich und hell (weiches Licht)?",
+        "Mittags: Menschen in den Schatten stellen (Hauswand, Baum), Architektur und starke Formen fotografieren.",
+        "Bei Wolken: ideal für Porträts, Blumen, Essen und Produkte.",
+        "Morgens und abends: Landschaften, Straßen, Gesichter im warmen Seitenlicht.",
+        "Achte auf die Lichtfarbe: Morgens und abends warm, im Schatten und bei Bewölkung kühler."
+      ],
+      "profi_trick": "Im offenen Schatten – etwa am Rand eines Hauses, wo der helle Himmel noch auf das Gesicht scheint – findest du auch mittags weiches, schmeichelhaftes Licht.",
+      "typischer_fehler": "Porträts in der prallen Mittagssonne: zusammengekniffene Augen, dunkle Augenhöhlen und harte Schatten unter der Nase.",
+      "uebung": "Fotografiere denselben Gegenstand im Freien zu drei Tageszeiten (morgens, mittags, abends) von derselben Stelle. Lege die Bilder nebeneinander und beschreibe Lichtfarbe und Schatten.",
+      "interaktiv": {
+        "typ": "licht-quiz",
+        "baustein": "tippen",
+        "beschreibung": "Gezeichnete Szenen (Gesicht, Haus, Baum) mit unterschiedlichen Schatten. Der Nutzer tippt an, zu welcher Tageszeit und bei welchem Wetter sie entstanden sind. Danach ein Schieberegler für die Sonnenstunde, der Schattenlänge und Farbe der Szene ändert (Overlays per Opacity)."
+      },
+      "geraete_hinweise": {
+        "ios": "Die Standard-Kamera hat keinen manuellen Weißabgleich. Auf neueren Modellen lassen sich über die Fotostile Wärme und Tonalität voreinstellen; sonst die Lichtfarbe später beim Bearbeiten anpassen.",
+        "android": "Im Pro- oder Manuell-Modus lässt sich der Weißabgleich (WB, in Kelvin) einstellen. Im Automatik-Modus gleicht die Kamera die Lichtfarbe oft zu stark aus – warme Abendstimmung wirkt dann neutral."
+      },
+      "quellen": [
+        {
+          "titel": "Farbtemperatur (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Farbtemperatur"
+        },
+        {
+          "titel": "Hard and soft light (Wikipedia, englisch)",
+          "url": "https://en.wikipedia.org/wiki/Hard_and_soft_light"
+        }
+      ]
+    },
+    {
+      "id": "goldene-blaue-stunde",
+      "nr": 17,
+      "kapitel": "licht",
+      "titel": "Goldene und blaue Stunde",
+      "ziel": "Die schönsten Lichtzeiten des Tages kennen und planen.",
+      "erklaerung": "Die goldene Stunde ist die Zeit kurz nach Sonnenaufgang und kurz vor Sonnenuntergang. Die Sonne steht tief, das Licht ist warm, weich und kommt von der Seite – Haut leuchtet, Landschaften bekommen lange Schatten. Die blaue Stunde folgt nach Sonnenuntergang (und kommt vor Sonnenaufgang): Die Sonne ist unter dem Horizont, der Himmel tiefblau, und Stadtlichter sind ungefähr so hell wie der Himmel. Wie lange beide Phasen dauern, hängt von Jahreszeit und Ort ab; oft sind es nur Minuten bis knapp eine Stunde.",
+      "so_gehts": [
+        "Sonnenauf- und -untergangszeit nachschauen (Wetter-App).",
+        "Für die goldene Stunde etwa eine Stunde vor Sonnenuntergang vor Ort sein.",
+        "Für die blaue Stunde nach Sonnenuntergang nicht gehen, sondern 15 bis 40 Minuten bleiben.",
+        "In der blauen Stunde Handy aufstützen oder Stativ nutzen, Nachtmodus zulassen.",
+        "Belichtung so wählen, dass der Himmel Farbe behält und nicht weiß wird."
+      ],
+      "profi_trick": "Die besten Farben kommen oft erst, wenn die meisten Leute schon einpacken: 10 bis 20 Minuten nach Sonnenuntergang leuchten Wolken manchmal am stärksten.",
+      "typischer_fehler": "Direkt in die tiefe Sonne fotografieren und den Himmel durch zu helle Belichtung weiß ausbrennen lassen. Das goldene Licht ist dann nur noch ein heller Fleck.",
+      "uebung": "Fotografiere an einem Abend dasselbe Motiv (Straße, Haus, Baum) alle zehn Minuten von einer Stunde vor bis 40 Minuten nach Sonnenuntergang. Lege die Bilder als Reihe an.",
+      "interaktiv": {
+        "typ": "zeit-regler",
+        "baustein": "regler",
+        "beschreibung": "Gezeichnete Stadt-Silhouette mit Himmel, Fenstern und Laternen. Ein Zeitregler läuft von Nachmittag bis Nacht; Himmel, Lichtfarbe und Schatten wechseln (vorbereitete Farbebenen per Opacity). Markierte Bereiche zeigen goldene und blaue Stunde; der Nutzer tippt an, wann er auslösen würde."
+      },
+      "geraete_hinweise": {
+        "ios": "Die Wetter-App zeigt Sonnenauf- und -untergang. In der Dämmerung schaltet sich der Nachtmodus automatisch zu; die Belichtungszeit lässt sich über das Mond-Symbol anpassen.",
+        "android": "Sonnenzeiten zeigt meist die Wetter-App. In der Dämmerung den Nacht-Modus wählen oder im Pro-Modus den Weißabgleich festlegen, damit die Kamera das Blau oder Gold nicht neutralisiert."
+      },
+      "quellen": [
+        {
+          "titel": "Goldene Stunde (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Goldene_Stunde"
+        },
+        {
+          "titel": "Blaue Stunde (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Blaue_Stunde"
+        },
+        {
+          "titel": "Golden hour (photography) (Wikipedia, englisch)",
+          "url": "https://en.wikipedia.org/wiki/Golden_hour_(photography)"
+        }
+      ]
+    },
+    {
+      "id": "lichtrichtung",
+      "nr": 18,
+      "kapitel": "licht",
+      "titel": "Lichtrichtung",
+      "ziel": "Mit der Richtung des Lichts Form, Struktur und Stimmung steuern.",
+      "erklaerung": "Woher das Licht kommt, verändert alles. Frontlicht (Licht hinter dir) zeigt Farben gut, macht Gesichter aber flach. Seitenlicht modelliert: Es zeigt Formen, Falten, Holz- und Steinstruktur und gibt Volumen. Gegenlicht (Licht hinter dem Motiv) zeichnet Konturen, lässt Haare leuchten und erzeugt Silhouetten. Licht von oben wirft tiefe Schatten in die Augen, Licht von unten wirkt unheimlich.",
+      "so_gehts": [
+        "Um das Motiv herumgehen und auf die Schatten achten.",
+        "Für Volumen und Struktur: Licht von der Seite (etwa 45 bis 90 Grad).",
+        "Für leuchtende Ränder und Stimmung: Licht von hinten, Motiv vor dunklem Hintergrund.",
+        "Für saubere Farben, etwa bei Produkten: Frontlicht, aber weich.",
+        "Kann man das Motiv nicht bewegen: den eigenen Standpunkt wechseln."
+      ],
+      "profi_trick": "Bei Menschen das Gesicht leicht zum Licht drehen, bis im Auge ein kleiner heller Lichtpunkt erscheint. Dieses Glanzlicht lässt den Blick lebendig wirken.",
+      "typischer_fehler": "Immer mit der Sonne im Rücken fotografieren, weil man es so gelernt hat. Das Bild ist dann zwar hell, aber flach und ohne Tiefe.",
+      "uebung": "Stelle eine Orange oder einen Apfel auf einen Tisch und beleuchte sie mit einer Taschenlampe von vorne, von der Seite, von hinten, von oben und von unten. Fünf Fotos, fünf Wirkungen.",
+      "interaktiv": {
+        "typ": "licht-quiz",
+        "baustein": "tippen",
+        "beschreibung": "Eine gezeichnete Kugel und ein Gesicht; der Nutzer zieht eine Lichtquelle per Finger um das Motiv herum. Schatten und Glanzlichter wandern mit (vorberechnete Ansichten oder einfache Verlaufs-Overlays). Danach Quiz: Aus welcher Richtung kommt das Licht in diesen fünf Bildern?"
+      },
+      "geraete_hinweise": {
+        "ios": "Bei starkem Seiten- oder Gegenlicht die Belichtung über das Sonnen-Symbol nach unten ziehen, damit die hellen Seiten nicht ausbrennen.",
+        "android": "Belichtung nach dem Antippen über den Helligkeitsregler anpassen. Manche Geräte heben Schatten automatisch stark an; im Pro-Modus bleibt der Kontrast natürlicher."
+      },
+      "quellen": [
+        {
+          "titel": "Gegenlicht (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Gegenlicht"
+        },
+        {
+          "titel": "Rembrandt lighting (Wikipedia, englisch)",
+          "url": "https://en.wikipedia.org/wiki/Rembrandt_lighting"
+        }
+      ]
+    },
+    {
+      "id": "weiches-hartes-licht",
+      "nr": 19,
+      "kapitel": "licht",
+      "titel": "Weiches und hartes Licht",
+      "ziel": "Verstehen, wovon die Härte des Lichts abhängt, und sie selbst verändern.",
+      "erklaerung": "Hartes Licht kommt von einer kleinen Lichtquelle (Sonne am klaren Himmel, nackte Glühbirne, Handylicht) und macht scharfe, dunkle Schatten. Weiches Licht kommt von einer großen Fläche (Wolkendecke, Fenster, weiße Wand) und macht sanfte Übergänge. Entscheidend ist die Größe der Lichtquelle im Verhältnis zum Motiv: Je größer und näher, desto weicher. Weiches Licht schmeichelt Haut und Produkten, hartes Licht wirkt grafisch und dramatisch.",
+      "so_gehts": [
+        "Härte prüfen: Halte die Hand über einen Tisch und schaue auf den Rand ihres Schattens.",
+        "Licht weicher machen: Lichtquelle näher bringen, durch einen Vorhang, Backpapier oder ein weißes Laken streuen lassen, oder über eine weiße Wand reflektieren.",
+        "Licht härter machen: Lichtquelle weiter weg, klarer Himmel, kleine Lampe ohne Schirm.",
+        "Für Haut und Essen weiches Licht wählen, für Formen, Architektur und Mode auch mal hartes."
+      ],
+      "profi_trick": "Ein Fenster mit dünnem weißen Vorhang ist eine der besten Softboxen der Welt – und kostet nichts. Je näher das Motiv am Vorhang, desto weicher das Licht.",
+      "typischer_fehler": "Glauben, eine Lampe weiter weg zu stellen mache das Licht weicher. Es wird nur dunkler und härter, weil die Lichtquelle relativ kleiner wird.",
+      "uebung": "Fotografiere ein Gesicht oder einen Gegenstand mit einer Schreibtischlampe: einmal direkt, einmal durch Backpapier gestreut, einmal gegen eine weiße Wand gerichtet. Vergleiche die Schattenkanten.",
+      "interaktiv": {
+        "typ": "regler-sim",
+        "baustein": "regler",
+        "beschreibung": "Gezeichnete Kugel auf einem Tisch, eine Lichtquelle mit Reglern für Größe und Abstand. Die Schattenkante wird je nach Einstellung schärfer oder weicher (vorbereitete Ebenen oder unscharfe Schatten-Grafik, Wechsel per Opacity). Danach Quiz: Welches Licht passt zu Porträt, Produkt, Architektur?"
+      },
+      "geraete_hinweise": {
+        "ios": "Die Taschenlampe im Kontrollzentrum lässt sich in der Helligkeit verstellen und mit Backpapier davor als kleines weiches Licht verwenden.",
+        "android": "Die Taschenlampe aus den Schnelleinstellungen kann – durch Papier oder ein Tuch gestreut – als Hilfslicht dienen. Bei manchen Geräten ist die Helligkeit regelbar."
+      },
+      "quellen": [
+        {
+          "titel": "Hard and soft light (Wikipedia, englisch)",
+          "url": "https://en.wikipedia.org/wiki/Hard_and_soft_light"
+        },
+        {
+          "titel": "Diffusor (Fotografie) (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Diffusor_(Fotografie)"
+        }
+      ]
+    },
+    {
+      "id": "gegenlicht",
+      "nr": 20,
+      "kapitel": "licht",
+      "titel": "Gegenlicht meistern",
+      "ziel": "Gegen die Sonne oder ein helles Fenster fotografieren, ohne dass das Bild misslingt – als Silhouette oder mit leuchtenden Konturen.",
+      "erklaerung": "Gegenlicht ist schwer, aber oft das schönste Licht: Haare und Ränder leuchten, Gräser und Blätter glühen. Das Problem ist der große Helligkeitsunterschied. Die Kamera muss sich entscheiden: Belichtet sie auf den hellen Hintergrund, wird das Motiv dunkel (Silhouette). Belichtet sie auf das Motiv, brennt der Hintergrund aus. Die HDR-Funktion moderner Handys gleicht das teilweise aus, aber du entscheidest, welche Wirkung du willst.",
+      "so_gehts": [
+        "Entscheiden: Silhouette oder sichtbares Gesicht?",
+        "Silhouette: auf den hellen Himmel tippen, Belichtung nach unten ziehen, Motiv mit klarer Umrisslinie vor den Himmel stellen.",
+        "Gesicht sichtbar: auf das Gesicht tippen und Licht von vorne ergänzen (Reflektor, weiße Wand, helle Kleidung).",
+        "Die Sonne teilweise hinter dem Motiv verstecken, damit sie nur am Rand hervorblitzt.",
+        "Störende Lichtflecken (Reflexe) durch Abschatten der Linse mit der Hand vermeiden."
+      ],
+      "profi_trick": "Lichtreflexe wandern, wenn du dich bewegst. Ein kleiner Schritt zur Seite verschiebt den Fleck von einem Gesicht weg – oder genau dahin, wo er schön aussieht.",
+      "typischer_fehler": "Die Kamera allein entscheiden lassen: Dann wird das Gesicht grau und der Himmel trotzdem fast weiß – weder Silhouette noch Porträt.",
+      "uebung": "Stelle eine Person oder einen Gegenstand vor die tiefe Sonne oder vor ein helles Fenster. Mache eine echte Silhouette und eine Version mit aufgehelltem Motiv (weißes Papier oder Wand davor).",
+      "interaktiv": {
+        "typ": "vorher-nachher",
+        "baustein": "vergleich",
+        "beschreibung": "Gezeichnete Gegenlichtszene mit drei Varianten: Automatik (grau), Silhouette, aufgehellt. Der Nutzer wählt mit Tipps die Messstelle und schaltet einen virtuellen Reflektor ein; ein Trennschieber vergleicht die Ergebnisse."
+      },
+      "geraete_hinweise": {
+        "ios": "Auf den Himmel tippen und gedrückt halten sperrt die Belichtung für Silhouetten. Bei manchen Modellen lässt sich die automatische HDR-Verarbeitung in den Kamera-Einstellungen beeinflussen.",
+        "android": "Für Silhouetten auf den hellen Bereich tippen und den Helligkeitsregler senken. Die HDR-Option findet sich je nach Gerät in der Kameraleiste oder den Einstellungen."
+      },
+      "quellen": [
+        {
+          "titel": "Gegenlicht (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Gegenlicht"
+        },
+        {
+          "titel": "Backlighting (Wikipedia, englisch)",
+          "url": "https://en.wikipedia.org/wiki/Backlighting_(lighting_design)"
+        },
+        {
+          "titel": "Lens flare (Wikipedia, englisch)",
+          "url": "https://en.wikipedia.org/wiki/Lens_flare"
+        }
+      ]
+    },
+    {
+      "id": "fensterlicht-portraet",
+      "nr": 21,
+      "kapitel": "licht",
+      "titel": "Fensterlicht für Porträts",
+      "ziel": "Mit einem normalen Fenster Porträts machen, die nach Studio aussehen.",
+      "erklaerung": "Ein Fenster ohne direkte Sonne ist eine große, weiche Lichtquelle. Steht eine Person seitlich davor, entsteht eine helle und eine dunklere Gesichtshälfte – das gibt Form und Tiefe. Je näher am Fenster, desto weicher und heller das Licht; je weiter weg, desto dunkler der Hintergrund. Das klassische Malerlicht mit einem kleinen Lichtdreieck auf der Schattenwange lässt sich so ganz ohne Technik nachbauen.",
+      "so_gehts": [
+        "Ein Fenster ohne direkte Sonne wählen (oder dünnen Vorhang zuziehen).",
+        "Die Person etwa einen halben bis einen Meter vom Fenster entfernt hinsetzen, im Winkel von etwa 45 Grad zum Licht.",
+        "Raumlicht ausschalten, damit keine gelben Mischlichtfarben entstehen.",
+        "Selbst so stehen, dass das Fenster seitlich ist, nicht hinter dir.",
+        "Auf das vordere Auge fokussieren, Belichtung auf die helle Gesichtsseite einstellen.",
+        "Bei zu dunkler Schattenseite einen Reflektor (weißes Papier) auf die andere Seite halten."
+      ],
+      "profi_trick": "Dreh das Gesicht langsam zwischen Fenster und Kamera hin und her und beobachte, wann auf der Schattenseite unter dem Auge ein kleines Lichtdreieck erscheint. Das ist ein klassisches, sehr schmeichelhaftes Porträtlicht.",
+      "typischer_fehler": "Die Person mit dem Rücken zum Fenster setzen. Dann ist das Gesicht dunkel und das Fenster weiß – genau umgekehrt wie gewünscht.",
+      "uebung": "Fotografiere dieselbe Person am Fenster in drei Winkeln: frontal zum Fenster, 45 Grad und 90 Grad (Licht genau von der Seite). Notiere, welches Licht welche Stimmung erzeugt.",
+      "interaktiv": {
+        "typ": "draufsicht-planer",
+        "baustein": "ziehen",
+        "beschreibung": "Gezeichneter Grundriss mit Fenster, Person und Kamera. Der Nutzer verschiebt Person und Kamera; daneben zeigt eine gezeichnete Gesichts-Skizze, wie das Licht fällt (Ebenen für frontal, 45 Grad, 90 Grad, Gegenlicht). Ziel: das Lichtdreieck auf der Schattenwange finden."
+      },
+      "geraete_hinweise": {
+        "ios": "Für ein natürliches Ergebnis die Hauptkamera oder die 2×-Stufe statt Weitwinkel nutzen. Der Porträtmodus kann den Hintergrund zusätzlich weich machen.",
+        "android": "Porträt- oder Fokus-Modus verwenden, wenn der Hintergrund unruhig ist. Ein eventuell vorhandener Beauty-Filter sollte aus sein, damit Haut natürlich bleibt."
+      },
+      "quellen": [
+        {
+          "titel": "Rembrandt lighting (Wikipedia, englisch)",
+          "url": "https://en.wikipedia.org/wiki/Rembrandt_lighting"
+        },
+        {
+          "titel": "Porträtfotografie (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Portr%C3%A4tfotografie"
+        }
+      ]
+    },
+    {
+      "id": "reflektor-alltag",
+      "nr": 22,
+      "kapitel": "licht",
+      "titel": "Reflektor aus Alltagsdingen",
+      "ziel": "Schatten aufhellen und Licht formen – mit Dingen, die jeder zu Hause hat.",
+      "erklaerung": "Ein Reflektor wirft Licht zurück in die Schatten. Profis nutzen dafür faltbare Scheiben, aber das Prinzip funktioniert mit jeder hellen Fläche. Weiß hellt weich und neutral auf, Silber heller und härter, Gold warm. Schwarz macht das Gegenteil: Es schluckt Licht und vertieft Schatten – das nennt man abschatten.",
+      "so_gehts": [
+        "Weiße Fläche wählen: Papierbogen, weiße Pappe, Schaumstoff-Dämmplatte, weißes T-Shirt, aufgeschlagenes Buch.",
+        "Für stärkeres Licht: Alufolie, zerknüllt und wieder glatt gestrichen, auf Pappe kleben.",
+        "Für warmes Licht: die goldene Seite einer Rettungsdecke.",
+        "Den Reflektor gegenüber der Lichtquelle halten, leicht unter Gesichtshöhe, und neigen, bis die Schatten heller werden.",
+        "Für mehr Drama eine schwarze Fläche (dunkles Tuch, Pappe) auf die Schattenseite stellen."
+      ],
+      "profi_trick": "Bei Essen und Produkten kleine Reflektoren aus Spiegelfliesen oder Alufolie direkt neben den Teller stellen – so leuchtet ein Glas von innen oder eine dunkle Stelle bekommt einen Glanzpunkt.",
+      "typischer_fehler": "Den Reflektor von unten zu stark aufs Gesicht richten. Dann wirkt das Licht unnatürlich, wie eine Taschenlampe unter dem Kinn.",
+      "uebung": "Fotografiere einen Gegenstand am Fenster dreimal: ohne Reflektor, mit weißem Papier und mit Alufolie auf der Schattenseite. Und ein viertes Mal mit schwarzem Tuch.",
+      "interaktiv": {
+        "typ": "material-wahl",
+        "baustein": "tippen",
+        "beschreibung": "Gezeichnete Szene mit Fenster und Gesicht. Der Nutzer wählt aus gezeichneten Alltagsdingen (Papier, Alufolie, Rettungsdecke, schwarzes Tuch) und zieht sie neben das Motiv; die Schattenseite wird heller, wärmer oder dunkler (Overlay per Opacity)."
+      },
+      "geraete_hinweise": {
+        "ios": "Ein zweites Handy oder Tablet mit weißem Bildschirm in voller Helligkeit kann als kleiner Reflektor oder Lichtquelle dienen.",
+        "android": "Ein zweites Gerät mit weißem Bildschirm und voller Helligkeit funktioniert als kleines Aufhelllicht, etwa für Produkte oder Nahaufnahmen."
+      },
+      "quellen": [
+        {
+          "titel": "Aufheller (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Aufhelllicht"
+        },
+        {
+          "titel": "Reflector (photography) (Wikipedia, englisch)",
+          "url": "https://en.wikipedia.org/wiki/Reflector_(photography)"
+        },
+        {
+          "titel": "Fill light (Wikipedia, englisch)",
+          "url": "https://en.wikipedia.org/wiki/Fill_light"
+        }
+      ]
+    },
+    {
+      "id": "portraetmodus-grenzen",
+      "nr": 23,
+      "kapitel": "kamera",
+      "titel": "Porträtmodus und seine Grenzen",
+      "ziel": "Den künstlichen Unschärfe-Effekt gezielt nutzen und wissen, wann er verrät, dass er berechnet ist.",
+      "erklaerung": "Große Kameras machen den Hintergrund durch Optik unscharf. Das Handy berechnet diese Unschärfe: Es schätzt, was vorne und was hinten ist, und zeichnet den Hintergrund weich. Das klappt gut bei klaren Umrissen, aber schlecht bei feinen Haaren, Brillen, Gläsern, Fingern, Zäunen oder durchsichtigen Dingen – dort entstehen unscharfe Ränder oder scharfe Inseln. Ehrlich gesagt: Es ist ein Effekt, keine echte Optik. Mit Maß eingesetzt sieht er sehr gut aus.",
+      "so_gehts": [
+        "Porträtmodus wählen und den empfohlenen Abstand einhalten; das Handy zeigt an, wenn du zu nah oder zu weit bist.",
+        "Viel Abstand zwischen Person und Hintergrund schaffen – das macht den Effekt glaubwürdiger.",
+        "Ruhige Umrisse wählen: Haare nicht vor einem unruhigen Hintergrund.",
+        "Nach dem Foto die Stärke der Unschärfe herunterregeln, bis es natürlich wirkt.",
+        "Kanten in der Vergrößerung prüfen: Ohren, Haare, Brillenbügel, Hände."
+      ],
+      "profi_trick": "Weniger ist mehr: Eine leichte Unschärfe, etwa wie Blende 4 statt 1,4, sieht fast immer echter aus. Und die beste Unschärfe ist kostenlos: großer Abstand zum Hintergrund plus Tele-Stufe – ganz ohne Porträtmodus.",
+      "typischer_fehler": "Die Unschärfe auf Maximum lassen. Dann wirkt die Person wie ausgeschnitten und vor eine Tapete geklebt.",
+      "uebung": "Fotografiere eine Person mit lockigen Haaren oder Brille im Porträtmodus. Suche in der Vergrößerung drei Stellen, an denen der Effekt Fehler macht, und regle die Stärke herunter, bis sie kaum noch auffallen.",
+      "interaktiv": {
+        "typ": "fehlersuche",
+        "baustein": "tippen",
+        "beschreibung": "Gezeichnetes Porträt mit künstlicher Unschärfe und versteckten Fehlern (scharfe Insel zwischen Haaren, unscharfer Brillenbügel, Hand halb weich). Der Nutzer findet die Fehler per Tippen. Danach ein Regler für die Stärke der Unschärfe mit Anzeige, ab wann es künstlich wirkt."
+      },
+      "geraete_hinweise": {
+        "ios": "Porträt-Modus in der Kamera wählen. Danach in der Fotos-App unter Bearbeiten über das f-Symbol die Stärke ändern; bei neueren Modellen lässt sich auch der Schärfepunkt nachträglich verschieben. Der Effekt kann ganz entfernt werden.",
+        "android": "Der Modus heißt je nach Hersteller Porträt, Live-Fokus oder ähnlich. Die Stärke lässt sich meist vor oder nach der Aufnahme in der Galerie anpassen."
+      },
+      "quellen": [
+        {
+          "titel": "Bokeh (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Bokeh"
+        },
+        {
+          "titel": "Schärfentiefe (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Sch%C3%A4rfentiefe"
+        },
+        {
+          "titel": "Computational photography (Wikipedia, englisch)",
+          "url": "https://en.wikipedia.org/wiki/Computational_photography"
+        }
+      ]
+    },
+    {
+      "id": "nachtmodus",
+      "nr": 24,
+      "kapitel": "kamera",
+      "titel": "Nachtmodus richtig nutzen",
+      "ziel": "Bei Dunkelheit klare, rauscharme Fotos machen und die Nachtstimmung behalten.",
+      "erklaerung": "Im Nachtmodus nimmt das Handy über eine oder mehrere Sekunden viele Einzelbilder auf und rechnet sie zu einem hellen, rauscharmen Foto zusammen. Dafür muss das Handy während der ganzen Zeit ruhig bleiben. Bewegte Dinge (Menschen, Autos, Äste im Wind) können verschwimmen oder doppelt erscheinen. Und: Der Modus macht die Nacht oft heller als in echt – manchmal wirkt das Bild dann wie ein grauer Tag.",
+      "so_gehts": [
+        "Handy aufstützen (Mauer, Geländer, Tasche) oder auf ein Stativ stellen.",
+        "Auslösen und bis zum Ende der angezeigten Zeit absolut still halten.",
+        "Steht das Handy fest, schlägt es oft längere Zeiten vor – annehmen.",
+        "Ist das Ergebnis zu hell, die Belichtung etwas senken, damit es nach Nacht aussieht.",
+        "Für bewegte Motive kürzere Zeit wählen oder den Nachtmodus ausschalten."
+      ],
+      "profi_trick": "Nachtfotos wirken am besten in der blauen Stunde: Der Himmel hat dann noch Farbe statt Schwarz, und Lichter und Himmel sind ähnlich hell.",
+      "typischer_fehler": "Nach dem Auslösen das Handy sofort sinken lassen – der Nachtmodus nimmt noch auf, und das Bild verwackelt.",
+      "uebung": "Fotografiere eine beleuchtete Straße dreimal: aus der Hand mit Nachtmodus, aufgestützt mit Nachtmodus und aufgestützt mit dunklerer Belichtung. Welches Bild sieht am meisten nach Nacht aus?",
+      "interaktiv": {
+        "typ": "ruhig-halten",
+        "baustein": "timing",
+        "beschreibung": "Gezeichnete Nachtszene, ein Countdown simuliert die Belichtungszeit. Der Nutzer hält den Finger still auf einem Punkt; bewegt er sich, wird das Ergebnis-Bild weicher (Wechsel zwischen vorbereiteten Ebenen per Opacity). Danach Helligkeitsregler: von natürlich nächtlich bis künstlich taghell."
+      },
+      "geraete_hinweise": {
+        "ios": "Der Nachtmodus schaltet sich bei Dunkelheit automatisch ein; ein Mond-Symbol mit Sekundenzahl erscheint. Antippen erlaubt eine andere Zeit oder Ausschalten. Auf einem Stativ bietet das Gerät meist deutlich längere Zeiten an.",
+        "android": "Den Nacht-Modus im Modus-Menü der Kamera wählen (Name je nach Hersteller). Manche Geräte bieten zusätzlich Astro- oder Langzeit-Modi, die ein Stativ voraussetzen."
+      },
+      "quellen": [
+        {
+          "titel": "Nachtfotografie (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Nachtfotografie"
+        },
+        {
+          "titel": "Bildrauschen (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Bildrauschen"
+        },
+        {
+          "titel": "Computational photography (Wikipedia, englisch)",
+          "url": "https://en.wikipedia.org/wiki/Computational_photography"
+        }
+      ]
+    },
+    {
+      "id": "hdr",
+      "nr": 25,
+      "kapitel": "kamera",
+      "titel": "HDR – großer Kontrast, natürlicher Look",
+      "ziel": "Verstehen, wann HDR hilft und wann es Bilder flach und künstlich macht.",
+      "erklaerung": "Ein Sensor kann nicht gleichzeitig sehr helle und sehr dunkle Stellen mit Zeichnung festhalten. HDR kombiniert mehrere unterschiedlich helle Aufnahmen zu einem Bild, in dem Himmel und Schatten sichtbar bleiben. Moderne Handys tun das fast immer automatisch. Übertrieben wirkt HDR aber grau, mit hellen Rändern um Kanten und ohne echte Schatten. Echte Profis lassen Schwarz auch mal Schwarz sein.",
+      "so_gehts": [
+        "Bei großen Kontrasten (Himmel und Schatten im Bild) HDR an lassen.",
+        "Bei Silhouetten, bewusst dunkler Stimmung oder schneller Bewegung HDR abschalten, falls möglich.",
+        "Nach dem Foto auf Kanten am Himmel achten: helle Säume um Bäume oder Häuser deuten auf zu viel HDR.",
+        "Beim Bearbeiten Kontrast und Schwarzwert etwas zurückgeben, wenn das Bild flach wirkt."
+      ],
+      "profi_trick": "Manche Handys speichern Bilder mit zusätzlicher Helligkeits-Information für helle Bildschirme. Auf einem anderen Gerät oder nach dem Teilen kann das Foto deshalb anders aussehen – vor wichtigen Veröffentlichungen auf mehreren Bildschirmen prüfen.",
+      "typischer_fehler": "Alles aufhellen, bis keine Schatten mehr da sind. Das Bild verliert Tiefe und sieht aus wie ein Videospiel.",
+      "uebung": "Fotografiere einen Raum mit hellem Fenster einmal mit HDR (bzw. Automatik) und einmal, wenn möglich, ohne. Bearbeite dann das HDR-Bild so, dass die Schatten wieder echte Tiefe haben.",
+      "interaktiv": {
+        "typ": "regler-sim",
+        "baustein": "regler",
+        "beschreibung": "Gezeichnete Szene: dunkles Zimmer mit hellem Fenster. Ein HDR-Regler von 0 bis 100: Bei 0 brennt das Fenster aus, in der Mitte ist alles natürlich, bei 100 erscheinen graue Flächen und helle Säume (vorbereitete Ebenen). Der Nutzer findet den natürlichen Bereich."
+      },
+      "geraete_hinweise": {
+        "ios": "Die HDR-Verarbeitung läuft auf neueren Modellen automatisch und ist nicht immer abschaltbar. In neueren Systemversionen lässt sich in den Einstellungen für Fotos festlegen, ob Bilder mit voller HDR-Helligkeit angezeigt werden.",
+        "android": "Je nach Gerät gibt es eine HDR-Taste (Auto, An, Aus) in der Kameraleiste oder in den Einstellungen. Im Pro-Modus ist HDR oft aus."
+      },
+      "quellen": [
+        {
+          "titel": "High Dynamic Range Image (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/High_Dynamic_Range_Image"
+        },
+        {
+          "titel": "Dynamikumfang (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Dynamikumfang"
+        }
+      ]
+    },
+    {
+      "id": "raw-formate",
+      "nr": 26,
+      "kapitel": "kamera",
+      "titel": "RAW-Formate – wann sie sich lohnen",
+      "ziel": "Wissen, was RAW kann, was es kostet und wann man besser beim normalen Format bleibt.",
+      "erklaerung": "Normale Fotos (JPEG oder HEIF) sind fertig gekocht: Die Kamera hat Farbe, Kontrast und Schärfe festgelegt und vieles verworfen. Eine RAW-Datei enthält deutlich mehr Rohdaten – Weißabgleich, helle Lichter und Schatten lassen sich später viel weiter korrigieren, ohne dass das Bild zerbricht. Dafür sind die Dateien um ein Vielfaches größer und sehen unbearbeitet oft flach aus. Wichtig und ehrlich: Bei Handys ist RAW häufig schon aus mehreren Bildern berechnet; der Vorsprung ist echt, aber kleiner als bei großen Kameras.",
+      "so_gehts": [
+        "RAW einschalten, wenn du das Foto später bearbeiten willst und das Licht schwierig ist (Gegenlicht, Mischlicht, Sonnenuntergang).",
+        "Für schnelle Schnappschüsse und Nachrichten beim normalen Format bleiben.",
+        "In der Bearbeitung zuerst Weißabgleich und Lichter korrigieren – dort liegt der größte Vorteil.",
+        "Nach dem Bearbeiten als JPEG exportieren und RAW-Dateien regelmäßig aufräumen, um Speicher zu sparen."
+      ],
+      "profi_trick": "Belichte RAW eher etwas dunkler: Aus Schatten lässt sich in RAW viel herausholen, ausgebrannte Lichter bleiben aber auch hier verloren.",
+      "typischer_fehler": "Alles in RAW fotografieren, nichts bearbeiten und sich über volle Speicher und flache Bilder wundern.",
+      "uebung": "Fotografiere einen Sonnenuntergang einmal normal und einmal in RAW. Bearbeite beide gleich stark: Himmel dunkler, Schatten heller. Vergleiche, wo das normale Bild zuerst Streifen oder Rauschen zeigt.",
+      "interaktiv": {
+        "typ": "regler-sim",
+        "baustein": "regler",
+        "beschreibung": "Zwei gezeichnete Himmels-Verläufe nebeneinander, einer als fertiges Bild, einer als RAW. Beim Aufziehen der Belichtung zeigt das fertige Bild Treppenstufen im Verlauf und eine ausgefressene Sonne, das RAW bleibt länger weich (vorberechnete Verläufe). Am Rand eine Anzeige für die Dateigröße."
+      },
+      "geraete_hinweise": {
+        "ios": "Auf Pro-Modellen gibt es ein RAW-Format unter Einstellungen > Kamera > Formate. Danach erscheint in der Kamera eine RAW-Taste. Die Fotos-App kann RAW bearbeiten; die Dateien sind deutlich größer.",
+        "android": "RAW (meist als DNG) wird oft im Pro-Modus oder in den Kamera-Einstellungen aktiviert, zum Beispiel als RAW- und JPEG-Kopie. Nicht alle Geräte bieten es."
+      },
+      "quellen": [
+        {
+          "titel": "Rohdatenformat (Fotografie) (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Rohdatenformat_(Fotografie)"
+        },
+        {
+          "titel": "Digital Negative (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Digital_Negative"
+        },
+        {
+          "titel": "High Efficiency Image File Format (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/High_Efficiency_Image_File_Format"
+        }
+      ]
+    },
+    {
+      "id": "serienbild",
+      "nr": 27,
+      "kapitel": "kamera",
+      "titel": "Serienbild für den perfekten Moment",
+      "ziel": "Bewegung, Mimik und Spitzenmomente sicher erwischen.",
+      "erklaerung": "Der beste Moment dauert oft nur einen Sekundenbruchteil: der Sprung am höchsten Punkt, das echte Lachen, der Hund in der Luft. Mit Serienbild nimmt das Handy in kurzer Zeit viele Fotos auf, und du suchst dir danach das beste aus. Bewegungsfotos (kurze Clips rund um das Foto) sind eine Alternative, bei der man das Schlüsselbild später wählt – meist mit etwas weniger Qualität.",
+      "so_gehts": [
+        "Den Ausschnitt vorher festlegen und Fokus und Belichtung sperren.",
+        "Kurz vor dem Moment beginnen und etwas danach aufhören.",
+        "Beim Ansehen nur die ein bis drei besten Bilder behalten.",
+        "Den Rest sofort löschen, damit der Speicher nicht vollläuft."
+      ],
+      "profi_trick": "Bei Gruppenfotos ebenfalls eine kurze Serie machen: So gibt es fast immer ein Bild, auf dem alle die Augen offen haben.",
+      "typischer_fehler": "Dauerfeuer ohne Plan: Hunderte Bilder, die alle den Moment knapp verpassen, weil zu spät begonnen wurde.",
+      "uebung": "Lass jemanden hochspringen oder einen Ball werfen. Mache drei Serien und suche jeweils das Bild mit dem höchsten Punkt heraus.",
+      "interaktiv": {
+        "typ": "timing-spiel",
+        "baustein": "timing",
+        "beschreibung": "Eine gezeichnete Figur springt in Schleife (Animation nur mit transform). Der Nutzer löst einzeln aus und danach mit Serienbild; die App zeigt die Treffer im Vergleich und markiert den höchsten Punkt."
+      },
+      "geraete_hinweise": {
+        "ios": "Den Auslöser nach links schieben und halten. Alternativ unter Einstellungen > Kamera die Lautstärke-lauter-Taste für Serienbilder aktivieren. Bewegungsfotos (Live) lassen später ein anderes Schlüsselbild wählen.",
+        "android": "Bei vielen Geräten den Auslöser gedrückt halten oder nach unten bzw. zur Seite ziehen; die Funktion lässt sich in den Kamera-Einstellungen festlegen. Bewegungsfotos heißen je nach Hersteller unterschiedlich."
+      },
+      "quellen": [
+        {
+          "titel": "Serienfotografie (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Serienbild"
+        },
+        {
+          "titel": "Burst mode (Wikipedia, englisch)",
+          "url": "https://en.wikipedia.org/wiki/Burst_mode_(photography)"
+        }
+      ]
+    },
+    {
+      "id": "genre-portraet",
+      "nr": 28,
+      "kapitel": "genres",
+      "titel": "Porträt",
+      "ziel": "Menschen natürlich, vorteilhaft und mit echtem Ausdruck fotografieren.",
+      "erklaerung": "Ein gutes Porträt lebt von drei Dingen: Licht, Abstand und Vertrauen. Weiches Licht von der Seite schmeichelt der Haut. Etwas Abstand mit der Tele-Stufe verhindert verzerrte Nasen. Und der Ausdruck entsteht im Gespräch, nicht durch „Bitte lächeln“. Die Augen sind der Mittelpunkt – sie müssen scharf sein.",
+      "so_gehts": [
+        "Weiches Licht suchen: Fensterlicht, Schatten am Haus oder bewölkter Himmel.",
+        "Tele-Stufe (etwa 2× bis 3×) wählen und ein, zwei Schritte zurückgehen.",
+        "Auf Augenhöhe oder leicht darüber fotografieren.",
+        "Auf das vordere Auge tippen und Belichtung auf das Gesicht einstellen.",
+        "Den Hintergrund aufräumen: kein Laternenpfahl, der aus dem Kopf wächst.",
+        "Reden, Fragen stellen, mehrere Bilder machen – das echte Lächeln kommt meist nach dem gestellten."
+      ],
+      "profi_trick": "Bitte die Person, das Kinn leicht nach vorne und minimal nach unten zu schieben und die Schultern etwas schräg zur Kamera zu drehen. Das strafft die Kieferlinie und wirkt sofort professioneller.",
+      "typischer_fehler": "Mit dem Weitwinkel aus kurzer Distanz von unten fotografieren. Nase und Kinn wirken dann groß, und man schaut der Person in die Nase.",
+      "uebung": "Mache zehn Porträts derselben Person in fünf Minuten an einem Fenster. Wechsle dabei nur zwei Dinge: Winkel zum Licht und Kopfhaltung. Wähle das stärkste Bild aus.",
+      "interaktiv": {
+        "typ": "checkliste-szene",
+        "baustein": "regler",
+        "beschreibung": "Gezeichnete Porträt-Szene mit fünf Stellschrauben als Schalter: Licht (hart/weich), Objektiv (Weitwinkel/Tele), Höhe (unten/Augenhöhe), Hintergrund (unruhig/ruhig), Haltung. Jede Änderung blendet die passende Ebene ein; ein kleiner Kreis füllt sich, wenn alle fünf stimmen."
+      },
+      "geraete_hinweise": {
+        "ios": "Porträtmodus mit 2× oder höher verwenden, wenn verfügbar. Die Frontkamera lässt sich unter Einstellungen > Kamera spiegeln, damit Selfies so aussehen wie im Spiegel.",
+        "android": "Porträt-Modus mit Tele-Stufe wählen, Beauty- oder Glättungsfilter ausschalten. Viele Geräte erlauben auch bei der Frontkamera einen Porträtmodus."
+      },
+      "quellen": [
+        {
+          "titel": "Porträtfotografie (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Portr%C3%A4tfotografie"
+        },
+        {
+          "titel": "Rembrandt lighting (Wikipedia, englisch)",
+          "url": "https://en.wikipedia.org/wiki/Rembrandt_lighting"
+        }
+      ]
+    },
+    {
+      "id": "genre-gruppenfoto",
+      "nr": 29,
+      "kapitel": "genres",
+      "titel": "Gruppenfoto",
+      "ziel": "Gruppen so aufstellen und fotografieren, dass alle gut zu sehen sind und die Augen offen haben.",
+      "erklaerung": "Bei Gruppen ist die Organisation die halbe Miete. Alle brauchen gleiches Licht, alle Gesichter müssen sichtbar sein, und niemand sollte am Rand verzerrt werden. Köpfe auf unterschiedlichen Höhen wirken lebendiger als eine gerade Reihe. Und weil immer jemand blinzelt, macht man mehrere Bilder.",
+      "so_gehts": [
+        "Gleichmäßiges Licht suchen: Schatten eines Gebäudes oder bewölkter Himmel – keine Sonnenflecken auf einzelnen Gesichtern.",
+        "Große hinten, Kleine vorne; Köpfe versetzt, damit jedes Gesicht frei ist.",
+        "Alle eng zusammenrücken lassen – Lücken wirken auf Fotos größer als in echt.",
+        "Selbst etwas erhöht stehen (Stufe, Bank), damit hintere Reihen sichtbar sind.",
+        "Hauptkamera statt Ultraweitwinkel nutzen; am Rand werden Gesichter sonst gedehnt.",
+        "Mehrere Fotos bzw. eine kurze Serie machen."
+      ],
+      "profi_trick": "Gegen geschlossene Augen: Alle schließen die Augen und öffnen sie auf „drei“ – direkt danach auslösen. Und für ein lockeres Bild nach dem offiziellen Foto sofort weiter fotografieren, wenn alle lachen.",
+      "typischer_fehler": "Die Gruppe mit 0,5× fotografieren, damit alle drauf passen – die Menschen am Rand bekommen breite, gezogene Gesichter.",
+      "uebung": "Stelle eine Gruppe von mindestens vier Personen zweimal auf: einmal in einer geraden Reihe, einmal mit versetzten Köpfen und eng. Vergleiche beide Fotos.",
+      "interaktiv": {
+        "typ": "aufstell-spiel",
+        "baustein": "ziehen",
+        "beschreibung": "Gezeichnete Figuren unterschiedlicher Größe sollen per Ziehen aufgestellt werden. Die App markiert verdeckte Gesichter und Figuren im verzerrten Randbereich und zeigt, wann alle Köpfe frei und versetzt stehen."
+      },
+      "geraete_hinweise": {
+        "ios": "Selbstauslöser mit 10 Sekunden auswählen; bei ausgeschaltetem Bewegungsfoto (Live) macht das Gerät dabei eine kurze Serie, aus der sich das beste Bild wählen lässt. Neuere Modelle korrigieren Verzerrungen am Rand des Weitwinkels teilweise automatisch.",
+        "android": "Selbstauslöser in der Kameraleiste wählen; manche Geräte machen mehrere Bilder hintereinander. Eine Weitwinkel- oder Linsenkorrektur gibt es je nach Hersteller in den Einstellungen."
+      },
+      "quellen": [
+        {
+          "titel": "Gruppenbild (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Gruppenbild"
+        },
+        {
+          "titel": "Serienfotografie (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Serienbild"
+        }
+      ]
+    },
+    {
+      "id": "genre-landschaft",
+      "nr": 30,
+      "kapitel": "genres",
+      "titel": "Landschaft",
+      "ziel": "Weite, Tiefe und Stimmung einer Landschaft in ein Bild bringen.",
+      "erklaerung": "Eine Landschaft, die vor Ort überwältigend wirkt, sieht im Handy oft klein und leer aus. Der Grund: Das Auge fehlt die Tiefe und der Ankerpunkt. Profis bauen Landschaften aus Ebenen (vorne, Mitte, hinten), wählen das Licht nach der Tageszeit und warten auf das richtige Wetter. Dramatischer Himmel, Nebel oder Licht nach dem Regen sind oft wertvoller als klares Mittagslicht.",
+      "so_gehts": [
+        "Zur goldenen Stunde oder bei interessantem Wetter fotografieren.",
+        "Einen Vordergrund suchen (Steine, Blumen, Weg) und in die Hocke gehen.",
+        "Den Horizont gerade und auf ein Drittel legen – je nachdem, ob Himmel oder Land spannender ist.",
+        "Belichtung so setzen, dass der Himmel Zeichnung behält.",
+        "Mit der Tele-Stufe Berge und Hügelketten verdichten, mit dem Weitwinkel Weite zeigen.",
+        "Ein Größenmaß einbauen: Mensch, Haus oder Baum zeigt, wie riesig alles ist."
+      ],
+      "profi_trick": "Tele für Landschaften: Mit 3× oder mehr rücken hintereinanderliegende Hügel scheinbar zusammen, Nebelschichten werden zu grafischen Streifen. Das wirkt viel ungewöhnlicher als die übliche Weitwinkel-Aufnahme.",
+      "typischer_fehler": "Nur Weite, kein Motiv: Ein grauer Himmel, ein Streifen Land und nichts, an dem das Auge hängen bleibt.",
+      "uebung": "Fotografiere eine Aussicht dreimal: Ultraweitwinkel mit Vordergrund, Hauptkamera mit Person als Größenmaß, Tele mit einem Ausschnitt aus der Ferne. Welches Bild erzählt am meisten?",
+      "interaktiv": {
+        "typ": "ebenen-spiel",
+        "baustein": "regler",
+        "beschreibung": "Gezeichnete Landschaft mit wählbaren Elementen: Vordergrund, Person als Größenmaß, Himmelsvarianten (blau, dramatisch, Nebel), Objektivwahl. Der Nutzer stellt ein Bild zusammen; ein Hinweis zeigt, welche Ebenen fehlen."
+      },
+      "geraete_hinweise": {
+        "ios": "Für sehr breite Ausblicke den Panorama-Modus nutzen und das Handy gleichmäßig auf der Pfeillinie schwenken. Für mehr Spielraum beim Bearbeiten auf Pro-Modellen RAW einschalten.",
+        "android": "Panorama-Modus über das Modus-Menü. Im Pro-Modus auf unendlich fokussieren und den Weißabgleich festlegen, damit Morgen- und Abendlicht nicht neutralisiert wird."
+      },
+      "quellen": [
+        {
+          "titel": "Landschaftsfotografie (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Landschaftsfotografie"
+        },
+        {
+          "titel": "Goldene Stunde (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Goldene_Stunde"
+        }
+      ]
+    },
+    {
+      "id": "genre-strasse",
+      "nr": 31,
+      "kapitel": "genres",
+      "titel": "Straßenfotografie",
+      "ziel": "Echte Momente im öffentlichen Raum einfangen – respektvoll und mit Sinn für Licht und Form.",
+      "erklaerung": "Straßenfotografie zeigt das Leben, wie es passiert: Menschen, Schatten, Spiegelungen, Zufälle. Das Handy ist dafür ideal, weil es unauffällig ist. Viele gute Straßenfotos entstehen nicht durch Hinterherlaufen, sondern durch Warten: Man sucht eine Bühne mit gutem Licht oder Hintergrund und wartet, bis jemand hineinläuft. Wichtig ist Respekt: In Deutschland und vielen anderen Ländern dürfen Bilder erkennbarer Personen meist nur mit Einwilligung veröffentlicht werden – es gibt Ausnahmen, im Zweifel fragt man.",
+      "so_gehts": [
+        "Eine Bühne finden: ein Lichtstreifen, eine farbige Wand, eine Treppe, ein Schatten.",
+        "Ausschnitt festlegen, Fokus und Belichtung sperren.",
+        "Warten, bis eine Person an die richtige Stelle tritt – dann auslösen oder Serienbild.",
+        "Auf Schatten, Spiegelungen in Fenstern und Pfützen achten.",
+        "Freundlich bleiben: Wer fragt oder ablehnt, bekommt das Bild gezeigt oder gelöscht.",
+        "Für einen klassischen Look in Schwarz-Weiß bearbeiten."
+      ],
+      "profi_trick": "Silhouetten und Rückenansichten erzählen oft genauso viel wie Gesichter – und lassen die Menschen anonym. Das ist ästhetisch stark und rechtlich wie menschlich unproblematischer.",
+      "typischer_fehler": "Menschen ohne Rücksicht direkt ins Gesicht fotografieren und das Foto ohne Einwilligung veröffentlichen. Das verletzt Persönlichkeitsrechte.",
+      "uebung": "Suche eine Stelle mit starkem Licht-Schatten-Kontrast. Warte 15 Minuten und fotografiere nur dann, wenn jemand in den Lichtstreifen tritt. Wähle die drei besten Bilder.",
+      "interaktiv": {
+        "typ": "timing-spiel",
+        "baustein": "timing",
+        "beschreibung": "Eine gezeichnete Straßenszene mit Lichtstreifen; Figuren laufen in Schleife hindurch (Animation nur mit transform). Der Nutzer tippt, wenn eine Figur genau im Licht steht. Zum Abschluss ein kurzes Fair-Play-Quiz: Was darf man veröffentlichen, wann fragt man?"
+      },
+      "geraete_hinweise": {
+        "ios": "Fokus und Belichtung durch langes Drücken auf die Bühne sperren. Die Kamera lässt sich schnell vom Sperrbildschirm aus öffnen (nach links wischen).",
+        "android": "Bei vielen Geräten öffnet zweimaliges Drücken der Ein-/Aus-Taste die Kamera sofort. Fokus und Belichtung vor dem Moment festlegen."
+      },
+      "quellen": [
+        {
+          "titel": "Straßenfotografie (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Stra%C3%9Fenfotografie"
+        },
+        {
+          "titel": "Recht am eigenen Bild (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Recht_am_eigenen_Bild"
+        },
+        {
+          "titel": "Panoramafreiheit (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Panoramafreiheit"
+        }
+      ]
+    },
+    {
+      "id": "genre-essen",
+      "nr": 32,
+      "kapitel": "genres",
+      "titel": "Essen",
+      "ziel": "Gerichte so fotografieren, dass sie frisch, appetitlich und nach Restaurant aussehen.",
+      "erklaerung": "Essen sieht am besten in weichem Seitenlicht oder Gegenlicht vom Fenster aus: Oberflächen glänzen, Struktur wird sichtbar, Dampf leuchtet. Deckenlicht und Blitz machen Essen dagegen flach und gelblich. Der Blickwinkel hängt vom Gericht ab: Flaches (Pizza, Bowl) von oben, Hohes (Burger, Torte, Glas) von der Seite. Weniger Deko ist meist mehr.",
+      "so_gehts": [
+        "Den Teller ans Fenster stellen, Licht von der Seite oder schräg von hinten.",
+        "Deckenlampen ausschalten, keinen Blitz verwenden.",
+        "Den Blickwinkel wählen: flaches Gericht von oben, hohes Gericht auf Tischhöhe oder schräg.",
+        "Tellerränder abwischen, frische Kräuter oder ein paar Krümel gezielt platzieren.",
+        "Mit der 2×-Stufe arbeiten, um Verzerrung zu vermeiden.",
+        "Schnell sein: Frisches Essen glänzt, nach ein paar Minuten wird es matt."
+      ],
+      "profi_trick": "Gegenüber vom Fenster ein weißes Papier oder eine Serviette aufstellen. Es hellt die Vorderseite des Gerichts auf, während das Gegenlicht Glanz und Dampf zeigt.",
+      "typischer_fehler": "Von schräg oben im Stehen unter gelbem Deckenlicht fotografieren. Das Essen wirkt dann fettig, flach und orange.",
+      "uebung": "Fotografiere ein Gericht oder Getränk dreimal: von oben, schräg (etwa 45 Grad) und auf Tischhöhe. Bei welchem Winkel sieht es am leckersten aus?",
+      "interaktiv": {
+        "typ": "winkel-wahl",
+        "baustein": "tippen",
+        "beschreibung": "Gezeichnete Gerichte (Pizza, Burger, Getränk, Suppe). Der Nutzer wählt für jedes Gericht den besten Blickwinkel und eine Lichtrichtung; die App zeigt die gezeichnete Ansicht und erklärt kurz, warum ein Winkel besser passt."
+      },
+      "geraete_hinweise": {
+        "ios": "Für Draufsichten die Wasserwaage nutzen: Die beiden Kreuze müssen sich decken. Der Fotostil kann helfen, Wärme und Kontrast vorab festzulegen.",
+        "android": "Viele Geräte haben einen Essen- oder Food-Modus, der Farben verstärkt – oft zu stark. Lieber normal fotografieren und dezent bearbeiten."
+      },
+      "quellen": [
+        {
+          "titel": "Foodfotografie (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Foodfotografie"
+        },
+        {
+          "titel": "Stillleben (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Stillleben"
+        }
+      ]
+    },
+    {
+      "id": "genre-produkt",
+      "nr": 33,
+      "kapitel": "genres",
+      "titel": "Produktfotos",
+      "ziel": "Gegenstände sauber, ehrlich und verkaufsstark fotografieren – zum Beispiel für Kleinanzeigen oder einen Shop.",
+      "erklaerung": "Bei Produkten zählt Klarheit: ruhiger Hintergrund, weiches Licht, keine Verzerrung und echte Farben. Ein Bogen weißes Papier, der von der Wand auf den Tisch geschwungen ist, ersetzt einen Studiohintergrund, weil keine Kante zu sehen ist. Glänzende Dinge spiegeln alles, was um sie herum ist – darum sind große, weiße Flächen ringsum wichtig. Und ehrlich sein: Mängel zeigen, statt sie zu verstecken, schafft Vertrauen.",
+      "so_gehts": [
+        "Das Produkt reinigen – Staub und Fingerabdrücke sieht man auf Fotos stark.",
+        "Weißen oder einfarbigen Karton als Hohlkehle aufstellen (von der Wand auf den Tisch gebogen).",
+        "Seitliches Fensterlicht nutzen, auf der anderen Seite mit weißem Papier aufhellen.",
+        "Handy aufstützen oder Stativ verwenden, Belichtung sperren, damit alle Bilder gleich hell sind.",
+        "2× oder Tele nutzen und etwas Abstand halten – das verhindert verzerrte Formen.",
+        "Mehrere Ansichten machen: vorne, schräg, Detail, Rückseite, eventuelle Mängel."
+      ],
+      "profi_trick": "Für glänzende Produkte zwei große weiße Kartons links und rechts aufstellen. Die Spiegelungen werden zu sauberen weißen Streifen, die die Form betonen.",
+      "typischer_fehler": "Das Produkt auf dem Wohnzimmerteppich mit Blitz fotografieren. Harte Reflexe, unruhiger Hintergrund und falsche Farben wirken billig.",
+      "uebung": "Baue aus einem großen weißen Papierbogen eine Hohlkehle am Fenster und fotografiere drei Gegenstände je von vorne, schräg und im Detail – alle mit gesperrter Belichtung.",
+      "interaktiv": {
+        "typ": "aufbau-baukasten",
+        "baustein": "ziehen",
+        "beschreibung": "Gezeichneter Tisch mit Fenster: Der Nutzer zieht Hintergrund (Teppich, Wand, Hohlkehle), Licht (Blitz, Fenster, Fenster plus Aufheller) und Objektiv (Weitwinkel, Tele) in die Szene. Ein gezeichnetes Produktfoto zeigt das jeweilige Ergebnis; eine kleine Liste hakt sich ab."
+      },
+      "geraete_hinweise": {
+        "ios": "Belichtung und Fokus durch langes Drücken sperren. Beim Bearbeiten in der Fotos-App lässt sich das Weiß des Hintergrunds mit Belichtung und Wärme sauber einstellen.",
+        "android": "Im Pro-Modus den Weißabgleich festlegen (etwa 5000 bis 5600 Kelvin bei Tageslicht), damit alle Fotos gleiche Farben haben. Belichtung sperren oder fest einstellen."
+      },
+      "quellen": [
+        {
+          "titel": "Produktfotografie (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Produktfotografie"
+        },
+        {
+          "titel": "Diffusor (Fotografie) (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Diffusor_(Fotografie)"
+        }
+      ]
+    },
+    {
+      "id": "genre-nacht",
+      "nr": 34,
+      "kapitel": "genres",
+      "titel": "Nachtfotografie",
+      "ziel": "Städte, Lichter und Nachtstimmung so fotografieren, dass sie nicht verrauscht, aber nach Nacht aussehen.",
+      "erklaerung": "Die Nacht ist voller Motive: leuchtende Fenster, nasse Straßen mit Spiegelungen, Lichtspuren von Autos, Leuchtreklamen. Die größte Herausforderung ist Ruhe – jede Bewegung des Handys verwischt. Dazu kommt, dass die Automatik die Nacht gern zum Tag macht. Ehrlich gesagt: Bei Sternenhimmeln stoßen Handysensoren schnell an Grenzen; mit Stativ und speziellen Modi gelingt einiges, an große Kameras reicht es selten heran.",
+      "so_gehts": [
+        "Zur blauen Stunde beginnen, wenn der Himmel noch Farbe hat.",
+        "Handy aufstützen oder aufs Stativ stellen, Selbstauslöser verwenden.",
+        "Nach Lichtquellen und Spiegelungen suchen: nasse Straßen, Wasser, Schaufenster.",
+        "Belichtung absenken, bis Lichter Zeichnung haben und die Szene nach Nacht aussieht.",
+        "Für Lichtspuren Bewegungsfotos oder einen Langzeitbelichtungs-Modus verwenden.",
+        "Keinen Blitz – er erreicht nur den Vordergrund und zerstört die Stimmung."
+      ],
+      "profi_trick": "Nach dem Regen fotografieren: Nasse Straßen verdoppeln jedes Licht und machen aus einer gewöhnlichen Kreuzung ein farbiges Bild.",
+      "typischer_fehler": "Lichter ausbrennen lassen: Laternen und Reklamen werden zu weißen Flecken ohne Farbe, weil die Belichtung auf das Dunkle eingestellt war.",
+      "uebung": "Fotografiere eine Straße nach Sonnenuntergang zweimal: einmal normal und einmal mit Lichtspuren durch eine Langzeitbelichtung. Halte dafür das Handy auf einer festen Unterlage.",
+      "interaktiv": {
+        "typ": "vorher-nachher",
+        "baustein": "vergleich",
+        "beschreibung": "Gezeichnete Nachtstraße mit Autos. Ein Schalter wechselt zwischen kurzer Belichtung (Autos scharf, Lichter als Punkte) und Langzeitbelichtung (Lichtspuren); ein Helligkeitsregler zeigt, ab wann die Lichter ausbrennen."
+      },
+      "geraete_hinweise": {
+        "ios": "Ein Bewegungsfoto (Live) aufnehmen und in der Fotos-App über das Live-Menü den Effekt Langzeitbelichtung wählen – so entstehen Lichtspuren und weiches Wasser ohne Zusatz-App.",
+        "android": "Je nach Gerät gibt es Nacht-, Langzeit- oder Lichtspur-Modi. Im Pro-Modus lässt sich eine lange Belichtungszeit direkt einstellen; dann ist ein Stativ Pflicht."
+      },
+      "quellen": [
+        {
+          "titel": "Nachtfotografie (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Nachtfotografie"
+        },
+        {
+          "titel": "Langzeitbelichtung (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Langzeitbelichtung"
+        },
+        {
+          "titel": "Blaue Stunde (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Blaue_Stunde"
+        }
+      ]
+    },
+    {
+      "id": "genre-bewegung",
+      "nr": 35,
+      "kapitel": "genres",
+      "titel": "Bewegung: einfrieren oder fließen lassen",
+      "ziel": "Bewegung bewusst darstellen – gestochen scharf eingefroren oder als weicher Fluss.",
+      "erklaerung": "Wie Bewegung im Foto aussieht, hängt von der Belichtungszeit ab. Kurze Zeiten frieren ein: Wassertropfen hängen in der Luft, ein Sprung steht still. Lange Zeiten lassen fließen: Wasser wird seidig, Menschenmengen werden zu Schleiern. Beim Mitziehen bewegt man das Handy mit dem Motiv – das Motiv bleibt scharf, der Hintergrund verwischt zu Streifen. Das Handy wählt die Zeit meist automatisch; über Licht, Modus und Pro-Einstellungen kannst du sie trotzdem steuern.",
+      "so_gehts": [
+        "Einfrieren: viel Licht (draußen, hell), Serienbild, Motiv vorher scharf stellen.",
+        "Fließen lassen: Handy fest aufstützen, Bewegungsfoto als Langzeitbelichtung oder im Pro-Modus eine lange Zeit wählen.",
+        "Mitziehen: vor dem Motiv stehen, es mit dem Handy flüssig verfolgen und mitten in der Bewegung auslösen – weiter schwenken.",
+        "Viele Versuche machen; besonders das Mitziehen gelingt nur in einem Teil der Bilder."
+      ],
+      "profi_trick": "Beim Mitziehen hilft eine Belichtungszeit um eine dreißigstel Sekunde (im Pro-Modus) und ein Motiv, das sich parallel zu dir bewegt – etwa ein Radfahrer auf einer Straße.",
+      "typischer_fehler": "Bei schwachem Licht drinnen spielende Kinder einfrieren wollen. Die Kamera wählt dann lange Zeiten, und alles verwischt. Lieber ans Fenster oder nach draußen.",
+      "uebung": "Fotografiere fließendes Wasser (Brunnen, Bach oder Wasserhahn) zweimal: einmal eingefroren bei viel Licht und einmal als weichen Fluss mit Langzeitbelichtung vom aufgestützten Handy.",
+      "interaktiv": {
+        "typ": "regler-sim",
+        "baustein": "regler",
+        "beschreibung": "Gezeichnete Szene mit Wasserfall und Radfahrer. Ein Regler für die Belichtungszeit wechselt zwischen eingefrorenen Tropfen, leichtem Verwischen und seidigem Wasser (vorbereitete Ebenen). Ein Schalter Mitziehen zeigt das Rad scharf mit Streifen-Hintergrund."
+      },
+      "geraete_hinweise": {
+        "ios": "Bewegungsfoto (Live) aufnehmen und als Langzeitbelichtung umwandeln. Für Einfrieren reicht meist viel Licht plus Serienbild; die Standard-Kamera hat keinen manuellen Belichtungszeit-Regler.",
+        "android": "Im Pro-Modus lässt sich die Belichtungszeit (oft mit S oder einem Uhr-Symbol) direkt wählen. Manche Geräte bieten Bewegungs- oder Action-Modi."
+      },
+      "quellen": [
+        {
+          "titel": "Belichtungszeit (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Belichtungszeit"
+        },
+        {
+          "titel": "Bewegungsunschärfe (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Bewegungsunsch%C3%A4rfe"
+        },
+        {
+          "titel": "Panning (camera) (Wikipedia, englisch)",
+          "url": "https://en.wikipedia.org/wiki/Panning_(camera)"
+        }
+      ]
+    },
+    {
+      "id": "genre-haustiere",
+      "nr": 36,
+      "kapitel": "genres",
+      "titel": "Haustiere",
+      "ziel": "Tiere mit Charakter fotografieren – scharf, auf Augenhöhe und ohne Stress.",
+      "erklaerung": "Tiere halten nicht still und verstehen keine Anweisungen. Darum braucht es Vorbereitung, Geduld und Tricks. Auf Augenhöhe wirkt ein Tier wie eine Persönlichkeit, von oben wie ein kleines Etwas. Die Augen müssen scharf sein. Gutes Licht ist besonders wichtig, weil schnelle Bewegungen sonst verwischen. Blitz erschreckt viele Tiere und erzeugt leuchtende Augen.",
+      "so_gehts": [
+        "Helles, weiches Licht wählen: am Fenster oder draußen im Schatten.",
+        "In die Hocke oder auf den Boden – auf Augenhöhe des Tieres.",
+        "Auf die Augen tippen, Serienbild verwenden.",
+        "Aufmerksamkeit holen: ein Geräusch, Leckerli oder Spielzeug direkt über der Linse.",
+        "Bei schwarzem Fell Belichtung leicht senken, bei weißem Fell leicht anheben – Zeichnung im Fell prüfen.",
+        "Kurze Sessions, danach eine Belohnung."
+      ],
+      "profi_trick": "Halte ein Leckerli oder Spielzeug direkt über die Kamera. Der Blick geht dann fast in die Linse, und die Ohren stellen sich auf – genau der aufmerksame Ausdruck, den man sucht.",
+      "typischer_fehler": "Das Tier von oben herab im dunklen Wohnzimmer fotografieren. Ergebnis: verwackelt, unscharfe Augen und ein Tier, das klein wirkt.",
+      "uebung": "Fotografiere ein Tier eine Woche lang jeden Tag fünf Minuten auf Augenhöhe am Fenster. Sammle am Ende die drei Bilder mit dem stärksten Ausdruck.",
+      "interaktiv": {
+        "typ": "timing-spiel",
+        "baustein": "timing",
+        "beschreibung": "Gezeichneter Hund oder Katze, die den Kopf hin und her bewegt (Animation nur mit transform). Der Nutzer wählt einen Lockreiz (Geräusch, Spielzeug, Leckerli) und tippt im Moment, in dem das Tier zur Kamera schaut. Auswertung: Wie oft war der Blick getroffen?"
+      },
+      "geraete_hinweise": {
+        "ios": "Der Porträtmodus erkennt auf neueren Modellen auch Katzen und Hunde. Für Bewegung lieber den normalen Fotomodus mit Serienbild verwenden.",
+        "android": "Viele Geräte erkennen Tiere und stellen automatisch auf die Augen scharf (Tier- oder Augen-Fokus in den Einstellungen). Ein Sportmodus oder Serienbild hilft bei schnellen Tieren."
+      },
+      "quellen": [
+        {
+          "titel": "Tierfotografie (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Tierfotografie"
+        },
+        {
+          "titel": "Pet photography (Wikipedia, englisch)",
+          "url": "https://en.wikipedia.org/wiki/Pet_photography"
+        }
+      ]
+    },
+    {
+      "id": "bearbeitung-reihenfolge",
+      "nr": 37,
+      "kapitel": "bearbeitung",
+      "titel": "Die Reihenfolge der Bearbeitung – gerade richten und zuschneiden",
+      "ziel": "Bilder in einer festen, logischen Reihenfolge bearbeiten und mit dem Zuschnitt beginnen.",
+      "erklaerung": "Profis bearbeiten fast immer in derselben Reihenfolge: auswählen, gerade richten, zuschneiden, Licht, Farbe, lokale Korrekturen, Dodge and Burn, Schärfe, Export. Der Grund: Jeder Schritt baut auf dem vorigen auf. Wer erst den Ausschnitt festlegt, beurteilt Helligkeit und Farbe nur für das, was am Ende sichtbar ist. Schärfe kommt zuletzt, weil sie von der Ausgabegröße abhängt. Gute Foto-Apps arbeiten zerstörungsfrei: Das Original bleibt erhalten und lässt sich jederzeit wiederherstellen.",
+      "so_gehts": [
+        "Das beste Bild aus einer Serie auswählen – nur dieses bearbeiten.",
+        "Gerade richten: Horizont oder senkrechte Kanten mit dem Drehregler ausrichten.",
+        "Perspektive korrigieren, wenn Gebäude kippen.",
+        "Zuschneiden: störende Ränder entfernen, Motiv nach Drittelregel platzieren, Seitenverhältnis passend zum Ziel wählen (zum Beispiel 4:5 hochkant, 16:9 quer, 1:1 quadratisch).",
+        "Erst danach mit Licht und Farbe weitermachen."
+      ],
+      "profi_trick": "Beim Zuschneiden von Porträts nie genau an Gelenken schneiden (Handgelenk, Knie, Ellbogen, Knöchel). Lieber dazwischen – sonst wirken Gliedmaßen wie abgehackt.",
+      "typischer_fehler": "Zuerst Filter und Farben drehen und ganz am Ende zuschneiden. Dann stimmt die Bildwirkung nicht mehr, und man fängt von vorne an.",
+      "uebung": "Nimm ein schiefes, unordentliches Foto. Richte es gerade, schneide es zweimal unterschiedlich zu (einmal eng, einmal weit) und entscheide, welcher Ausschnitt die Geschichte besser erzählt.",
+      "interaktiv": {
+        "typ": "schritt-sortieren",
+        "baustein": "sortieren",
+        "beschreibung": "Die neun Bearbeitungsschritte liegen als bunte Karten durcheinander; der Nutzer sortiert sie per Ziehen. Danach ein gezeichnetes schiefes Bild zum Begradigen und Zuschneiden mit Raster und Seitenverhältnis-Knöpfen."
+      },
+      "geraete_hinweise": {
+        "ios": "In der Fotos-App: Bearbeiten > Zuschneiden. Dort gibt es Begradigen, senkrechte und waagerechte Perspektive sowie feste Seitenverhältnisse. Über Zurücksetzen bzw. Original wiederherstellen kommt man immer zurück.",
+        "android": "In der Galerie- oder Foto-App: Bearbeiten > Zuschneiden mit Drehregler und Seitenverhältnissen. Das Original bleibt in der Regel erhalten oder lässt sich als Kopie speichern."
+      },
+      "quellen": [
+        {
+          "titel": "Bildbearbeitung (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Bildbearbeitung"
+        },
+        {
+          "titel": "Seitenverhältnis (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Seitenverh%C3%A4ltnis"
+        },
+        {
+          "titel": "Bildausschnitt (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Bildausschnitt"
+        }
+      ]
+    },
+    {
+      "id": "bearbeitung-licht",
+      "nr": 38,
+      "kapitel": "bearbeitung",
+      "titel": "Licht bearbeiten – mit Grenzwert statt Übersteuerung",
+      "ziel": "Helligkeit, Kontrast, Lichter und Schatten so einstellen, dass das Bild kräftig wirkt und trotzdem echte Tonwerte behält.",
+      "erklaerung": "Die Licht-Regler sind die wichtigsten: Belichtung (alles heller oder dunkler), Kontrast, Lichter (nur helle Bereiche), Tiefen bzw. Schatten (nur dunkle Bereiche), Weiß- und Schwarzpunkt. Das Histogramm zeigt, wie sich die Helligkeiten verteilen: links Schwarz, rechts Weiß. Stößt die Kurve an einen Rand, werden Bildteile zu reinem Weiß oder reinem Schwarz – dort gibt es keine Zeichnung mehr. Wer Regler mehrfach hintereinander stark verschiebt, bekommt außerdem Streifen in Verläufen (Tonwertabriss), grelle Flächen oder unnatürliche Säume. Gute Bearbeitung hat deshalb eine Grenze: kräftig, aber nie über den Rand.",
+      "so_gehts": [
+        "Zuerst die Belichtung grob setzen, bis das Hauptmotiv richtig hell ist.",
+        "Lichter absenken, bis Himmel und helle Stellen wieder Struktur zeigen.",
+        "Tiefen leicht anheben, bis in den Schatten Details erscheinen – nicht so weit, dass alles grau wird.",
+        "Schwarzpunkt etwas absenken, damit das Bild wieder Tiefe bekommt.",
+        "Kontrast zum Schluss feinjustieren.",
+        "Prüfen: Berührt das Histogramm einen Rand? Sind Verläufe im Himmel noch weich? Wenn nicht, einen Schritt zurück."
+      ],
+      "profi_trick": "Wenn ein Regler am Anschlag steht, ist das ein Warnsignal: Das Bild braucht dann meist keine stärkere globale Korrektur, sondern eine lokale (nur Himmel dunkler, nur Gesicht heller). Und: Lieber mehrere Regler ein wenig als einen Regler sehr weit.",
+      "typischer_fehler": "Immer wieder Belichtung und Brillanz hochziehen, bis Haut glänzt, der Himmel weiß ist und Verläufe in Stufen zerfallen. Diese Tonwerte kommen nicht zurück – nur über Zurücksetzen.",
+      "uebung": "Nimm ein Foto mit hellem Himmel und dunklem Vordergrund. Bearbeite es nur mit Lichtern, Tiefen, Schwarzpunkt und Kontrast. Kontrolliere am Histogramm, dass kein Rand berührt wird, und vergleiche mit dem Original.",
+      "interaktiv": {
+        "typ": "regler-sim",
+        "baustein": "regler",
+        "beschreibung": "Gezeichnete Landschaft mit Himmelsverlauf und Live-Histogramm. Regler für Belichtung, Lichter, Tiefen, Schwarz, Kontrast. Nähert sich ein Bereich dem Rand, wird er gestreift markiert, und der Regler bremst sichtbar ab (weiche Grenze); bei mehrfachem Hochziehen erscheint ein Hinweis, dass die Tonwerte bereits am Limit sind. Ein Knopf zeigt Vorher und Nachher."
+      },
+      "geraete_hinweise": {
+        "ios": "Fotos-App > Bearbeiten > Anpassen: Belichtung, Brillanz, Lichter, Schatten, Kontrast, Helligkeit, Schwarzpunkt. Ein Histogramm zeigt die eingebaute App nicht; viele Bearbeitungs-Apps bieten es.",
+        "android": "Je nach Galerie- oder Foto-App heißen die Regler Helligkeit, Kontrast, Lichter, Schatten, Weißpunkt, Schwarzpunkt. Ein Histogramm gibt es meist erst in Bearbeitungs-Apps oder im Pro-Modus der Kamera."
+      },
+      "quellen": [
+        {
+          "titel": "Histogramm (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Histogramm"
+        },
+        {
+          "titel": "Tonwertkorrektur (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Tonwertkorrektur"
+        },
+        {
+          "titel": "Clipping (photography) (Wikipedia, englisch)",
+          "url": "https://en.wikipedia.org/wiki/Clipping_(photography)"
+        },
+        {
+          "titel": "Posterisation (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Posterisation"
+        }
+      ]
+    },
+    {
+      "id": "bearbeitung-farbe",
+      "nr": 39,
+      "kapitel": "bearbeitung",
+      "titel": "Farbe – Weißabgleich, Sättigung und Hauttöne",
+      "ziel": "Natürliche, stimmige Farben erzeugen, die zur Lichtstimmung passen.",
+      "erklaerung": "Farbe beginnt mit dem Weißabgleich: Temperatur verschiebt zwischen blau und gelb, Tönung zwischen grün und magenta. Erst wenn Weiß wirklich weiß (oder bewusst warm) ist, lohnt sich der Rest. Sättigung verstärkt alle Farben gleich stark, Dynamik bzw. Lebendigkeit vor allem die schwachen – Hauttöne bleiben dabei natürlicher. Mit Einzelfarb-Reglern lassen sich Himmel, Grün oder Haut getrennt anpassen. Schwarz-Weiß ist eine Möglichkeit, wenn Farben ablenken.",
+      "so_gehts": [
+        "Weißabgleich: Temperatur verschieben, bis Weiß und Grau neutral wirken oder die Stimmung stimmt.",
+        "Tönung prüfen: Grünstich (Neonröhren) oder Magentastich ausgleichen.",
+        "Lieber Dynamik als Sättigung erhöhen – in kleinen Schritten.",
+        "Hauttöne kontrollieren: Sie dürfen nicht orange, rot oder grau wirken.",
+        "Einzelne Farben gezielt anpassen, etwa Himmel etwas tiefer, Grün etwas weniger grell."
+      ],
+      "profi_trick": "Kurzer Neutral-Test: Suche im Bild etwas, das in echt weiß oder grau ist (Papier, Hemd, Wolke). Stimmt dessen Farbe, stimmt meist das ganze Bild. Danach entscheidest du bewusst, ob du es wärmer oder kühler willst.",
+      "typischer_fehler": "Die Sättigung hochziehen, bis Gesichter orange glühen und der Himmel künstlich türkis ist.",
+      "uebung": "Fotografiere ein Motiv unter einer warmen Lampe. Bearbeite es zweimal: einmal neutral (Weiß ist weiß), einmal bewusst warm. Erhöhe dann bei beiden nur die Dynamik und vergleiche die Hauttöne.",
+      "interaktiv": {
+        "typ": "farb-spiel",
+        "baustein": "regler",
+        "beschreibung": "Gezeichnetes Porträt mit weißem Hemd unter warmem Licht. Der Nutzer stellt mit Temperatur- und Tönungsregler so ein, dass das Hemd neutral wird; eine Anzeige zeigt die Abweichung. Zweite Runde: Sättigung gegen Dynamik – die App markiert Hautbereiche, die unnatürlich werden."
+      },
+      "geraete_hinweise": {
+        "ios": "Fotos-App > Bearbeiten > Anpassen: Sättigung, Lebendigkeit, Wärme, Farbton. Einzelfarb-Regler gibt es erst in Bearbeitungs-Apps.",
+        "android": "Galerie- oder Foto-App: Regler wie Wärme, Farbton, Sättigung, oft auch Lebendigkeit. Erweiterte Farbregler bieten viele Bearbeitungs-Apps."
+      },
+      "quellen": [
+        {
+          "titel": "Weißabgleich (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Wei%C3%9Fabgleich"
+        },
+        {
+          "titel": "Farbsättigung (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Farbs%C3%A4ttigung"
+        },
+        {
+          "titel": "Color balance (Wikipedia, englisch)",
+          "url": "https://en.wikipedia.org/wiki/Color_balance"
+        },
+        {
+          "titel": "Schwarzweißfotografie (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Schwarzwei%C3%9Ffotografie"
+        }
+      ]
+    },
+    {
+      "id": "bearbeitung-lokal",
+      "nr": 40,
+      "kapitel": "bearbeitung",
+      "titel": "Lokale Korrekturen",
+      "ziel": "Nur einzelne Bildbereiche verändern – Himmel, Gesicht, Hintergrund – statt immer das ganze Bild.",
+      "erklaerung": "Globale Regler wirken auf das ganze Bild. Oft braucht aber nur ein Teil eine Änderung: Der Himmel ist zu hell, das Gesicht zu dunkel, eine Ecke lenkt ab. Lokale Werkzeuge beschränken die Wirkung auf einen Bereich: Pinsel, Verlaufsfilter (für Himmel), Radialfilter (Kreis um ein Motiv) und automatische Masken, die Himmel, Person oder Motiv erkennen. Entscheidend sind weiche Übergänge, damit niemand die Bearbeitung sieht.",
+      "so_gehts": [
+        "Überlegen: Wohin soll der Blick? Was lenkt ab?",
+        "Himmel: Verlaufsfilter von oben ziehen, Belichtung oder Lichter leicht senken.",
+        "Motiv: Radialfilter oder Motivmaske, Belichtung leicht anheben.",
+        "Ablenkende helle Ecken oder Flecken: mit Pinsel abdunkeln.",
+        "Weiche Kante (Weichheit, Übergang) großzügig einstellen.",
+        "Maske einblenden und prüfen, ob sie über Kanten hinausläuft."
+      ],
+      "profi_trick": "Das Auge geht zuerst zum hellsten und schärfsten Punkt. Wenn du das Motiv ein wenig aufhellst und die Ränder ein wenig abdunkelst, führst du den Blick, ohne dass es jemand bemerkt.",
+      "typischer_fehler": "Harte Maskenkanten: Ein heller Kranz um Bäume oder Köpfe verrät sofort, dass der Himmel bearbeitet wurde.",
+      "uebung": "Nimm ein Landschaftsfoto mit hellem Himmel. Dunkle nur den Himmel mit einem Verlauf ab und hebe den Vordergrund leicht an. Blende die Maske ein und kontrolliere die Übergänge.",
+      "interaktiv": {
+        "typ": "masken-spiel",
+        "baustein": "zeichnen",
+        "beschreibung": "Gezeichnete Landschaft mit Person. Der Nutzer wählt Verlauf, Kreis oder Pinsel und legt sie aufs Bild; die Maske wird rot eingeblendet. Regler für Wirkung und Weichheit; ein Hinweis erscheint, wenn eine harte Kante über eine Silhouette läuft."
+      },
+      "geraete_hinweise": {
+        "ios": "Die eingebaute Fotos-App bearbeitet vor allem das ganze Bild. Für Pinsel, Verläufe und Motivmasken braucht es eine Bearbeitungs-App; viele kostenlose können das.",
+        "android": "Je nach Hersteller bietet die Galerie-App einzelne lokale Werkzeuge. Für Pinsel, Verläufe und automatische Masken eine Bearbeitungs-App verwenden."
+      },
+      "quellen": [
+        {
+          "titel": "Layers (digital image editing) (Wikipedia, englisch)",
+          "url": "https://en.wikipedia.org/wiki/Layers_(digital_image_editing)"
+        },
+        {
+          "titel": "Bildbearbeitung (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Bildbearbeitung"
+        }
+      ]
+    },
+    {
+      "id": "bearbeitung-dodge-burn",
+      "nr": 41,
+      "kapitel": "bearbeitung",
+      "titel": "Dodge and Burn – Licht und Schatten malen",
+      "ziel": "Mit gezieltem Aufhellen und Abdunkeln Tiefe, Plastizität und den kräftigen Werbe-Look erzeugen – ohne die Tonwerte zu zerstören.",
+      "erklaerung": "Der Begriff stammt aus der Dunkelkammer: Beim Abwedeln (dodge) hielt man Licht von Stellen fern, die heller werden sollten; beim Nachbelichten (burn) gab man Stellen mehr Licht, damit sie dunkler wurden. Digital malt man mit einem weichen Pinsel kleine Mengen Licht und Schatten ins Bild. Helles wird etwas heller, Dunkles etwas dunkler – so wirken Gesichter, Körper und Gegenstände dreidimensional, und der Blick folgt dem Licht. Der kräftige, plastische Look aus Werbung und Filmplakaten entsteht genau so: lokales Aufhellen der Lichtkanten, Abdunkeln der Schattenseiten und Ränder, dazu etwas Struktur, Schärfe und eine leichte Vignette.",
+      "so_gehts": [
+        "Vorher die globale Bearbeitung (Licht, Farbe) abschließen.",
+        "Zwei Werkzeuge vorbereiten: Aufhellen (Belichtung etwa +0,3 bis +0,7) und Abdunkeln (etwa −0,3 bis −0,7), jeweils mit weichem Pinsel und geringer Stärke.",
+        "Aufhellen dort, wo schon Licht ist: Stirn, Nasenrücken, Wangenknochen, Kinn, Lichtkanten an Haaren oder Gegenständen, Glanzlichter in den Augen.",
+        "Abdunkeln dort, wo schon Schatten ist: unter Wangenknochen, Kieferlinie, Schattenseite, Bildränder, ablenkende helle Flecken.",
+        "In vielen leichten Strichen aufbauen statt in einem starken.",
+        "Regelmäßig ein- und ausschalten und das Bild klein ansehen; Grenze beachten: nichts darf zu reinem Weiß oder Schwarz werden."
+      ],
+      "profi_trick": "Viele Profis legen beim Dodge and Burn eine vorübergehende Schwarz-Weiß-Ansicht über das Bild. Ohne Farbe sieht man nur Helligkeit und erkennt sofort, wo Licht und Schatten noch fleckig sind. Und: Abdunkeln macht Farben oft satter, Aufhellen oft blasser – bei Bedarf die Sättigung leicht ausgleichen.",
+      "typischer_fehler": "Mit hoher Stärke und hartem Pinsel arbeiten: Es entstehen Flecken, graue Haut, glänzende Ränder und Schatten, die wie aufgemalt aussehen.",
+      "uebung": "Nimm ein Porträt im Seitenlicht oder ein Foto eines Gegenstands mit klarer Lichtseite. Helle nur die Lichtkanten auf und dunkle nur die Schattenseite und die Bildecken ab. Vergleiche mit dem Original – das Motiv sollte plastischer wirken, ohne dass man die Bearbeitung sieht.",
+      "interaktiv": {
+        "typ": "mal-uebung",
+        "baustein": "zeichnen",
+        "beschreibung": "Eine gezeichnete Kugel und ein gezeichnetes Gesicht in flachem Licht. Mit den Pinseln Licht und Schatten malt der Nutzer in geringer Stärke; jeder Strich addiert nur ein wenig. Eine Graustufen-Hilfsansicht ist zuschaltbar, Bereiche nahe Weiß oder Schwarz werden gestreift markiert, und die Wirkung stoppt dort. Ein Knopf zeigt Vorher und Nachher; danach Absprung in die Bildbearbeitungs-App der Sammlung, um es am eigenen Foto zu probieren."
+      },
+      "geraete_hinweise": {
+        "ios": "Die eingebaute Fotos-App hat keinen Pinsel für Dodge and Burn. Nötig ist eine Bearbeitungs-App mit Pinsel oder Masken und einstellbarer Stärke. Mit dem Finger geht es, mit einem Eingabestift auf dem Tablet genauer.",
+        "android": "In Bearbeitungs-Apps mit Pinsel- oder Maskenwerkzeug zwei Ebenen bzw. Masken anlegen: eine zum Aufhellen, eine zum Abdunkeln. Geringe Stärke wählen und schrittweise aufbauen."
+      },
+      "quellen": [
+        {
+          "titel": "Abwedeln (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Abwedeln"
+        },
+        {
+          "titel": "Dodging and burning (Wikipedia, englisch)",
+          "url": "https://en.wikipedia.org/wiki/Dodging_and_burning"
+        },
+        {
+          "titel": "Retusche (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Retusche"
+        },
+        {
+          "titel": "Zonensystem (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Zonensystem"
+        }
+      ]
+    },
+    {
+      "id": "bearbeitung-schaerfe",
+      "nr": 42,
+      "kapitel": "bearbeitung",
+      "titel": "Schärfe – knackig bis ins Detail, aber ehrlich",
+      "ziel": "Details sichtbar herausarbeiten, ohne helle Säume, Körnung oder künstliche Kanten zu erzeugen.",
+      "erklaerung": "Nachschärfen erhöht den Kontrast an Kanten; dadurch wirken Details knackiger. Es kann aber keine Details erfinden, die das Foto nicht enthält – ein verwackeltes oder falsch fokussiertes Bild bleibt unscharf. Darum zuerst richtig fokussieren und ruhig halten. Beim Schärfen gibt es typischerweise drei Stellgrößen: Stärke, Radius (wie breit die Kante betont wird) und eine Schwelle oder Maske (damit glatte Flächen wie Haut und Himmel nicht mitgeschärft werden). Struktur bzw. Klarheit verstärkt den Kontrast in den Mitteltönen und wirkt ähnlich, ist aber keine echte Schärfung. Rauschminderung macht das Gegenteil und sollte vor dem Schärfen kommen.",
+      "so_gehts": [
+        "Erst Rauschen reduzieren, falls das Bild körnig ist.",
+        "Schärfe als letzten Bildschritt vor dem Export einstellen.",
+        "Das Bild auf 100 Prozent vergrößern und dort beurteilen.",
+        "Kleinen Radius für feine Details wählen, größere Stärke nur mit Maske.",
+        "Auf Warnzeichen achten: helle Säume an Kanten, Körnung im Himmel, glitzernde Haut – dann zurücknehmen.",
+        "Für Bildschirme und soziale Netzwerke etwas kräftiger schärfen als für Drucke, weil beim Verkleinern Schärfe verloren geht."
+      ],
+      "profi_trick": "Nur das Wichtige schärfen: Augen, Wimpern, Textur von Stoff, Holz oder Essen. Haut und Himmel bleiben weich. Dieser Kontrast zwischen scharf und weich lässt das Bild schärfer wirken als jede globale Schärfung.",
+      "typischer_fehler": "Schärfe und Struktur auf Anschlag: Kanten bekommen weiße Ränder, Rauschen wird zu Sand, und das Bild wirkt billig statt knackig.",
+      "uebung": "Nimm ein Porträt oder ein Detailfoto (Stoff, Brot, Rinde). Schärfe es einmal global stark und einmal nur an den wichtigen Stellen mit Maske. Vergleiche beide auf 100 Prozent und in kleiner Ansicht.",
+      "interaktiv": {
+        "typ": "wisch-vergleich",
+        "baustein": "vergleich",
+        "beschreibung": "Gezeichnetes Auge mit Wimpern und Hautfläche, Trennschieber zwischen Original und geschärft. Regler für Stärke, Radius und Maske; bei zu viel erscheinen sichtbar Säume und Körnung, und eine kleine Lupe zeigt die Kante vergrößert. Hinweis, dass Schärfen keine fehlenden Details erzeugt."
+      },
+      "geraete_hinweise": {
+        "ios": "Fotos-App > Bearbeiten > Anpassen: Schärfe, Definition (wirkt wie Klarheit) und Rauschreduzierung. Für maskiertes Schärfen braucht es eine Bearbeitungs-App.",
+        "android": "Je nach Galerie- oder Foto-App gibt es Regler wie Schärfe, Details oder Struktur. Maskiertes Schärfen bieten viele Bearbeitungs-Apps."
+      },
+      "quellen": [
+        {
+          "titel": "Unscharfmaskierung (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Unscharfmaskierung"
+        },
+        {
+          "titel": "Acutance (Wikipedia, englisch)",
+          "url": "https://en.wikipedia.org/wiki/Acutance"
+        },
+        {
+          "titel": "Rauschunterdrückungsverfahren (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Rauschunterdr%C3%BCckung"
+        }
+      ]
+    },
+    {
+      "id": "bearbeitung-export",
+      "nr": 43,
+      "kapitel": "bearbeitung",
+      "titel": "Export – das Bild richtig teilen",
+      "ziel": "Das fertige Bild im passenden Format, in guter Qualität und ohne private Daten weitergeben.",
+      "erklaerung": "Beim Export entscheidet sich, wie das Bild beim Empfänger ankommt. JPEG ist das Format, das überall funktioniert. HEIF spart Speicher, wird aber nicht von jedem Gerät und jeder Webseite verstanden. PNG eignet sich für Grafiken, nicht für Fotos. Für Bildschirme und das Internet ist der Farbraum sRGB der sichere Standard. Viele Plattformen verkleinern und komprimieren Bilder ohnehin – deshalb lohnt es sich, ihre empfohlenen Größen zu kennen. Und Fotos enthalten oft Metadaten, zum Beispiel den genauen Aufnahmeort.",
+      "so_gehts": [
+        "Für das Teilen JPEG (oder das Format mit der größten Kompatibilität) wählen.",
+        "Größe passend zum Ziel: volle Größe für Druck und Archiv, kleiner für Nachrichten und Webseiten.",
+        "Für Webseiten und soziale Netzwerke sRGB verwenden.",
+        "Vor dem Teilen den Standort entfernen, besonders bei Fotos von zu Hause.",
+        "Das Original behalten, die Exportdatei separat speichern."
+      ],
+      "profi_trick": "Kontrolliere das fertige Bild auf einem zweiten Gerät mit anderer Bildschirmhelligkeit. Was auf dem eigenen hellen Display perfekt aussieht, kann auf einem anderen zu dunkel oder zu kontrastreich sein.",
+      "typischer_fehler": "Bilder mit Standortdaten öffentlich teilen und damit ungewollt die eigene Adresse verraten.",
+      "uebung": "Exportiere ein bearbeitetes Foto zweimal: einmal in voller Größe, einmal klein für eine Nachricht. Entferne beim Teilen den Standort und prüfe auf einem anderen Gerät, ob Helligkeit und Farben stimmen.",
+      "interaktiv": {
+        "typ": "export-assistent",
+        "baustein": "assistent",
+        "beschreibung": "Ein kurzer Klick-Assistent: Wofür ist das Bild (Nachricht, soziales Netzwerk, Druck, Archiv)? Die App zeigt die passende Format-, Größen- und Farbraum-Empfehlung und erinnert an das Entfernen des Standorts. Kein Hochladen nötig."
+      },
+      "geraete_hinweise": {
+        "ios": "Beim Teilen oben auf Optionen tippen und den Standort ausschalten. Unter Einstellungen > Kamera > Formate wählt Maximale Kompatibilität JPEG statt HEIF; unter Einstellungen > Fotos lässt sich festlegen, dass beim Übertragen auf Computer automatisch ein kompatibles Format verwendet wird.",
+        "android": "Je nach Foto- oder Galerie-App gibt es beim Teilen oder in den Einstellungen eine Option, den Standort zu entfernen. Das Speicherformat (JPEG oder HEIF) wird in den Kamera-Einstellungen gewählt."
+      },
+      "quellen": [
+        {
+          "titel": "JPEG (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/JPEG"
+        },
+        {
+          "titel": "High Efficiency Image File Format (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/High_Efficiency_Image_File_Format"
+        },
+        {
+          "titel": "sRGB-Farbraum (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/SRGB-Farbraum"
+        },
+        {
+          "titel": "Exchangeable Image File Format (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Exchangeable_Image_File_Format"
+        }
+      ]
+    },
+    {
+      "id": "ausruestung-stativ-ausloeser",
+      "nr": 44,
+      "kapitel": "ausruestung",
+      "titel": "Stativ und Fernauslöser für wenig Geld",
+      "ziel": "Mit günstigen oder selbst gebauten Hilfsmitteln verwacklungsfreie Nacht-, Gruppen- und Produktfotos machen.",
+      "erklaerung": "Ein Stativ ist das Zubehör, das die meisten Handyfotos am deutlichsten verbessert: Nachtbilder werden klar, Langzeitbelichtungen möglich, Produktserien gleichmäßig, und du kannst selbst mit aufs Gruppenbild. Teure Modelle braucht es dafür nicht. Eine kleine Handyklemme mit Standard-Stativgewinde und ein Mini-Stativ reichen für die meisten Fälle. Ein Fernauslöser verhindert, dass das Tippen das Bild verwackelt.",
+      "so_gehts": [
+        "Günstig starten: kleines Tisch- oder Biegestativ mit Handyklemme.",
+        "Ohne Stativ improvisieren: Handy an eine Tasse lehnen, auf einen mit Reis gefüllten Beutel legen oder mit Gummiband an eine Flasche spannen.",
+        "Auslösen ohne Berühren: Selbstauslöser, Sprachbefehl, Kopfhörer mit Lautstärketaste oder ein kleiner Bluetooth-Auslöser.",
+        "Vor dem Auslösen prüfen, ob das Handy fest sitzt und nicht nachfedert.",
+        "Bei Wind das Stativ niedrig halten und mit der Tasche beschweren."
+      ],
+      "profi_trick": "Ein mit Reis oder Linsen gefüllter Gefrierbeutel ist ein erstaunlich gutes Stativ: Er passt sich jedem Untergrund an und hält das Handy in beliebigem Winkel – ideal für Mauern, Geländer und Autodächer.",
+      "typischer_fehler": "Ein wackeliges Billig-Stativ voll ausziehen. Die dünnsten Beinsegmente schwingen nach, und das Bild verwackelt trotzdem. Lieber niedrig und stabil.",
+      "uebung": "Baue in fünf Minuten aus Alltagsdingen eine Handy-Halterung und mache damit eine Nachtaufnahme mit Selbstauslöser. Vergleiche sie mit einem Foto aus der Hand.",
+      "interaktiv": {
+        "typ": "material-wahl",
+        "baustein": "tippen",
+        "beschreibung": "Gezeichnete Alltagsdinge (Tasse, Reisbeutel, Gummiband, Bücherstapel, Mini-Stativ) als Auswahl. Der Nutzer wählt für drei Situationen (Nacht auf Mauer, Gruppenfoto im Park, Produktfoto am Tisch) die beste Lösung; die App erklärt kurz die Vor- und Nachteile."
+      },
+      "geraete_hinweise": {
+        "ios": "Lautstärketasten an kabelgebundenen Kopfhörern lösen aus. Viele günstige Bluetooth-Auslöser funktionieren, weil sie sich wie eine Lautstärketaste melden. Den Selbstauslöser gibt es mit 3 und 10 Sekunden.",
+        "android": "Bluetooth-Auslöser funktionieren meist über die Lautstärketasten-Funktion. Viele Kamera-Apps erlauben Auslösen per Sprachbefehl oder Handgeste; manche Hersteller bieten einen Stift oder eine Uhr als Fernauslöser."
+      },
+      "quellen": [
+        {
+          "titel": "Stativ (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Stativ"
+        },
+        {
+          "titel": "Fernauslöser (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Fernausl%C3%B6ser"
+        }
+      ]
+    },
+    {
+      "id": "ausruestung-licht-guenstig",
+      "nr": 45,
+      "kapitel": "ausruestung",
+      "titel": "Licht für wenig Geld",
+      "ziel": "Mit einfachen Lampen und Alltagsmaterial Studiolicht für Porträts, Produkte und Essen bauen.",
+      "erklaerung": "Licht ist wichtiger als die Kamera. Eine kleine LED-Leuchte mit einstellbarer Helligkeit und Farbtemperatur kostet wenig und ist zu Hause, abends und bei Produktfotos sehr nützlich. Achte auf einen hohen Farbwiedergabeindex (oft als CRI angegeben, gute Leuchten liegen bei 90 oder mehr), sonst wirken Hauttöne und Lebensmittel fahl. Weich wird das Licht erst durch Streuen: Backpapier, ein weißer Duschvorhang oder ein Bettlaken machen aus einer kleinen Lampe eine große, sanfte Lichtquelle.",
+      "so_gehts": [
+        "Eine einfache Leuchte wählen: kleine LED-Leuchte oder Schreibtischlampe mit Tageslicht-Leuchtmittel.",
+        "Licht streuen: Backpapier, weißer Stoff oder Duschvorhang zwischen Lampe und Motiv.",
+        "Gegenüber mit weißem Papier aufhellen.",
+        "Alle anderen Lampen ausschalten, damit keine Mischlichtfarben entstehen.",
+        "Leuchte seitlich und leicht erhöht aufstellen – nicht direkt neben die Kamera."
+      ],
+      "profi_trick": "Richte die Lampe nicht auf das Motiv, sondern gegen eine weiße Wand oder Decke. Das zurückgeworfene Licht ist groß und weich – das einfachste Studiolicht überhaupt.",
+      "typischer_fehler": "Ein Ringlicht direkt um die Kamera für alles verwenden. Das Licht ist frontal und flach, und in den Augen erscheinen runde Ringe. Für Videotelefonate praktisch, für Porträts mit Tiefe weniger geeignet.",
+      "uebung": "Baue mit einer Schreibtischlampe, Backpapier und weißem Papier ein Mini-Studio und fotografiere ein Produkt oder ein Porträt. Vergleiche mit der Aufnahme unter der Deckenlampe.",
+      "interaktiv": {
+        "typ": "aufbau-baukasten",
+        "baustein": "ziehen",
+        "beschreibung": "Gezeichnete Draufsicht auf einen Tisch: Der Nutzer platziert Lampe, Streumaterial und Aufheller per Ziehen. Ein gezeichnetes Ergebnisbild zeigt die Wirkung (hart, weich, flach, plastisch); ein Schalter für Deckenlicht zeigt, wie Mischlicht die Farben verfälscht."
+      },
+      "geraete_hinweise": {
+        "ios": "Unter warmem Kunstlicht korrigiert die Kamera die Farbe automatisch, aber nicht immer vollständig. Eine Wärme-Korrektur in der Fotos-App gleicht Reste aus.",
+        "android": "Im Pro-Modus den Weißabgleich auf die Farbtemperatur der Leuchte stellen (steht oft auf der Verpackung, etwa 3000 bis 5600 Kelvin). So bleiben alle Bilder einer Serie gleich."
+      },
+      "quellen": [
+        {
+          "titel": "Farbwiedergabeindex (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Farbwiedergabeindex"
+        },
+        {
+          "titel": "Mischlicht (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Mischlicht"
+        },
+        {
+          "titel": "Diffusor (Fotografie) (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Diffusor_(Fotografie)"
+        }
+      ]
+    },
+    {
+      "id": "abschluss-auswahl-serie",
+      "nr": 46,
+      "kapitel": "abschluss",
+      "titel": "Aussortieren wie ein Profi und die eigene Serie",
+      "ziel": "Die eigenen Bilder kritisch auswählen und eine zusammenhängende Serie mit eigenem Stil zeigen.",
+      "erklaerung": "Profis machen nicht nur bessere Fotos – sie zeigen auch nur die besten. Von zwanzig Aufnahmen bleiben oft ein oder zwei. Wer streng auswählt, wirkt sofort professioneller. Eine Serie aus fünf bis zehn Bildern mit gleichem Licht, ähnlichen Farben und einem Thema erzählt mehr als ein einzelnes Glückstreffer-Foto. So entsteht nach und nach ein eigener Stil.",
+      "so_gehts": [
+        "Alle Bilder einer Sitzung ansehen und nur Favoriten markieren – ohne zu bearbeiten.",
+        "Prüffragen stellen: Ist das Wichtige scharf? Stimmt das Licht? Ist der Moment stark? Lenkt etwas ab?",
+        "Bei ähnlichen Bildern nur das beste behalten.",
+        "Einen Tag Abstand nehmen und noch einmal auswählen.",
+        "Für eine Serie: ein Thema wählen und alle Bilder ähnlich bearbeiten (gleiche Wärme, gleicher Kontrast).",
+        "Jemanden um ehrliche Rückmeldung bitten – nicht nur Freunde, die alles schön finden."
+      ],
+      "profi_trick": "Die Briefmarken-Probe: Sieh dir das Bild ganz klein an. Wenn es auch als Miniatur noch klar und stark wirkt, ist der Bildaufbau gut.",
+      "typischer_fehler": "Zehn fast gleiche Bilder zeigen. Das verwässert den Eindruck – das beste Bild verliert zwischen den schwächeren.",
+      "uebung": "Fotografiere eine Woche lang ein Thema (zum Beispiel Fenster, Schatten, Hände, Frühstück). Wähle am Ende genau sieben Bilder aus, bearbeite sie einheitlich und zeige sie als Serie.",
+      "interaktiv": {
+        "typ": "auswahl-spiel",
+        "baustein": "tippen",
+        "beschreibung": "Zwölf gezeichnete Varianten desselben Motivs (unscharf, schief, schlechtes Licht, verpasster Moment, eine gelungene). Der Nutzer wählt die beste per Tippen aus und bekommt zu jeder verworfenen Variante den Grund angezeigt. Danach eine Briefmarken-Ansicht, in der alle Bilder klein erscheinen."
+      },
+      "geraete_hinweise": {
+        "ios": "In der Fotos-App mit dem Herz Favoriten markieren und daraus ein eigenes Album für die Serie anlegen. Bearbeitungen lassen sich kopieren und auf andere Bilder einfügen.",
+        "android": "In der Galerie- oder Foto-App Favoriten markieren und ein Album anlegen. Viele Apps erlauben es, Bearbeitungen oder Filter auf mehrere Bilder zu übertragen."
+      },
+      "quellen": [
+        {
+          "titel": "Fotoserie (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Fotoserie"
+        },
+        {
+          "titel": "Photo-essay (Wikipedia, englisch)",
+          "url": "https://en.wikipedia.org/wiki/Photo_essay"
+        },
+        {
+          "titel": "Kontaktkopie (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Kontaktabzug"
+        }
+      ]
+    }
+  ]
+}

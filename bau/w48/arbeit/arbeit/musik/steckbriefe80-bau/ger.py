@@ -39,7 +39,11 @@ def grid(tab):
 LAND=re.compile(r'^(GER|DE|DEU|Germany|West Germany|Deutschland)$',re.I)
 def singles(w):
     w=entref(w); res=[]
-    for tab in re.findall(r'\{\|.*?\n\|\}',w,flags=re.S):
+    for mt in re.finditer(r'\{\|.*?\n\|\}',w,flags=re.S):
+        tab=mt.group(0)
+        hs=re.findall(r'\n(?:=+\s*([^=\n]+?)\s*=+|;\s*([^\n]+)|\|\+\s*([^\n]+))',w[:mt.start()]+'\n'+tab[:300])
+        hd=''.join(hs[-1]).lower() if hs else ''
+        if re.search(r'album|video|ep\b|tour|film|award|preis',hd) and 'single' not in hd: continue
         g=grid(tab)
         if not g: continue
         kopf=[]; daten=[]

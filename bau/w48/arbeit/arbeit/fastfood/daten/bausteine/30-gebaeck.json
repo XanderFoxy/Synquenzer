@@ -1,0 +1,239 @@
+{
+  "quellen_zusatz": [
+    {"id": "q-handletheheat-muffins", "titel": "Handle the Heat – How to Bake Tall Bakery Style Muffins (Teig über Nacht kühlen, dicker Teig)", "url": "https://handletheheat.com/how-to-bake-tall-bakery-style-muffins/comment-page-1/", "art": "Backblog", "gelesen": "Suchauszug", "stand": "unbekannt"},
+    {"id": "q-tastingtable-muffins", "titel": "Tasting Table – Für gewölbte Muffins die Ofentemperatur erhöhen (erst ca. 218 °C, dann 177 °C)", "url": "https://tastingtable.com/1479345/increase-oven-temperature-domed-muffins", "art": "Presse (Food)", "gelesen": "Suchauszug", "stand": "unbekannt"},
+    {"id": "q-food52-muffins", "titel": "Food52 – How to make domed muffins", "url": "https://food52.com/blog/11899-how-to-make-domed-muffins", "art": "Food-Magazin", "gelesen": "Suchauszug", "stand": "unbekannt"},
+    {"id": "q-ch-schokomuffin", "titel": "McDonald's Schweiz – Produktseite 'Schoko Muffin' (Schokostücke obendrauf)", "url": "https://www.mcdonalds.com/ch/de-ch/product/muffin-choco.html", "art": "offiziell (CH)", "gelesen": "Suchauszug", "stand": "2026"},
+    {"id": "q-ch-heidelbeermuffin", "titel": "McDonald's Schweiz – Produktseite 'Muffin Heidelbeere'", "url": "https://www.mcdonalds.com/ch/de-ch/product/muffin-blueberry.html", "art": "offiziell (CH)", "gelesen": "nur Titel", "stand": "2026"},
+    {"id": "q-ch-applepie", "titel": "McDonald's Schweiz – Produktseite 'Apple Pie' (karamellisierte Äpfel, Hauch Zimt, Blätterteig)", "url": "https://www.mcdonalds.com/ch/de-ch/product/apple-pie.html", "art": "offiziell (CH)", "gelesen": "Suchauszug", "stand": "2026"},
+    {"id": "q-backefix-apfel", "titel": "Backefix – Rezept für Apfeltaschen nach Fast-Food-Art", "url": "https://www.backefix.com/apfeltasche-mcdonalds-rezept/", "art": "Rezeptseite", "gelesen": "nur Titel", "stand": "unbekannt"},
+    {"id": "q-tastingtable-apples", "titel": "Tasting Table – Welche Äpfel stecken in der US-Apple-Pie? (u. a. Gala, Fuji, Rome)", "url": "https://www.tastingtable.com/1894138/what-apple-type-mcdonalds-apple-pie", "art": "Presse (Food)", "gelesen": "Suchauszug", "stand": "unbekannt"}
+  ],
+  "produkte": [
+    {
+      "id": "apfeltasche",
+      "kategorie": "gebaeck",
+      "generischer_name": "Heiße Apfeltasche, frittiert",
+      "vorbild": "Heiße Apfeltasche",
+      "vorbild_status": "Dauersortiment in DE",
+      "was_es_ausmacht": "Ein flaches, rechteckiges Teigkissen mit blasiger, goldbrauner, sehr knuspriger Kruste und einer heißen, gelartig gebundenen Füllung aus kleinen Apfelwürfeln mit Zimt. In Deutschland wird sie – anders als in den USA – bis heute frittiert, nicht gebacken.",
+      "offizielle_zutaten_hinweise": [
+        {"fakt": "Zutaten: Trinkwasser, 23 % Äpfel, Weizenmehl, pflanzliche Öle (Palm, Raps), Zucker, modifizierte Maisstärke, Dextrose, Salz, Gewürze (gemahlener Zimt, gemahlene Muskatnuss), Zitronensaftkonzentrat, karamellisierter Zuckersirup, Cassia-Extrakt", "land": "DE", "stand": "2026", "quelle": "q-de-apfeltasche", "gewissheit": "offiziell, Suchauszug"},
+        {"fakt": "Ältere Liste: 22 % Äpfel, Verdickungsmittel E1422 und E1412 (modifizierte Stärken); ohne Milch und Ei (nicht offiziell als vegan beworben)", "land": "DE", "stand": "2019", "quelle": "q-de-pdf-2019", "gewissheit": "offiziell, Suchauszug"},
+        {"fakt": "Deutschland frittiert bis heute; ein TV-Verbrauchermagazin hat 2026 die Herstellung nachgestellt: tiefgefroren, dann frittiert", "land": "DE", "stand": "2026", "quelle": "q-meinespeisekarten-apfel", "gewissheit": "Drittseite"},
+        {"fakt": "Österreich: seit Einführung frittiert", "land": "AT", "stand": "2026", "quelle": "q-heute-apfel", "gewissheit": "Presse"},
+        {"fakt": "USA: seit 1992 gebacken; 2018 neu mit Gitterteig, weniger Fett (240 kcal / 11 g statt 250 kcal / 13 g); 2026 kam die frittierte Version dort zeitweise zurück", "land": "USA", "stand": "2018/2026", "quelle": "q-bakingbusiness", "gewissheit": "Fachpresse + Presse"},
+        {"fakt": "Schweiz: karamellisierte Äpfel mit einem Hauch Zimt in Blätterteig", "land": "CH", "stand": "2026", "quelle": "q-ch-applepie", "gewissheit": "offiziell (CH)"}
+      ],
+      "rezept": {
+        "portionen": 6,
+        "zutaten": [
+          {"menge": 250, "einheit": "g", "zutat": "Weizenmehl Type 405", "hinweis": "Teig"},
+          {"menge": 1, "einheit": "TL", "zutat": "Zucker", "hinweis": "Teig"},
+          {"menge": 0.5, "einheit": "TL", "zutat": "Salz", "hinweis": "Teig"},
+          {"menge": 130, "einheit": "g", "zutat": "kalte pflanzliche Block-Margarine", "hinweis": "Teig; wie im Original ohne Milchfett – Butter geht auch"},
+          {"menge": 80, "einheit": "ml", "zutat": "eiskaltes Wasser", "hinweis": "Teig; 70–90 ml je nach Mehl"},
+          {"menge": 350, "einheit": "g", "zutat": "säuerliche Äpfel (z. B. Boskoop, Elstar), geschält", "hinweis": "Füllung; in 5-mm-Würfel"},
+          {"menge": 60, "einheit": "g", "zutat": "Zucker", "hinweis": "Füllung"},
+          {"menge": 100, "einheit": "ml", "zutat": "Wasser", "hinweis": "Füllung"},
+          {"menge": 1, "einheit": "EL", "zutat": "Zitronensaft", "hinweis": "Füllung"},
+          {"menge": 1, "einheit": "TL", "zutat": "Zimt (Supermarkt-Zimt ist meist Cassia – wie im Original)", "hinweis": "Füllung"},
+          {"menge": 1, "einheit": "Prise", "zutat": "Muskatnuss, gerieben", "hinweis": "Füllung – steht wirklich in der Original-Liste"},
+          {"menge": 1, "einheit": "Prise", "zutat": "Salz", "hinweis": "Füllung"},
+          {"menge": 15, "einheit": "g", "zutat": "Speisestärke", "hinweis": "Füllung; in 2 EL Wasser angerührt"},
+          {"menge": 1, "einheit": "EL", "zutat": "Karamellsirup oder heller Zuckerrübensirup", "hinweis": "Füllung; für den karamelligen Ton"},
+          {"menge": 1, "einheit": "l", "zutat": "Rapsöl oder Frittierfett", "hinweis": "zum Frittieren"}
+        ],
+        "schritte": [
+          "Teig: Mehl, Zucker und Salz mischen. Margarine in kleinen Würfeln mit den Fingerspitzen einreiben, bis es krümelig ist. Wasser zugeben und rasch zu einem Teig zusammendrücken – nicht kneten. Flach drücken, eingewickelt 30 Minuten kühlen.",
+          "Füllung: Äpfel mit Zucker, Wasser, Zitronensaft, Zimt, Muskat und Salz 5 Minuten köcheln – die Würfel sollen noch leicht Biss haben. Angerührte Stärke einrühren und 1 Minute kochen, bis die Füllung dick und glasig ist. Sirup unterrühren.",
+          "Füllung vollständig abkühlen lassen (am besten 30 Minuten im Kühlschrank). Warme Füllung weicht den Teig auf.",
+          "Teig 2–3 mm dünn ausrollen und 12 Rechtecke von ca. 12 × 7 cm schneiden. Auf 6 davon je 1,5 EL Füllung geben, 1 cm Rand frei lassen.",
+          "Ränder mit Wasser bepinseln, die übrigen Rechtecke auflegen und die Ränder mit einer Gabel fest andrücken. Für die Frittier-Variante keine Schlitze einschneiden.",
+          "Die Taschen 30 Minuten einfrieren – so wird die Kruste blasig und sie platzen seltener.",
+          "Öl in einem hohen Topf auf 175 °C erhitzen. Je 2–3 Taschen (lose Eiskristalle vorher abklopfen) 4–5 Minuten goldbraun frittieren, einmal wenden.",
+          "Auf einem Gitter abtropfen lassen und 10 Minuten ruhen lassen – die Füllung ist innen viel heißer als die Kruste."
+        ],
+        "zeit_min": 120,
+        "zeit_aktiv_min": 50,
+        "kosten_ca_eur": 2.8,
+        "kosten_hinweis": "6 Taschen inkl. anteiligem Frittieröl (≈ 0,47 € pro Stück)",
+        "geraete": ["hoher Topf oder Fritteuse", "Frittier- oder Küchenthermometer", "Nudelholz", "Gabel", "Schaumlöffel", "Abtropfgitter"],
+        "variante_gebacken": "Taschen mit 2–3 Schlitzen versehen, mit Pflanzendrink oder verquirltem Ei bestreichen, mit Zimtzucker bestreuen und bei 200 °C Ober-/Unterhitze 22–25 Minuten backen (gefroren: 3 Minuten länger). Weniger Fett, Kruste mürber statt blasig – so wie die US-Version seit 1992.",
+        "variante_blaetterteig": "Schnellste Version: fertiger Blätterteig statt Eigenteig, gebacken wie oben. Blättrig-zart, schmeckt gut, aber anders als das frittierte Vorbild.",
+        "variante_ohne_eismaschine": null
+      },
+      "geheimtipps": [
+        {"tipp": "Gefroren frittieren: Die Taschen vorher einfrieren – so macht es nach dem TV-Nachbau auch das Original. Die Füllung kocht nicht zu früh, der Teig bläht sich zu Blasen.", "konsens": "mittel", "gegenstimme": "Frisch frittiert geht auch, die Taschen platzen dann aber eher auf.", "quellen": ["q-meinespeisekarten-apfel"]},
+        {"tipp": "Mürbeteig aus Fett, Mehl und Wasser trifft die blasige Frittier-Kruste besser als Blätterteig.", "konsens": "mittel", "gegenstimme": "Die meisten deutschen Nachbau-Rezepte nehmen Blätterteig, weil es einfacher ist; die Schweizer Version ist offiziell Blätterteig.", "quellen": ["q-sallys-apfel", "q-backefix-apfel", "q-ch-applepie"]},
+        {"tipp": "Muskat und ein Hauch Karamell gehören rein – beides steht in der deutschen Zutatenliste und macht den 'typischen' Geschmack aus.", "konsens": "stark", "gegenstimme": "", "quellen": ["q-de-apfeltasche"]},
+        {"tipp": "Kleine Apfelwürfel und eine mit Stärke gebundene, fast geleeartige Füllung – nicht Apfelmus, nicht große Scheiben.", "konsens": "stark", "gegenstimme": "Wer es fruchtiger mag, nimmt größere Stücke – dann läuft beim Reinbeißen mehr Saft.", "quellen": ["q-de-apfeltasche", "q-de-pdf-2019"]},
+        {"tipp": "Mischung aus süßen und säuerlichen Äpfeln: Die US-Version nutzt mehrere Sorten gemischt.", "konsens": "einzelstimme", "gegenstimme": "", "quellen": ["q-tastingtable-apples"]},
+        {"tipp": "Frittiert oder gebacken? In Foren und Presse gilt die frittierte Fassung als die 'echte' – die US-Kette hat sie 2026 nach 34 Jahren wegen der Nachfrage zeitweise zurückgebracht.", "konsens": "mittel", "gegenstimme": "Gebacken hat deutlich weniger Fett und ist einfacher.", "quellen": ["q-heute-apfel", "q-bakingbusiness"]}
+      ],
+      "quellen": ["q-de-apfeltasche", "q-de-pdf-2019", "q-meinespeisekarten-apfel", "q-heute-apfel", "q-bakingbusiness", "q-us-applepie", "q-ch-applepie", "q-sallys-apfel", "q-backefix-apfel", "q-tastingtable-apples", "q-bfr-cumarin"],
+      "sicherheit": [
+        "Frittierfett: Topf höchstens zu einem Drittel füllen, Temperatur mit Thermometer halten (nicht über 180 °C), brennendes Fett nie mit Wasser löschen – Deckel drauf, Herd aus.",
+        "Gefrorene Taschen vor dem Eintauchen abklopfen; Eis und Wasser lassen heißes Fett spritzen.",
+        "Die Füllung ist direkt nach dem Frittieren viel heißer als die Kruste – Verbrühungsgefahr, besonders für Kinder. 10 Minuten warten.",
+        "Allergene: Gluten (Weizen). Ohne Milch und Ei, wenn eine vegane Margarine verwendet wird.",
+        "Cassia-Zimt enthält Cumarin; in diesen Mengen unbedenklich, wer täglich viel Zimt isst, greift besser zu Ceylon-Zimt (BfR)."
+      ]
+    },
+    {
+      "id": "muffin-schoko",
+      "kategorie": "gebaeck",
+      "generischer_name": "Großer Schoko-Muffin mit Schokostücken",
+      "vorbild": "Schoko Muffin aus dem Café-Bereich (AT/CH; in DE wechselnde Sorten)",
+      "vorbild_status": "In AT/CH belegt; für DE nicht als aktuelles Produkt bestätigt",
+      "was_es_ausmacht": "Großer, hoch gewölbter Muffin mit dunklem, saftigem Kakaoteig, innen Schokostücke, oben eine knackige Schicht Schokostückchen – 'Bäckerei-Kuppel' statt flacher Haushalts-Muffin.",
+      "offizielle_zutaten_hinweise": [
+        {"fakt": "Schweiz: Schoko-Muffin mit knackigen Schokostücken obendrauf", "land": "CH", "stand": "2026", "quelle": "q-ch-schokomuffin", "gewissheit": "offiziell (CH), Suchauszug"},
+        {"fakt": "Österreich: Schoko Muffin und Heidelbeer Muffin in der Café-Zutatenliste", "land": "AT", "stand": "03/2024", "quelle": "q-at-mccafe-2024", "gewissheit": "offiziell (AT), nur Produktnamen gesehen"}
+      ],
+      "rezept": {
+        "portionen": 8,
+        "zutaten": [
+          {"menge": 240, "einheit": "g", "zutat": "Weizenmehl Type 405", "hinweis": ""},
+          {"menge": 40, "einheit": "g", "zutat": "Kakaopulver, entölt", "hinweis": ""},
+          {"menge": 2, "einheit": "TL", "zutat": "Backpulver", "hinweis": ""},
+          {"menge": 0.5, "einheit": "TL", "zutat": "Natron", "hinweis": ""},
+          {"menge": 0.5, "einheit": "TL", "zutat": "Salz", "hinweis": ""},
+          {"menge": 180, "einheit": "g", "zutat": "Zucker", "hinweis": ""},
+          {"menge": 2, "einheit": "Stück", "zutat": "Eier (Größe M)", "hinweis": ""},
+          {"menge": 120, "einheit": "ml", "zutat": "neutrales Öl", "hinweis": "Öl statt Butter hält den Muffin tagelang saftig"},
+          {"menge": 200, "einheit": "ml", "zutat": "Buttermilch", "hinweis": ""},
+          {"menge": 1, "einheit": "TL", "zutat": "Vanilleextrakt", "hinweis": ""},
+          {"menge": 200, "einheit": "g", "zutat": "Zartbitter-Schokodrops oder gehackte Schokolade", "hinweis": "150 g in den Teig, 50 g obendrauf"}
+        ],
+        "schritte": [
+          "Mehl, Kakao, Backpulver, Natron und Salz mischen. In einer zweiten Schüssel Zucker, Eier, Öl, Buttermilch und Vanille verquirlen.",
+          "Flüssiges zum Trockenen geben und nur so lange rühren, bis kein Mehl mehr zu sehen ist – Klümpchen sind in Ordnung. 150 g Schokolade unterheben.",
+          "Teig abgedeckt mindestens 30 Minuten, besser über Nacht, im Kühlschrank ruhen lassen.",
+          "Ofen auf 220 °C Ober-/Unterhitze vorheizen. Ein 12er-Muffinblech mit 8 Papierförmchen auslegen, möglichst jede zweite Mulde (mehr Hitze von der Seite).",
+          "Förmchen bis zum Rand füllen, restliche Schokolade daraufstreuen.",
+          "5 Minuten bei 220 °C backen, dann ohne die Tür zu öffnen auf 180 °C herunterschalten und 15–18 Minuten weiterbacken (Stäbchenprobe: feuchte Krümel sind gut).",
+          "5 Minuten im Blech, dann auf dem Gitter auskühlen lassen."
+        ],
+        "zeit_min": 80,
+        "zeit_aktiv_min": 20,
+        "kosten_ca_eur": 4.2,
+        "kosten_hinweis": "8 große Muffins (≈ 0,53 € pro Stück)",
+        "geraete": ["Muffinblech", "Papierförmchen", "2 Schüsseln", "Schneebesen", "Teigschaber"],
+        "variante_ohne_eismaschine": null
+      },
+      "geheimtipps": [
+        {"tipp": "Erst heiß, dann normal: 5 Minuten bei ca. 220 °C, dann ohne Türöffnen auf 180 °C – das treibt die Kuppel hoch.", "konsens": "stark", "gegenstimme": "Bei Umluft die Temperatur senken, sonst wird der Rand zu dunkel.", "quellen": ["q-tastingtable-muffins", "q-food52-muffins"]},
+        {"tipp": "Dicken Teig über Nacht im Kühlschrank ruhen lassen – höher, saftiger, zarter.", "konsens": "stark", "gegenstimme": "30 Minuten Ruhe während des Vorheizens reichen vielen auch.", "quellen": ["q-handletheheat-muffins"]},
+        {"tipp": "Förmchen bis zum Rand füllen.", "konsens": "mittel", "gegenstimme": "Andere empfehlen drei Viertel, damit nichts überläuft – hängt von der Teigdicke ab.", "quellen": ["q-handletheheat-muffins", "q-food52-muffins"]}
+      ],
+      "quellen": ["q-ch-schokomuffin", "q-at-mccafe-2024", "q-tastingtable-muffins", "q-food52-muffins", "q-handletheheat-muffins"],
+      "sicherheit": [
+        "Allergene: Gluten, Ei, Milch; Schokolade kann Soja und Nussspuren enthalten.",
+        "Rohen Teig mit Ei nicht naschen, wenn er über Nacht steht."
+      ]
+    },
+    {
+      "id": "muffin-heidelbeer",
+      "kategorie": "gebaeck",
+      "generischer_name": "Heidelbeer-Muffin mit Zuckerkruste",
+      "vorbild": "Heidelbeer Muffin aus dem Café-Bereich (AT/CH)",
+      "vorbild_status": "In AT/CH belegt; DE hat wechselnde Sorten (u. a. Himbeer-Cheesecake, Marmor)",
+      "was_es_ausmacht": "Heller, lockerer Vanilleteig mit vielen ganzen Heidelbeeren, die beim Backen lila Schlieren ziehen, und einer leicht knusprigen Zuckerkruste auf der Kuppel.",
+      "offizielle_zutaten_hinweise": [
+        {"fakt": "Heidelbeer Muffin in der Café-Zutatenliste (Österreich) und als Produktseite (Schweiz)", "land": "AT/CH", "stand": "2024/2026", "quelle": "q-at-mccafe-2024", "gewissheit": "offiziell (AT/CH), nur Produktname"},
+        {"fakt": "Deutschland nennt im Café-Bereich u. a. Himbeer Cheesecake Muffin und Marmor Muffin", "land": "DE", "stand": "2026", "quelle": "q-de-mccafe", "gewissheit": "offiziell, Suchauszug"}
+      ],
+      "rezept": {
+        "portionen": 8,
+        "zutaten": [
+          {"menge": 280, "einheit": "g", "zutat": "Weizenmehl Type 405", "hinweis": "+ 1 EL zum Wälzen der Beeren"},
+          {"menge": 2, "einheit": "TL", "zutat": "Backpulver", "hinweis": ""},
+          {"menge": 0.5, "einheit": "TL", "zutat": "Salz", "hinweis": ""},
+          {"menge": 170, "einheit": "g", "zutat": "Zucker", "hinweis": ""},
+          {"menge": 2, "einheit": "Stück", "zutat": "Eier (Größe M)", "hinweis": ""},
+          {"menge": 110, "einheit": "ml", "zutat": "neutrales Öl", "hinweis": ""},
+          {"menge": 180, "einheit": "ml", "zutat": "Buttermilch", "hinweis": ""},
+          {"menge": 2, "einheit": "TL", "zutat": "Vanilleextrakt", "hinweis": ""},
+          {"menge": 1, "einheit": "TL", "zutat": "Zitronenabrieb (Bio)", "hinweis": "optional"},
+          {"menge": 220, "einheit": "g", "zutat": "Heidelbeeren (frisch oder TK, nicht aufgetaut)", "hinweis": ""},
+          {"menge": 2, "einheit": "EL", "zutat": "grober Zucker", "hinweis": "für die Kruste"}
+        ],
+        "schritte": [
+          "Mehl, Backpulver und Salz mischen. Zucker, Eier, Öl, Buttermilch, Vanille und Zitronenabrieb verquirlen.",
+          "Beides nur kurz verrühren, bis kein Mehl mehr zu sehen ist.",
+          "Heidelbeeren in 1 EL Mehl wälzen (dann sinken sie nicht ab) und vorsichtig unterheben.",
+          "Teig mindestens 30 Minuten kühl ruhen lassen; Ofen auf 220 °C Ober-/Unterhitze vorheizen.",
+          "8 Förmchen randvoll füllen, mit grobem Zucker bestreuen.",
+          "5 Minuten bei 220 °C, dann ohne Türöffnen 16–18 Minuten bei 180 °C backen.",
+          "Kurz im Blech, dann auf dem Gitter auskühlen lassen."
+        ],
+        "zeit_min": 70,
+        "zeit_aktiv_min": 20,
+        "kosten_ca_eur": 4.6,
+        "kosten_hinweis": "8 Muffins mit TK-Heidelbeeren (≈ 0,58 € pro Stück)",
+        "geraete": ["Muffinblech", "Papierförmchen", "2 Schüsseln", "Teigschaber"],
+        "varianten": [
+          {"name": "Himbeer-Cheesecake (DE-Sorte)", "aenderung": "Statt Heidelbeeren 150 g Himbeeren; 150 g Frischkäse mit 30 g Zucker und 1 Eigelb glatt rühren und je 1 TL in die Mitte jedes Muffins drücken."},
+          {"name": "Marmor (DE-Sorte)", "aenderung": "Ohne Beeren; ein Drittel des Teigs mit 15 g Kakao und 2 EL Milch dunkel färben und abwechselnd einfüllen, mit einem Holzstab einmal durchziehen."}
+        ],
+        "variante_ohne_eismaschine": null
+      },
+      "geheimtipps": [
+        {"tipp": "Gefrorene Beeren direkt aus dem Gefrierfach verwenden und mit Mehl bestäuben – sie färben den Teig weniger und sinken nicht ab.", "konsens": "mittel", "gegenstimme": "Mit frischen Beeren werden die Muffins etwas luftiger.", "quellen": []},
+        {"tipp": "Heiß anbacken (5 Minuten ca. 220 °C) und Teig ruhen lassen für die hohe Kuppel.", "konsens": "stark", "gegenstimme": "", "quellen": ["q-tastingtable-muffins", "q-handletheheat-muffins"]}
+      ],
+      "quellen": ["q-at-mccafe-2024", "q-ch-heidelbeermuffin", "q-de-mccafe", "q-tastingtable-muffins", "q-handletheheat-muffins"],
+      "sicherheit": [
+        "Allergene: Gluten, Ei, Milch (Cheesecake-Variante: zusätzlich Frischkäse).",
+        "TK-Beeren immer durchbacken (nicht roh essen) – Hinweis der Lebensmittelbehörden wegen möglicher Viren in TK-Beeren."
+      ]
+    },
+    {
+      "id": "muffin-apfel-salzkaramell",
+      "kategorie": "gebaeck",
+      "generischer_name": "Apfel-Muffin mit Salzkaramell-Kern",
+      "vorbild": "Apple Salted Caramel Muffin",
+      "vorbild_status": "DE, saisonal ('für kalte Tage')",
+      "was_es_ausmacht": "Weicher Vanille-Zimt-Teig mit Apfelstückchen und einem flüssigen, leicht salzigen Karamellkern in der Mitte.",
+      "offizielle_zutaten_hinweise": [
+        {"fakt": "Weicher Muffin mit cremiger Salted-Caramel-Füllung und Apfelstücken; saisonal", "land": "DE", "stand": "2026", "quelle": "q-de-muffin-apfel", "gewissheit": "offiziell, Suchauszug (keine Zutatenliste)"}
+      ],
+      "rezept": {
+        "portionen": 8,
+        "zutaten": [
+          {"menge": 1, "einheit": "Rezept", "zutat": "Teig wie 'muffin-heidelbeer', aber ohne Beeren und Zitrone", "hinweis": ""},
+          {"menge": 1, "einheit": "TL", "zutat": "Zimt", "hinweis": "in den Teig"},
+          {"menge": 200, "einheit": "g", "zutat": "Apfel, geschält, in 5-mm-Würfeln", "hinweis": ""},
+          {"menge": 8, "einheit": "TL", "zutat": "Karamellsauce aus 'sundae-karamell'", "hinweis": "gut gekühlt, dick"},
+          {"menge": 0.5, "einheit": "TL", "zutat": "Flockensalz", "hinweis": "in die Karamellsauce"}
+        ],
+        "schritte": [
+          "Karamellsauce mit dem Salz verrühren, als 8 Kleckse (je 1 TL) auf Backpapier setzen und 1 Stunde einfrieren.",
+          "Teig nach 'muffin-heidelbeer' anrühren, Zimt untermischen, Apfelwürfel unterheben, 30 Minuten ruhen lassen.",
+          "Ofen auf 220 °C vorheizen. Förmchen halb füllen, je einen gefrorenen Karamell-Taler in die Mitte legen, mit Teig bis zum Rand auffüllen.",
+          "5 Minuten bei 220 °C, dann 17–19 Minuten bei 180 °C backen.",
+          "Mindestens 15 Minuten abkühlen lassen, bevor man hineinbeißt."
+        ],
+        "zeit_min": 120,
+        "zeit_aktiv_min": 25,
+        "kosten_ca_eur": 4.8,
+        "kosten_hinweis": "8 Muffins, Karamellsauce anteilig (≈ 0,60 € pro Stück)",
+        "geraete": ["Muffinblech", "Papierförmchen", "Backpapier", "2 Schüsseln"],
+        "varianten": [
+          {"name": "Pecannuss-Karamell (DE-Sorte)", "aenderung": "Statt Apfel 80 g gehackte Pekannüsse in den Teig und 20 g obendrauf; Karamellkern wie oben."}
+        ],
+        "variante_ohne_eismaschine": null
+      },
+      "geheimtipps": [
+        {"tipp": "Den Karamellkern gefroren einsetzen – sonst sinkt er beim Backen auf den Boden und brennt an.", "konsens": "eigener_tipp", "gegenstimme": "", "quellen": []},
+        {"tipp": "Feste, säuerliche Äpfel nehmen; weiche Sorten werden im Teig matschig.", "konsens": "eigener_tipp", "gegenstimme": "", "quellen": []}
+      ],
+      "quellen": ["q-de-muffin-apfel", "q-de-mccafe", "q-tastingtable-muffins"],
+      "sicherheit": [
+        "Allergene: Gluten, Ei, Milch; Pecannuss-Variante: Schalenfrüchte.",
+        "Der Karamellkern ist nach dem Backen sehr heiß – abkühlen lassen."
+      ]
+    }
+  ]
+}

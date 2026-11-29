@@ -10,12 +10,12 @@ for i in range(0, len(titel), 40):
     teil = titel[i:i + 40]
     url = 'https://de.wikipedia.org/w/api.php?' + urllib.parse.urlencode({'action': 'query', 'prop': 'coordinates', 'titles': '|'.join(teil),
                                                                           'redirects': 1, 'format': 'json', 'formatversion': 2})
-    for versuch in range(4):
+    for versuch in range(10):
         try:
             d = json.load(urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30))
             break
         except Exception as e:
-            print('warte', e); time.sleep(8 * (versuch + 1))
+            print('warte', e); time.sleep(45 + 15 * versuch)
     else:
         raise SystemExit('Wikipedia nicht erreichbar')
     um = {}

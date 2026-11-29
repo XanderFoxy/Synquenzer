@@ -12,3 +12,11 @@
 - Zoom AD-17: 5 V DC USB 1 A. H5: USB-Bus möglich (als Interface), AA bis 15 h. H1n: 2xAAA ca. 10 h, USB-Bus (Händler). H4n Pro: 2xAA, AD-14 5V 1A. L-8: 4xAA oder USB-Bus/Powerbank, 5 W, AD-17. P4: 2xAA ca. 4 h, USB-C 5 V Strom, AD-17
 - Novation Bass Station II: USB-Bus oder 9 V DC, max 9V/300mA (novationmusic.com laut Auszug), kein Akku. Polarität nicht gefunden
 - TC-Helicon PowerPlug 12: 12 V 1000 mA, Mitte − (Händler). Für VoiceLive Play, Mic Mechanic. Mic Mechanic 2: Batterie (9V) + Netzteil optional
+- Interfaces (B&H/Sweetwater-Listen): Scarlett 2i2 4th „Bus/External Power“; MOTU M2, Audient EVO 4 bus-powered; UR22C „Bus/External Power“ (Einzelheiten Hersteller nicht lesbar)
+- Boss: PSA = 9 V, 500 mA, Mitte −, Hülse + (Roland-Support-Auszug). GT-1 ca. 200 mA (Roland-Support), 4xAA. VE-500 210 mA / 310 mA mit Phantom (B&H). RC-500 240/330 mA (Drittanbieter-Tabelle). Roland rät bei 500er-Reihe/RC-505MKII zu eigenem Netzteil
+- Line 6 HX Stomp: DC-3i 9 V 3 A, Mitte − (Sweetwater). Pocket POD Express: nichts gefunden (myVolts führt PDT09N1 = 9 V Mitte − als kompatibel, siehe kabel/geraete_c.md)
+- Casio CT-S1: 9,5 V DC AD-E95100L (einheitliche Polarität laut Casio-Quickstart), 6xAA ca. 3 h, 7,5 W; USB nur Daten
+- EP-133 K.O. II: 4xAAA oder USB-C (Händler, TE-Guide power-on). OP-Z: nichts gefunden
+- Circuit Tracks: Akku 2200 mAh ca. 4 h, Laden 5 V 1,5 A, Betrieb an USB 5 V 500 mA (Novation-Support)
+- Zoom G1 FOUR: 4xAA bis 18 h, AD-16 9 V 500 mA Mitte −, USB-Bus (zZounds). Thomann-Rezension: Brummen bei USB-Strom
+- EHX: 9,6 V DC 200 mA, 5,5x2,1 Mitte − (Händler)

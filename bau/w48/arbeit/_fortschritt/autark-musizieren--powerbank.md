@@ -12,3 +12,6 @@ Ziel: $S/arbeit/autark/daten/powerbanks.json
 - Verbrauch (RØDE ~10 W, minilogue xd 8 W, VoiceLive Play 12V/0,4A), Abbruch-Belege, Preise gesammelt. Nächster: 1–2 Suchen (EcoFlow RAPID Pro PDO/Preis, Anker 165W Preis), dann powerbanks.json schreiben (Bau-Skript arbeit/autark/daten/_bau_powerbanks.py).
 - Recherche abgeschlossen. Plan JSON: günstig=UGREEN 130W (~60 €), mittel=Anker 25K 165W (3× USB-C mit 12/15 V), beste=Anker Prime 26K 300W; Powerstation-Alternative SOLIX C300 DC + RIVER 3. Faktor nutzbar 0,8 (techtest UGREEN ~82 %). Last Basis 23 W, voll 29 W + Handy 18 Wh.
 - Nächster: _bau_powerbanks.py schreiben -> powerbanks.json
+- FERTIG 29.11.: arbeit/autark/daten/powerbanks.json (8 Powerbanks inkl. 2 „Fallen“ ohne 12 V an USB-C, 2 Powerstations, Regeln, verbrauch_beispiel mit Laufzeiten). Bau: _bau_powerbanks.py, Belege: _notizen-powerbank.md. JSON mit python3 geprüft (Pflichtfelder, Belege je Port, Links ohne Partner-Kennung).
+- Laufzeiten (23 W / 29 W / 29 W + Handy): UGREEN 2,5/2,0/1,4 h; Anker 165W 3,1/2,5/1,9 h; Anker Prime 26K 3,5/2,8/2,1 h; SOLIX C300 DC 10,6/8,4/7,8 h; RIVER 3 9,1/7,2/6,6 h.
+- Offen: ASINs nicht geprüft (Amazon blockt), PDO von CUKTECH-C2/INIU-C2/EcoFlow RAPID Pro/SOLIX-USB-C unbelegt, Pass-Through je Modell unbelegt.

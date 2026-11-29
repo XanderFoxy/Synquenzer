@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Elektronik-Werkstatt</title>
+<meta name="description" content="Elektronik spielerisch Schritt für Schritt lernen und alte Geräte sicher selbst reparieren.">
+<meta name="theme-color" content="#0a2a1f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Werkstatt">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="stylesheet" href="app.css">
+<link rel="modulepreload" href="app.js">
+<link rel="modulepreload" href="grafik.js">
+<link rel="modulepreload" href="speicher.js">
+<link rel="preload" href="daten/index.json" as="fetch" crossorigin="anonymous">
+</head>
+<body>
+<header id="kopf"><div class="zeile">
+  <button class="knopf-ic" id="zurueck" aria-label="Zurück" hidden></button>
+  <svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><g fill="#c8cfd6"><rect x="9" y="1" width="3" height="5"/><rect x="15" y="1" width="3" height="5"/><rect x="21" y="1" width="3" height="5"/><rect x="9" y="26" width="3" height="5"/><rect x="15" y="26" width="3" height="5"/><rect x="21" y="26" width="3" height="5"/><rect x="1" y="9" width="5" height="3"/><rect x="1" y="15" width="5" height="3"/><rect x="1" y="21" width="5" height="3"/><rect x="26" y="9" width="5" height="3"/><rect x="26" y="15" width="5" height="3"/><rect x="26" y="21" width="5" height="3"/></g><rect x="5" y="5" width="22" height="22" rx="4" fill="#d4844a"/><path d="M17.5 8l-6 9h4.5l-1.5 7 6-9.5h-4.5z" fill="#1d0f05"/></svg>
+  <h1 id="titel">Elektronik-Werkstatt</h1>
+  <a class="knopf-ic" href="#/mehr" id="mehr-knopf" aria-label="Einstellungen und Abzeichen"></a>
+</div></header>
+<div id="update" class="karte kupfer"><b>Neue Fassung bereit.</b> <button class="btn klein" id="update-jetzt">Jetzt laden</button></div>
+<main id="haupt" tabindex="-1"><p class="leise">Werkstatt wird geöffnet …</p></main>
+<nav id="nav" aria-label="Bereiche">
+  <a href="#/" data-b="lernen"><span data-i="lernen"></span>Lernen</a>
+  <a href="#/hilfe" data-b="hilfe"><span data-i="reparieren"></span>Reparieren</a>
+  <a href="#/faelle" data-b="faelle"><span data-i="faelle"></span>Fälle</a>
+  <a href="#/teile" data-b="teile"><span data-i="teile"></span>Teile</a>
+  <a href="#/sicher" data-b="sicher"><span data-i="sicher"></span>Sicher</a>
+</nav>
+<div id="toast" role="status" aria-live="polite"></div>
+<dialog id="dlg"></dialog>
+<noscript><p style="padding:80px 16px">Diese App braucht JavaScript.</p></noscript>
+<script type="module" src="app.js"></script>
+</body>
+</html>

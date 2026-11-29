@@ -19,7 +19,7 @@ Content-Type: application/json
 
 ## Speicher-Code
 
-- Die Funktion erzeugt ihn (`neuer_code`): 30 Zeichen Crockford-Base32 in 6 Fünfergruppen, z. B. `4KWZ1-H2W2P-GZKCJ-N3TZB-JA48H-QS7V3`.
+- Die Funktion erzeugt ihn (`neuer_code`): 30 Zeichen Crockford-Base32 in 6 Fünfergruppen, z. B. `ABCDE-FGHJK-MNPQR-STVWX-YZ012-34567` (nur Muster, kein echter Code).
   28 Zeichen sind Zufall (140 Bit), die letzten 2 sind Prüfzeichen.
 - Die Prüfzeichen erkennen jeden einzelnen Tippfehler und jeden Dreher zweier Nachbarzeichen, das ist mit 20.000 Codes getestet.
   Die App kann so schon vor dem Senden „Tippfehler“ melden:
