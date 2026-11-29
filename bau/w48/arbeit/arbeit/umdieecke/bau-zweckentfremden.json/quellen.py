@@ -82,8 +82,8 @@ Q = {
     # Handy als Messkoffer
     "niosh_blog": ("NIOSH (US-Arbeitsschutzinstitut): So how accurate are these smartphone sound measurement apps? (2014)", "https://www.cdc.gov/niosh/blogs/2014/sound-app.html"),
     "niosh_mine": ("Sun et al.: Prüfung einer Schallpegel-App im Labor und Bergwerk (±1 dBA mit externem Mikrofon)", "https://pmc.ncbi.nlm.nih.gov/articles/PMC9345572"),
-    "phyphox": ("phyphox – Physik-App der RWTH Aachen (kostenlos)", "https://phyphox.org/"),
-    "saar_phyphox": ("Universität des Saarlandes: Anleitung Smartphone-Sensoren mit phyphox (PDF)", "https://www.uni-saarland.de/fileadmin/upload/fakultaet-nt/gp-physik/Anleitungen_GP-Ia/PhyPhox.pdf"),
+    "phyphox": ("Projektseite der kostenlosen Physik-App der RWTH Aachen", "https://phyphox.org/"),
+    "saar_phyphox": ("Universität des Saarlandes: Anleitung Smartphone-Sensoren mit der Physik-App der RWTH (PDF)", "https://www.uni-saarland.de/fileadmin/upload/fakultaet-nt/gp-physik/Anleitungen_GP-Ia/PhyPhox.pdf"),
     "heimwerker_slm": ("heimwerker.de: Schallpegelmessgerät-Test (Klasse 2: ±1,5–2 dB, 100–200 €)", "https://www.heimwerker.de/schallpegelmessgeraet-test/"),
     "macwelt_massband": ("Macwelt: Objekte mit dem AR-Maßband messen (Genauigkeit hängt an den gesetzten Punkten)", "https://www.macwelt.de/article/968734/ios-14-objekte-mit-augmented-reality-massband-messen.html"),
     "appgefahren_lidar": ("appgefahren: Pro-Modelle mit Tiefensensor messen Personengröße", "https://www.appgefahren.de/?p=288160"),
