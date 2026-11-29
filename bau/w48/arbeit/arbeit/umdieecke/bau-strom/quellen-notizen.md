@@ -142,3 +142,8 @@
 - Bayern: kein Landesprogramm; Kommunen (Aschaffenburg, Fürth, Starnberg) fördern (20 % bzw. bis 50 €) – laut DHZ/Handwerksblatt. https://www.handwerksblatt.de/themen-specials/reparieren-statt-wegwerfen/gruene-beantragen-reparaturbonus-fuer-bayern
 - test.de Übersicht Zuschüsse: https://www.test.de/Elektrogeraete-Wo-es-Zuschuesse-fuer-Reparaturen-gibt-6215041-0/
 - AT Geräte-Retter-Prämie Neustart Jänner 2026: https://www.wko.at/ktn/handel/elektro-einrichtungsfachhandel/geraete-retter-praemie-startet-im-jaenner-2026-neu-durch
+## Sachsen Nachprüfung: FRL Reparaturbonus/2025 gilt bis 30.9.2030; kein Antragstopp 2026 gefunden. https://revosax.sachsen.de/vorschrift/21483
+## Einspeisen Stecker-Stecker: Hersteller-Ratgeber: nur einzelne Geräte direkt; sonst Elektriker mit allpoligem Netzumschalter.
+  https://www.ankersolix.com/de/blogs/portable-power/powerstation-nachteinspeisung (Herstellerblog -> Quelle neutral betiteln)
+## Kondensatoren: BG ETEM Unfallblatt "Körperdurchströmung durch Kondensatoraufladung": https://www.bgetem.de/redaktion/arbeitssicherheit-gesundheitsschutz/dokumente-und-dateien/aus-unfaellen-lernen/pdf-elektrotechnischen-industrie/aus-unfaellen-lernen-koerperdurchstroemung-durch-kondensatoraufladung/@@download/file/BG_Infoblatt_Unfall_Wechselrichter%2011_2014%20www_X.pdf
+  BAuA Elektrische Gefährdungen: https://www.baua.de/DE/Themen/Arbeitsgestaltung/Gefaehrdungsbeurteilung/Handbuch-Gefaehrdungsbeurteilung/Expertenwissen/Elektrische-Gefaehrdungen

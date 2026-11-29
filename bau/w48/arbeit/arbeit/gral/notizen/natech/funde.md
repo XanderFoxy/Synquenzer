@@ -1,0 +1,8 @@
+# Funde Sachbuch Natur & Technik (Belege)
+- Commons/royalsociety.org NICHT erreichbar (WebFetch ENOTFOUND) -> keine Bilder, Belege nur über Suchergebnisse.
+## Konsens-Umfragen
+- Royal Institution, Okt 2006 (Abstimmung Imperial College): Primo Levi "The Periodic Table" = best science book ever; Shortlist u.a. Lorenz King Solomon's Ring, Stoppard Arcadia (2.). Kritik: kein reines Sachbuch. https://en.wikipedia.org/wiki/Best_science_book_ever ; https://www.bbvaopenmind.com/en/primo-levi-and-the-best-science-book-ever-written/
+- Royal Society Juli 2017 Umfrage (30 J. Science Book Prize, 1.309 Teilnehmer): 1. Dawkins Selfish Gene (236 Stimmen), 2. Bryson Short History of Nearly Everything (150), 3. Darwin Origin (118). https://royalsociety.org/news/2017/07/science-book-prize-poll-results/ ; https://thebookseller.com/news/dawkins-tops-inspiring-science-books-list-595246
+## Physik
+- Hawking Kurze Geschichte der Zeit (1988), dt. Hainer Kober, rororo (Neuausgabe Dez 2011, ISBN 9783499626005 Leseprobe lesejury). Sunday Times Bestsellerliste 237 Wochen (später Sunday Times: 264), Verkauf >10 Mio (25 Mio unbelegt), >30 Sprachen. Sunday Times: top-ranked book der letzten 50 Jahre. https://thebookseller.com/news/the-sunday-times-names-stephen-hawkings-a-brief-history-of-time-its-top-ranked-book-of-last-50-years ; https://www.lesejury.de/media/samples/005/9783499626005_leseprobe.pdf
+- Feynman Lectures: frei lesbar online feynmanlectures.caltech.edu (Bd.1 2013, komplett 2014, nur online lesen, nicht gemeinfrei). https://www.aps.org/apsnews/2014/10/feynman-lectures-now-freely-available-online

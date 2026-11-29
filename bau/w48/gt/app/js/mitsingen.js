@@ -8,6 +8,8 @@
 //   vokalfilter.js im Worker (Stereo: trennen) → Vokal-Spur on-the-fly. Ton startet nur nach einem Tipp (iOS).
 //   Mikrofon (optional): Vokal-Spiegel (vokalspiegel.js) + Live-Tonhöhe als sanfte Linie gegen die Noten.
 
+import { wach } from './wach.js'; // Bildschirm bleibt an, solange das Lied läuft
+
 const BASIS = new URL('../', import.meta.url);            // = app/
 const VKL = { a: 'v-a', e: 'v-e', i: 'v-i', y: 'v-i', o: 'v-o', u: 'v-u', 'ä': 'v-ae', 'ö': 'v-oe', 'ü': 'v-ue' };
 const VFARBE = { a: '#ff7f4e', e: '#ffc23e', i: '#33cdd0', o: '#b56cff', u: '#5a98ff', 'ä': '#ffa253', 'ö': '#b9a3cf', 'ü': '#5fd884' };
@@ -246,11 +248,11 @@ export async function zeige(el, lied, { stimme } = {}) {
   async function spiele() {   // nur aus dem Tipp heraus (iOS)
     if (!bufInst) return;
     await sichereCtx();
-    spielt = true; starteQuellen(pos); if (/Bereit/.test(status.textContent)) meld('');
+    spielt = true; wach('mitsingen', true); starteQuellen(pos); if (/Bereit/.test(status.textContent)) meld('');
     playKnopf.replaceChildren(ic('pause')); playKnopf.setAttribute('aria-label', 'Pause');
   }
   function pause() {
-    pos = liedZeit(); spielt = false; stoppeQuellen();
+    pos = liedZeit(); spielt = false; wach('mitsingen', false); stoppeQuellen();
     playKnopf.replaceChildren(ic('play')); playKnopf.setAttribute('aria-label', 'Abspielen');
   }
 
@@ -376,7 +378,7 @@ export async function zeige(el, lied, { stimme } = {}) {
   const seiteWeg = () => { if (spielt) pause(); };
   document.addEventListener('visibilitychange', weg); window.addEventListener('pagehide', seiteWeg);
   function schliesse() {
-    zu = true; cancelAnimationFrame(raf); stoppeQuellen(); spielt = false;
+    zu = true; cancelAnimationFrame(raf); stoppeQuellen(); spielt = false; wach('mitsingen', false);
     window.removeEventListener('resize', beiGroesse); document.removeEventListener('visibilitychange', weg); window.removeEventListener('pagehide', seiteWeg);
     if (spiegel) spiegel.stopp(); if (mikroStopp) mikroStopp();
     if (ctx) { try { ctx.close(); } catch (e) { /* nichts */ } }
