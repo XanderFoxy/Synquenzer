@@ -14,3 +14,4 @@ Nächster Schritt: produkte.json bauen (werkzeug/produkte_bau.py); Bilder laufen
 - 12:58 werkzeug/geraete_bau.py geschrieben (prüft Felder, setzt Bilder aus roh/bilder.json ein) -> daten/geraete.json 79 Geräte, Bilder noch 0 (Lauf hängt in 429-Wartezeiten). OP-Z Quelle ergänzt.
 - 13:05 Interne Dateiverweise in Quellen ersetzt (geraete/produkte), wissen.json 12 Einträge (neu: welcher_weg). Wartet nur noch auf Bilder.
 - 13:12 Bilder: Wikipedia-API drosselt die IP stark (429 fast immer). Alter Lauf beendet; Plan-Stichwörter verschärft (falsche Treffer wie Circuit Mono Station, Generationen). Neues Skript werkzeug/bilder2.py: 50 Titel je Anfrage, Zwischenspeichern nach jeder Runde.
+- werkzeug/pruefen.py geschrieben (Aufbau, Pflichtgeräte, ASINs, Links, Querverweise). bilder2 läuft (Log roh/bilder2_log.txt), 9 Bilder schon in roh/bilder.json.

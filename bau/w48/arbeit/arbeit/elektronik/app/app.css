@@ -178,6 +178,8 @@ svg.ring text { fill: var(--silk); font-weight: 700; }
 .uebung .aufgabe { color: var(--sn2); margin: 0 0 10px; }
 .buehne { width: 100%; background: radial-gradient(ellipse at 50% 30%, #1a5c44, #0c3125); border-radius: 14px; border: 1px solid #ffffff14; display: block; }
 .buehne-wrap { position: relative; }
+/* Unsichtbare Leuchten, Strompunkte, Warnschilder und Beschriftungen dürfen keine Tipps abfangen */
+.glow, .pk, .mm .sich, .buehne text, .mm text { pointer-events: none; }
 .t-s { font-size: 13px; font-weight: 600; } .t-xs { font-size: 10.5px; } .t-l { font-size: 20px; font-weight: 800; } .t-code { font: 700 20px ui-monospace, SFMono-Regular, Menlo, monospace; }
 .regler { display: grid; gap: 10px; margin-top: 12px; }
 .regler label { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 2px 10px; font-size: .92rem; }
