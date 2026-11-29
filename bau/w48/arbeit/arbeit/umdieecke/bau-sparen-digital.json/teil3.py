@@ -165,7 +165,7 @@ K.append(dict(
  kosten=kost(8.99, 4.49, "Versand-und-Video-Mitgliedschaft pro Monat (Studierende/18–24). Musik-Streaming: 12,99 € gegen 6,99 €. Bei Video- und Apple-Musik-Studentenpreisen sind die Quellen widersprüchlich – selbst prüfen."),
  zeit=zeit(None, 10),
  kaufen=[],
- grenzen="Nur mit Nachweis; Musik-Student-Tarife meist erst ab 18 und für höchstens einige Jahre. Wer nicht mehr studiert, muss wechseln – unberechtigt weiterzunutzen verstößt gegen die Bedingungen.",
+ grenzen="Nur mit Nachweis, der regelmäßig erneuert werden muss; Musik-Student-Tarife meist erst ab 18. Wer nicht mehr studiert, muss wechseln – unberechtigt weiterzunutzen verstößt gegen die Bedingungen.",
  gefahr="keine", sicherheitshinweis=None, mythos=False, bild=None,
  quellen=[
   Q("MonsterDealz: Prime für Studierende 2026 – Kosten und Verifizierung", "https://www.monsterdealz.de/magazin/amazon-prime-student"),
@@ -314,7 +314,7 @@ K.append(dict(
   Q("ZDFheute: Betrugsmasche mit Gutscheinkarten", "https://www.zdfheute.de/ratgeber/betrugsmasche-gutscheinkarten-geschenkkarten-betrug-100.html"),
   Q("netzwelt: Polizei warnt vor Guthabenkarten-Trick", "https://www.netzwelt.de/news/247751-polizei-warnt-guthabenkarten-trick-kostet-euch-vermoegen.html"),
   Q("t-online: Betrugsmasche bei Gutscheinkarten – Polizei warnt", "https://www.t-online.de/digital/id_100433768/betrugsmasche-bei-gutscheinkarten-polizei-warnt.html")],
- beleg="geprüft", beleg_hinweis="Aussage, dass Generatoren keine gültigen Codes erzeugen können, aus allgemeinem Fachwissen.",
+ beleg="aus_wissen", beleg_hinweis="Quellen belegen Betrug mit Gutscheinkarten allgemein; dass Generatoren keine gültigen Codes erzeugen können und auf Datenklau zielen, ist allgemeines Fachwissen.",
  beste_wahl=False))
 
 json.dump(K, open(os.path.join(B, "teil3.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)

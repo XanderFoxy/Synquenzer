@@ -22,7 +22,7 @@ K.append(dict(
  kosten=kost(1.09, 0.82, "App Store (DE): 70 Münzen 1,09 €. Webpreis: Ratgeber nennen 20–25 % weniger, der Anbieter selbst nannte rund 25 %. 0,82 € ist ein Überschlag mit 25 %, kein abgelesener Webpreis. Bei großen Paketen spart man entsprechend mehr."),
  zeit=zeit(1, 3),
  kaufen=[],
- grenzen="Im Browser gibt es teils nur feste Pakete. Ob der Webverkauf so bleibt, entscheidet der Anbieter; Berichte erwähnen Streit mit der App-Plattform darüber. Münzen sind Ausgeben, nicht Sparen: Gekaufte Münzen bekommt man in der Regel nicht zurück. Kaufen dürfen sie laut den Regeln der Plattform nur Volljährige.",
+ grenzen="Im Browser gibt es teils nur feste Pakete. Ob der Webverkauf so bleibt, entscheidet der Anbieter; Berichte erwähnen Streit mit der App-Plattform darüber. Münzen sind Ausgeben, nicht Sparen: Gekaufte Münzen bekommt man in der Regel nicht zurück. Kaufen, senden und empfangen dürfen Geschenke laut Richtlinie der Plattform nur Menschen ab 18 Jahren.",
  gefahr="vorsicht",
  sicherheitshinweis="Die Adresse immer selbst eintippen. Seiten, die „Gratis-Münzen“ oder einen „Münz-Generator“ versprechen, sind Betrug und wollen Login- oder Zahlungsdaten abgreifen. Für Kinder: Ausgabegrenzen in den Familien-Einstellungen setzen.",
  mythos=False, bild=None,
@@ -31,7 +31,8 @@ K.append(dict(
   Q("iphone-ticker: Videodienst umgeht App-Store-Provision", "https://www.iphone-ticker.de/umsatz-ohne-apple-beteiligung-tiktok-spielt-mit-dem-feuer-234079/"),
   Q("netzwelt: TikTok-Coins günstig kaufen", "https://www.netzwelt.de/news/220175-tiktok-coins-guenstig-kaufen-so-gehts.html"),
   Q("App Store (DE): App-Eintrag mit In-App-Preisen", "https://apps.apple.com/DE/app/id835599320"),
-  Q("Apple Newsroom: App Store Small Business Program (15 %)", "https://www.apple.com/de/newsroom/2020/11/apple-announces-app-store-small-business-program/")],
+  Q("Apple Newsroom: App Store Small Business Program (15 %)", "https://www.apple.com/de/newsroom/2020/11/apple-announces-app-store-small-business-program/"),
+  Q("TikTok Newsroom: Geschenke-Richtlinie – Kauf erst ab 18", "https://newsroom.tiktok.com/aktualisierung-unserer-geschenke-richtlinien-zum-schutz-unserer-community?lang=de-DE")],
  beleg="geprüft", beleg_hinweis="Ersparnis-Spanne aus mehreren Ratgebern; genauer Webpreis nicht abgelesen.",
  beste_wahl=True))
 

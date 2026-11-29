@@ -30,3 +30,4 @@
 - 14. teil2.py -> teil2.json (d08–d17) fertig. Nächster: teil3.py (d18–d30), dann zusammenbauen.py
 - 15. Recherche Betrug/VPN ergänzt. Jetzt teil3.py schreiben
 - 16. teil3.py -> teil3.json (d18–d30) fertig. Nächster: zusammenbauen.py -> daten/sparen-digital.json
+- 17. Zusammengebaut: daten/sparen-digital.json (30 Kniffe, 29 geprüft, 1 aus_wissen). Nächster: Stichprobe Lesbarkeit, Bericht

@@ -211,5 +211,12 @@ doc = dict(bereich='Chart-Hits 1960–1979: alle deutschen Nummer-eins-Singles (
                      'Chartwochen der 60er sind aus Monats-/Halbmonatslisten umgerechnet und daher Näherungswerte.',
                      'Keine Songtexte; Hintergrundtexte sind eigene Zusammenfassungen belegter Fakten.'],
            zahlen=dict(lieder=len(out), **stats), lieder=out)
+import html as _html
+def putz(x):
+    if isinstance(x, str): return re.sub(r'[ \u00a0]+', ' ', _html.unescape(x.replace('&nbsp;', ' '))).strip()
+    if isinstance(x, list): return [putz(y) for y in x]
+    if isinstance(x, dict): return {k: (putz(v) if k not in ('link', 'suchlink', 'offiziell_url', 'quellen') else v) for k, v in x.items()}
+    return x
+doc['lieder'] = [putz(e) for e in doc['lieder']]
 json.dump(doc, open(ZIEL, 'w'), ensure_ascii=False, indent=1)
 print('geschrieben', ZIEL, len(out), stats)

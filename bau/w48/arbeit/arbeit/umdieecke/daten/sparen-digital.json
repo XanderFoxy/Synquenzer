@@ -18,8 +18,8 @@
  },
  "zaehlung": {
   "kniffe": 30,
-  "geprueft": 30,
-  "aus_wissen": 0,
+  "geprueft": 29,
+  "aus_wissen": 1,
   "vorsicht": 5,
   "finger_weg": 3,
   "mythen": 3,
@@ -50,7 +50,7 @@
     "kniff_min": 3
    },
    "kaufen": [],
-   "grenzen": "Im Browser gibt es teils nur feste Pakete. Ob der Webverkauf so bleibt, entscheidet der Anbieter; Berichte erwähnen Streit mit der App-Plattform darüber. Münzen sind Ausgeben, nicht Sparen: Gekaufte Münzen bekommt man in der Regel nicht zurück. Kaufen dürfen sie laut den Regeln der Plattform nur Volljährige.",
+   "grenzen": "Im Browser gibt es teils nur feste Pakete. Ob der Webverkauf so bleibt, entscheidet der Anbieter; Berichte erwähnen Streit mit der App-Plattform darüber. Münzen sind Ausgeben, nicht Sparen: Gekaufte Münzen bekommt man in der Regel nicht zurück. Kaufen, senden und empfangen dürfen Geschenke laut Richtlinie der Plattform nur Menschen ab 18 Jahren.",
    "gefahr": "vorsicht",
    "sicherheitshinweis": "Die Adresse immer selbst eintippen. Seiten, die „Gratis-Münzen“ oder einen „Münz-Generator“ versprechen, sind Betrug und wollen Login- oder Zahlungsdaten abgreifen. Für Kinder: Ausgabegrenzen in den Familien-Einstellungen setzen.",
    "mythos": false,
@@ -75,6 +75,10 @@
     {
      "titel": "Apple Newsroom: App Store Small Business Program (15 %)",
      "url": "https://www.apple.com/de/newsroom/2020/11/apple-announces-app-store-small-business-program/"
+    },
+    {
+     "titel": "TikTok Newsroom: Geschenke-Richtlinie – Kauf erst ab 18",
+     "url": "https://newsroom.tiktok.com/aktualisierung-unserer-geschenke-richtlinien-zum-schutz-unserer-community?lang=de-DE"
     }
    ],
    "beleg": "geprüft",
@@ -1189,7 +1193,7 @@
     "kniff_min": 10
    },
    "kaufen": [],
-   "grenzen": "Nur mit Nachweis; Musik-Student-Tarife meist erst ab 18 und für höchstens einige Jahre. Wer nicht mehr studiert, muss wechseln – unberechtigt weiterzunutzen verstößt gegen die Bedingungen.",
+   "grenzen": "Nur mit Nachweis, der regelmäßig erneuert werden muss; Musik-Student-Tarife meist erst ab 18. Wer nicht mehr studiert, muss wechseln – unberechtigt weiterzunutzen verstößt gegen die Bedingungen.",
    "gefahr": "keine",
    "sicherheitshinweis": null,
    "mythos": false,
@@ -1490,8 +1494,8 @@
      "url": "https://www.t-online.de/digital/id_100433768/betrugsmasche-bei-gutscheinkarten-polizei-warnt.html"
     }
    ],
-   "beleg": "geprüft",
-   "beleg_hinweis": "Aussage, dass Generatoren keine gültigen Codes erzeugen können, aus allgemeinem Fachwissen.",
+   "beleg": "aus_wissen",
+   "beleg_hinweis": "Quellen belegen Betrug mit Gutscheinkarten allgemein; dass Generatoren keine gültigen Codes erzeugen können und auf Datenklau zielen, ist allgemeines Fachwissen.",
    "beste_wahl": false
   }
  ],
