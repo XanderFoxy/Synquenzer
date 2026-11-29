@@ -143,7 +143,6 @@ def netz_bauen(notizen, themen_obj, thesen_vers, vz):
     for e in notizen:
         qi = quelle(('n', e['id']), {'n': e['id'], 'r': e['ref'], 't': e['titel'], 'st': e['status'],
                                     **({'gg': netz_gegen(e)} if netz_gegen(e) else {})})
-        anker = [(su, a, a) for (su, a0, b0) in e['teile'] for a in (a0,)]      # Anker = erster Vers je Teil
         gesehen = set()
         for fld in ('text', 'psy', 'wiss', 'vgl', 'frage'):
             for satz in netz_saetze(e.get(fld, '')):
@@ -155,18 +154,17 @@ def netz_bauen(notizen, themen_obj, thesen_vers, vz):
                     if any(z[0] == su and a0 <= z[1] <= b0 for (su, a0, b0) in e['teile']):
                         continue
                     gesehen.add(ref_text(z))
-                    for an in anker:
-                        kante(an, z, qi, art, netz_auszug(satz))
-                        kante((z[0], z[1], z[1]), (an[0], an[1], e['teile'][0][2] if an[:2] == e['teile'][0][:2] else an[1]),
-                              qi, art, netz_auszug(satz))
+                    for teil in e['teile']:
+                        kante((teil[0], teil[1], teil[1]), z, qi, art, netz_auszug(satz))
+                        kante((z[0], z[1], z[1]), teil, qi, art, netz_auszug(satz))
                     NETZ_Z[art] += 1
         for q in e['qv']:
             if q in gesehen:
                 continue
             for z in refs_lesen(q, vz, e['id'] + ' Netz'):
-                for an in anker:
-                    kante(an, z, qi, 'b', '')
-                    kante((z[0], z[1], z[1]), an, qi, 'b', '')
+                for teil in e['teile']:
+                    kante((teil[0], teil[1], teil[1]), z, qi, 'b', '')
+                    kante((z[0], z[1], z[1]), teil, qi, 'b', '')
                 NETZ_Z['qv'] += 1
         if len(e['teile']) > 1:          # eine Notiz über zwei getrennte Stellen: die beiden gehören zusammen
             art = 'a' if 'abrogation' in e['kat'] else 'w' if 'widerspruch' in e['kat'] else 'b'

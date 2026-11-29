@@ -32,3 +32,28 @@
 - Alternativen: ALYX, Julius, Boris Bidjan Saberi, Horikawa, R13 (apartstyle)
   https://www.apartstyle.com/post/brands-like-rick-owens
 - A Kind of Guise Valon vegan 795 €
+## Kunstleder/vegan
+- Punk Rave: Death Bound Jacket 83 $ (punkrave.ch), Bewertung 4.4/5 (Eigenangabe), Kunstleder kann brechen (thedarkattitude)
+  https://punkrave.ch/products/death-bound-jacket
+  https://www.thedarkattitude.com/blog/gothic-jackets-style-guide
+- Devil Fashion Kunstlederjacken ~250 $ (eBay)
+- Will's Vegan Store Biker 169 £ / 209 $, Made in Tuscany, Good On You "Good"; Kritik Moto: Material falsch angegeben
+  https://wills-vegan-shoes.com/products/vegan-biker-jacket-womens
+  https://goodonyou.eco/sustainable-vegan-leather-jackets/
+- Deadwood Stockholm: Leder-Reste/recycelt, Biomaterial (Reishi, Kaktus); River Biker ~585 $ (SSENSE), Sale ~322 $
+  https://www.ssense.com/en-hk/men/designers/deadwood/leather-jackets
+- A Kind of Guise Valon vegan 795 € (bio-based)
+  https://akindofguise.com/product/valon-vegan-leatherjacket
+- Material: Mirum (ohne PU), Desserto (Kaktus), Apfelleder Frumat 50% PU
+  https://plantbasednews.org/?p=351792
+## Wendejacken
+- Tailor Toyo Sukajan: Beams Acetat 74.800 Yen; Kosho-Kollab 849-899 £; Franklin&Poe 1.175 $
+  https://www.beams.co.jp/en/item/beams/blouson/11186779086
+  https://sonofastag.com/products/tailor-toyo-x-kosho-co-special-edition-reversible-sukajan-souvenir-jacket-black
+- Alpha Industries MA-1 Heritage 190 € (orange Innenseite), END Sale 85-169 €
+  https://www.alphaindustries.eu/uk/ma-1-heritage/100101
+- Kapital Bone Boa reversibel (Skelett-Fleece/Nylon) 746-846 £ MrPorter
+  https://www.mrporter.com/en-hk/mens/product/kapital/clothing/lightweight-waterproof-jackets/bone-boa-reversible-printed-fleece-and-nylon-jacket/1647597345955191
+- Sacai x Levi's reversibel 938 $ Haven; Stone Island 30/30 Multi
+  https://havenshop.com/products/sacai-x-levisdenimxmatelassetwill-reversible-black-x-blue-ss25
+  https://www.firmamentberlin.com/stone-island/23683/30/30-multi-jacket.html

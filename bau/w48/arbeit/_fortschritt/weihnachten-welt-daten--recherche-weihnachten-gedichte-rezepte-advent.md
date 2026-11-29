@@ -4,13 +4,13 @@ Bausteine in scratchpad/arbeit/musik/weihnachten-extras-bau/ (gedichte.json, rez
 
 ## Stand
 - [x] Gedichte: 18 fertig -> bau/gedichte.json (Skript gedichte_bau.py, Wikipedia-Texte in wp_texte.json)
-- [ ] Rezepte (mind. 20, eigene Worte)
-- [ ] Adventskalender (24)
-- [ ] Adventssonntage 2026 pruefen
-- [ ] Zusammenfuegen + python3 pruefen
+- [x] Rezepte: 22 (bau/rezepte_teil1.json + rezepte_teil2.json)
+- [x] Adventskalender: 24 (bau/advent.json)
+- [x] Adventssonntage 2026 geprueft
+- [x] Zusammengefuegt (bau/zusammen.py) -> arbeit/musik/daten/weihnachten-extras.json (92,6 kB), python3-Pruefung ok
 
 ## Naechster Schritt
-Rezepte schreiben (rezepte_bau.py -> rezepte.json), eigene Worte.
+FERTIG. Offen: Gedichte ohne Wikipedia-Abgleich gegen Wikisource gegenlesen (Wikisource im Sitzungsnetz gesperrt).
 
 ## Notiz 1 (Netz)
 - Netz: nur de/en.wikipedia.org erreichbar (Wikisource, Gutenberg, zeno gesperrt). Hilfsskript bau/wp.py (Suche + Wikitext).

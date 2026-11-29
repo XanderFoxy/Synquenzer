@@ -2,8 +2,8 @@
 Ziel: arbeit/gral/daten/mode-individuell.json
 - [x] Bohlen-Outfits (belegt) -> notizen/mode-recherche.md
 - [x] Sci-Fi/Avantgarde-Lederjacken
-- [ ] Kunstleder/vegan
-- [ ] Wendejacken
+- [x] Kunstleder/vegan
+- [x] Wendejacken
 - [ ] Uhren < 300 €
 - [ ] Avantgarde-Uhren
 - [ ] Sneaker/Stiefel extravagant

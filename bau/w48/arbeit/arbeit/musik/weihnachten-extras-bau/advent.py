@@ -60,7 +60,7 @@ add(18,"gedicht","Wie der Weihnachtsmann nach Amerika kam",
  None, verweis="g-moore-nicholas")
 add(19,"wissen","Weihnachten rund um die Welt",
  "In Mexiko ziehen an den neun Abenden vom 16. bis 24. Dezember die „Posadas“ durch die Straßen und spielen die Herbergssuche von Maria und Josef nach, oft mit Piñata. In Australien fällt Weihnachten in den Hochsommer, viele feiern am Strand. In Russland, Serbien oder Äthiopien feiern orthodoxe Christen nach dem alten Kalender erst am 7. Januar. Und in Spanien bringen die Heiligen Drei Könige die Geschenke – am 6. Januar.",
- None)
+ [EN+"Las_Posadas", EN+"Christmas_in_Australia", WP+"Dreikönigskuchen"])
 add(20,"tradition","4. Advent: Weihnachtsmärkte",
  "Alle vier Kerzen brennen! Weihnachtsmärkte gibt es schon seit dem Mittelalter: Der Dresdner Striezelmarkt geht auf ein Privileg von 1434 zurück, das einen freien Markt „am Tage vor dem Heiligen Christabend“ erlaubte. Der Name kommt vom „Striezel“ – einem alten Wort für Stollen.",
  WP+"Weihnachtsmarkt", advent_sonntag=4)

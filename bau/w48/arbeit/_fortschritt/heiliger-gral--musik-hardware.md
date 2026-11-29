@@ -32,3 +32,8 @@ Ziel: arbeit/gral/daten/musik-hardware.json (mind. 8 Kategorien)
 - Monitore: Kali LP-UNF £299/€349 (4,5", 39 Hz -10 dB), Edifier MR4 ~110–130
 - Kopfh.: HD 490 Pro (rtings: studiotauglicher als HD 600), DT 900 Pro X 343 g
 - NÄCHSTER SCHRITT: Wikimedia-Bilder prüfen (optional), dann JSON schreiben
+- 29.11. (Lauf 2): OP-XY „Brain“ (Aux-Spur 1) transponiert alle hineingeroutete Spuren live, erkennt Tonart (TE-Guide /guides/op-xy/auxiliary); OP-Z: Master-Spur transponiert ausgewählte Spuren + Akkordfolgen (TE-Guide /guides/op-z/master)
+- Minirig 4: 5 h max / 30 h mittel / 100 h leise, 30 W PD-Schnellladen 1,5 h, BT 5.0 AAC, 1x50 W RMS, Powerbank (juno/rtings/digitaldjtips)
+- RØDE NT1 5th Gen: XLR + USB-C 32-bit float in einem, ~249 $ (musictech, windowscentral)
+- Plan: 10 Kategorien (taschenstudio, groovebox-sampler, synth-einsteiger, synth-fortgeschritten, midi-keyboards, audio-interfaces, studio-kopfhoerer, mini-monitore, tragbare-lautsprecher, gesangsmikrofone); Bilder weglassen
+- NÄCHSTER SCHRITT: ein paar Quellen-URLs holen, dann JSON schreiben
