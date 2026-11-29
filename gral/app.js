@@ -1,4 +1,4 @@
-/* Heiliger Gral – das Beste in jeder Kategorie. Ohne Abhängigkeiten, ohne Tracking. */
+/* Nur das Beste – je Bereich die Beste Wahl, dazu Preis-Leistung und Geheimtipp. Ohne Abhängigkeiten, ohne Tracking. */
 'use strict';
 (() => {
   const D = document;
@@ -14,6 +14,8 @@
   const okUrl = (u) => (typeof u === 'string' && /^https?:\/\/[^\s"'<>\\]+$/i.test(u) ? u : '');
   const idOk = (v) => typeof v === 'string' && /^[a-z0-9-]{1,80}$/.test(v);
   const dateiOk = (v) => typeof v === 'string' && /^daten\/[ab]\/[a-z0-9-]+\.json(\?v=[\w-]+)?$/.test(v);
+  const freiOk = (v) => typeof v === 'string' && /^daten\/buecher-frei\.json(\?v=[\w-]+)?$/.test(v);
+  const ohneKlammer = (t) => txt(t).replace(/\s*\([^)]*\)\s*$/, '');
   const norm = (t) => txt(t).toLowerCase().replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss')
     .normalize('NFKD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
   const zahlOk = (n) => typeof n === 'number' && isFinite(n);
@@ -114,6 +116,7 @@
   ];
   const preisVon = (id) => PREISE.find((p) => p.id === id) || PREISE[0];
   let preisFilter = preisVon(txt(speicher.lies('gral.preis', 'alle'))).id;
+  let freiFilter = false;
   function passtPreis(preise, id) {
     const f = preisVon(id);
     if (f.id === 'alle') return true;
@@ -161,10 +164,23 @@
     const bereiche = arr(o.bereiche).filter((b) => obj(b) && idOk(b.id) && txt(b.name) && dateiOk(b.datei)).map((b) => ({
       id: b.id, name: txt(b.name), titel: txt(b.titel) || txt(b.name), unter: txt(b.unter), stand: txt(b.stand),
       symbol: txt(b.symbol) || 'kelch', anzahl: zahlOk(b.anzahl) ? b.anzahl : 0, geprueft: txt(b.geprueft), datei: b.datei,
+      e: obj(b.e) && txt(b.e.p) ? b.e : null,
     }));
     const zaehl = {};
     bereiche.forEach((b) => { zaehl[b.titel] = (zaehl[b.titel] || 0) + 1; });
-    bereiche.forEach((b) => { b.kurz = zaehl[b.titel] > 1 && b.unter ? b.titel + ' – ' + b.unter : b.titel; });
+    bereiche.forEach((b) => {
+      const doppelt = zaehl[b.titel] > 1 && b.unter;
+      b.kurz = doppelt ? b.titel + ' – ' + b.unter : b.titel;
+      b.anzeige = doppelt ? b.unter : b.titel;
+      b.ober = doppelt ? b.titel : '';
+    });
+    const ids = new Set(bereiche.map((b) => b.id));
+    const gruppen = arr(o.gruppen).filter((g) => obj(g) && txt(g.t)).map((g) => ({ t: txt(g.t), ids: arr(g.ids).filter((i) => ids.has(i)) }))
+      .filter((g) => g.ids.length);
+    const drin = new Set(gruppen.flatMap((g) => g.ids));
+    const rest = bereiche.filter((b) => !drin.has(b.id)).map((b) => b.id);
+    if (rest.length) gruppen.push({ t: gruppen.length ? 'Weitere Bereiche' : 'Bereiche', ids: rest });
+    const buecher = arr(o.buecher).filter((x) => obj(x) && txt(x.t)).slice(0, 20);
     const vr = obj(o.vr_frage);
     return {
       stand: txt(o.stand), gebaut: txt(o.gebaut), bereiche,
@@ -172,6 +188,7 @@
       suche: /^daten\/suche\.json(\?v=[\w-]+)?$/.test(txt(o.suche)) ? o.suche : 'daten/suche.json',
       vr: vr && txt(vr.frage) ? vr : null,
       kategorien: zahlOk(o.kategorien) ? o.kategorien : bereiche.reduce((s, b) => s + b.anzahl, 0),
+      gruppen, buecher, frei: freiOk(o.frei) ? o.frei : '', freiN: zahlOk(o.frei_n) ? o.frei_n : 0,
     };
   }
   function pruefeBereich(d, meta) {
@@ -181,6 +198,7 @@
       id: meta.id, name: meta.name, titel: meta.titel, unter: meta.unter, stand: txt(o.stand) || meta.stand, symbol: meta.symbol,
       einzig: txt(o.einzig) || 'Das kann nur er', art: txt(o.art), hinweise: arr(o.hinweise).map(txt).filter(Boolean),
       beschreibung: txt(o.beschreibung), extras: arr(o.extras).filter(obj), kategorien, vr: o.vr_frage === true,
+      essenz: obj(o.essenz) && txt(o.essenz.produkt) ? o.essenz : null, frei: o.frei === true,
     };
   }
   function bereichMeta(id, ab18) {
@@ -254,14 +272,19 @@
     const preis = euro(arr(e.pr)[0]);
     const href = (ab18 ? '#/ab18/b/' : '#/b/') + e.b + '/' + e.k;
     return `<li><a class="treffer" href="${href}">${symbol(e.sym)}<span><span class="treffer-name">${esc(e.n)}</span>` +
-      `<span class="treffer-unter">${esc(e.bn)}</span><span class="treffer-gral">Heiliger Gral: ${esc(e.g)}</span></span>` +
+      `<span class="treffer-unter">${esc(e.bn)}</span><span class="treffer-gral">Beste Wahl: ${esc(e.g)}</span></span>` +
       (preis ? `<span class="treffer-preis">${esc(preis)}</span>` : '') + '</a></li>';
   }
 
   // ---------- Bausteine ----------
   const ROLLE = {
-    gral: 'Heiliger Gral', pl: 'Preis-Leistung', gt: 'Geheimtipp', fach: 'Fach-Standardwerk', einsteiger: 'Einsteiger',
+    gral: 'Beste Wahl', pl: 'Preis-Leistung', gt: 'Geheimtipp', fach: 'Fach-Standardwerk', einsteiger: 'Einsteiger',
     profi: 'Profi', leise: 'Am leisesten', erbe: 'Heute kaufen', umdenker: 'Der Umdenker', pflicht: 'Pflicht', wissen: 'Wissen',
+  };
+  const ROLLE_UNTER = {
+    gral: 'Für die meisten das Richtige', umdenker: 'Hat das Denken verändert', pl: 'Das meiste fürs Geld',
+    gt: 'Weniger bekannt, aber stark', fach: 'Für Fachleute', einsteiger: 'Zum Einstieg', profi: 'Für Profis',
+    leise: 'Wenn es leise sein muss', erbe: 'Das Erbe heute', pflicht: 'Gehört dazu', wissen: 'Gut zu wissen',
   };
   const ROLLE_SYM = { gral: 'kelch', umdenker: 'kelch', pl: 'waage', gt: 'schluessel' };
   function linkKnopf(l, gold) {
@@ -274,7 +297,7 @@
   function knoepfe(links) {
     const l = arr(links).filter((x) => obj(x) && okUrl(x.u));
     if (!l.length) return '';
-    return '<div class="knoepfe">' + l.map((x, i) => linkKnopf(x, i === 0 && /hersteller/i.test(txt(x.t) + ' ' + txt(x.v)))).join('') + '</div>';
+    return '<div class="knoepfe">' + l.map((x, i) => linkKnopf(x, i === 0 && /hersteller|offizielle/i.test(txt(x.t) + ' ' + txt(x.v)))).join('') + '</div>';
   }
   function faktenHtml(f) {
     const l = arr(f).filter((p) => Array.isArray(p) && txt(p[0]) && txt(p[1]));
@@ -292,13 +315,74 @@
     const seite = okUrl(o.seite);
     const wer = txt(o.urheber);
     return `<figure class="bild"><img src="${esc(u)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">` +
-      `<figcaption>Bild: ${esc(wer || 'unbekannt')} · ${esc(lizenz)}${seite ? ` · <a href="${esc(seite)}" target="_blank" rel="noopener noreferrer">Quelle</a>` : ''}</figcaption></figure>`;
+      `<figcaption>Bild: ${esc(wer || 'Urheber unbekannt')} · ${esc(lizenz)}${seite ? ` · <a href="${esc(seite)}" target="_blank" rel="noopener noreferrer">Quelle</a>` : ''}</figcaption></figure>`;
   }
-  function plaketteHtml(p, einzigLabel) {
+  function essenzBildHtml(e, symName) {
+    const b = obj(e.bild);
+    const u = b && okUrl(b.u);
+    const fl = okUrl(e.foto_link);
+    if (u && txt(b.lizenz)) {
+      const lu = okUrl(b.lizenz_u);
+      const seite = okUrl(b.seite);
+      const lizenz = lu ? `<a href="${esc(lu)}" target="_blank" rel="noopener noreferrer">${esc(b.lizenz)}</a>` : esc(b.lizenz);
+      return `<figure class="bild essenz-bild"><img src="${esc(u)}" alt="${esc(txt(b.zeigt) || e.produkt)}" loading="lazy" decoding="async" referrerpolicy="no-referrer">` +
+        `<figcaption><span class="urheber">Bild: ${esc(txt(b.urheber) || 'Urheber unbekannt')}</span> · <span class="lizenz">${lizenz}</span>` +
+        `${seite ? ` · <a href="${esc(seite)}" target="_blank" rel="noopener noreferrer">Quelle</a>` : ''}` +
+        `${txt(b.zeigt) ? `<span class="zeigt">Zu sehen: ${esc(b.zeigt)}</span>` : ''}` +
+        `${fl ? `<a class="foto-link" href="${esc(fl)}" target="_blank" rel="noopener noreferrer nofollow">Fotos beim Hersteller${svg('extern')}</a>` : ''}</figcaption></figure>`;
+    }
+    return `<div class="essenz-ohne-bild"><span class="sym-rahmen sym gross">${svg(symName)}</span>` +
+      (fl ? `<a class="knopf" href="${esc(fl)}" target="_blank" rel="noopener noreferrer nofollow">Foto beim Hersteller${svg('extern')}</a>` :
+        '<span class="klein">Kein frei lizenziertes Foto vorhanden.</span>') + '</div>';
+  }
+  function essenzHtml(e, b, ab18) {
+    if (!obj(e) || !txt(e.produkt)) return '';
+    const preis = euro(e.preis);
+    const katLink = idOk(e.k) && b.kategorien.some((k) => k.id === e.k) ? `${ab18 ? '#/ab18/b/' : '#/b/'}${b.id}/${e.k}` : '';
+    let h = `<section class="essenz" aria-labelledby="ess-titel"><div class="essenz-band"><span class="nr1-abzeichen">` +
+      `<span class="nr">Nr. 1</span>${svg('merk', ' fill="currentColor"')}Beste Wahl im Bereich</span></div>`;
+    h += `<div class="essenz-koerper">${essenzBildHtml(e, b.symbol)}<div class="essenz-text">`;
+    if (txt(e.kn)) h += `<p class="essenz-kat">${esc(e.kn)}</p>`;
+    h += `<h2 id="ess-titel">${esc(e.produkt)}</h2>`;
+    if (txt(e.hersteller)) h += `<p class="p-herst">${esc(e.hersteller)}</p>`;
+    if (preis) h += `<p class="essenz-preis">${esc(preis)}</p>`;
+    if (txt(e.warum)) h += `<p class="essenz-warum">${esc(e.warum)}</p>`;
+    const links = arr(e.links).filter((x) => obj(x) && okUrl(x.u));
+    h += '<div class="knoepfe">' + links.map((x, i) => linkKnopf(x, i === 0 && /hersteller|offizielle/i.test(txt(x.t) + ' ' + txt(x.v)))).join('') +
+      (katLink ? `<a class="knopf" href="${katLink}">Vergleich in der Kategorie</a>` : '') + '</div>';
+    h += '</div></div>';
+    const q = obj(e.quelle);
+    const sp = obj(e.spar);
+    if (q || sp) {
+      h += '<div class="essenz-spar">';
+      if (q && txt(q.wo)) {
+        const qp = euro(q.preis);
+        h += `<div class="spar-box quelle"><h3>${svg('waage')}Günstigste Quelle</h3>${qp ? `<p class="spar-preis">${esc(qp)}</p>` : ''}` +
+          `<p>${esc(q.wo)}</p>${txt(q.stand) ? `<p class="klein">${esc(q.stand)}</p>` : ''}` +
+          (okUrl(q.u) ? `<a class="knopf" href="${esc(q.u)}" target="_blank" rel="noopener noreferrer nofollow">Preise ansehen${svg('extern')}</a>` : '') + '</div>';
+      }
+      if (sp && txt(sp.text)) {
+        h += `<div class="spar-box umweg"><h3>${svg('schluessel')}Spar-Umweg</h3>${txt(sp.ersparnis) ? `<p class="ersparnis">Ersparnis: ${esc(sp.ersparnis)}</p>` : ''}` +
+          `<p>${esc(sp.text)}</p>${txt(sp.belegt) ? `<p class="klein">Belegt: ${esc(sp.belegt)}</p>` : ''}` +
+          (okUrl(sp.u) ? `<a class="knopf" href="${esc(sp.u)}" target="_blank" rel="noopener noreferrer nofollow">Quelle${svg('extern')}</a>` : '') + '</div>';
+      }
+      h += '</div>';
+    }
+    let mehr = '';
+    if (txt(e.herkunft)) mehr += klapp('Wie es dazu kam', 0, `<p>${esc(e.herkunft)}</p>`);
+    const ak = arr(e.aehnlich).filter((p) => Array.isArray(p) && txt(p[0]));
+    if (ak.length) mehr += klapp('Ähnliche Konzepte', ak.length, '<dl class="paare">' + ak.map((p) => `<dt>${esc(p[0])}</dt><dd>${esc(txt(p[1]))}</dd>`).join('') + '</dl>');
+    if (mehr) h += `<div class="mehr">${mehr}</div>`;
+    return h + '</section>';
+  }
+  function plaketteHtml(p, einzigLabel, erste) {
     if (!obj(p) || !txt(p.produkt)) return '';
     const r = ROLLE[p.r] ? p.r : 'gral';
     const sym = ROLLE_SYM[r] ? svg(ROLLE_SYM[r]) : svg('stern');
-    let h = `<section class="plakette r-${r}"><div class="baender"><span class="band">${sym}${esc(ROLLE[r])}</span>` + '</div>';
+    const nr1 = erste && (r === 'gral' || r === 'umdenker');
+    let h = `<section class="plakette r-${r}${erste ? ' nr1' : ''}"><div class="baender">` +
+      (nr1 ? '<span class="nr">Nr. 1</span>' : '') + `<span class="band">${sym}${esc(ROLLE[r])}</span>` +
+      (ROLLE_UNTER[r] ? `<span class="band-unter">${esc(ROLLE_UNTER[r])}</span>` : '') + '</div>';
     h += `<h3 class="p-name">${esc(p.produkt)}</h3>`;
     if (txt(p.hersteller)) h += `<p class="p-herst">${esc(p.hersteller)}</p>`;
     const preis = euro(p.preis);
@@ -360,9 +444,12 @@
     if (!x.length) return '';
     return '<ul class="alt-liste">' + x.map((a) => {
       const preis = euro(a.preis);
-      const zus = [txt(a.hersteller), txt(a.jahr)].filter(Boolean).join(', ');
-      return `<li><span class="alt-name">${esc(a.produkt)}</span>${zus ? ` <span class="treffer-unter" style="display:inline">(${esc(zus)})</span>` : ''}` +
+      const zus = [txt(a.hersteller), txt(a.jahr), txt(a.fsk) ? 'FSK ' + txt(a.fsk).replace(/^FSK\s*/i, '') : ''].filter(Boolean).join(', ');
+      const si = obj(a.siehe);
+      const siMeta = si && idOk(si.b) && idOk(si.k) ? bereichMeta(si.b, false) : null;
+      return `<li><span class="alt-name">${esc(a.produkt)}</span>${zus ? ` <span class="alt-zus">(${esc(zus)})</span>` : ''}` +
         (preis ? `<span class="alt-preis">${esc(preis)}</span>` : '') + (txt(a.wofuer) ? `<span class="alt-wofuer">${esc(a.wofuer)}</span>` : '') +
+        (siMeta ? `<a class="alt-siehe" href="#/b/${si.b}/${si.k}">Hauptplatz: ${esc(txt(si.n) || 'Kategorie')} (${esc(siMeta.kurz)})</a>` : '') +
         (arr(a.links).length ? knoepfe(a.links) : '') + '</li>';
     }).join('') + '</ul>';
   }
@@ -372,7 +459,8 @@
     h += `<div class="karte-kopf"><div><h2>${esc(k.name)}</h2>${txt(k.warum) ? `<p class="warum">${esc(k.warum)}</p>` : ''}</div>` +
       `<button type="button" class="merk" data-aktion="merk" data-k="${esc(k.id)}" aria-pressed="${gemerkt}" aria-label="${gemerkt ? 'Von der Merkliste nehmen' : 'Auf die Merkliste'}: ${esc(k.name)}">${svg('merk', gemerkt ? ' fill="currentColor"' : '')}</button></div>`;
     h += faktenHtml(k.fakten);
-    h += '<div class="plaketten">' + arr(k.plaketten).map((p) => plaketteHtml(p, b.einzig)).join('') + '</div>';
+    const pl = arr(k.plaketten);
+    h += '<div class="plaketten">' + pl.map((p, i) => plaketteHtml(p, b.einzig, i === 0 && pl.length > 0)).join('') + '</div>';
     if (arr(k.links).length) h += knoepfe(k.links);
     const xw = obj(k.xw);
     if (xw && (arr(xw.produkte).length || txt(xw.vergleich))) {
@@ -385,6 +473,7 @@
     }
     if (txt(k.konsens)) h += `<p class="konsens">${esc(k.konsens)}</p>`;
     if (txt(k.reddit)) h += `<p class="reddit"><strong>Reddit-Konsens:</strong> ${esc(k.reddit)}</p>`;
+    if (txt(k.streit)) h += `<p class="streit"><strong>Streitpunkt:</strong> ${esc(k.streit)}</p>`;
     if (txt(k.verweis)) h += `<p class="verweis">${esc(k.verweis)}</p>`;
     const bilder = arr(k.bilder).map(bildHtml).filter(Boolean);
     let mehr = '';
@@ -451,11 +540,36 @@
     return `<a class="kachel" href="${ab18 ? '#/ab18/b/' : '#/b/'}${b.id}">${symbol(b.symbol)}<span><span class="kachel-titel">${esc(b.titel)}</span>` +
       (b.unter ? `<span class="kachel-unter">${esc(b.unter)}</span>` : '') + `<span class="kachel-zahl">${b.anzahl} Kategorien</span></span></a>`;
   }
+  function essenzKachelHtml(b) {
+    const e = b.e;
+    const preis = e ? euro(e.pr) : '';
+    return `<a class="kachel ek" href="#/b/${b.id}"><span class="ek-kopf">${symbol(b.symbol)}<span class="ek-bereich">` +
+      `<span class="kachel-titel">${esc(b.anzeige)}</span><span class="kachel-unter">${b.ober ? esc(b.ober) + ' · ' : ''}${b.anzahl} Kategorien</span></span></span>` +
+      (e ? `<span class="ek-abzeichen"><span class="nr">Nr. 1</span>Beste Wahl</span><span class="ek-produkt">${esc(e.p)}</span>` +
+        (txt(e.w) ? `<span class="ek-warum">${esc(e.w)}</span>` : '') +
+        ((preis || txt(e.sp)) ? `<span class="ek-fuss">${preis ? `<span class="ek-preis">${esc(preis)}</span>` : ''}` +
+          (txt(e.sp) ? `<span class="ek-spar">Spar-Umweg: ${esc(e.sp)}</span>` : '') + '</span>' : '') :
+        `<span class="ek-warum">${b.anzahl} Kategorien mit Beste Wahl, Preis-Leistung und Geheimtipp</span>`) + '</a>';
+  }
+  function buchEssenzHtml() {
+    const l = INDEX.buecher;
+    if (!l.length) return '';
+    const items = l.map((x, i) => {
+      const meta = idOk(x.b) ? bereichMeta(x.b, false) : null;
+      const href = meta ? `#/b/${x.b}${idOk(x.k) ? '/' + x.k : ''}` : '';
+      const kopf = `<span class="rl-titel">${esc(x.t)}</span><span class="rl-unter">${esc([ohneKlammer(x.a), ohneKlammer(x.j).split(';')[0]].filter(Boolean).join(' · '))}</span>` +
+        (txt(x.w) ? `<span class="rl-warum">${esc(x.w)}</span>` : '');
+      return `<li><span class="rang">${zahlOk(x.r) ? x.r : i + 1}</span>` + (href ? `<a class="rl-link" href="${href}">${kopf}</a>` : `<span class="rl-link">${kopf}</span>`) +
+        (okUrl(x.u) ? `<a class="rl-frei" href="${esc(x.u)}" target="_blank" rel="noopener noreferrer">Kostenlos lesen${svg('extern')}</a>` : '') + '</li>';
+    }).join('');
+    return `<div class="buch-essenz"><div class="abschnitt-kopf klein"><h3>Bücher-Essenz: ${l.length} Werke für den Anfang</h3>` +
+      (INDEX.frei ? `<a href="#/kostenlos-lesen">Kostenlos lesen (${INDEX.freiN})</a>` : '') + `</div><ol class="rangliste">${items}</ol></div>`;
+  }
   const fehlerHtml = (t) => `<div class="fehler" role="alert"><p>${esc(t)}</p><button type="button" class="knopf" data-aktion="neu-laden">Noch einmal versuchen</button></div>`;
   const ladeHtml = () => `<div class="laden" role="status"><svg class="kelch gross" viewBox="0 0 64 64" aria-hidden="true"><use href="#s-kelch"/></svg><p>Lade …</p></div>`;
 
   // ---------- Ansichten ----------
-  function setzeTitel(t) { D.title = t ? t + ' – Heiliger Gral' : 'Heiliger Gral – das Beste in jeder Kategorie'; }
+  function setzeTitel(t) { D.title = t ? t + ' – Nur das Beste' : 'Nur das Beste – je Bereich die Beste Wahl'; }
   function navAktiv(name) {
     D.querySelectorAll('.kopf-nav a').forEach((a) => {
       if (a.getAttribute('href') === '#/' + name) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
@@ -469,8 +583,8 @@
     const fb = idOk(params.get('b')) && bereichMeta(params.get('b'), false) ? params.get('b') : '';
     const fp = preisVon(params.get('p') || 'alle').id;
     const lupe = svg('lupe');
-    let h = `<section class="held">${KELCH.replace('<svg', '<svg class="kelch"')}<h1>Heiliger Gral</h1>` +
-      `<p class="unterzeile">Das Beste in jeder Kategorie – mit Preis-Leistung und Geheimtipp, Quellen und ehrlichen Grenzen.</p>` +
+    let h = `<section class="held">${KELCH.replace('<svg', '<svg class="kelch"')}<h1>Nur das Beste</h1>` +
+      `<p class="unterzeile">Je Bereich die eine Beste Wahl – dazu Preis-Leistung, Geheimtipp, der günstigste Weg und ehrliche Quellen.</p>` +
       `<form class="suche" role="search" data-form="suche"><label class="vh" for="q">Was willst du kaufen?</label>` +
       `<span class="lupe">${lupe}</span><input id="q" type="search" placeholder="Was willst du kaufen?" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" value="${esc(q)}">` +
       `<button type="button" class="leeren" data-aktion="leeren" aria-label="Suche leeren"${q ? '' : ' hidden'}>${svg('kreuzchen')}</button></form>` +
@@ -478,8 +592,15 @@
       INDEX.bereiche.map((b) => `<option value="${b.id}"${b.id === fb ? ' selected' : ''}>${esc(b.kurz)}</option>`).join('') +
       `</select>${chipsHtml(fp, 'preis-suche')}</div><div id="treffer" aria-live="polite"></div></section>`;
     h += '<div id="start-rest">';
-    h += `<section class="abschnitt" aria-labelledby="h-bereiche"><div class="abschnitt-kopf"><h2 id="h-bereiche">Bereiche</h2><span class="treffer-preis">${INDEX.kategorien} Kategorien</span></div>` +
-      `<div class="kacheln">${INDEX.bereiche.map((b) => kachelHtml(b, false)).join('')}</div></section>`;
+    h += `<section class="abschnitt bestenliste" aria-labelledby="h-bereiche"><div class="abschnitt-kopf"><h2 id="h-bereiche">Die Besten je Bereich</h2>` +
+      `<span class="treffer-preis">${INDEX.bereiche.length} Bereiche · ${INDEX.kategorien} Kategorien</span></div>` +
+      '<p class="abschnitt-info">Je Bereich die eine Beste Wahl. Tippen öffnet Preis-Leistung, Geheimtipp und alle Kategorien.</p>' +
+      INDEX.gruppen.map((g) => {
+        const liste = g.ids.map((id) => bereichMeta(id, false)).filter(Boolean);
+        const buch = liste.some((b) => /^buecher-/.test(b.id));
+        return `<div class="gruppe"><h3 class="gruppe-titel">${esc(g.t)}</h3><div class="kacheln ek-raster">${liste.map(essenzKachelHtml).join('')}</div>` +
+          (buch ? buchEssenzHtml() : '') + '</div>';
+      }).join('') + '</section>';
     if (INDEX.vr) h += `<div class="abschnitt">${vrHtml(INDEX.vr, false)}</div>`;
     const merk = merkListe(false);
     if (merk.length) {
@@ -546,7 +667,7 @@
   function neuListeHtml(l) {
     return '<ul class="neu-liste">' + l.map((n) => {
       const b = bereichMeta(n.b, false);
-      return `<li><a href="#/b/${n.b}/${n.k}">${esc(n.n)}<span class="neu-unter">${b ? esc(b.kurz) + ' · ' : ''}Heiliger Gral: ${esc(txt(n.g))}</span></a>` +
+      return `<li><a href="#/b/${n.b}/${n.k}">${esc(n.n)}<span class="neu-unter">${b ? esc(b.kurz) + ' · ' : ''}Beste Wahl: ${esc(txt(n.g))}</span></a>` +
         (datum(n.d) ? `<time datetime="${esc(n.d)}">geprüft ${datum(n.d)}</time>` : '') + '</li>';
     }).join('') + '</ul>';
   }
@@ -569,9 +690,46 @@
       (l.length ? '<ul class="treffer-liste">' + l.map((m) => {
         const b = bereichMeta(m.b, false);
         return `<li style="display:flex;gap:8px;align-items:center"><a class="treffer" style="flex:1" href="#/b/${m.b}/${m.k}">${symbol(b ? b.symbol : 'kelch')}<span><span class="treffer-name">${esc(txt(m.n))}</span>` +
-          `<span class="treffer-unter">${esc(b ? b.kurz : txt(m.bn))}</span><span class="treffer-gral">Heiliger Gral: ${esc(txt(m.g))}</span></span></a>` +
+          `<span class="treffer-unter">${esc(b ? b.kurz : txt(m.bn))}</span><span class="treffer-gral">Beste Wahl: ${esc(txt(m.g))}</span></span></a>` +
           `<button type="button" class="treffer-weg" data-aktion="merk-weg" data-b="${m.b}" data-k="${m.k}" aria-label="Entfernen: ${esc(txt(m.n))}">${svg('kreuzchen', ' width="18" height="18"')}</button></li>`;
       }).join('') + '</ul>' : '<p class="leer">Noch leer. Tippe auf einer Karte auf den Stern, um sie hier zu sammeln.</p>');
+  }
+
+  async function zeigeFrei() {
+    setzeTitel('Kostenlos lesen');
+    navAktiv('');
+    const token = ++renderToken;
+    const kopf = `<a class="zurueck" href="#/">${svg('zurueck', ' width="18" height="18"')}Startseite</a>` +
+      `<header class="bereich-kopf">${symbol('buch')}<div><h1>Kostenlos lesen</h1><p>Gemeinfreie Werke – legal und kostenlos online.</p></div></header>`;
+    if (!INDEX.frei) { main.innerHTML = kopf + '<p class="leer">Diese Liste ist noch nicht da.</p>'; return; }
+    main.innerHTML = kopf + ladeHtml();
+    let d;
+    try {
+      d = obj(await holeJson(INDEX.frei)) || {};
+    } catch (e) {
+      if (token === renderToken) main.innerHTML = kopf + fehlerHtml('Die Liste konnte nicht geladen werden. Bist du offline?');
+      return;
+    }
+    if (token !== renderToken) return;
+    const l = arr(d.e).filter((x) => obj(x) && txt(x.t) && okUrl(x.u));
+    const nachBereich = new Map();
+    l.forEach((x) => {
+      const id = idOk(x.b) && bereichMeta(x.b, false) ? x.b : '';
+      if (!nachBereich.has(id)) nachBereich.set(id, []);
+      nachBereich.get(id).push(x);
+    });
+    const ungeprueft = l.some((x) => x.g !== 1);
+    let h = kopf + `<p class="abschnitt-info">${l.length} Werke, deren Text oder verlinkte Übersetzung gemeinfrei ist.` +
+      (ungeprueft ? ' Die Links stammen aus Suchergebnissen und Wikipedia und wurden nicht alle einzeln angetippt – falls einer nicht mehr geht, hilft die Suche der jeweiligen Bibliothek.' : '') + '</p>';
+    nachBereich.forEach((liste, id) => {
+      const meta = id ? bereichMeta(id, false) : null;
+      h += `<section class="abschnitt"><div class="abschnitt-kopf"><h2>${esc(meta ? meta.kurz : 'Weitere')}</h2><span class="treffer-preis">${liste.length}</span></div><ul class="frei-liste">` +
+        liste.map((x) => `<li><span class="frei-titel">${esc(x.t)}</span><span class="frei-unter">${esc([txt(x.a), txt(x.s)].filter(Boolean).join(' · '))}</span>` +
+          (txt(x.h) ? `<span class="frei-hinweis">${esc(x.h)}</span>` : '') +
+          `<span class="knoepfe"><a class="knopf gold" href="${esc(x.u)}" target="_blank" rel="noopener noreferrer">Kostenlos lesen${svg('extern')}</a>` +
+          (meta && idOk(x.k) ? `<a class="knopf" href="#/b/${id}/${x.k}">${esc(txt(x.kn) || 'Zur Kategorie')}</a>` : '') + '</span></li>').join('') + '</ul></section>';
+    });
+    main.innerHTML = h;
   }
 
   function zeigeVr() {
@@ -612,20 +770,29 @@
     renderBereich(b, ab18, katId);
   }
 
+  const istFrei = (l) => obj(l) && /kostenlos/i.test(txt(l.t));
+  function hatFrei(k) {
+    return arr(k.links).some(istFrei) || arr(k.plaketten).some((p) => obj(p) && arr(p.links).some(istFrei));
+  }
   function renderBereich(b, ab18, katId) {
-    const passt = (k) => passtPreis(arr(k.plaketten).slice(0, 3).map((p) => p && p.preis), preisFilter);
-    if (katId && b.kategorien.some((k) => k.id === katId && !passt(k))) preisFilter = 'alle';
+    const frei = freiFilter && b.frei;
+    const passt = (k) => passtPreis(arr(k.plaketten).slice(0, 3).map((p) => p && p.preis), preisFilter) && (!frei || hatFrei(k));
+    if (katId && b.kategorien.some((k) => k.id === katId && !passt(k))) { preisFilter = 'alle'; freiFilter = false; }
     const kats = b.kategorien.filter(passt);
     let h = `<a class="zurueck" href="${ab18 ? '#/ab18' : '#/'}">${svg('zurueck', ' width="18" height="18"')}${ab18 ? 'Ab-18-Bereich' : 'Alle Bereiche'}</a>` +
       `<header class="bereich-kopf">${symbol(b.symbol)}<div><h1>${esc(b.titel)}</h1>${b.unter ? `<p>${esc(b.unter)}</p>` : ''}` +
       `<p>${b.kategorien.length} Kategorien${b.stand ? ' · Stand ' + esc(b.stand) : ''}</p></div></header>`;
+    h += essenzHtml(b.essenz, b, ab18);
     h += extrasHtml(b);
     if (b.vr && INDEX && INDEX.vr && !ab18) h += `<div class="abschnitt" style="margin-top:12px">${vrHtml(INDEX.vr, false)}</div>`;
-    h += `<div class="bereich-werkzeug">${chipsHtml(preisFilter, 'preis-bereich')}</div>`;
+    h += `<h2 class="kat-titel">Alle Kategorien im Vergleich</h2>`;
+    h += `<div class="bereich-werkzeug">${chipsHtml(preisFilter, 'preis-bereich')}` +
+      (b.frei ? `<button type="button" class="chip frei-chip" data-aktion="frei-bereich" aria-pressed="${!!(freiFilter && b.frei)}">${svg('buch')}Kostenlos lesen</button>` +
+        (INDEX && INDEX.frei ? `<a class="chip-link" href="#/kostenlos-lesen">Alle ${INDEX.freiN} gemeinfreien Werke</a>` : '') : '') + '</div>';
     h += klapp('Alle Kategorien', kats.length, '<ul class="sprungliste">' + kats.map((k) =>
       `<li><a href="${ab18 ? '#/ab18/b/' : '#/b/'}${b.id}/${k.id}">${esc(k.name)}</a></li>`).join('') + '</ul>');
     h += `<div class="karten" data-b="${b.id}">` + (kats.length ? kats.map((k) => karteHtml(k, b, ab18, k.id === katId)).join('') :
-      '<p class="leer">In dieser Preisklasse gibt es hier nichts. Wähle „Alle Preise“.</p>') + '</div>';
+      `<p class="leer">${frei ? 'Mit diesem Filter gibt es hier nichts. Tippe noch einmal auf „Kostenlos lesen“.' : 'In dieser Preisklasse gibt es hier nichts. Wähle „Alle Preise“.'}</p>`) + '</div>';
     main.innerHTML = h;
     if (katId) zuKarte(katId, false);
   }
@@ -727,6 +894,11 @@
       const y = scrollY;
       renderBereich(aktBereich.daten, aktBereich.ab18, '');
       scrollTo(0, Math.min(y, D.documentElement.scrollHeight));
+    } else if (a === 'frei-bereich' && aktBereich) {
+      freiFilter = !freiFilter;
+      const y = scrollY;
+      renderBereich(aktBereich.daten, aktBereich.ab18, '');
+      scrollTo(0, Math.min(y, D.documentElement.scrollHeight));
     } else if (a === 'ab18-ja') {
       ab18Sitzung = true;
       speicher.schreib('gral.ab18', 1);
@@ -743,7 +915,20 @@
   });
   main.addEventListener('error', (ev) => {
     const t = ev.target;
-    if (t && t.tagName === 'IMG') { const f = t.closest('figure'); if (f) f.remove(); }
+    if (t && t.tagName === 'IMG') {
+      const f = t.closest('figure');
+      if (!f) return;
+      // Startkarte: statt des Fotos den Knopf „Foto beim Hersteller“ zeigen, sonst das Bild still entfernen
+      const fl = f.classList.contains('essenz-bild') && f.querySelector('.foto-link');
+      if (fl) {
+        const d = D.createElement('div');
+        d.className = 'essenz-ohne-bild';
+        fl.className = 'knopf';
+        fl.firstChild.textContent = 'Foto beim Hersteller';
+        d.appendChild(fl);
+        f.replaceWith(d);
+      } else f.remove();
+    }
   }, true);
 
   // ---------- Router ----------
@@ -776,8 +961,9 @@
     if (teile[0] === 'neu') zeigeNeu();
     else if (teile[0] === 'merkliste') zeigeMerkliste();
     else if (teile[0] === 'vr-frage') zeigeVr();
+    else if (teile[0] === 'kostenlos-lesen') zeigeFrei();
     if (vorher) main.focus({ preventScroll: true });
-    if (teile[0] === 'neu' || teile[0] === 'merkliste' || teile[0] === 'vr-frage') { scrollTo(0, merkenScroll != null ? merkenScroll : 0); return; }
+    if (['neu', 'merkliste', 'vr-frage', 'kostenlos-lesen'].includes(teile[0])) { scrollTo(0, merkenScroll != null ? merkenScroll : 0); return; }
     scrollTo(0, 0);
     zeigeStart(params).then(() => { if (merkenScroll != null) scrollTo(0, merkenScroll); }, () => {});
   }
@@ -815,7 +1001,7 @@
     const ruhe = window.requestIdleCallback || ((f) => setTimeout(f, 1));
     setTimeout(() => ruhe(async () => {
       if (!navigator.serviceWorker.controller) return;
-      const urls = [INDEX.suche].concat(INDEX.bereiche.map((b) => b.datei));
+      const urls = [INDEX.suche].concat(INDEX.bereiche.map((b) => b.datei), INDEX.frei ? [INDEX.frei] : []);
       for (const u of urls) {
         try { await fetch(u, { credentials: 'same-origin' }); } catch (e) { return; }
         await new Promise((r) => setTimeout(r, 250));

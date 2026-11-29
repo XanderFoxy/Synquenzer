@@ -1,6 +1,6 @@
-/* Heiliger Gral – Service Worker: App-Schale vorab, Bereichsdaten beim ersten Öffnen (danach offline). */
+/* Nur das Beste – Service Worker: App-Schale vorab, Bereichsdaten beim ersten Öffnen (danach offline). */
 'use strict';
-const VERSION = '20261129-9ec89daf';
+const VERSION = '20261129-3f68b4f5';
 const CACHE = 'gral-' + VERSION;
 const PFLICHT = ['./', 'index.html', 'stil.css?v=' + VERSION, 'app.js?v=' + VERSION, 'daten/index.json'];
 const EXTRA = ['manifest.webmanifest', 'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'];
