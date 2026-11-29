@@ -107,7 +107,7 @@ K.append({
   "deutsche_ausgabe": "Voggenreiter Verlag (aus Wissen), heute mit Audio-Material.",
   "preis_ca_eur": 20,
   "preis_hinweis": "Schätzung, nicht geprüft",
-  "warum": "Bursch bringt Anfängern Akkorde, Rhythmen und Zupfmuster mit bekannten Songs bei, ohne dass man vorher Noten lesen muss – mit Griffbildern und Tabulatur. Generationen haben damit ihre ersten Lieder am Lagerfeuer gespielt. Für 1997 bekam er eine Auszeichnung für eine Million verkaufte Exemplare, die Presse nannte ihn den ‚Gitarrenlehrer der Nation‘.",
+  "warum": "Bursch bringt Anfängern Akkorde, Rhythmen und Zupfmuster mit bekannten Songs bei, ohne dass man vorher Noten lesen muss – mit Griffbildern und Tabulatur. Generationen haben damit ihre ersten Lieder am Lagerfeuer gespielt. 1997 erhielt er eine Auszeichnung für eine Million verkaufte Exemplare, die Presse nannte ihn den ‚Gitarrenlehrer der Nation‘.",
   "einzigartig": {
    "was_nur_er_kann": "Bringt in wenigen Wochen zum ersten Lied – ohne Notenkenntnisse und ohne Lehrer.",
    "gegenueber": "Klassische Gitarrenschulen beginnen mit Noten und Etüden; Bursch mit Liedern.",

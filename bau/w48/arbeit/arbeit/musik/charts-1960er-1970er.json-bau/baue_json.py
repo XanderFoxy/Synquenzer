@@ -89,6 +89,19 @@ for l in L:
         if dc.get('dauer') and not wo: chart['dauer'] = dc['dauer'].replace('Mt.', 'Monate')
         if not pl: chart['hinweis'] = 'Höchstplatz nicht belegt – sicher ist der Platz in der Jahreshitparade.'
         quellen.append(de_liste_url(j['jahr']))
+    elif l.get('quelle_liste') == 'ergaenzung':
+        ch = l.get('chart_hand'); dc = (f.get('de_charts') or {}) if de else {}; ec = f.get('en_charts') or {}
+        if ch:
+            chart = dict(land=ch['land'], platz=ch['platz'], wochen=ch.get('wochen'), liste='Wikipedia-Artikel (Fließtext)', beleg=ch['beleg'])
+            if ch.get('hinweis'): chart['hinweis'] = ch['hinweis']
+        elif dc.get('platz') or ec.get('DE'):
+            pl = dc.get('platz') or ec.get('DE')
+            wo = int(dc['dauer']) if dc.get('dauer') and re.fullmatch(r'\d+', dc['dauer']) else None
+            chart = dict(land='DE', platz=pl, wochen=wo, liste='Offizielle deutsche Charts (Höchstplatz laut Wikipedia)')
+        else:
+            chart = dict(land='US', platz=ec.get('US'), wochen=None, liste='Billboard Hot 100 (Höchstplatz laut Wikipedia)')
+        if chart.get('wochen'): chart['wochen_bedeutung'] = 'Wochen in der Hitparade' if chart['land'] == 'DE' else 'Wochen in den Hot 100'
+        if chart['land'] == 'DE' and ec.get('US'): weitere.append(dict(land='US', platz=ec['US']))
     else:
         u = l['us_jahr']; dcu = f.get('de_charts_us') or {}
         pl = (f.get('en_charts') or {}).get('US') or dcu.get('platz')
@@ -205,6 +218,14 @@ for l in L:
             satz.append('Die damalige Hitparade wertete mehrere Aufnahmen gemeinsam; neben dieser Fassung zählten auch ' + ', '.join(x.strip() for w in l['weitere_fassungen'] for x in w.split(' // ')) + '.')
     elif l['de_jahr']:
         j = l['de_jahr'][0]; satz.append(f'Platz {j["platz"]} der deutschen Jahreshitparade {j["jahr"]}' + (f', Höchstplatz {chart["platz"]}.' if chart.get('platz') else '.'))
+    elif l.get('quelle_liste') == 'ergaenzung':
+        wort = 'Disco-Klassiker' if l['ergaenzung'] == 'Disco' else 'Schlager-Klassiker'
+        if chart.get('platz'):
+            satz.append(f'{wort}, der in keiner der Listen oben steht: ' + ('in Deutschland' if chart['land'] == 'DE' else 'in den USA') + f' bis Platz {chart["platz"]}' + (f' ({chart["wochen"]} Wochen in der Hitparade)' if chart.get('wochen') and chart['land'] == 'DE' else '') + '.')
+        else:
+            satz.append(f'{wort}, der in keiner der Listen oben steht; ein offizieller Chartplatz ist im Wikipedia-Artikel nicht genannt.')
+        upl = next((w['platz'] for w in weitere if w['land'] == 'US' and w.get('platz')), None)
+        if upl: satz.append(f'In den USA erreichte es Platz {upl} der Hot 100.')
     else:
         u = l['us_jahr']; satz.append(f'Platz {u["platz"]} der US-Jahresbestenliste {u["jahr"]}' + (f' (Höchstplatz {chart["platz"]} der Hot 100)' if chart.get('platz') else '') + '.')
         dpl = next((w['platz'] for w in weitere if w['land'] == 'DE' and w.get('platz')), None)
@@ -245,7 +266,7 @@ for l in L:
     if l['weitere_fassungen']: e['weitere_fassungen_in_der_hitparade'] = [x.strip() for w in l['weitere_fassungen'] for x in w.split(' // ')]
     if vorl: e['vorlage'] = vorl
     e.update(erstveroeffentlichung=ev, original_album=original_album, kaufen=kaufen, video=video, hintergrund=hintergrund, quellen=quellen, sicherheit=sicher)
-    e['auswahl'] = 'DE Nr. 1' if l['de_nr1'] else ('DE Jahres-Top-10' if l['de_jahr'] else 'US Jahres-Top-10')
+    e['auswahl'] = 'DE Nr. 1' if l['de_nr1'] else ('DE Jahres-Top-10' if l['de_jahr'] else ('US Jahres-Top-10' if l.get('us_jahr') else 'Ergänzung ' + l['ergaenzung']))
     out.append(e)
 out.sort(key=lambda e: (e['jahr'], e['chart'].get('erstmals_platz_1') or '9', e['chart'].get('jahresplatz') or 99))
 doc = dict(bereich='Chart-Hits 1960–1979: alle deutschen Nummer-eins-Singles (Musikmarkt, ab Sept. 1977 Media Control), die übrigen Titel der deutschen Jahreshitparade (Top 10) und die Top 10 der US-Jahresliste (Billboard Hot 100) je Jahr – mit Schlager-Klassikern und Disco.',
