@@ -10,3 +10,6 @@ Start: 2026-11-29
 - [ ] 4 ALF-Look (SVG-Bühne, Kachelsymbole, Bild-ansehen-Knopf, Commons-Fotos)
 - [ ] 5 Neubau aller Ordner, node --check, Playwright 3 Formate
 Nächster Schritt: adapter_alf.py (Titel, Links 'Bild ansehen', ersatz, motiv, Symbole), bimbambino-Kurioses-Titel, dann Look (themen/zeichne_alf.py)
+- [x] themen/zeichne_alf.py (Bühne TV-Rahmen+Melmac+Raumschiff+Garage+Katze, Icon, 3 Motive), zeichne.py delegiert ALF; themen/alf.json: symbole, ueber, extra_css (TV, Animationen)
+- [x] adapter_alf.py: Titel, PERSON-Links (Bild ansehen), ersatz, motiv-Blöcke, Symbole; adapter_bimbambino.py: KURIOSES_TITEL
+- nächster Schritt: bauen (python3 -I bau-werkzeug/baue.py . alf bimbambino), Wusstest-Ausgabe prüfen, dann alle 4, dann Playwright

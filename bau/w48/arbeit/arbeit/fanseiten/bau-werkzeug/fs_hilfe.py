@@ -203,21 +203,22 @@ def wusstest_aufbereiten(norm, warn=print):
     return ersatz
 
 def commons_bild(datei_url, info):
-    """Vorschau-Adressen für ein Commons-Bild (500 px, kleiner Bilder unverändert)."""
-    name = datei_url.rstrip('/').split('/')[-1]
+    """Bild-Adressen für ein Commons-Bild (500 px; kleinere Bilder unverändert).
+    1. Wahl: genau die Vorschau-Adresse, die die Wikipedia-API meldet (seit 2026 thumb.wikimedia.org),
+    2. Wahl: der klassische Vorschau-Pfad auf upload.wikimedia.org, 3. Wahl (nur wenn klein genug): das Original.
+    Gibt (src, alt_src, w, h, alt2) zurück."""
     m = re.match(r'https://upload\.wikimedia\.org/wikipedia/commons/(\w)/(\w\w)/(.+)$', datei_url)
     breite = info.get('breite') or 0
     hoehe = info.get('hoehe') or 0
+    api = (info.get('thumb') or '').split('?')[0] or None
     if not m or breite <= 500:
-        src = datei_url
-        alt = None
-        w, h = breite, hoehe
-    else:
-        a, ab, nm = m.groups()
-        src = 'https://upload.wikimedia.org/wikipedia/commons/thumb/%s/%s/%s/500px-%s' % (a, ab, nm, nm)
-        alt = (info.get('thumb') or '').split('?')[0] or None
-        w, h = info.get('tb') or 500, info.get('th') or round(500 * hoehe / max(breite, 1))
-    return src, alt, w, h
+        return datei_url, (api if api and api != datei_url else None), breite, hoehe, None
+    a, ab, nm = m.groups()
+    klassisch = 'https://upload.wikimedia.org/wikipedia/commons/thumb/%s/%s/%s/500px-%s' % (a, ab, nm, nm)
+    w, h = info.get('tb') or 500, info.get('th') or round(500 * hoehe / max(breite, 1))
+    if api and api != klassisch:
+        return api, klassisch, w, h, (datei_url if breite <= 1700 else None)
+    return klassisch, None, w, h, (datei_url if breite <= 1700 else None)
 
 def alle_texte(x, pfad=''):
     """Alle Text-Blätter (für die Prüfung „nichts ausgelassen“)."""

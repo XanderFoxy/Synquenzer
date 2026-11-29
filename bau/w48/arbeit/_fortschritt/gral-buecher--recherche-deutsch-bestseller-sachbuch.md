@@ -14,3 +14,5 @@ Bausteine: arbeit/gral/daten/_sachbuch-bausteine/ (je Kategorie eine .py/.json, 
 - Nächster Schritt: Bilder (Datei-Seiten auf de.wikipedia prüfen), dann Bausteine k01..k19 schreiben (je Kategorie JSON in _sachbuch-bausteine/)
 - [x] Bilder geprüft (8 Stück, belege.md). [x] teil1.py fertig (6 Kategorien: weltgeschichte-kurz, allgemeinbildung, philosophie-einstieg, koerper-gesundheit, psychologie-alltag, lebenssinn-krise). Hilfe: _hilfe.py
 - Nächster Schritt: teil2.py (kommunikation, kinder-erziehung, natur-wald, universum, gehirn, sprache-humor), dann teil3.py (reise-pilgern, zeitgeschichte-ns, gesellschaft, wissenschaft-denken, zahlen-mathe, geld-anlegen, tiere-verhalten), dann bauen.py
+- [x] teil2.py fertig (kommunikation, kinder-erziehung, natur-wald, universum, gehirn-gedaechtnis, sprache-humor)
+- Nächster Schritt: teil3.py (reise-pilgern, zeitgeschichte-ns, gesellschaft, wissenschaft-denken, zahlen-mathe, geld-anlegen, tiere-verhalten), dann bauen.py
