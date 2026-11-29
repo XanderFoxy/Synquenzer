@@ -19,3 +19,7 @@ Nächster Schritt: summ-Test (atem-logik/summ-test.js) schreiben + laufen lassen
 - Ruckler-Messung (perf-lauf.js, ohne Parallel-Last): laufende Übungen 4× gedrosselt p95 17 ms, keine LT; erste Messung (12 Bilder > 50 ms) war durch parallel laufende Rundgänge verfälscht.
 - Knopf-Rundgang (rg1-4.jsonl): keine toten Knöpfe; NICHTS nur bei externen Quellen-Links (neuer Tab), tel:112, aktivem Reiter, „Gespeicherte Stimmen löschen“ (prüfen)
 Nächster Schritt: md-loeschen prüfen, hypnose Pause-Symbol + Meer-Störung, Version 0.2.4/v12, Prüfsummen, README
+- 03:10 hypnose.js: Pause-Knopf zeigt in der Pause „Weiter“ (Play-Symbol), Meer vom Gerät angehalten → „Angehalten“ + Weiter (vorher still weiter ohne Meer); weiter() nur aus Pause. meditation-seite.js: „Gespeicherte Stimmen löschen“ meldet „Gelöscht …“ (de/en/ar/it).
+- unterbrechung-test.js: 19/19 ok (Übung verdeckt→Pausiert→Weiter an Phasenanfang; Ton-Störung läuft weiter + Tipp holt Ton; Klang-Atem Störung→Weiter Zeit bleibt; Hypnose; Meditation).
+- VORSCHLAG (nicht gebaut, Bedienung): Meditation „Tippen irgendwo beendet die Übung“ → versehentlicher Tipp (z. B. beim Wegwischen einer Mitteilung) beendet alles; Vorschlag: Tippen hält an (Weiter/Beenden).
+Nächster Schritt: Version 0.2.4 / SCHALE v12, Prüfsummen, README, Gesamttest

@@ -1,9 +1,23 @@
 # Recherche „Serien der 80er“ – Fortschritt
 Ziel: arbeit/fanseiten/daten/achtziger.json (>=60 Serien, stand "Nov 2026")
-Teildateien: arbeit/fanseiten/daten/achtziger-teile/*.json (je Block ein Array von Serien)
+Teildateien: arbeit/fanseiten/daten/achtziger-teile/*.json (je Block ein Array von Serien) -> am Ende mit bau.py zusammenführen
+
+## Netz-Lage (wichtig)
+- curl: alles gesperrt (Proxy 403). WebFetch: nur de.wikipedia.org geht; justwatch, werstreamt.es, tvmovie gesperrt.
+- WebSearch geht (liefert Zusammenfassung, Datum oft unklar) -> Streaming-Angaben daraus, als "laut Suche Nov 2026" markieren.
+- quelle_verfuegbarkeit: JustWatch-DE-Suchlink https://www.justwatch.com/de/suche?q=<Titel>
+
+## Serienliste (Plan, ~72)
+A: Knight Rider, MacGyver, A-Team, Colt, Trio, Airwolf, Magnum, Miami Vice, Duke, Chips, Baywatch, Model&Schnüffler, Remington Steele, Hart aber herzlich, Mord ist ihr Hobby, Agentin mit Herz, 21 Jump Street, Engel auf Erden
+D: Dallas, Denver-Clan, Falcon Crest, Fackeln im Sturm, Dornenvögel, Fame, Schöne und das Biest
+K: ALF, Schrecklich nette Familie, Wer ist hier der Boss, Full House, Bill Cosby Show, Golden Girls, Familienbande, Unser lautes Heim, Wunderbare Jahre, Cheers, Grieche erobert Chicago, Roseanne, Parker Lewis(1990)
+SF: TNG, V, Galactica 1980, Unglaubliche Geschichten, Zurück in die Vergangenheit, Twin Peaks(1990)
+Z: He-Man, She-Ra, BraveStarr, Saber Rider, Transformers, Thundercats, Real Ghostbusters, DuckTales, Schlümpfe, Captain Future, Es war einmal der Mensch, Gummibärenbande, Chip&Chap, Turtles, Inspector Gadget, Fraggles, Alfred J. Kwak, Nils Holgersson, Garfield und seine Freunde
+DE: Pumuckl, Schwarzwaldklinik, Traumschiff, Lindenstraße, Kir Royal, Monaco Franze, Das Boot, Drombuschs, Ich heirate eine Familie, Liebling Kreuzberg, Ein Fall für zwei, Irgendwie und Sowieso, Löwenzahn, Erbe der Guldenburgs
 
 ## Stand
-- 29.11. Start: noch nichts recherchiert.
+- A-Team Wiki: ARD 12.03.1987 (Vorabend, 26 Folgen), RTL ab 1990 Rest; DVD Universal komplett 27 DVDs.
+- Knight Rider Suche: Joyn wirbt mit allen Staffeln; Kauf Amazon/Apple; widersprüchlich -> "laut Joyn-Seite".
 
 ## Nächster Schritt
-- WebSearch-Recherche Verfügbarkeit (Streaming DE), Block 1 Action-Serien.
+- Block A recherchieren (Wiki + Suche), Teil a.json schreiben.
