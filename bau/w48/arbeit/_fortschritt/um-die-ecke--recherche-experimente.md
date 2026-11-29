@@ -5,5 +5,6 @@ Ziel: arbeit/umdieecke/daten/experimente.json ; Bausteine in arbeit/umdieecke/ba
 - Wiki-Auszüge: bau-experimente.json/wiki
 - quellen.md mit Belegen (Elefant, Rotkohl, Böller, Reiniger, Akku, Thermit, Tauchsieder, Mentos, Zitrone, Knicklicht, Kerze, Lichtmalerei, Alaun)
 - WebSearch-Budget aufgebraucht -> Rest Wikipedia (curl) + aus_wissen
+- e1_schaum.py/.json fertig (ex01–ex05), Helfer h.py
 ## Nächster Schritt
 - Weitere Wiki-Auszüge (Trockeneis, Natriumhydroxid, Seifenblase gelesen?) dann Bausteine e1..e8 schreiben, dann bauen.py
