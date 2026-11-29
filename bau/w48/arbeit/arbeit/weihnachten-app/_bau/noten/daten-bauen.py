@@ -81,12 +81,13 @@ l = lies('daten/lieder.json'); l = l['lieder'] if isinstance(l, dict) else l
 ids += [x['id'] for x in l]
 orig_ids = {x['id'] for x in orig}
 SONDER = {'rudolph': 'original/rudolph-the-red-nosed-reindeer', 'suesser-die-glocken': 'frei/suesser-die-glocken-nie-klingen'}
+spielbar = {x['id'] for x in frei if x.get('datei')}
+def art(r): return 'o' if r.startswith('original/') else ('s' if r.split('/', 1)[1] in spielbar else 'f')
 verweis = {}
 for i in ids:
-    if i in SONDER: verweis[i] = SONDER[i]
-    elif i in frei_ids: verweis[i] = 'frei/' + i
-    elif i in orig_ids: verweis[i] = 'original/' + i
+    r = SONDER.get(i) or ('frei/' + i if i in frei_ids else ('original/' + i if i in orig_ids else None))
+    if r: verweis[i] = r + '|' + art(r)  # Route|Art: s = Notenblatt zum Spielen, f = nur freie Erstdrucke, o = Original (geschützt)
 with open(os.path.join(HIER, 'verweise.json'), 'w', encoding='utf-8') as f: json.dump(verweis, f, ensure_ascii=False, separators=(',', ':'))
 print('noten-frei.json', g1, 'Bytes,', len(frei), 'Lieder,', sum(1 for x in frei if x.get('datei')), 'mit eigener Datei')
 print('noten-original.json', g2, 'Bytes,', len(orig), 'Lieder')
-print('Verweise', len(verweis), 'nicht zugeordnet:', [x['id'] for x in orig if x['id'] not in verweis.values() and 'original/' + x['id'] not in verweis.values()])
+print('Verweise', len(verweis), 'nicht zugeordnet:', [x['id'] for x in orig if not any(v.startswith('original/' + x['id'] + '|') for v in verweis.values())])

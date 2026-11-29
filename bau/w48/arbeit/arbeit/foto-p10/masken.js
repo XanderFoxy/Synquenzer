@@ -142,7 +142,7 @@ function teilHintergrund(c) {
 /** 0.9.1: Personenkante zweimal am Bild ausrichten. Die Modell-Karte (256 px) ist sehr weich; nach einem Durchgang blieb ein Übergang von
  *  ±7 px (Führungsbild) – beim kräftigen Abdunkeln des Hintergrunds ein heller Saum um die Person. Der zweite Durchgang (kleinerer Radius)
  *  zieht die Kante an harte Bildkanten heran; weiche Haare bleiben weich, weil der Filter dort der Bildstruktur folgt. */
-function kanteZweifach(m, fuehrung) { const o = { haar: true, radius: 0.003, band: 0.008 }; return verfeinereKante(verfeinereKante(verfeinereKante(m, fuehrung, { haar: true }), fuehrung, o), fuehrung, o); }
+function kanteZweifach(m, fuehrung) { const o = { haar: true, band: 0.008 }; return verfeinereKante(verfeinereKante(verfeinereKante(m, fuehrung, { haar: true }), fuehrung, o), fuehrung, o); }
 
 // Gesichtspunkte (Face-Mesh-Nummern): Augen, Brauen, Lippen – gehören nicht zur Haut
 const AUGE_R = [33, 7, 163, 144, 145, 153, 154, 155, 133, 173, 157, 158, 159, 160, 161, 246], AUGE_L = [263, 249, 390, 373, 374, 380, 381, 382, 362, 398, 384, 385, 386, 387, 388, 466];
