@@ -37,3 +37,8 @@ Nächster Schritt: Rohtexte lesen, fehlende Artikel holen (Singles, Alben, Gold-
 - [x] b3_mitwirkungen.py -> teil-mitwirkungen.json (21)
 - [x] b4_konzerte.py -> teil-konzerte.json (33 Chronologie, 12 kommende Termine bis 20.08.2027)
 - Nächster Schritt: b5_bohlen.py + bau.py (Zusammenbau alphaville.json, python3-Prüfung)
+## Stand 7 – FERTIG (Bau)
+- [x] b5_bohlen.py -> teil-bohlen.json (nicht belegt; nur gemeinsame Bühnen mit Thomas Anders)
+- [x] bau.py -> alphaville.json (195 KB), python3-Prüfung OK, 55 Wikipedia-URLs alle HTTP 200
+- Neubau: cd recherche-alphaville && for f in b1_entstehung b2a_singles b2b_alben b2c_remixe_gold b3_mitwirkungen b4_konzerte b5_bohlen bau; do python3 -I werkzeug/$f.py; done
+- Rest: Bericht an Aufrufer

@@ -1,0 +1,37 @@
+{
+"land": "Katar", "iso2": "QA",
+"referenz": {
+ "name_des_gerichts": "Machboos mit Lamm (katarische Art)",
+ "schon_vorhanden": false,
+ "warum": "Machboos gilt als Nationalgericht Katars; bisher stand es nur bei Bahrain (mit Hähnchen), darum fehlte bei Katar das Referenzgericht. Ergänzt wird die katarische Fassung mit Lamm und der Golf-Gewürzmischung Bizar. Ehrlich zum Streit: Machboos ist ein gemeinsames Gericht aller Golfstaaten und eng mit der saudischen Kabsa verwandt; die Unterschiede liegen in Gewürzen und Fleisch, nicht im Prinzip.",
+ "quelle": ["Qatari cuisine – Wikipedia (englisch): Machbous als Nationalgericht|https://en.wikipedia.org/wiki/Qatari_cuisine", "Kabsa (Machboos) – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Kabsa"]
+},
+"korrekturen": [],
+"neue_gerichte": [
+ {
+  "name": "Machboos mit Lamm (katarische Art)",
+  "original": "Machbūs laḥam (مجبوس لحم)",
+  "kurz": "Zartes Lamm und duftender Reis, gegart in der würzigen Brühe mit Tomaten, getrockneter Limette und der Gewürzmischung Bizar – Katars Nationalgericht für Familie und Gäste. Auch Majboos geschrieben; in Saudi-Arabien heißt das verwandte Gericht Kabsa.",
+  "herkunft": "Machboos ist das typische Reis-Fleisch-Gericht der Golfküste und gilt in Katar als Nationalgericht. Reis und Gewürze kamen über den alten Seehandel mit Indien und Persien an den Golf; die Gewürzmischung Bizar mit Kreuzkümmel, Koriander, Kardamom, Zimt, Pfeffer, Kurkuma und getrocknetem Ingwer gibt dem katarischen Machboos seinen Charakter. Gekocht wird es meist mit Lamm oder Huhn, oft auch mit Fisch oder Garnelen. Das Fleisch gart zuerst mit Zwiebeln, Tomaten und Gewürzen, dann der Reis in derselben Brühe.",
+  "urrezept": "Lammfleisch wird mit Zwiebeln, Knoblauch, Tomaten, getrockneten Limetten und Bizar angebraten und in Wasser weich gekocht. In der Brühe gart danach der Basmatireis; das Fleisch wird oft kurz angeröstet und auf den Reis gesetzt, dazu gibt es Daqqus, eine Tomatensoße.",
+  "heute": "Häufig mit Fertig-Bizar aus dem Laden und im Schnellkochtopf; zum Servieren oft mit gerösteten Nüssen und Rosinen.",
+  "echt_tipps": ["Getrocknete Limetten (Loomi) anstechen und mitkochen – sie geben die typische säuerliche Note", "Bizar vor dem Ablöschen kurz im Fett anrösten", "Den Reis in genau so viel Brühe garen, dass er sie ganz aufnimmt", "Mit scharfer Tomatensoße (Daqqus) servieren"],
+  "beruehmte_versionen": [],
+  "zutaten": ["1.2|kg|Lammfleisch mit Knochen (Schulter oder Hals), in großen Stücken", "3|EL|Ghee oder Öl", "2|Stück|Zwiebeln, in Streifen", "4|Zehen|Knoblauch, gehackt", "1|Stück|Ingwer (3 cm), gerieben", "1|EL|Bizar (Golf-Gewürzmischung) oder Baharat", "1|TL|Kurkuma", "3|Stück|getrocknete Limetten (Loomi), angestochen", "1|Stück|Zimtstange", "4|Stück|Kardamomkapseln", "3|Stück|Tomaten, gewürfelt", "1|EL|Tomatenmark", "1.5|l|Wasser", "500|g|Basmatireis, eingeweicht", "1|Stück|grüne Chili", "1|Bund|Koriandergrün, gehackt", "3|TL|Salz"],
+  "portionen": 6,
+  "schritte": [
+   "Ghee im Topf erhitzen und Zwiebeln 10 Minuten goldbraun braten. Knoblauch, Ingwer, Bizar und Kurkuma 1 Minute mitrösten.",
+   "Fleisch zugeben und rundum anbraten. Tomaten, Tomatenmark, Limetten, Zimt, Kardamom und Salz zugeben und 5 Minuten schmoren.",
+   "Wasser zugießen, aufkochen, abschäumen und zugedeckt 90 Minuten köcheln, bis das Fleisch weich ist.",
+   "Fleisch herausnehmen. 750 ml Brühe im Topf lassen (Rest aufheben), aufkochen, Reis und Chili einrühren und zugedeckt bei kleinster Hitze 20 Minuten garen.",
+   "Fleisch auf einem Blech unter dem Grill 5 Minuten anrösten.",
+   "Reis auf eine große Platte geben, Fleisch daraufsetzen, mit Koriander bestreuen und mit Tomatensoße servieren."
+  ],
+  "zeit_min": 150, "schwierigkeit": "mittel",
+  "quellen": ["Qatari cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Qatari_cuisine", "Kabsa (Machboos) – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Kabsa"],
+  "weltberuehmt": false,
+  "weltberuehmt_grund": "Am Golf und in der arabischen Welt verbreitet, sonst kaum bekannt."
+ }
+],
+"weltberuehmt_vorhandene": []
+}

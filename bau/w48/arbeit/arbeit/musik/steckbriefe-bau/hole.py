@@ -9,8 +9,8 @@ def _pfad(lang, titel):
     d = os.path.join(HIER, 'roh', lang); os.makedirs(d, exist_ok=True)
     return os.path.join(d, h + '.json')
 
-def _get(url):
-    for v in range(8):
+def _get(url, versuche=8):
+    for v in range(versuche):
         dt = time.time() - _letzt[0]
         if dt < 0.35: time.sleep(0.35 - dt)
         _letzt[0] = time.time()
@@ -48,7 +48,7 @@ def suche(lang, q, n=5):
     p = _pfad(lang + '_suche', q)
     if os.path.exists(p): return json.load(open(p))
     url = f"https://{lang}.wikipedia.org/w/rest.php/v1/search/page?" + urllib.parse.urlencode({"q": q, "limit": n})
-    code, t = _get(url)
+    code, t = _get(url, versuche=3)
     try: r = [x['title'] for x in json.loads(t).get('pages', [])]
     except Exception: r = None
     if r is not None: json.dump(r, open(p, 'w'), ensure_ascii=False)

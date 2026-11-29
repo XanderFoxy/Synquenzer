@@ -17,3 +17,6 @@ Bau: /tmp/claude-0/-home-user-Deutsch-Mit-Xander/9f6e2ea9-5438-5564-bb39-64bc754
 - s3_fakten.py geschrieben (Infobox/Personendaten/Charteintrag DE/Singles-Listen/frühere Namen -> fakten.json), noch nicht gelaufen
 - s2_titel.py überarbeitet (Archiv-Links streng mit Hit-Titel, Namensvarianten locker, Suche nur bei Namensgleichheit), läuft neu -> titel.json
 - s4_baue.py geschrieben (Herkunft/aktiv_seit/art/stil/vorher/erster_hit_de aus de-Charttabelle + Nr.1-Liste 1954–79 + Archiv; Durchbruch-Satz; Video; Quellen) -> steckbriefe_roh.json; hand.json für Handkorrekturen
+- Fehler behoben: BKL-Erkennung traf {{Begriffsklärungshinweis}} (George Harrison u. a. fälschlich abgelehnt); Suche nur 3 Versuche (429). titel.json: Fehlende auf fertig=False, s2 läuft weiter
+- s3: frühere Namen nur aus Anführungszeichen/„unter dem Namen“; DE-Chartplätze aus en-Liedartikeln ({{single chart|West Germany|N}}) -> en_lied_de
+- s4: Solo-Herkunft = Geburtsort; Stil-Fallback aus de-Kurzbeschreibung; Aliasse aus Personendaten (Nachname, Vorname -> Vorname Nachname)

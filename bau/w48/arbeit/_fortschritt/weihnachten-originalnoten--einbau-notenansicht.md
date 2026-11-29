@@ -25,3 +25,5 @@ Start: 2026-11-29 05:54 UTC. Arbeitsordner: scratchpad/arbeit/weihnachten-app/
 - Nächster: Prüfbilder ansehen, Feinschliff, SW-Test kurz
 - [07:00] Feinschliff: Fassungs-Info kompakt (Details aufklappbar), Noten früher im Bild; interne Wörter („aus dieser Umgebung“, „aus dem Gedächtnis“) in fassungen-bauen.py nutzerfreundlich ersetzt; SW-Kurztest _bau/originalnoten/test-sw.js OK (wz-5, 25 Originaldateien + Fassungen + OSMD im Speicher).
 - Nächster: Schlussprüfung (test-blatt.js), Bericht
+- [07:10] Schlussprüfung: node --check app.js/bereiche.js/noten.js/sw.js ok, JSON ok, test-blatt.js OK in allen 3 Größen (0 Konsolenfehler, 0 Probleme). noten.js 84 KB (24 KB gzip), noten.css 15 KB, noten-fassungen.json 37 KB. Server :8951 beendet.
+- STAND: FERTIG. Nicht veröffentlicht (macht die Hauptsitzung).

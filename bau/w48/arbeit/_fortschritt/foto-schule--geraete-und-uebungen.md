@@ -4,7 +4,7 @@ Ziel: kamera-funktionen.json, aufgaben.json (30), ausruestung.json, mit python3 
 
 ## Stand
 - [x] Ordner angelegt, keine Vorarbeit vorhanden (Start 29.11.)
-- [ ] Quellen recherchieren (Apple Support iPhone-Handbuch, Android/Google, Samsung Pro-Modus)
+- [x] Quellen recherchiert -> daten/_recherche-notizen.md (support.apple.com per Fetch gesperrt, nur Suchtreffer)
 - [ ] kamera-funktionen.json
 - [ ] aufgaben.json
 - [ ] ausruestung.json

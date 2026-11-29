@@ -32,7 +32,7 @@ def infobox_links(wt, feld):
     return [x.split('|')[0].strip() for x in re.findall(r'\[\[([^\]]+)\]\]', m.group(1))]
 
 def ist_bkl(wt):
-    return bool(re.search(r'\{\{\s*(Begriffsklärung|disambiguation|dab|hndis|geodis|surname|given name)', wt or '', re.I)) or 'may refer to' in (wt or '')[:3000]
+    return bool(re.search(r'\{\{\s*(Begriffsklärung|disambiguation|dab|hndis|geodis|surname|given name)\s*(\||\}\})', wt or '', re.I)) or 'may refer to' in (wt or '')[:3000]
 
 MUSIK = re.compile(r'(?i)sänger|band|musik|gruppe|duo|interpret|komponist|orchester|singer|musician|group|rapper|songwriter|record|album|single')
 def prueft(lang, t, x, locker=False):
