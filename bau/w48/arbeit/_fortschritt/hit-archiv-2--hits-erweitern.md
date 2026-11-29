@@ -39,3 +39,8 @@ Start: 2026-11-29
 - hits-bau/test2.js (Prüflauf Entdecken) + smoke.js; Ergebnis test2-ergebnis.txt; Fotos hits-bau/fotos2/
 - 1. Runde: fast alles OK; Fehler: Mini-Baum-Link „Disco“ 43x44 (Mini-Chip-Mindestbreite), siehe grep FEHLER
 - Startdaten 117 KB roh / 31,3 KB gzip (vorher 90 KB / 25,6 KB)
+## Stand 7
+- test2.js: 0 Fehler in 428x926/926x428/760x1000 (inkl. offline); alter test.js: 0 Fehler
+- Quer/breit: Kalender zweispaltig ab 860 px (.kal-seite), flache Querlage kompakter
+- NEU hits-bau/pruefe2.py (Verweise, Marken, Partner-Kennungen, Auftraggeber-Name): 0 Fehler (US-Listennamen ohne Markennamen)
+- NÄCHSTER: letzter Testlauf, Bericht
