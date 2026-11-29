@@ -18,3 +18,5 @@ Vorbild: arbeit/musik/daten/nr1-wochen-1980-1999.json + arbeit/musik/nr1-wochen-
 - baue.py -> roh_ergebnis.json: 1405 Wochen, 428 neue Nr.1, 102 Rückkehrer, 6 Wochen ohne neue Ausgabe, 26 Jahres-Nr.1 (2000-2025) dreifach abgeglichen; 2026 Jahrescharts fehlen noch
 - abgleich_lieder.py -> lied_ids.json (429/429 Lieder der charts-2000er-2020er.json zugeordnet; nur 3 erklärbare Abweichungen)
 - Nächster Schritt: schreibe.py -> daten/nr1-wochen-2000-2026.json, pruefe.py
+- ERGEBNIS: arbeit/musik/daten/nr1-wochen-2000-2026.json (504 KB) via nr1-wochen-2000-bau/schreibe.py; pruefe.py ok + python3 -m json.tool ok: 1405 Wochen (2000-01-03..2026-11-27), 0 Lücken, 0 doppelt, 428 neue Nr.1, 102 Rückkehrer, 6 ohne neue Ausgabe, 2 mit Hinweis, 1329 mit offiziellecharts-Wochenlink, lied_id je Woche, 26 Jahres-Nr.1 (2026 null)
+- FERTIG, nur noch Bericht

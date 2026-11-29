@@ -55,6 +55,14 @@ for x in frei_roh:
     frei.append({k: v for k, v in e.items() if v not in (None, [], '')})
 frei_ids = {x['id'] for x in frei}
 
+# Tonart des Originals – nur wo die Rohdaten sie nennen (original_noten.was, Arrangements, offen); sonst bleibt das Feld leer
+TONART = {
+    'white-christmas': 'C-Dur (heutige Verlagsausgabe); Erstausgabe 1942 nicht geprüft',
+    'christmas-time-is-here': 'F-Dur (Klavier solo nach Guaraldi)',
+    'linus-and-lucy': 'As-Dur (offizielle Einzelausgabe); Händlerangaben uneinheitlich',
+    'winter-wonderland': 'Es-Dur (Notenblatt 1934), Bridge-Anfang in G-Dur',
+    'rockin-around-the-christmas-tree': 'C-Dur (laut Händler)',
+}
 orig = []
 for x in gesch_l:
     if x['id'] in frei_ids: continue  # z. B. Leise rieselt: steht schon in der freien Liste
@@ -67,7 +75,7 @@ for x in gesch_l:
         'original': {k: v for k, v in {'was': on.get('was'), 'verlag': oa.get('verlag'), 'titel': oa.get('titel'), 'nr': oa.get('bestellnummer'),
                      'url': (on.get('link') or {}).get('url'), 'art': (on.get('link') or {}).get('art')}.items() if v},
         'arr': [{'name': a['name'], 'stufe': a.get('fuer_wen'), 'url': (a.get('link') or {}).get('url'), 'art': (a.get('link') or {}).get('art')} for a in x.get('beruehmteste_arrangements', [])],
-        'stufe': x.get('schwierigkeit_original'), 'hinweis': x.get('hinweis'), 'quellen': x.get('quellen', []), 'offen': x.get('offen', [])
+        'stufe': x.get('schwierigkeit_original'), 'tonart': TONART.get(x['id']), 'hinweis': x.get('hinweis'), 'quellen': x.get('quellen', []), 'offen': x.get('offen', [])
     }
     orig.append({k: v for k, v in e.items() if v not in (None, [], '', {})})
 
