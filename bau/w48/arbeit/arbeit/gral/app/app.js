@@ -116,6 +116,7 @@
   ];
   const preisVon = (id) => PREISE.find((p) => p.id === id) || PREISE[0];
   let preisFilter = preisVon(txt(speicher.lies('gral.preis', 'alle'))).id;
+  let freiFilter = false;
   function passtPreis(preise, id) {
     const f = preisVon(id);
     if (f.id === 'alle') return true;
@@ -539,11 +540,36 @@
     return `<a class="kachel" href="${ab18 ? '#/ab18/b/' : '#/b/'}${b.id}">${symbol(b.symbol)}<span><span class="kachel-titel">${esc(b.titel)}</span>` +
       (b.unter ? `<span class="kachel-unter">${esc(b.unter)}</span>` : '') + `<span class="kachel-zahl">${b.anzahl} Kategorien</span></span></a>`;
   }
+  function essenzKachelHtml(b) {
+    const e = b.e;
+    const preis = e ? euro(e.pr) : '';
+    return `<a class="kachel ek" href="#/b/${b.id}"><span class="ek-kopf">${symbol(b.symbol)}<span class="ek-bereich">` +
+      `<span class="kachel-titel">${esc(b.anzeige)}</span><span class="kachel-unter">${b.ober ? esc(b.ober) + ' · ' : ''}${b.anzahl} Kategorien</span></span></span>` +
+      (e ? `<span class="ek-abzeichen"><span class="nr">Nr. 1</span>Beste Wahl</span><span class="ek-produkt">${esc(e.p)}</span>` +
+        (txt(e.w) ? `<span class="ek-warum">${esc(e.w)}</span>` : '') +
+        ((preis || txt(e.sp)) ? `<span class="ek-fuss">${preis ? `<span class="ek-preis">${esc(preis)}</span>` : ''}` +
+          (txt(e.sp) ? `<span class="ek-spar">Spar-Umweg: ${esc(e.sp)}</span>` : '') + '</span>' : '') :
+        `<span class="ek-warum">${b.anzahl} Kategorien mit Beste Wahl, Preis-Leistung und Geheimtipp</span>`) + '</a>';
+  }
+  function buchEssenzHtml() {
+    const l = INDEX.buecher;
+    if (!l.length) return '';
+    const items = l.map((x, i) => {
+      const meta = idOk(x.b) ? bereichMeta(x.b, false) : null;
+      const href = meta ? `#/b/${x.b}${idOk(x.k) ? '/' + x.k : ''}` : '';
+      const kopf = `<span class="rl-titel">${esc(x.t)}</span><span class="rl-unter">${esc([txt(x.a), ohneKlammer(x.j)].filter(Boolean).join(' · '))}</span>` +
+        (txt(x.w) ? `<span class="rl-warum">${esc(x.w)}</span>` : '');
+      return `<li><span class="rang">${zahlOk(x.r) ? x.r : i + 1}</span>` + (href ? `<a class="rl-link" href="${href}">${kopf}</a>` : `<span class="rl-link">${kopf}</span>`) +
+        (okUrl(x.u) ? `<a class="rl-frei" href="${esc(x.u)}" target="_blank" rel="noopener noreferrer">Kostenlos lesen${svg('extern')}</a>` : '') + '</li>';
+    }).join('');
+    return `<div class="buch-essenz"><div class="abschnitt-kopf klein"><h3>Bücher-Essenz: ${l.length} Werke für den Anfang</h3>` +
+      (INDEX.frei ? `<a href="#/kostenlos-lesen">Kostenlos lesen (${INDEX.freiN})</a>` : '') + `</div><ol class="rangliste">${items}</ol></div>`;
+  }
   const fehlerHtml = (t) => `<div class="fehler" role="alert"><p>${esc(t)}</p><button type="button" class="knopf" data-aktion="neu-laden">Noch einmal versuchen</button></div>`;
   const ladeHtml = () => `<div class="laden" role="status"><svg class="kelch gross" viewBox="0 0 64 64" aria-hidden="true"><use href="#s-kelch"/></svg><p>Lade …</p></div>`;
 
   // ---------- Ansichten ----------
-  function setzeTitel(t) { D.title = t ? t + ' – Heiliger Gral' : 'Heiliger Gral – das Beste in jeder Kategorie'; }
+  function setzeTitel(t) { D.title = t ? t + ' – Nur das Beste' : 'Nur das Beste – je Bereich die Beste Wahl'; }
   function navAktiv(name) {
     D.querySelectorAll('.kopf-nav a').forEach((a) => {
       if (a.getAttribute('href') === '#/' + name) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
@@ -557,8 +583,8 @@
     const fb = idOk(params.get('b')) && bereichMeta(params.get('b'), false) ? params.get('b') : '';
     const fp = preisVon(params.get('p') || 'alle').id;
     const lupe = svg('lupe');
-    let h = `<section class="held">${KELCH.replace('<svg', '<svg class="kelch"')}<h1>Heiliger Gral</h1>` +
-      `<p class="unterzeile">Das Beste in jeder Kategorie – mit Preis-Leistung und Geheimtipp, Quellen und ehrlichen Grenzen.</p>` +
+    let h = `<section class="held">${KELCH.replace('<svg', '<svg class="kelch"')}<h1>Nur das Beste</h1>` +
+      `<p class="unterzeile">Je Bereich die eine Beste Wahl – dazu Preis-Leistung, Geheimtipp, der günstigste Weg und ehrliche Quellen.</p>` +
       `<form class="suche" role="search" data-form="suche"><label class="vh" for="q">Was willst du kaufen?</label>` +
       `<span class="lupe">${lupe}</span><input id="q" type="search" placeholder="Was willst du kaufen?" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" value="${esc(q)}">` +
       `<button type="button" class="leeren" data-aktion="leeren" aria-label="Suche leeren"${q ? '' : ' hidden'}>${svg('kreuzchen')}</button></form>` +
@@ -566,8 +592,15 @@
       INDEX.bereiche.map((b) => `<option value="${b.id}"${b.id === fb ? ' selected' : ''}>${esc(b.kurz)}</option>`).join('') +
       `</select>${chipsHtml(fp, 'preis-suche')}</div><div id="treffer" aria-live="polite"></div></section>`;
     h += '<div id="start-rest">';
-    h += `<section class="abschnitt" aria-labelledby="h-bereiche"><div class="abschnitt-kopf"><h2 id="h-bereiche">Bereiche</h2><span class="treffer-preis">${INDEX.kategorien} Kategorien</span></div>` +
-      `<div class="kacheln">${INDEX.bereiche.map((b) => kachelHtml(b, false)).join('')}</div></section>`;
+    h += `<section class="abschnitt bestenliste" aria-labelledby="h-bereiche"><div class="abschnitt-kopf"><h2 id="h-bereiche">Die Besten je Bereich</h2>` +
+      `<span class="treffer-preis">${INDEX.bereiche.length} Bereiche · ${INDEX.kategorien} Kategorien</span></div>` +
+      '<p class="abschnitt-info">Je Bereich die eine Beste Wahl. Tippen öffnet Preis-Leistung, Geheimtipp und alle Kategorien.</p>' +
+      INDEX.gruppen.map((g) => {
+        const liste = g.ids.map((id) => bereichMeta(id, false)).filter(Boolean);
+        const buch = liste.some((b) => /^buecher-/.test(b.id));
+        return `<div class="gruppe"><h3 class="gruppe-titel">${esc(g.t)}</h3><div class="kacheln ek-raster">${liste.map(essenzKachelHtml).join('')}</div>` +
+          (buch ? buchEssenzHtml() : '') + '</div>';
+      }).join('') + '</section>';
     if (INDEX.vr) h += `<div class="abschnitt">${vrHtml(INDEX.vr, false)}</div>`;
     const merk = merkListe(false);
     if (merk.length) {
@@ -634,7 +667,7 @@
   function neuListeHtml(l) {
     return '<ul class="neu-liste">' + l.map((n) => {
       const b = bereichMeta(n.b, false);
-      return `<li><a href="#/b/${n.b}/${n.k}">${esc(n.n)}<span class="neu-unter">${b ? esc(b.kurz) + ' · ' : ''}Heiliger Gral: ${esc(txt(n.g))}</span></a>` +
+      return `<li><a href="#/b/${n.b}/${n.k}">${esc(n.n)}<span class="neu-unter">${b ? esc(b.kurz) + ' · ' : ''}Beste Wahl: ${esc(txt(n.g))}</span></a>` +
         (datum(n.d) ? `<time datetime="${esc(n.d)}">geprüft ${datum(n.d)}</time>` : '') + '</li>';
     }).join('') + '</ul>';
   }
@@ -657,9 +690,46 @@
       (l.length ? '<ul class="treffer-liste">' + l.map((m) => {
         const b = bereichMeta(m.b, false);
         return `<li style="display:flex;gap:8px;align-items:center"><a class="treffer" style="flex:1" href="#/b/${m.b}/${m.k}">${symbol(b ? b.symbol : 'kelch')}<span><span class="treffer-name">${esc(txt(m.n))}</span>` +
-          `<span class="treffer-unter">${esc(b ? b.kurz : txt(m.bn))}</span><span class="treffer-gral">Heiliger Gral: ${esc(txt(m.g))}</span></span></a>` +
+          `<span class="treffer-unter">${esc(b ? b.kurz : txt(m.bn))}</span><span class="treffer-gral">Beste Wahl: ${esc(txt(m.g))}</span></span></a>` +
           `<button type="button" class="treffer-weg" data-aktion="merk-weg" data-b="${m.b}" data-k="${m.k}" aria-label="Entfernen: ${esc(txt(m.n))}">${svg('kreuzchen', ' width="18" height="18"')}</button></li>`;
       }).join('') + '</ul>' : '<p class="leer">Noch leer. Tippe auf einer Karte auf den Stern, um sie hier zu sammeln.</p>');
+  }
+
+  async function zeigeFrei() {
+    setzeTitel('Kostenlos lesen');
+    navAktiv('');
+    const token = ++renderToken;
+    const kopf = `<a class="zurueck" href="#/">${svg('zurueck', ' width="18" height="18"')}Startseite</a>` +
+      `<header class="bereich-kopf">${symbol('buch')}<div><h1>Kostenlos lesen</h1><p>Gemeinfreie Werke – legal und kostenlos online.</p></div></header>`;
+    if (!INDEX.frei) { main.innerHTML = kopf + '<p class="leer">Diese Liste ist noch nicht da.</p>'; return; }
+    main.innerHTML = kopf + ladeHtml();
+    let d;
+    try {
+      d = obj(await holeJson(INDEX.frei)) || {};
+    } catch (e) {
+      if (token === renderToken) main.innerHTML = kopf + fehlerHtml('Die Liste konnte nicht geladen werden. Bist du offline?');
+      return;
+    }
+    if (token !== renderToken) return;
+    const l = arr(d.e).filter((x) => obj(x) && txt(x.t) && okUrl(x.u));
+    const nachBereich = new Map();
+    l.forEach((x) => {
+      const id = idOk(x.b) && bereichMeta(x.b, false) ? x.b : '';
+      if (!nachBereich.has(id)) nachBereich.set(id, []);
+      nachBereich.get(id).push(x);
+    });
+    const ungeprueft = l.some((x) => x.g !== 1);
+    let h = kopf + `<p class="abschnitt-info">${l.length} Werke, deren Text oder verlinkte Übersetzung gemeinfrei ist.` +
+      (ungeprueft ? ' Die Links stammen aus Suchergebnissen und Wikipedia und wurden nicht alle einzeln angetippt – falls einer nicht mehr geht, hilft die Suche der jeweiligen Bibliothek.' : '') + '</p>';
+    nachBereich.forEach((liste, id) => {
+      const meta = id ? bereichMeta(id, false) : null;
+      h += `<section class="abschnitt"><div class="abschnitt-kopf"><h2>${esc(meta ? meta.kurz : 'Weitere')}</h2><span class="treffer-preis">${liste.length}</span></div><ul class="frei-liste">` +
+        liste.map((x) => `<li><span class="frei-titel">${esc(x.t)}</span><span class="frei-unter">${esc([txt(x.a), txt(x.s)].filter(Boolean).join(' · '))}</span>` +
+          (txt(x.h) ? `<span class="frei-hinweis">${esc(x.h)}</span>` : '') +
+          `<span class="knoepfe"><a class="knopf gold" href="${esc(x.u)}" target="_blank" rel="noopener noreferrer">Kostenlos lesen${svg('extern')}</a>` +
+          (meta && idOk(x.k) ? `<a class="knopf" href="#/b/${id}/${x.k}">${esc(txt(x.kn) || 'Zur Kategorie')}</a>` : '') + '</span></li>').join('') + '</ul></section>';
+    });
+    main.innerHTML = h;
   }
 
   function zeigeVr() {
@@ -700,20 +770,29 @@
     renderBereich(b, ab18, katId);
   }
 
+  const istFrei = (l) => obj(l) && /kostenlos/i.test(txt(l.t));
+  function hatFrei(k) {
+    return arr(k.links).some(istFrei) || arr(k.plaketten).some((p) => obj(p) && arr(p.links).some(istFrei));
+  }
   function renderBereich(b, ab18, katId) {
-    const passt = (k) => passtPreis(arr(k.plaketten).slice(0, 3).map((p) => p && p.preis), preisFilter);
-    if (katId && b.kategorien.some((k) => k.id === katId && !passt(k))) preisFilter = 'alle';
+    const frei = freiFilter && b.frei;
+    const passt = (k) => passtPreis(arr(k.plaketten).slice(0, 3).map((p) => p && p.preis), preisFilter) && (!frei || hatFrei(k));
+    if (katId && b.kategorien.some((k) => k.id === katId && !passt(k))) { preisFilter = 'alle'; freiFilter = false; }
     const kats = b.kategorien.filter(passt);
     let h = `<a class="zurueck" href="${ab18 ? '#/ab18' : '#/'}">${svg('zurueck', ' width="18" height="18"')}${ab18 ? 'Ab-18-Bereich' : 'Alle Bereiche'}</a>` +
       `<header class="bereich-kopf">${symbol(b.symbol)}<div><h1>${esc(b.titel)}</h1>${b.unter ? `<p>${esc(b.unter)}</p>` : ''}` +
       `<p>${b.kategorien.length} Kategorien${b.stand ? ' · Stand ' + esc(b.stand) : ''}</p></div></header>`;
+    h += essenzHtml(b.essenz, b, ab18);
     h += extrasHtml(b);
     if (b.vr && INDEX && INDEX.vr && !ab18) h += `<div class="abschnitt" style="margin-top:12px">${vrHtml(INDEX.vr, false)}</div>`;
-    h += `<div class="bereich-werkzeug">${chipsHtml(preisFilter, 'preis-bereich')}</div>`;
+    h += `<h2 class="kat-titel">Alle Kategorien im Vergleich</h2>`;
+    h += `<div class="bereich-werkzeug">${chipsHtml(preisFilter, 'preis-bereich')}` +
+      (b.frei ? `<button type="button" class="chip frei-chip" data-aktion="frei-bereich" aria-pressed="${!!(freiFilter && b.frei)}">${svg('buch')}Kostenlos lesen</button>` +
+        (INDEX && INDEX.frei ? `<a class="chip-link" href="#/kostenlos-lesen">Alle ${INDEX.freiN} gemeinfreien Werke</a>` : '') : '') + '</div>';
     h += klapp('Alle Kategorien', kats.length, '<ul class="sprungliste">' + kats.map((k) =>
       `<li><a href="${ab18 ? '#/ab18/b/' : '#/b/'}${b.id}/${k.id}">${esc(k.name)}</a></li>`).join('') + '</ul>');
     h += `<div class="karten" data-b="${b.id}">` + (kats.length ? kats.map((k) => karteHtml(k, b, ab18, k.id === katId)).join('') :
-      '<p class="leer">In dieser Preisklasse gibt es hier nichts. Wähle „Alle Preise“.</p>') + '</div>';
+      `<p class="leer">${frei ? 'Mit diesem Filter gibt es hier nichts. Tippe noch einmal auf „Kostenlos lesen“.' : 'In dieser Preisklasse gibt es hier nichts. Wähle „Alle Preise“.'}</p>`) + '</div>';
     main.innerHTML = h;
     if (katId) zuKarte(katId, false);
   }
@@ -815,6 +894,11 @@
       const y = scrollY;
       renderBereich(aktBereich.daten, aktBereich.ab18, '');
       scrollTo(0, Math.min(y, D.documentElement.scrollHeight));
+    } else if (a === 'frei-bereich' && aktBereich) {
+      freiFilter = !freiFilter;
+      const y = scrollY;
+      renderBereich(aktBereich.daten, aktBereich.ab18, '');
+      scrollTo(0, Math.min(y, D.documentElement.scrollHeight));
     } else if (a === 'ab18-ja') {
       ab18Sitzung = true;
       speicher.schreib('gral.ab18', 1);
@@ -864,8 +948,9 @@
     if (teile[0] === 'neu') zeigeNeu();
     else if (teile[0] === 'merkliste') zeigeMerkliste();
     else if (teile[0] === 'vr-frage') zeigeVr();
+    else if (teile[0] === 'kostenlos-lesen') zeigeFrei();
     if (vorher) main.focus({ preventScroll: true });
-    if (teile[0] === 'neu' || teile[0] === 'merkliste' || teile[0] === 'vr-frage') { scrollTo(0, merkenScroll != null ? merkenScroll : 0); return; }
+    if (['neu', 'merkliste', 'vr-frage', 'kostenlos-lesen'].includes(teile[0])) { scrollTo(0, merkenScroll != null ? merkenScroll : 0); return; }
     scrollTo(0, 0);
     zeigeStart(params).then(() => { if (merkenScroll != null) scrollTo(0, merkenScroll); }, () => {});
   }
@@ -903,7 +988,7 @@
     const ruhe = window.requestIdleCallback || ((f) => setTimeout(f, 1));
     setTimeout(() => ruhe(async () => {
       if (!navigator.serviceWorker.controller) return;
-      const urls = [INDEX.suche].concat(INDEX.bereiche.map((b) => b.datei));
+      const urls = [INDEX.suche].concat(INDEX.bereiche.map((b) => b.datei), INDEX.frei ? [INDEX.frei] : []);
       for (const u of urls) {
         try { await fetch(u, { credentials: 'same-origin' }); } catch (e) { return; }
         await new Promise((r) => setTimeout(r, 250));

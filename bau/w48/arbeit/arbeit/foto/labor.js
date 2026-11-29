@@ -608,7 +608,8 @@ void main(){ vec4 p = E(); vec3 c = max(p.rgb, 0.0); float l = F(Lt);
   float dk = 0.002 + 0.08*span*(1.0 - 0.95*smoothstep(0.15, 0.45, span));
   float bD = clamp(l + st*wM*gD.x*dD, mn.x - dk, mn.y + dk) - l;
   // an harten Kanten (große örtliche Spanne) bleibt die Summe der Bänder im örtlichen Min/Max → kein heller/dunkler Saum
-  float hk = smoothstep(0.10, 0.28, span), bb = bS + bD, bk = clamp(l + bb, mn.x - 0.004, mn.y + 0.004) - l;
+  //    (dort auch leiser: an steilen Kanten kippen sonst Nachbarpixel – Tonwert-Umkehr)
+  float hk = smoothstep(0.08, 0.24, span), bb = (bS + bD)*(1.0 - 0.75*hk), bk = clamp(l + bb, mn.x - 0.004, mn.y + 0.004) - l;
   float e = eL + rr*mix(bb, bk, hk);
   // 4) sanfte S-Kurve (Tiefe, kein HDR-Look)
   float ec = clamp(e, 0.0, 1.0), sk = 2.0*ec*(1.0 - ec)*(ec - pv); if (sk < 0.0) sk *= smoothstep(0.02, 0.16, ec); e += kurve*st*sk*(1.0 - 0.5*Hs);
@@ -879,8 +880,8 @@ function randKunst(s, ks, probe) { const px = probe?.pxProQuelle ?? 1; return Ma
  */
 export const LF_STILE = Object.freeze({
   natuerlich: { titel: 'Natürlich', ev: [0.25, 0.45, 0.30], gD: [0.45, 0.55, 0.45], satt: 0.10, kurve: 0.06, fuell: 0.45, ziel: 1.35 },
-  plastisch: { titel: 'Plastisch', ev: [0.40, 0.75, 0.45], gD: [0.70, 0.90, 0.75], satt: 0.17, kurve: 0.12, fuell: 0.55, ziel: 1.6 },
-  dramatisch: { titel: 'Dramatisch', ev: [0.50, 1.10, 0.65], gD: [0.95, 1.25, 1.05], satt: 0.28, kurve: 0.22, fuell: 0.6, ziel: 1.9 },
+  plastisch: { titel: 'Plastisch', ev: [0.50, 0.85, 0.50], gD: [0.70, 0.90, 0.75], satt: 0.17, kurve: 0.12, fuell: 0.55, ziel: 1.6 },
+  dramatisch: { titel: 'Dramatisch', ev: [0.60, 1.20, 0.70], gD: [0.95, 1.25, 1.05], satt: 0.28, kurve: 0.22, fuell: 0.6, ziel: 1.9 },
 });
 const LF = (s) => ({ ...STANDARD.lichtform, ...(s.params || {}) });
 const RLF = [0.0035, 0.012, 0.04], RLF_J = 0.015;
@@ -1246,16 +1247,18 @@ export async function lichtformVorbereiten(app, opts = {}) {
   const andere = d.schritte.filter((s) => s.art !== ART.LICHTFORM || s.maske), mini = (schritte) => app.pipeline.rendereMini({ doc: { ...d, schritte }, vergleich: 'nachher' }, 512, { roh: true });
   const probe = (kal) => mini([...andere, lichtformSchritt({ ...basis, staerke: 100, kal })]);
   const vorher = await mini(andere), gew = motivGewicht(K, vorher.b, vorher.h), lc0 = oertlicherKontrast(vorher, gew, 16);
-  let lo = 0.3, hi = 5, kal = 1.6, best = { kal: 1, q: 0, abw: Infinity, bild: null };
+  let lo = 0.5, hi = 6, kal = 2.5, best = { kal: 1, q: 0, abw: Infinity, bild: null };
   for (let i = 0; i < 4; i++) {
     const bild = await probe(kal), q = oertlicherKontrast(bild, gew, 16) / Math.max(lc0, 1e-3), abw = Math.abs(q - stil.ziel);
     if (abw < best.abw) best = { kal, q, abw, bild };
     if (q < stil.ziel) lo = kal; else hi = kal; kal = 0.5 * (lo + hi);
   }
-  let pr = tonPruefung(vorher, best.bild);
-  for (let r = 0; r < 2 && (pr.clipNeu > 0.0005 || pr.farbton > 1.5); r++) { best.kal *= 0.8; best.bild = await probe(best.kal); pr = tonPruefung(vorher, best.bild); best.q = oertlicherKontrast(best.bild, gew, 16) / Math.max(lc0, 1e-3); }
+  // Prüfung wie die harte Grenze (grenze.js): kein neues Clipping, Farbton ruhig, keine Tonwert-Umkehr (≤ 2,5 ‰ mit Luft zur Grenze 3 ‰)
+  const G = await import('./grenze.js'), umk = (b) => G.tonPruefung(vorher, b, { nurClip: true }).werte.umkehr;
+  let pr = tonPruefung(vorher, best.bild), u = umk(best.bild);
+  for (let r = 0; r < 3 && (pr.clipNeu > 0.0005 || pr.farbton > 1.5 || u > 2.5); r++) { best.kal *= 0.75; best.bild = await probe(best.kal); pr = tonPruefung(vorher, best.bild); u = umk(best.bild); best.q = oertlicherKontrast(best.bild, gew, 16) / Math.max(lc0, 1e-3); }
   return { ...basis, kal: Math.round(best.kal * 1000) / 1000,
-    pruefung: { kontrastFaktor: +best.q.toFixed(3), ziel: stil.ziel, clipNeuProzent: +(pr.clipNeu * 100).toFixed(3), farbtonGrad: +pr.farbton.toFixed(2), ms: Math.round(performance.now() - t0) } };
+    pruefung: { kontrastFaktor: +best.q.toFixed(3), ziel: stil.ziel, clipNeuProzent: +(pr.clipNeu * 100).toFixed(3), farbtonGrad: +pr.farbton.toFixed(2), umkehrPromille: u, ms: Math.round(performance.now() - t0) } };
 }
 /** Punkt mit den meisten feinen Details im Motiv (Quelle normiert): Auge des größten Gesichts, sonst Mitte der Motiv-Karte. */
 export function detailPunkt(app) {

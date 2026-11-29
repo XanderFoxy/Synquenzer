@@ -1,4 +1,4 @@
-/* Heiliger Gral – Service Worker: App-Schale vorab, Bereichsdaten beim ersten Öffnen (danach offline). */
+/* Nur das Beste – Service Worker: App-Schale vorab, Bereichsdaten beim ersten Öffnen (danach offline). */
 'use strict';
 const VERSION = '20261129-7d6dab83';
 const CACHE = 'gral-' + VERSION;

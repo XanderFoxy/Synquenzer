@@ -1,3 +1,7 @@
 # Fortschritt: bohlen-alphaville / fanseiten-pruefen
-Start 2026-11-29. Noch nichts erledigt.
-Nächster Schritt: Struktur der Recherche-JSONs + Bau ansehen.
+Start 2026-11-29. Prüfordner: F/pruefung/fanseiten-pruefen/ (F = scratchpad/arbeit/fanseiten)
+## Erledigt
+- (1) Stichprobe 40 gezogen: F/pruefung/fanseiten-pruefen/stichprobe.py -> stichprobe.json (14 Bohlen-Disko, 16 Bohlen-Prod, 10 Alphaville)
+- Netz: curl Wikipedia 429 (Rate-Limit), discogs/offiziellecharts per curl vom Proxy gesperrt -> WebFetch/WebSearch + roh-Cache (recherche-*/roh/*.wiki) nutzen
+## Nächster Schritt
+- Stichproben gegen roh-Wikitext + WebFetch (Discogs/offiziellecharts) prüfen, Ergebnisse in F/pruefung/fanseiten-pruefen/befunde.md

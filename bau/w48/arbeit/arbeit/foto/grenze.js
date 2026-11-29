@@ -126,6 +126,7 @@ export function zwischenSchritte(alt, neu, t) {
 /** Arten, deren Änderung die Grenze prüft ('voll'), nur auf Clipping/Umkehr ('clip') oder gar nicht (null). */
 export function pruefArt(s) {
   if (!s) return null;
+  if (s.art === 'lichtform') return 'voll';
   if (s.art === 'kunst') return (s.params?.stil === 'lowkey' || s.params?.stil === 'highkey') ? 'clip' : 'voll';
   if (['regler', 'lokal', 'bereich', 'plastik', 'auto-ton', 'kurve'].includes(s.art)) return 'voll';
   if (['mehrband', 'schaerfe'].includes(s.art)) return 'clip';
