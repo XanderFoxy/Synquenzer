@@ -7,26 +7,81 @@
     "status": "dauerhaft",
     "was_es_ausmacht": "Ein getoasteter, gebutterter Toasting-Muffin, darin ein rundes, im Ring gedämpftes Spiegelei mit festem Eigelb, knuspriger Bacon und eine Scheibe Schmelzkäse. Warm, salzig, buttrig und handlich. Das runde, hohe Ei ist das Markenzeichen.",
     "offizielle_zutaten_hinweise": [
-      {"fakt": "Laut Produktseite: knuspriger Bacon (100 % Schweinefleisch aus Deutschland), Ei und Käse.", "quelle": "https://www.mcdonalds.com/de/de-de/product/mcmuffin-bacon-egg-1528.html"},
-      {"fakt": "Die Eier für das Frühstück kommen zu 100 % aus Freilandhaltung in Deutschland.", "quelle": "https://www.mcdonalds.com/de/de-de/unsere-verantwortung/qualitaet-lieferkette/zutaten.html"},
-      {"fakt": "Österreichische Liste: Muffin (geröstet), Bacon, Ei, Cheddar-Schmelzkäse.", "quelle": "https://www.mcdonalds.at/wp-content/uploads/2025/06/standardprodukte-ab-06-2025.pdf"},
-      {"fakt": "Frühstück gibt es seit April 2024 bundesweit einheitlich von 7:00 bis 10:30 Uhr. Den Muffin gibt es mit Bacon, Wurst-Patty, Hähnchen oder vegetarisch mit Ei und Käse.", "quelle": "https://www.mcdonalds.com/de/de-de/GermanyNewsroom/article/fruestueck-ist-fertig.html"},
-      {"fakt": "Im Restaurant wird das Ei nicht gebraten, sondern im Ring auf der Platte mit Wasser und Deckel gedämpft, das Eigelb wird angestochen (laut Bericht).", "quelle": "https://www.mashed.com/2298405/how-mcdonalds-mcmuffin-eggs-are-actually-prepared/"}
+      {
+        "fakt": "Laut Produktseite: knuspriger Bacon (100 % Schweinefleisch aus Deutschland), Ei und Käse.",
+        "quelle": "https://www.mcdonalds.com/de/de-de/product/mcmuffin-bacon-egg-1528.html"
+      },
+      {
+        "fakt": "Die Eier für das Frühstück kommen zu 100 % aus Freilandhaltung in Deutschland.",
+        "quelle": "https://www.mcdonalds.com/de/de-de/unsere-verantwortung/qualitaet-lieferkette/zutaten.html"
+      },
+      {
+        "fakt": "Österreichische Liste: Muffin (geröstet), Bacon, Ei, Cheddar-Schmelzkäse.",
+        "quelle": "https://www.mcdonalds.at/wp-content/uploads/2025/06/standardprodukte-ab-06-2025.pdf"
+      },
+      {
+        "fakt": "Frühstück gibt es seit April 2024 bundesweit einheitlich von 7:00 bis 10:30 Uhr. Den Muffin gibt es mit Bacon, Wurst-Patty, Hähnchen oder vegetarisch mit Ei und Käse.",
+        "quelle": "https://www.mcdonalds.com/de/de-de/GermanyNewsroom/article/fruestueck-ist-fertig.html"
+      },
+      {
+        "fakt": "Im Restaurant wird das Ei nicht gebraten, sondern im Ring auf der Platte mit Wasser und Deckel gedämpft, das Eigelb wird angestochen (laut Bericht).",
+        "quelle": "https://www.mashed.com/2298405/how-mcdonalds-mcmuffin-eggs-are-actually-prepared/"
+      }
     ],
     "rezept": {
       "portionen": 2,
       "zutaten": [
-        {"name": "Toasting-Muffins (English Muffins)", "menge": 120, "einheit": "g", "stueck": 2},
-        {"name": "Eier (Größe M), Freiland", "menge": 110, "einheit": "g", "stueck": 2},
-        {"name": "Frühstücksspeck (Bacon) in Scheiben", "menge": 40, "einheit": "g", "hinweis": "4 Scheiben"},
-        {"name": "Schmelzkäse-Scheiben, Cheddar-Art", "menge": 35, "einheit": "g", "stueck": 2},
-        {"name": "Butter", "menge": 10, "einheit": "g"},
-        {"name": "Wasser zum Dämpfen", "menge": 30, "einheit": "ml"},
-        {"name": "Salz", "menge": 0.3, "einheit": "g"},
-        {"name": "Pfeffer", "menge": 0.1, "einheit": "g"}
+        {
+          "name": "Toasting-Muffins (English Muffins)",
+          "menge": 120,
+          "einheit": "g",
+          "stueck": 2
+        },
+        {
+          "name": "Eier (Größe M), Freiland",
+          "menge": 110,
+          "einheit": "g",
+          "stueck": 2
+        },
+        {
+          "name": "Frühstücksspeck (Bacon) in Scheiben",
+          "menge": 40,
+          "einheit": "g",
+          "hinweis": "4 Scheiben"
+        },
+        {
+          "name": "Schmelzkäse-Scheiben, Cheddar-Art",
+          "menge": 35,
+          "einheit": "g",
+          "stueck": 2
+        },
+        {
+          "name": "Butter",
+          "menge": 10,
+          "einheit": "g"
+        },
+        {
+          "name": "Wasser zum Dämpfen",
+          "menge": 30,
+          "einheit": "ml"
+        },
+        {
+          "name": "Salz",
+          "menge": 0.3,
+          "einheit": "g"
+        },
+        {
+          "name": "Pfeffer",
+          "menge": 0.1,
+          "einheit": "g"
+        }
       ],
       "varianten": [
-        {"name": "Vegetarisch mit Ei und Käse", "ersetzt": "Bacon", "zutaten": []}
+        {
+          "name": "Vegetarisch mit Ei und Käse",
+          "ersetzt": "Bacon",
+          "zutaten": []
+        }
       ],
       "schritte": [
         "Muffins mit einer Gabel rundum aufbrechen (nicht schneiden, so werden sie knuspriger) und toasten. Die Innenseiten mit der Hälfte der Butter bestreichen.",
@@ -38,22 +93,70 @@
       ],
       "zeit_min": 15,
       "kosten_ca_eur": 2.4,
-      "geraete": ["Beschichtete Pfanne mit Deckel", "2 Metall-Eierringe oder Ringe von Einmachgläsern", "Toaster"]
+      "geraete": [
+        "Beschichtete Pfanne mit Deckel",
+        "2 Metall-Eierringe oder Ringe von Einmachgläsern",
+        "Toaster"
+      ]
     },
     "geheimtipps": [
-      {"tipp": "Wasser in die Pfanne und Deckel drauf: Das Ei wird gedämpft statt gebraten und bleibt hoch, weich und ohne braunen Rand.", "konsens": "hoch", "gegenstimmen": ""},
-      {"tipp": "Schwere Metallringe nehmen. Leichte Silikonringe schwimmen auf und das Eiweiß läuft darunter heraus. Ringe von Einmachgläsern gehen gut.", "konsens": "hoch", "gegenstimmen": ""},
-      {"tipp": "Eigelb anstechen, dann gart es gleichmäßig durch wie im Original.", "konsens": "mittel", "gegenstimmen": "Wer flüssiges Eigelb mag, lässt es ganz. Das ist dann bewusst anders als das Original."},
-      {"tipp": "Muffin aufbrechen statt schneiden: Die raue Fläche wird beim Toasten knuspriger und hält die Butter.", "konsens": "mittel", "gegenstimmen": ""}
+      {
+        "tipp": "Wasser in die Pfanne und Deckel drauf: Das Ei wird gedämpft statt gebraten und bleibt hoch, weich und ohne braunen Rand.",
+        "konsens": "hoch",
+        "gegenstimmen": ""
+      },
+      {
+        "tipp": "Schwere Metallringe nehmen. Leichte Silikonringe schwimmen auf und das Eiweiß läuft darunter heraus. Ringe von Einmachgläsern gehen gut.",
+        "konsens": "hoch",
+        "gegenstimmen": ""
+      },
+      {
+        "tipp": "Eigelb anstechen, dann gart es gleichmäßig durch wie im Original.",
+        "konsens": "mittel",
+        "gegenstimmen": "Wer flüssiges Eigelb mag, lässt es ganz. Das ist dann bewusst anders als das Original."
+      },
+      {
+        "tipp": "Muffin aufbrechen statt schneiden: Die raue Fläche wird beim Toasten knuspriger und hält die Butter.",
+        "konsens": "mittel",
+        "gegenstimmen": ""
+      }
     ],
     "quellen": [
-      {"titel": "Produktseite (Kette, DE)", "url": "https://www.mcdonalds.com/de/de-de/product/mcmuffin-bacon-egg-1528.html", "art": "offiziell"},
-      {"titel": "Unsere Zutaten (Kette, DE)", "url": "https://www.mcdonalds.com/de/de-de/unsere-verantwortung/qualitaet-lieferkette/zutaten.html", "art": "offiziell"},
-      {"titel": "Frühstück ist fertig (Pressemitteilung 04/2024)", "url": "https://www.mcdonalds.com/de/de-de/GermanyNewsroom/article/fruestueck-ist-fertig.html", "art": "offiziell"},
-      {"titel": "Standardprodukte Österreich 06/2025 (PDF)", "url": "https://www.mcdonalds.at/wp-content/uploads/2025/06/standardprodukte-ab-06-2025.pdf", "art": "offiziell"},
-      {"titel": "Wie die Eier zubereitet werden (Mashed)", "url": "https://www.mashed.com/2298405/how-mcdonalds-mcmuffin-eggs-are-actually-prepared/", "art": "presse"},
-      {"titel": "Einmachglas-Ring als Eierring (Mashed)", "url": "https://www.mashed.com/1492544/mason-jar-ring-perfect-copycat-mcdonalds-sausage-mcmuffin-with-egg/", "art": "blog"},
-      {"titel": "Nachbau (Taste of Home)", "url": "https://www.tasteofhome.com/article/how-to-make-a-copycat-mcdonalds-egg-mcmuffin", "art": "blog"}
+      {
+        "titel": "Produktseite (Kette, DE)",
+        "url": "https://www.mcdonalds.com/de/de-de/product/mcmuffin-bacon-egg-1528.html",
+        "art": "offiziell"
+      },
+      {
+        "titel": "Unsere Zutaten (Kette, DE)",
+        "url": "https://www.mcdonalds.com/de/de-de/unsere-verantwortung/qualitaet-lieferkette/zutaten.html",
+        "art": "offiziell"
+      },
+      {
+        "titel": "Frühstück ist fertig (Pressemitteilung 04/2024)",
+        "url": "https://www.mcdonalds.com/de/de-de/GermanyNewsroom/article/fruestueck-ist-fertig.html",
+        "art": "offiziell"
+      },
+      {
+        "titel": "Standardprodukte Österreich 06/2025 (PDF)",
+        "url": "https://www.mcdonalds.at/wp-content/uploads/2025/06/standardprodukte-ab-06-2025.pdf",
+        "art": "offiziell"
+      },
+      {
+        "titel": "Wie die Eier zubereitet werden (Mashed)",
+        "url": "https://www.mashed.com/2298405/how-mcdonalds-mcmuffin-eggs-are-actually-prepared/",
+        "art": "presse"
+      },
+      {
+        "titel": "Einmachglas-Ring als Eierring (Mashed)",
+        "url": "https://www.mashed.com/1492544/mason-jar-ring-perfect-copycat-mcdonalds-sausage-mcmuffin-with-egg/",
+        "art": "blog"
+      },
+      {
+        "titel": "Nachbau (Taste of Home)",
+        "url": "https://www.tasteofhome.com/article/how-to-make-a-copycat-mcdonalds-egg-mcmuffin",
+        "art": "blog"
+      }
     ],
     "sicherheit": "geprüft",
     "sicherheit_hinweis": "Bestandteile und Herkunft sind für Deutschland belegt, die Dampf-Methode laut Bericht. Die Schichtfolge ist eine eigene Annäherung."
@@ -66,24 +169,88 @@
     "status": "dauerhaft",
     "was_es_ausmacht": "Wie der Bacon-Muffin, aber mit einem dünnen, würzigen Patty aus Schweinehack. Das Patty schmeckt nach Pfeffer und leicht nach Salbei, das Ei ist rund und gedämpft, der Käse geschmolzen. Er ist herzhafter und saftiger als die Bacon-Version.",
     "offizielle_zutaten_hinweise": [
-      {"fakt": "Deutsche Produktseite vorhanden. In der Frühstücks-Pressemitteilung als 'herzhaftes Sausage-Patty' genannt.", "quelle": "https://www.mcdonalds.com/de/de-de/product/mcmuffin-sausage-egg.html"},
-      {"fakt": "Die Eier für das Frühstück kommen zu 100 % aus Freilandhaltung in Deutschland.", "quelle": "https://www.mcdonalds.com/de/de-de/unsere-verantwortung/qualitaet-lieferkette/zutaten.html"}
+      {
+        "fakt": "Deutsche Produktseite vorhanden. In der Frühstücks-Pressemitteilung als 'herzhaftes Sausage-Patty' genannt.",
+        "quelle": "https://www.mcdonalds.com/de/de-de/product/mcmuffin-sausage-egg.html"
+      },
+      {
+        "fakt": "Die Eier für das Frühstück kommen zu 100 % aus Freilandhaltung in Deutschland.",
+        "quelle": "https://www.mcdonalds.com/de/de-de/unsere-verantwortung/qualitaet-lieferkette/zutaten.html"
+      }
     ],
     "rezept": {
       "portionen": 2,
       "zutaten": [
-        {"name": "Schweinehackfleisch (nicht gewürzt)", "menge": 140, "einheit": "g", "hinweis": "2 × 70 g"},
-        {"name": "Salz", "menge": 1.8, "einheit": "g", "hinweis": "Patty"},
-        {"name": "Schwarzer Pfeffer, fein", "menge": 0.4, "einheit": "g", "hinweis": "Patty"},
-        {"name": "Getrockneter Salbei, gerebelt", "menge": 0.4, "einheit": "g", "hinweis": "Patty"},
-        {"name": "Getrockneter Majoran", "menge": 0.2, "einheit": "g", "hinweis": "Patty"},
-        {"name": "Zucker", "menge": 0.5, "einheit": "g", "hinweis": "Patty"},
-        {"name": "Muskatnuss, gerieben", "menge": 0.05, "einheit": "g", "hinweis": "Patty, eine Prise"},
-        {"name": "Toasting-Muffins (English Muffins)", "menge": 120, "einheit": "g", "stueck": 2},
-        {"name": "Eier (Größe M), Freiland", "menge": 110, "einheit": "g", "stueck": 2},
-        {"name": "Schmelzkäse-Scheiben, Cheddar-Art", "menge": 35, "einheit": "g", "stueck": 2},
-        {"name": "Butter", "menge": 10, "einheit": "g"},
-        {"name": "Wasser zum Dämpfen", "menge": 30, "einheit": "ml"}
+        {
+          "name": "Schweinehackfleisch (nicht gewürzt)",
+          "menge": 140,
+          "einheit": "g",
+          "hinweis": "2 × 70 g"
+        },
+        {
+          "name": "Salz",
+          "menge": 1.8,
+          "einheit": "g",
+          "hinweis": "Patty"
+        },
+        {
+          "name": "Schwarzer Pfeffer, fein",
+          "menge": 0.4,
+          "einheit": "g",
+          "hinweis": "Patty"
+        },
+        {
+          "name": "Getrockneter Salbei, gerebelt",
+          "menge": 0.4,
+          "einheit": "g",
+          "hinweis": "Patty"
+        },
+        {
+          "name": "Getrockneter Majoran",
+          "menge": 0.2,
+          "einheit": "g",
+          "hinweis": "Patty"
+        },
+        {
+          "name": "Zucker",
+          "menge": 0.5,
+          "einheit": "g",
+          "hinweis": "Patty"
+        },
+        {
+          "name": "Muskatnuss, gerieben",
+          "menge": 0.05,
+          "einheit": "g",
+          "hinweis": "Patty, eine Prise"
+        },
+        {
+          "name": "Toasting-Muffins (English Muffins)",
+          "menge": 120,
+          "einheit": "g",
+          "stueck": 2
+        },
+        {
+          "name": "Eier (Größe M), Freiland",
+          "menge": 110,
+          "einheit": "g",
+          "stueck": 2
+        },
+        {
+          "name": "Schmelzkäse-Scheiben, Cheddar-Art",
+          "menge": 35,
+          "einheit": "g",
+          "stueck": 2
+        },
+        {
+          "name": "Butter",
+          "menge": 10,
+          "einheit": "g"
+        },
+        {
+          "name": "Wasser zum Dämpfen",
+          "menge": 30,
+          "einheit": "ml"
+        }
       ],
       "schritte": [
         "Hack mit Salz und Gewürzen kurz verkneten, zwei Kugeln zu 70 g formen und zwischen Backpapier auf 10 cm flach drücken.",
@@ -94,18 +261,51 @@
       ],
       "zeit_min": 20,
       "kosten_ca_eur": 3.0,
-      "geraete": ["Pfanne mit Deckel", "2 Metall-Eierringe", "Toaster", "Backpapier"]
+      "geraete": [
+        "Pfanne mit Deckel",
+        "2 Metall-Eierringe",
+        "Toaster",
+        "Backpapier"
+      ]
     },
     "geheimtipps": [
-      {"tipp": "Den Käse direkt auf das heiße Patty legen, dann schmilzt er sofort.", "konsens": "mittel", "gegenstimmen": ""},
-      {"tipp": "Das Patty dünn und breiter als den Muffin drücken, weil es schrumpft.", "konsens": "hoch", "gegenstimmen": ""},
-      {"tipp": "Salbei ist das typische Gewürz in amerikanischen Frühstückswürsten. Sparsam dosieren, sonst schmeckt es nach Kräuterwurst.", "konsens": "mittel", "gegenstimmen": "Manche Nachbauten lassen Salbei ganz weg und nehmen nur Salz und viel Pfeffer."}
+      {
+        "tipp": "Den Käse direkt auf das heiße Patty legen, dann schmilzt er sofort.",
+        "konsens": "mittel",
+        "gegenstimmen": ""
+      },
+      {
+        "tipp": "Das Patty dünn und breiter als den Muffin drücken, weil es schrumpft.",
+        "konsens": "hoch",
+        "gegenstimmen": ""
+      },
+      {
+        "tipp": "Salbei ist das typische Gewürz in amerikanischen Frühstückswürsten. Sparsam dosieren, sonst schmeckt es nach Kräuterwurst.",
+        "konsens": "mittel",
+        "gegenstimmen": "Manche Nachbauten lassen Salbei ganz weg und nehmen nur Salz und viel Pfeffer."
+      }
     ],
     "quellen": [
-      {"titel": "Produktseite (Kette, DE)", "url": "https://www.mcdonalds.com/de/de-de/product/mcmuffin-sausage-egg.html", "art": "offiziell"},
-      {"titel": "Unsere Zutaten (Kette, DE)", "url": "https://www.mcdonalds.com/de/de-de/unsere-verantwortung/qualitaet-lieferkette/zutaten.html", "art": "offiziell"},
-      {"titel": "Einmachglas-Ring als Eierring (Mashed)", "url": "https://www.mashed.com/1492544/mason-jar-ring-perfect-copycat-mcdonalds-sausage-mcmuffin-with-egg/", "art": "blog"},
-      {"titel": "Nachbau (copykat)", "url": "https://copykat.com/mcdonalds-egg-mcmuffin", "art": "blog"}
+      {
+        "titel": "Produktseite (Kette, DE)",
+        "url": "https://www.mcdonalds.com/de/de-de/product/mcmuffin-sausage-egg.html",
+        "art": "offiziell"
+      },
+      {
+        "titel": "Unsere Zutaten (Kette, DE)",
+        "url": "https://www.mcdonalds.com/de/de-de/unsere-verantwortung/qualitaet-lieferkette/zutaten.html",
+        "art": "offiziell"
+      },
+      {
+        "titel": "Einmachglas-Ring als Eierring (Mashed)",
+        "url": "https://www.mashed.com/1492544/mason-jar-ring-perfect-copycat-mcdonalds-sausage-mcmuffin-with-egg/",
+        "art": "blog"
+      },
+      {
+        "titel": "Nachbau (copykat)",
+        "url": "https://copykat.com/mcdonalds-egg-mcmuffin",
+        "art": "blog"
+      }
     ],
     "sicherheit": "aus_wissen",
     "sicherheit_hinweis": "Dass es das Produkt in Deutschland gibt, ist belegt. Die Würzung des Patties und die Schichtfolge sind eigene Annäherungen."
@@ -118,24 +318,76 @@
     "status": "dauerhaft",
     "was_es_ausmacht": "Kleine, dicke, sehr fluffige Pfannkuchen mit glatter, gleichmäßig hellbrauner Oberfläche. Sie sind leicht süß und schmecken nach Vanille. Es gibt sie zu sechst oder zu zwölft.",
     "offizielle_zutaten_hinweise": [
-      {"fakt": "Im Frühstück als 6 oder 12 Mini Pancakes erhältlich.", "quelle": "https://www.mcdonalds.com/de/de-de/kampagnen/fruehstueck.html"},
-      {"fakt": "Frühstück gibt es seit April 2024 bundesweit von 7:00 bis 10:30 Uhr.", "quelle": "https://www.mcdonalds.com/de/de-de/GermanyNewsroom/article/fruestueck-ist-fertig.html"}
+      {
+        "fakt": "Im Frühstück als 6 oder 12 Mini Pancakes erhältlich.",
+        "quelle": "https://www.mcdonalds.com/de/de-de/kampagnen/fruehstueck.html"
+      },
+      {
+        "fakt": "Frühstück gibt es seit April 2024 bundesweit von 7:00 bis 10:30 Uhr.",
+        "quelle": "https://www.mcdonalds.com/de/de-de/GermanyNewsroom/article/fruestueck-ist-fertig.html"
+      }
     ],
     "rezept": {
       "portionen": 4,
       "portionen_hinweis": "ergibt ca. 24 Stück à 6 cm",
       "zutaten": [
-        {"name": "Weizenmehl Type 405", "menge": 125, "einheit": "g"},
-        {"name": "Zucker", "menge": 20, "einheit": "g"},
-        {"name": "Backpulver", "menge": 6, "einheit": "g"},
-        {"name": "Natron", "menge": 1, "einheit": "g"},
-        {"name": "Salz", "menge": 1, "einheit": "g"},
-        {"name": "Ei (Größe M)", "menge": 55, "einheit": "g", "stueck": 1},
-        {"name": "Buttermilch", "menge": 180, "einheit": "ml", "hinweis": "oder Milch mit 1 TL Zitronensaft"},
-        {"name": "Butter, geschmolzen", "menge": 20, "einheit": "g"},
-        {"name": "Vanilleextrakt", "menge": 2, "einheit": "ml"},
-        {"name": "Öl zum Auswischen der Pfanne", "menge": 3, "einheit": "ml"},
-        {"name": "Sirup zum Servieren (nach Wunsch)", "menge": 40, "einheit": "ml"}
+        {
+          "name": "Weizenmehl Type 405",
+          "menge": 125,
+          "einheit": "g"
+        },
+        {
+          "name": "Zucker",
+          "menge": 20,
+          "einheit": "g"
+        },
+        {
+          "name": "Backpulver",
+          "menge": 6,
+          "einheit": "g"
+        },
+        {
+          "name": "Natron",
+          "menge": 1,
+          "einheit": "g"
+        },
+        {
+          "name": "Salz",
+          "menge": 1,
+          "einheit": "g"
+        },
+        {
+          "name": "Ei (Größe M)",
+          "menge": 55,
+          "einheit": "g",
+          "stueck": 1
+        },
+        {
+          "name": "Buttermilch",
+          "menge": 180,
+          "einheit": "ml",
+          "hinweis": "oder Milch mit 1 TL Zitronensaft"
+        },
+        {
+          "name": "Butter, geschmolzen",
+          "menge": 20,
+          "einheit": "g"
+        },
+        {
+          "name": "Vanilleextrakt",
+          "menge": 2,
+          "einheit": "ml"
+        },
+        {
+          "name": "Öl zum Auswischen der Pfanne",
+          "menge": 3,
+          "einheit": "ml"
+        },
+        {
+          "name": "Sirup zum Servieren (nach Wunsch)",
+          "menge": 40,
+          "einheit": "ml"
+        }
       ],
       "schritte": [
         "Trockene Zutaten mischen. Ei, Buttermilch, Butter und Vanille verquirlen.",
@@ -147,20 +399,61 @@
       ],
       "zeit_min": 30,
       "kosten_ca_eur": 1.9,
-      "geraete": ["Beschichtete Pfanne oder Crêpes-Platte", "Schneebesen", "Esslöffel", "Küchenpapier"]
+      "geraete": [
+        "Beschichtete Pfanne oder Crêpes-Platte",
+        "Schneebesen",
+        "Esslöffel",
+        "Küchenpapier"
+      ]
     },
     "geheimtipps": [
-      {"tipp": "Teig nicht glatt rühren, sonst werden die Pfannkuchen zäh und flach.", "konsens": "hoch", "gegenstimmen": "Ein Rezept schlägt den Handmixer vor, um Luft unterzuschlagen. Das gibt aber eher eine feine, kuchenartige Krume."},
-      {"tipp": "Pfanne nur hauchdünn fetten. Das ergibt die gleichmäßig braune, glatte Oberfläche statt eines fleckigen, gebratenen Randes.", "konsens": "mittel", "gegenstimmen": ""},
-      {"tipp": "Mittlere Hitze und Geduld: Bei zu viel Hitze werden sie außen dunkel und bleiben innen roh.", "konsens": "hoch", "gegenstimmen": ""},
-      {"tipp": "Zum Vorbereiten auf dem Blech einzeln einfrieren und im Toaster aufbacken.", "konsens": "mittel", "gegenstimmen": ""}
+      {
+        "tipp": "Teig nicht glatt rühren, sonst werden die Pfannkuchen zäh und flach.",
+        "konsens": "hoch",
+        "gegenstimmen": "Ein Rezept schlägt den Handmixer vor, um Luft unterzuschlagen. Das gibt aber eher eine feine, kuchenartige Krume."
+      },
+      {
+        "tipp": "Pfanne nur hauchdünn fetten. Das ergibt die gleichmäßig braune, glatte Oberfläche statt eines fleckigen, gebratenen Randes.",
+        "konsens": "mittel",
+        "gegenstimmen": ""
+      },
+      {
+        "tipp": "Mittlere Hitze und Geduld: Bei zu viel Hitze werden sie außen dunkel und bleiben innen roh.",
+        "konsens": "hoch",
+        "gegenstimmen": ""
+      },
+      {
+        "tipp": "Zum Vorbereiten auf dem Blech einzeln einfrieren und im Toaster aufbacken.",
+        "konsens": "mittel",
+        "gegenstimmen": ""
+      }
     ],
     "quellen": [
-      {"titel": "Frühstücks-Kampagne (Kette, DE)", "url": "https://www.mcdonalds.com/de/de-de/kampagnen/fruehstueck.html", "art": "offiziell"},
-      {"titel": "Frühstück ist fertig (Pressemitteilung 04/2024)", "url": "https://www.mcdonalds.com/de/de-de/GermanyNewsroom/article/fruestueck-ist-fertig.html", "art": "offiziell"},
-      {"titel": "Nachbau Hotcakes (copykat)", "url": "https://copykat.com/mcdonalds-pancakes/", "art": "blog"},
-      {"titel": "Nachbau (Homemade Heather)", "url": "https://homemadeheather.com/mcdonalds-pancake-recipe-copycat-hotcakes/", "art": "blog"},
-      {"titel": "Nachbau (Laura Fuentes)", "url": "https://www.laurafuentes.com/mcdonalds-pancakes/", "art": "blog"}
+      {
+        "titel": "Frühstücks-Kampagne (Kette, DE)",
+        "url": "https://www.mcdonalds.com/de/de-de/kampagnen/fruehstueck.html",
+        "art": "offiziell"
+      },
+      {
+        "titel": "Frühstück ist fertig (Pressemitteilung 04/2024)",
+        "url": "https://www.mcdonalds.com/de/de-de/GermanyNewsroom/article/fruestueck-ist-fertig.html",
+        "art": "offiziell"
+      },
+      {
+        "titel": "Nachbau Hotcakes (copykat)",
+        "url": "https://copykat.com/mcdonalds-pancakes/",
+        "art": "blog"
+      },
+      {
+        "titel": "Nachbau (Homemade Heather)",
+        "url": "https://homemadeheather.com/mcdonalds-pancake-recipe-copycat-hotcakes/",
+        "art": "blog"
+      },
+      {
+        "titel": "Nachbau (Laura Fuentes)",
+        "url": "https://www.laurafuentes.com/mcdonalds-pancakes/",
+        "art": "blog"
+      }
     ],
     "sicherheit": "aus_wissen",
     "sicherheit_hinweis": "Produkt und Portionsgrößen sind belegt, die Zutaten nicht. Das Rezept ist eine Annäherung aus Nachbauten der größeren US-Variante, verkleinert auf Mini-Format."

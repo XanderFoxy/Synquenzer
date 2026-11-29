@@ -36,3 +36,7 @@ Bau: /tmp/claude-0/-home-user-Deutsch-Mit-Xander/9f6e2ea9-5438-5564-bb39-64bc754
 - s3 voll gelaufen (329 de / 322 en, 222 mit DE-Charttabelle); Kommentare vor Infobox-Parsing entfernt (patch14) -> Lücken: erster_hit_de 39 (meist reine US-Hits), stil 17, herkunft 14, aktiv_seit 19
 ## Nächster Schritt
 - Lücken herkunft/aktiv_seit/stil aus de/en-Einleitung von Hand (hand.json, Beleg = Einleitungssatz), frühere Namen prüfen, The Highwaymen (falscher en-Artikel: Supergroup 1985)
+- hand.json angelegt (24 Einträge: Herkunft/Stil aus Einleitungssätzen, Five Tops Rag Doll Platz 4, frühere Namen korrigiert, Whistling-Jack-Smith-Widerspruch); patch15/16: Stil-Fallbacks, aktiv_spaetestens, hinweis
+- Stand: Lücken nur noch erster_hit_de 39 (US-only), aktiv_seit 17 (-> aktiv_spaetestens), stil 8, herkunft 1
+## Nächster Schritt
+- Stichproben (Beatles, Elvis, ABBA ...), dann s5_final.py -> daten/kuenstler-bis-1979.json, JSON prüfen, Bericht

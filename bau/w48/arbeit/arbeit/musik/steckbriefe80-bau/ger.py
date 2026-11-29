@@ -44,6 +44,7 @@ def singles(w):
         hs=re.findall(r'\n(?:=+\s*([^=\n]+?)\s*=+|;\s*([^\n]+)|\|\+\s*([^\n]+))',w[:mt.start()]+'\n'+tab[:300])
         hd=''.join(hs[-1]).lower() if hs else ''
         if re.search(r'album|video|ep\b|tour|film|award|preis',hd) and 'single' not in hd: continue
+        if re.search(r'featur|guest|gast|other|promotional|charity',hd): continue
         g=grid(tab)
         if not g: continue
         kopf=[]; daten=[]

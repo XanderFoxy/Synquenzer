@@ -25,3 +25,4 @@ Bau-Ordner: arbeit/musik/steckbriefe80-bau/ (eigener Ordner; steckbriefe-bau/ ge
 - t07 geschrieben (bis Act 321)
 - t08 geschrieben (alle 387 Texte da). Nächster Schritt: de-Artikel (de_art.json) + Disko (en_disko_roh.json) auswerten -> erster DE-Hit; baue.py
 - Fakten-Korrekturen in texte/ (Ace of Base, Aqua, Blur, Nino, Kate Yanai, Taylor Dayne, Setlur, Hardcastle, Zucchero, Adamski, 11 deutsche Kleinacts nach de-Artikeln). de_charts.py = Parser Infobox Chartplatzierungen ({{Charts|DE|Platz|Einstiegsdatum|Wochen}}) + Charttabelle. de_disko.json läuft (184 Unterseiten X/Diskografie), danach de_titel3.txt
+- baue.py geschrieben, erster Lauf ok (387, 359 geprüft). Nächster Schritt: Ergebnisse prüfen, nach de_disko-Abruf erneut bauen

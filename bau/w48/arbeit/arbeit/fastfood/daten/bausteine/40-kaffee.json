@@ -1,0 +1,596 @@
+{
+  "quellen_zusatz": [
+    {
+      "id": "q-ch-mccafe",
+      "titel": "McDonald's Schweiz – McCafé (Café crème 100 % Arabica, Espresso 70 % Arabica / 30 % Robusta)",
+      "url": "https://www.mcdonalds.com/ch/de-ch/mccafe.html",
+      "art": "offiziell (CH)",
+      "gelesen": "Suchauszug",
+      "stand": "2026"
+    },
+    {
+      "id": "q-at-produkte",
+      "titel": "McDonald's Österreich – Zutaten & Allergene (u. a. 'Eiskaffee – Kaffee mit cremigem Softeis')",
+      "url": "https://www.mcdonalds.at/produkte/zutaten-und-allergene",
+      "art": "offiziell (AT)",
+      "gelesen": "Suchauszug",
+      "stand": "2026"
+    },
+    {
+      "id": "q-preisking-drinks",
+      "titel": "preis-king.com – Neue McCafé Drinks 2026 (Übersicht, Drittseite)",
+      "url": "https://preis-king.com/ratgeber/neue-mccafe-drinks-2026/",
+      "art": "Drittseite",
+      "gelesen": "Suchauszug",
+      "stand": "2026"
+    }
+  ],
+  "gemeinsam": {
+    "offizielle_zutaten_hinweise": [
+      {
+        "fakt": "Kaffeelieferant für Deutschland: Segafredo; Rainforest-Alliance-Siegel für die Bohnen",
+        "land": "DE",
+        "stand": "unbekannt",
+        "quelle": "q-de-segafredo",
+        "gewissheit": "offiziell, Suchauszug"
+      },
+      {
+        "fakt": "UK: frisch gemahlener Kaffee aus 100 % Arabica von Rainforest-Alliance-zertifizierten Farmen (für DE nicht ausdrücklich belegt)",
+        "land": "UK",
+        "stand": "unbekannt",
+        "quelle": "q-uk-coffee",
+        "gewissheit": "offiziell (UK)"
+      },
+      {
+        "fakt": "Schweiz: Café crème 100 % Arabica, Espresso-Mischung 70 % Arabica / 30 % Robusta (nicht auf DE übertragbar)",
+        "land": "CH",
+        "stand": "2026",
+        "quelle": "q-ch-mccafe",
+        "gewissheit": "offiziell (CH)"
+      }
+    ],
+    "espresso_grundregel": "Eigene Barista-Faustregel (allgemein üblich, nicht offiziell): doppelter Espresso = 14–18 g fein gemahlener Kaffee, 36–40 ml in 25–30 Sekunden. Milch nur auf 60–65 °C erhitzen – heißer schmeckt sie gekocht und verliert ihre Süße.",
+    "ohne_siebtraeger": "Ohne Siebträger: Espresso aus der Herdkanne (Mokka), einer Kapselmaschine oder 60 ml sehr starker Filterkaffee (doppelte Pulvermenge). Milchschaum ohne Aufschäumer: heiße Milch im Schraubglas 30 Sekunden schütteln oder in der Stempelkanne 20-mal pumpen."
+  },
+  "produkte": [
+    {
+      "id": "kaffee-cappuccino",
+      "kategorie": "kaffee",
+      "generischer_name": "Cappuccino mit fester Milchschaum-Haube",
+      "vorbild": "Cappuccino aus dem Café-Bereich",
+      "vorbild_status": "Dauersortiment in DE (mehrere Größen)",
+      "was_es_ausmacht": "Ein Drittel Espresso, ein Drittel heiße Milch, ein Drittel dichter Schaum – runder, milder Kaffeegeschmack, oft mit Kakao bestäubt.",
+      "offizielle_zutaten_hinweise": [
+        {
+          "fakt": "siehe 'gemeinsam' (Lieferant, Siegel)",
+          "land": "DE",
+          "stand": "",
+          "quelle": "q-de-segafredo",
+          "gewissheit": "offiziell, Suchauszug"
+        }
+      ],
+      "rezept": {
+        "portionen": 1,
+        "zutaten": [
+          {
+            "menge": 1,
+            "einheit": "doppelter",
+            "zutat": "Espresso (ca. 40 ml)",
+            "hinweis": "siehe espresso_grundregel"
+          },
+          {
+            "menge": 150,
+            "einheit": "ml",
+            "zutat": "Vollmilch, kalt",
+            "hinweis": "kalte Milch schäumt besser"
+          },
+          {
+            "menge": 1,
+            "einheit": "Prise",
+            "zutat": "Kakaopulver",
+            "hinweis": "optional"
+          }
+        ],
+        "schritte": [
+          "Tasse vorwärmen (heißes Wasser hinein, wieder ausgießen).",
+          "Milch aufschäumen, bis sich das Volumen fast verdoppelt hat und sie etwa 60–65 °C warm ist; kurz aufklopfen, damit große Blasen platzen.",
+          "Espresso in die Tasse laufen lassen.",
+          "Milch mit dem Löffel zurückhalten, erst die flüssige Milch eingießen, dann den Schaum obenauf löffeln.",
+          "Nach Wunsch mit Kakao bestäuben."
+        ],
+        "zeit_min": 5,
+        "zeit_aktiv_min": 5,
+        "kosten_ca_eur": 0.45,
+        "kosten_hinweis": "Bohnen (ca. 16 €/kg) + Milch",
+        "geraete": [
+          "Siebträger oder Alternative (siehe ohne_siebtraeger)",
+          "Milchaufschäumer"
+        ],
+        "variante_ohne_eismaschine": null
+      },
+      "geheimtipps": [
+        {
+          "tipp": "Milch nicht über 65 °C – sonst schmeckt der Cappuccino schal statt süßlich.",
+          "konsens": "eigener_tipp",
+          "gegenstimme": "Wer ihn sehr heiß mag, nimmt das in Kauf.",
+          "quellen": []
+        },
+        {
+          "tipp": "Frisch gemahlene Bohnen machen den größten Unterschied – das Vorbild mahlt jede Tasse frisch.",
+          "konsens": "mittel",
+          "gegenstimme": "",
+          "quellen": [
+            "q-uk-coffee"
+          ]
+        }
+      ],
+      "quellen": [
+        "q-de-segafredo",
+        "q-uk-coffee",
+        "q-efsa-koffein"
+      ],
+      "sicherheit": [
+        "Koffein: Laut EFSA-Übersicht enthält ein Espresso (60 ml) etwa 80 mg; ein doppelter Espresso kann entsprechend mehr enthalten (je nach Bohne). EFSA: für gesunde Erwachsene bis 200 mg auf einmal und 400 mg am Tag unbedenklich, in Schwangerschaft und Stillzeit bis 200 mg am Tag; für Kinder keine sichere Menge festgelegt.",
+        "Allergene: Milch."
+      ]
+    },
+    {
+      "id": "kaffee-latte-macchiato",
+      "kategorie": "kaffee",
+      "generischer_name": "Latte Macchiato in drei Schichten",
+      "vorbild": "Latte Macchiato aus dem Café-Bereich",
+      "vorbild_status": "Dauersortiment in DE",
+      "was_es_ausmacht": "Hohes Glas: unten heiße Milch, in der Mitte ein brauner Kaffeestreifen, oben dicker Schaum. Viel Milch, milder Kaffee.",
+      "offizielle_zutaten_hinweise": [
+        {
+          "fakt": "siehe 'gemeinsam'",
+          "land": "DE",
+          "stand": "",
+          "quelle": "q-de-segafredo",
+          "gewissheit": "offiziell, Suchauszug"
+        }
+      ],
+      "rezept": {
+        "portionen": 1,
+        "zutaten": [
+          {
+            "menge": 220,
+            "einheit": "ml",
+            "zutat": "Vollmilch, kalt",
+            "hinweis": ""
+          },
+          {
+            "menge": 1,
+            "einheit": "einfacher",
+            "zutat": "Espresso (ca. 25–30 ml)",
+            "hinweis": "für mehr Kaffee: doppelt"
+          }
+        ],
+        "schritte": [
+          "Milch auf 60–65 °C erhitzen und kräftig aufschäumen, ins hohe Glas füllen.",
+          "30 Sekunden stehen lassen, damit sich Milch und Schaum trennen.",
+          "Espresso langsam in einem dünnen Strahl mitten durch den Schaum gießen – er bleibt als Schicht zwischen Milch und Schaum stehen."
+        ],
+        "zeit_min": 5,
+        "zeit_aktiv_min": 5,
+        "kosten_ca_eur": 0.5,
+        "kosten_hinweis": "",
+        "geraete": [
+          "hohes Glas",
+          "Milchaufschäumer",
+          "Espresso-Zubereitung"
+        ],
+        "variante_ohne_eismaschine": null
+      },
+      "geheimtipps": [
+        {
+          "tipp": "Die Schichten halten nur, wenn die Milch heißer und dichter ist als der Espresso – deshalb Milch zuerst, Espresso zuletzt und langsam.",
+          "konsens": "eigener_tipp",
+          "gegenstimme": "",
+          "quellen": []
+        }
+      ],
+      "quellen": [
+        "q-de-segafredo"
+      ],
+      "sicherheit": [
+        "Koffein: siehe Cappuccino.",
+        "Allergene: Milch."
+      ]
+    },
+    {
+      "id": "kaffee-flat-white",
+      "kategorie": "kaffee",
+      "generischer_name": "Flat White mit Mikroschaum",
+      "vorbild": "Flat White aus dem Café-Bereich",
+      "vorbild_status": "im DE-Angebot (laut Preisübersichten, Drittseiten)",
+      "was_es_ausmacht": "Kleiner als ein Cappuccino, kräftiger im Kaffee, mit nur einer dünnen, samtigen Schicht feinporigem Milchschaum.",
+      "offizielle_zutaten_hinweise": [
+        {
+          "fakt": "siehe 'gemeinsam'",
+          "land": "DE",
+          "stand": "",
+          "quelle": "q-de-segafredo",
+          "gewissheit": "offiziell, Suchauszug"
+        }
+      ],
+      "rezept": {
+        "portionen": 1,
+        "zutaten": [
+          {
+            "menge": 1,
+            "einheit": "doppelter",
+            "zutat": "Espresso oder Ristretto (30–40 ml)",
+            "hinweis": ""
+          },
+          {
+            "menge": 120,
+            "einheit": "ml",
+            "zutat": "Vollmilch, kalt",
+            "hinweis": ""
+          }
+        ],
+        "schritte": [
+          "Milch nur kurz Luft ziehen lassen (2–3 Sekunden), dann rollen, bis sie glänzt wie flüssige Farbe und 60 °C hat.",
+          "Espresso in eine 150–180-ml-Tasse laufen lassen.",
+          "Milch aus geringer Höhe zügig eingießen, sodass oben nur eine dünne helle Schicht entsteht."
+        ],
+        "zeit_min": 5,
+        "zeit_aktiv_min": 5,
+        "kosten_ca_eur": 0.5,
+        "kosten_hinweis": "",
+        "geraete": [
+          "Siebträger mit Dampfdüse (am besten)",
+          "kleine Tasse"
+        ],
+        "variante_ohne_eismaschine": null
+      },
+      "geheimtipps": [
+        {
+          "tipp": "Weniger Luft, mehr Rollen: Mikroschaum entsteht, wenn die Düse knapp unter der Oberfläche einen Wirbel erzeugt.",
+          "konsens": "eigener_tipp",
+          "gegenstimme": "Mit Handaufschäumer wird es eher ein kleiner Cappuccino.",
+          "quellen": []
+        }
+      ],
+      "quellen": [
+        "q-de-segafredo"
+      ],
+      "sicherheit": [
+        "Koffein: siehe Cappuccino.",
+        "Allergene: Milch."
+      ]
+    },
+    {
+      "id": "kaffee-iced-latte",
+      "kategorie": "kaffee",
+      "generischer_name": "Eis-Latte (und Eiskaffee mit Softeis)",
+      "vorbild": "Iced Latte; in Österreich 'Eiskaffee – Kaffee mit cremigem Softeis'",
+      "vorbild_status": "Iced Latte im DE-Angebot (Drittseiten); Eiskaffee mit Softeis in AT belegt",
+      "was_es_ausmacht": "Kalte Milch mit Eiswürfeln und einem Schuss Espresso, der in Schlieren nach unten zieht; optional gesüßt. Die österreichische Variante setzt Softeis obendrauf.",
+      "offizielle_zutaten_hinweise": [
+        {
+          "fakt": "Österreich: 'Eiskaffee – Kaffee mit cremigem Softeis'",
+          "land": "AT",
+          "stand": "2026",
+          "quelle": "q-at-produkte",
+          "gewissheit": "offiziell (AT), Suchauszug"
+        },
+        {
+          "fakt": "siehe 'gemeinsam' (Kaffee)",
+          "land": "DE",
+          "stand": "",
+          "quelle": "q-de-segafredo",
+          "gewissheit": "offiziell, Suchauszug"
+        }
+      ],
+      "rezept": {
+        "portionen": 1,
+        "zutaten": [
+          {
+            "menge": 1,
+            "einheit": "doppelter",
+            "zutat": "Espresso (ca. 40 ml)",
+            "hinweis": "etwas abgekühlt"
+          },
+          {
+            "menge": 180,
+            "einheit": "ml",
+            "zutat": "Vollmilch, kalt",
+            "hinweis": ""
+          },
+          {
+            "menge": 6,
+            "einheit": "Stück",
+            "zutat": "Eiswürfel",
+            "hinweis": ""
+          },
+          {
+            "menge": 10,
+            "einheit": "ml",
+            "zutat": "Zucker- oder Vanillesirup",
+            "hinweis": "optional"
+          },
+          {
+            "menge": 80,
+            "einheit": "g",
+            "zutat": "Softeis (gl-softeis-mix) oder 1 Kugel Vanilleeis",
+            "hinweis": "nur für die Eiskaffee-Variante"
+          }
+        ],
+        "schritte": [
+          "Eiswürfel in ein großes Glas, Sirup dazu, kalte Milch darübergießen.",
+          "Espresso langsam darübergießen, damit er Schlieren zieht.",
+          "Eiskaffee-Variante: statt Eiswürfeln nur 2 Würfel und obenauf Softeis setzen."
+        ],
+        "zeit_min": 5,
+        "zeit_aktiv_min": 5,
+        "kosten_ca_eur": 0.6,
+        "kosten_hinweis": "mit Softeis ca. 0,90 €",
+        "geraete": [
+          "großes Glas",
+          "Espresso-Zubereitung",
+          "Strohhalm"
+        ],
+        "variante_ohne_eismaschine": "Eiskaffee mit einer Kugel gekauftem Vanilleeis statt Softeis."
+      },
+      "geheimtipps": [
+        {
+          "tipp": "Kaffee-Eiswürfel (Espresso gefroren) verwässern den Drink nicht.",
+          "konsens": "eigener_tipp",
+          "gegenstimme": "",
+          "quellen": []
+        },
+        {
+          "tipp": "Sirup zuerst ins Glas – in kalter Milch löst sich Zucker kaum.",
+          "konsens": "eigener_tipp",
+          "gegenstimme": "",
+          "quellen": []
+        }
+      ],
+      "quellen": [
+        "q-at-produkte",
+        "q-de-segafredo"
+      ],
+      "sicherheit": [
+        "Koffein: siehe Cappuccino.",
+        "Allergene: Milch."
+      ]
+    },
+    {
+      "id": "kaffee-frappe-vanille",
+      "kategorie": "kaffee",
+      "generischer_name": "Eis-Frappé Vanille mit Sahnehaube",
+      "vorbild": "McFrappé Vanille",
+      "vorbild_status": "DE-Produktseite vorhanden (Regular, Grande)",
+      "was_es_ausmacht": "Eisgekühlter, sämiger Kaffee-Milch-Drink wie ein dünner Milchshake, mit Vanille, Sahnehaube und Sauce – süß, mild nach Kaffee.",
+      "offizielle_zutaten_hinweise": [
+        {
+          "fakt": "Beschreibung: eisgekühlter Milchshake mit Kaffeegeschmack, kombiniert mit Vanille und Sahnetopping",
+          "land": "DE",
+          "stand": "2026",
+          "quelle": "q-de-frappe",
+          "gewissheit": "offiziell, Suchauszug (keine Zutatenliste)"
+        },
+        {
+          "fakt": "Typische Frappé-Pulver anderer Hersteller: Zucker, Magermilchpulver, Glukosesirup, Kokosfett, Xanthan, Aroma – nur Vergleich, nicht die Rezeptur der Kette",
+          "land": "allgemein",
+          "stand": "",
+          "quelle": "q-de-frappe",
+          "gewissheit": "Vergleich"
+        }
+      ],
+      "rezept": {
+        "portionen": 1,
+        "zutaten": [
+          {
+            "menge": 150,
+            "einheit": "ml",
+            "zutat": "Vollmilch, kalt",
+            "hinweis": ""
+          },
+          {
+            "menge": 1,
+            "einheit": "doppelter",
+            "zutat": "Espresso, kalt (oder 2 TL Instant-Espresso)",
+            "hinweis": ""
+          },
+          {
+            "menge": 2,
+            "einheit": "EL",
+            "zutat": "Magermilchpulver",
+            "hinweis": "macht sämig wie die Frappé-Basis"
+          },
+          {
+            "menge": 25,
+            "einheit": "g",
+            "zutat": "Zucker",
+            "hinweis": ""
+          },
+          {
+            "menge": 0.5,
+            "einheit": "TL",
+            "zutat": "Vanilleextrakt",
+            "hinweis": ""
+          },
+          {
+            "menge": 1,
+            "einheit": "Messerspitze",
+            "zutat": "Xanthan oder Guarkernmehl",
+            "hinweis": "verhindert, dass sich Eis und Flüssigkeit trennen"
+          },
+          {
+            "menge": 8,
+            "einheit": "Stück",
+            "zutat": "Eiswürfel (ca. 150 g)",
+            "hinweis": ""
+          },
+          {
+            "menge": 50,
+            "einheit": "ml",
+            "zutat": "Schlagsahne",
+            "hinweis": "geschlagen, für die Haube"
+          },
+          {
+            "menge": 1,
+            "einheit": "EL",
+            "zutat": "Karamell- oder Schokosauce",
+            "hinweis": "aus 'sundae-karamell' oder 'sundae-schoko'"
+          }
+        ],
+        "schritte": [
+          "Milch, kalten Espresso, Milchpulver, Zucker, Vanille und Xanthan kurz mixen.",
+          "Eiswürfel dazugeben und 30–40 Sekunden auf höchster Stufe mixen, bis keine Eisstückchen mehr knirschen.",
+          "In ein gekühltes Glas füllen, Sahnehaube aufspritzen, Sauce darüberziehen. Mit breitem Strohhalm sofort servieren."
+        ],
+        "zeit_min": 8,
+        "zeit_aktiv_min": 8,
+        "kosten_ca_eur": 0.95,
+        "kosten_hinweis": "",
+        "geraete": [
+          "Standmixer (eistauglich)",
+          "Spritzbeutel oder Sahnespender"
+        ],
+        "variante_ohne_eismaschine": "Braucht keine Eismaschine. Cremiger: 2 Eiswürfel durch 80 g Softeis oder Vanilleeis ersetzen."
+      },
+      "geheimtipps": [
+        {
+          "tipp": "Eine Messerspitze Xanthan oder Guar macht den Unterschied zwischen 'Eiswasser mit Kaffee' und sämigem Frappé – fertige Frappé-Pulver enthalten genau so ein Bindemittel.",
+          "konsens": "mittel",
+          "gegenstimme": "Ohne Bindemittel geht es, wenn man ihn sofort trinkt.",
+          "quellen": [
+            "q-de-frappe"
+          ]
+        },
+        {
+          "tipp": "Espresso vorher kalt stellen – heißer Kaffee schmilzt das Eis und verwässert alles.",
+          "konsens": "eigener_tipp",
+          "gegenstimme": "",
+          "quellen": []
+        }
+      ],
+      "quellen": [
+        "q-de-frappe"
+      ],
+      "sicherheit": [
+        "Koffein: siehe Cappuccino.",
+        "Allergene: Milch.",
+        "Eis nur in eistauglichen Mixern zerkleinern."
+      ]
+    },
+    {
+      "id": "kaffee-gewuerz-latte",
+      "kategorie": "kaffee",
+      "generischer_name": "Winter-Gewürz-Latte",
+      "vorbild": "Winter Spiced Latte (Herbst 2026; weitere Saison-Lattes z. B. 'Popcorn Latte')",
+      "vorbild_status": "Saison-Getränk DE, Herbst/Winter 2026, auch als Iced-Variante",
+      "was_es_ausmacht": "Milchkaffee mit einem Sirup aus wärmenden Gewürzen (Zimt, Nelke, Orange), Schaumhaube und Gewürz-Prise obendrauf.",
+      "offizielle_zutaten_hinweise": [
+        {
+          "fakt": "Herbst-Drinks 2026: Winter Spiced Latte, Matcha Blueberry, Cozy Pink, Popcorn Latte; teils als Iced-Variante",
+          "land": "DE",
+          "stand": "10/2026",
+          "quelle": "q-de-pm-herbst-2026",
+          "gewissheit": "offiziell (Presse), Suchauszug; genaue Zutaten nicht veröffentlicht gefunden"
+        }
+      ],
+      "rezept": {
+        "portionen": 1,
+        "zutaten": [
+          {
+            "menge": 1,
+            "einheit": "doppelter",
+            "zutat": "Espresso (ca. 40 ml)",
+            "hinweis": ""
+          },
+          {
+            "menge": 200,
+            "einheit": "ml",
+            "zutat": "Vollmilch",
+            "hinweis": ""
+          },
+          {
+            "menge": 20,
+            "einheit": "ml",
+            "zutat": "Gewürzsirup (siehe Schritte)",
+            "hinweis": ""
+          },
+          {
+            "menge": 100,
+            "einheit": "g",
+            "zutat": "Zucker",
+            "hinweis": "für ca. 120 ml Sirup"
+          },
+          {
+            "menge": 100,
+            "einheit": "ml",
+            "zutat": "Wasser",
+            "hinweis": "für den Sirup"
+          },
+          {
+            "menge": 1,
+            "einheit": "Stange",
+            "zutat": "Zimt",
+            "hinweis": "für den Sirup"
+          },
+          {
+            "menge": 3,
+            "einheit": "Stück",
+            "zutat": "Gewürznelken",
+            "hinweis": "für den Sirup"
+          },
+          {
+            "menge": 1,
+            "einheit": "Streifen",
+            "zutat": "Orangenschale (Bio)",
+            "hinweis": "für den Sirup"
+          },
+          {
+            "menge": 1,
+            "einheit": "Prise",
+            "zutat": "Muskat oder Kardamom",
+            "hinweis": "für den Sirup"
+          }
+        ],
+        "schritte": [
+          "Sirup: Zucker, Wasser und Gewürze 5 Minuten köcheln, 20 Minuten ziehen lassen, absieben. Hält im Kühlschrank 2 Wochen.",
+          "20 ml Sirup in die vorgewärmte Tasse geben, Espresso dazu.",
+          "Milch auf 60–65 °C aufschäumen, eingießen, Schaum obenauf, mit einer Prise Zimt bestäuben.",
+          "Iced-Variante: Sirup, kalte Milch und Eiswürfel ins Glas, Espresso darüber."
+        ],
+        "zeit_min": 35,
+        "zeit_aktiv_min": 10,
+        "kosten_ca_eur": 0.7,
+        "kosten_hinweis": "Sirup anteilig",
+        "geraete": [
+          "kleiner Topf",
+          "Sieb",
+          "Milchaufschäumer"
+        ],
+        "variante_ohne_eismaschine": null
+      },
+      "geheimtipps": [
+        {
+          "tipp": "Ganze Gewürze statt Pulver – der Sirup bleibt klar und körnt nicht.",
+          "konsens": "eigener_tipp",
+          "gegenstimme": "",
+          "quellen": []
+        },
+        {
+          "tipp": "Popcorn-Latte-Idee: Statt Gewürzen 30 g frisches, ungesalzenes Popcorn mit 1 Prise Salz im Sirup ziehen lassen, dann absieben.",
+          "konsens": "eigener_tipp",
+          "gegenstimme": "Geschmack des Originals nicht geprüft.",
+          "quellen": []
+        }
+      ],
+      "quellen": [
+        "q-de-pm-herbst-2026"
+      ],
+      "sicherheit": [
+        "Koffein: siehe Cappuccino.",
+        "Allergene: Milch.",
+        "Heißer Zuckersirup: Verbrühungsgefahr."
+      ]
+    }
+  ]
+}

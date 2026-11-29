@@ -25,3 +25,5 @@ Ziel-Datei: arbeit/fastfood/daten/dessert-getraenke.json (+ quellen-notizen.md a
 - Nächster: 30-gebaeck.json (Apfeltasche, Muffins Schoko/Heidelbeer/Apfel-Salzkaramell)
 - [x] bausteine/30-gebaeck.json (Apfeltasche frittiert/gebacken/Blätterteig, Muffins Schoko, Heidelbeer(+Himbeer-Cheesecake, Marmor), Apfel-Salzkaramell(+Pecan)) geprüft; enthält quellen_zusatz (beim Zusammenführen in quellen mergen!)
 - Nächster: 40-kaffee.json
+- [x] bausteine/40-kaffee.json (Cappuccino, Latte Macchiato, Flat White, Iced Latte/Eiskaffee, Frappé Vanille, Winter-Gewürz-Latte; gemeinsam-Block; quellen_zusatz) geprüft
+- Nächster: 50-limo.json, dann zusammenführen

@@ -29,3 +29,23 @@ Netz: roland.com per WebFetch ok; boss.info, ikmultimedia.com gesperrt -> WebSea
 - Laufzeit: Adorama ~11 h Alk/~14 h NiMH (ECO?); Full Compass ~8 h Alk/10 h NiMH -> widersprüchlich, offizielle Angabe prüfen
 - Eingänge: MIC/INST, GUITAR/MIC, i-CUBE Link/AUX 3,5
 - Quellen: https://www.bhphotovideo.com/c/product/1676747-REG/boss_cube_st2_cube_street_2.html , https://www.adorama.com/bscubest2.html , https://fullcompass.com/prod/602158-boss-cube-st2-cube-street-ii-portable-guitar-amplifier
+Netz: rtings, farnell, thomann.de ebenfalls gesperrt -> ab jetzt NUR WebSearch (+ roland.com).
+
+## Mini Rig 4 Nachtrag
+- RTINGS "SPL @ Max Volume" 93,5 dB SPL (Labormessung RTINGS) – https://www.rtings.com/speaker/tools/compare/minirig-4-jbl-flip-6/59795/30417
+- Größere Mini-Rig-Modelle: KEINE gefunden; nur Subwoofer 4 (38–150 Hz, 74-mm-Treiber, ~6 h Vollgas / ~40 h mittel, ~£179, nur mit Minirig 4/Mini) – https://store.djtechtools.com/products/minirig-subwoofer-4 , https://www.andertons.co.uk/minirig-subwoofer-4-bluetooth-speaker-in-ultra-black/
+- digitaldjtips Test: https://www.digitaldjtips.com/reviews/minirig-4-portable-speaker/
+
+## iLoud Micro Monitor (alt, Paar)
+- 50 W RMS gesamt (bi-amp), Gewicht 920 g L + 800 g R = 1,72 kg (IK-Seite), kein Max-SPL gefunden, kein Akku, BT ja (Bluetooth-Version laut Adorama-Titel)
+## iLoud Micro Monitor Pro
+- 50 W RMS Klasse-D je Box, internes Netzteil (Netzkabel), kein Akku; 50 Hz–20 kHz ±2 dB, bis 42 Hz
+- Dauer-Max-SPL 94 dB, Spitze 107,3 dB (Freifeld 1 m, ANSI-2034 rosa Rauschen) laut IK-Angabe; SOS nennt 109 dB Spitze
+- 1,37 kg je Box; 208x153x105 mm; Eingänge XLR/Klinke-Kombi + Cinch, USB-C (Audio); BT unklar -> Ich weiß: Pro hat KEIN Bluetooth? noch prüfen
+- Preis 279,99 €/Stück, 559,99 €/Paar (SOS)
+- Quellen: https://www.soundonsound.com/reviews/ik-multimedia-iloud-micro-monitor-pro , https://www.digitaldjtips.com/?p=2788075 , https://www.thomann.co.uk/ik_multimedia_iloud_micro_monitor_pro.htm
+
+## Mackie Thump GO
+- 200 W Klasse-D, 8" + 1"; -3 dB 57 Hz–20 kHz, -10 dB 50 Hz; 90°x60°; Wechselakku Li-Ion bis 12 h; Gewicht 8 kg (Händler) / 9,5 kg (Datenblatt 08/21)
+- Max SPL: unklar (115 dB evtl. anderes Modell) -> prüfen
+- Quellen: https://www.thomann.co.uk/mackie_thump_go.htm , https://www.sweetwater.com/store/detail/ThumpGo , https://www.adorama.com/mathumpgo.html

@@ -1,0 +1,61 @@
+{
+"land": "Chile", "iso2": "CL",
+"referenz": {
+ "name_des_gerichts": "Empanada de pino (gebackene Teigtasche mit Rindfleisch)",
+ "schon_vorhanden": true,
+ "warum": "Chile hat kein amtliches Nationalgericht; die englische Wikipedia nennt Empanada, Pastel de choclo und Marraqueta-Brot. Die Empanada de pino ist das Gericht, das zu den Fiestas Patrias im September im ganzen Land gebacken wird, und im In- und Ausland das bekannteste chilenische Gericht. Ehrlich zum Streit: Pastel de choclo (vorhanden) und Cazuela (jetzt ergänzt) werden ebenso oft als Nationalgericht genannt.",
+ "q": ["National dish – Wikipedia (englisch)|https://en.wikipedia.org/wiki/National_dish", "Chilean cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Chilean_cuisine"]
+},
+"korrekturen": [],
+"weltberuehmt_vorhandene": [],
+"neue_gerichte": [
+{
+ "name": "Cazuela de vacuno (Rindfleischsuppe mit Kürbis und Mais)",
+ "original": "Cazuela de vacuno",
+ "kurz": "Eine klare, kräftige Suppe, in der jeder Teller ein großes Stück Rindfleisch, eine Kartoffel, ein Stück Kürbis und ein Maiskolben bekommt – Chiles Hausmannskost für jeden Wintertag.",
+ "herkunft": "Die Cazuela ist ein Eintopf, dessen Name von der Tonschüssel kommt, in der er früher gekocht wurde. Viele Darstellungen sehen ihre Wurzeln in einem Eintopf der Mapuche (corri), der mit spanischen Zutaten wie Rindfleisch und Huhn verbunden wurde; sicher belegt ist das nicht. Typisch ist, dass die Zutaten in großen Stücken bleiben und jeder Teller von allem bekommt. Es gibt sie mit Rind (vacuno), Huhn (ave) oder Truthahn (pava).",
+ "urrezept": "Rindfleisch mit Knochen wird mit Zwiebel, Knoblauch, Oregano und Kreuzkümmel gekocht; dazu kommen Kartoffeln, Kürbis, Maiskolben und grüne Bohnen sowie zum Schluss etwas Reis oder Nudeln und Koriander.",
+ "heute": "Als Mittagessen im Winter und in Lokalen in ganz Chile, mit Ají (Chilisoße) und Brot (marraqueta).",
+ "echt_tipps": ["Fleisch mit Knochen in großen Stücken, ein Stück pro Person", "Kürbis gibt der Brühe Farbe – ein Teil darf zerfallen", "Reis erst 15 Minuten vor Schluss zugeben", "Mit frischem Koriander und einem Spritzer Ají servieren"],
+ "bv": [],
+ "z": ["1|kg|Rinderkamm oder Beinscheibe mit Knochen, in 4–6 Stücken", "2.5|l|Wasser", "1|Stk|Zwiebel", "3|Zehen|Knoblauch", "1|Stk|Möhre", "1|TL|getrockneter Oregano", "1|TL|gemahlener Kreuzkümmel", "2|TL|Salz", "6|Stk|kleine Kartoffeln, geschält", "6|Stk|Stücke Kürbis (je 80 g)", "3|Stk|Maiskolben, halbiert", "150|g|grüne Bohnen", "50|g|Reis", "1|Bund|Koriander"],
+ "portionen": 6,
+ "schritte": ["Fleisch in einem großen Topf kurz anbraten, Wasser, Zwiebel, Knoblauch, Möhre in Stücken, Oregano, Kreuzkümmel und Salz zugeben.", "Aufkochen, abschäumen und 1,5 Stunden sanft köcheln, bis das Fleisch weich ist.", "Kartoffeln und Kürbis zugeben und 15 Minuten kochen.", "Maiskolben, Bohnen und Reis zugeben und weitere 15 Minuten kochen.", "Abschmecken und in tiefe Teller verteilen, sodass jeder Fleisch, Kartoffel, Kürbis und Mais bekommt; mit Koriander bestreuen."],
+ "zeit_min": 140, "schwierigkeit": "leicht",
+ "q": ["Cazuela – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Cazuela", "Chilean cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Chilean_cuisine"],
+ "wb": false, "wbg": "Außerhalb Chiles kaum bekannt."
+},
+{
+ "name": "Completo italiano (Hot Dog mit Avocado, Tomate und Mayonnaise)",
+ "original": "Completo italiano",
+ "kurz": "Ein großer Hot Dog, dick belegt mit Tomatenwürfeln, zerdrückter Avocado und viel Mayonnaise – grün, weiß und rot wie die italienische Flagge, daher der Name; Chiles liebster Imbiss.",
+ "herkunft": "Der Completo ist die chilenische Fassung des Hot Dogs. Nach verbreiteter Erzählung brachte der Gastwirt Eduardo Bahamondes die Idee in den 1920er-Jahren aus den USA mit und verkaufte sie in seinem Lokal in Santiago; belegt ist das nur durch Überlieferung. „Completo“ heißt „komplett“, weil er mit vielen Belägen kommt; die Variante „italiano“ ist nach den Farben der italienischen Flagge benannt. Chile gehört zu den Ländern mit dem höchsten Avocadoverbrauch.",
+ "urrezept": "Eine Brühwurst wird in einem großen, weichen Brötchen mit Tomatenwürfeln, zerdrückter Avocado und Mayonnaise belegt.",
+ "heute": "An Imbissen (fuentes de soda) und Fußballstadien; weitere Formen sind der „dinámico“ mit Sauerkraut und Relish oder der „as“ mit Rindfleisch statt Wurst.",
+ "echt_tipps": ["Großes, weiches Brötchen, kurz getoastet", "Avocado nur mit Salz und etwas Limette zerdrücken", "Tomaten fein würfeln und abtropfen lassen", "Mayonnaise großzügig – in Chile oft hausgemacht"],
+ "bv": [],
+ "z": ["6|Stk|Wiener oder Frankfurter Würstchen", "6|Stk|große, weiche Hot-Dog-Brötchen", "3|Stk|reife Avocados", "1|Stk|Limette", "3|Stk|Tomaten, fein gewürfelt", "150|g|Mayonnaise", "1|TL|Salz"],
+ "portionen": 6,
+ "schritte": ["Würstchen in heißem, nicht kochendem Wasser 8 Minuten ziehen lassen.", "Avocados mit Salz und einem Spritzer Limette fein zerdrücken.", "Tomatenwürfel leicht salzen und abtropfen lassen.", "Brötchen aufschneiden und kurz toasten oder dämpfen.", "Wurst einlegen, zuerst Tomaten, dann reichlich Avocado darauf verteilen und mit Mayonnaise abschließen. Sofort essen."],
+ "zeit_min": 20, "schwierigkeit": "leicht",
+ "q": ["Completo – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Completo", "Chilean cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Chilean_cuisine"],
+ "wb": false, "wbg": "Außerhalb Chiles kaum bekannt."
+},
+{
+ "name": "Porotos granados (Sommereintopf aus frischen Bohnen, Mais und Kürbis)",
+ "original": "Porotos granados",
+ "kurz": "Frische weiße Bohnenkerne, in einer Soße aus geriebenem Mais, Kürbis, Zwiebel und Basilikum gegart – ein vegetarischer Sommereintopf aus Chiles Erntezeit.",
+ "herkunft": "Bohnen, Mais und Kürbis bauten indigene Völker in Südamerika schon vor den Spaniern gemeinsam an. Porotos granados ist ein Sommergericht der chilenischen Landküche aus frisch gepalten, noch nicht getrockneten Bohnen (porotos granados) und jungem Mais. Je nach Zubereitung heißt er „con mazamorra“ (mit geriebenem Mais) oder „con pilco“ (mit Maiskörnern). Ein Entstehungsdatum ist nicht bekannt.",
+ "urrezept": "Frische Bohnenkerne werden mit Kürbis gekocht, mit einer Paprika-Zwiebel-Würzung (color, aus Paprikapulver in Öl) und geriebenem frischem Mais gebunden und mit Basilikum abgeschmeckt.",
+ "heute": "Im Sommer von Januar bis März zu Hause und in Lokalen, oft mit einem Salat aus Tomate und Zwiebel (ensalada chilena) und Ají.",
+ "echt_tipps": ["Frische Bohnenkerne aus der Hülse (oder tiefgekühlte weiße Bohnen) nehmen", "Mais frisch vom Kolben reiben – er bindet die Soße", "Kürbis teilweise zerfallen lassen", "Viel frisches Basilikum erst zum Schluss"],
+ "bv": [],
+ "z": ["500|g|frische weiße Bohnenkerne (oder tiefgekühlt)", "400|g|Kürbis, gewürfelt", "1|l|Wasser", "1|Stk|Zwiebel, fein gewürfelt", "2|Zehen|Knoblauch", "3|EL|Öl", "2|TL|edelsüßes Paprikapulver", "1|TL|getrockneter Oregano", "4|Stk|Maiskolben (frisch), Körner gerieben", "1|Bund|Basilikum", "1.5|TL|Salz"],
+ "portionen": 4,
+ "schritte": ["Bohnen mit Kürbis und Wasser aufkochen und 25 Minuten köcheln, bis die Bohnen weich sind.", "Zwiebel und Knoblauch im Öl weich dünsten, Paprikapulver und Oregano kurz mitrösten.", "Die Zwiebelmischung zu den Bohnen geben.", "Geriebenen Mais einrühren und unter Rühren 10–15 Minuten köcheln, bis der Eintopf dick und cremig ist.", "Mit Salz abschmecken, gehacktes Basilikum unterrühren und servieren."],
+ "zeit_min": 50, "schwierigkeit": "leicht",
+ "q": ["Porotos granados – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Porotos_granados", "Chilean cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Chilean_cuisine"],
+ "wb": false, "wbg": "Außerhalb Chiles kaum bekannt."
+}
+]
+}

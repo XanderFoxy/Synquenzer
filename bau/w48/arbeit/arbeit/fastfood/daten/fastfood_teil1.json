@@ -1,0 +1,3747 @@
+{
+  "meta": {
+    "titel": "Fastfood-Klassiker zu Hause nachbauen – Teil 1: Burger, Saucen, Beilagen, Frühstück",
+    "stand": "2026-11-29",
+    "markt": "Deutschland",
+    "bezug": "Dauer-Sortiment der größten Burger-Fast-Food-Kette in Deutschland (Stand November 2026). Originalnamen stehen nur im Feld 'vorbild' als Bezug; sie gehören in keine App-Oberfläche.",
+    "rechtliches": "Keine Verbindung zur Kette. Rezepte sind eigene Annäherungen in eigenen Worten, aus dem Abgleich mehrerer Nachbau-Rezepte und allgemeinem Küchenwissen. Offizielle Angaben sind nur als kurze Fakten zusammengefasst und verlinkt. Originalrezepturen sind nicht öffentlich.",
+    "felder": {
+      "sicherheit": "'geprüft' = die offiziellen Hinweise wurden bei dieser Recherche in einer Quelle gefunden (meist Produkt- oder Presseseite der Kette, deren Text über eine Websuche gelesen wurde). 'aus_wissen' = wichtige Teile stammen aus allgemeinem Wissen oder aus Quellen anderer Länder und wurden nicht für Deutschland bestätigt. Rezeptmengen sind immer eigene Annäherungen.",
+      "kosten_ca_eur": "Gesamtkosten für das ganze Rezept, Supermarkt-/Discounterpreise Deutschland Ende 2026, grob geschätzt. Frittieröl ist anteilig gerechnet, weil es mehrfach genutzt werden kann.",
+      "mengen": "Alles in g oder ml. 'stueck' ist nur eine Hilfe zum Einkaufen."
+    },
+    "recherche_grenzen": [
+      "Die Seiten der Kette (mcdonalds.com/de, mcdonalds.at) ließen sich aus der Rechercheumgebung nicht direkt öffnen. Ihre Inhalte wurden über Websuche-Auszüge gelesen; die verlinkten URLs stammen aus diesen Suchergebnissen.",
+      "Reddit (z. B. r/TopSecretRecipes, r/Cooking) war gesperrt und nicht lesbar. Die Geheimtipps stammen deshalb aus Koch-Blogs und Artikeln, die Fan- und Forendiskussionen aufgreifen, plus allgemeinem Küchenwissen. 'Konsens' bedeutet: mehrere unabhängige Quellen sagen dasselbe.",
+      "Vollständige deutsche Zutatenlisten (Allergen-PDF) wurden nicht gefunden. Wo nur Österreich, Schweiz, Niederlande oder USA Angaben machten, steht das ausdrücklich dabei. Die Kette selbst schreibt, dass die Zusammensetzung je nach Land abweicht.",
+      "Sortiment wechselt. Nicht aufgenommen: befristete Aktionsprodukte und der Rippchen-Burger, der in Deutschland bis 27.10.2026 auslief (giga.de)."
+    ],
+    "grundtechniken": [
+      {
+        "id": "zwiebeln_rehydriert",
+        "name": "Eingeweichte Trockenzwiebeln",
+        "warum": "Die kleinen Rindfleisch-Burger bekommen keine frischen, sondern getrocknete und wieder eingeweichte Zwiebelwürfel. Sie schmecken milder und leicht süßlich und geben dem Burger seinen typischen Duft.",
+        "so_gehts": "Getrocknete Zwiebelwürfel (nicht Röstzwiebeln) im Verhältnis 1 : 4 mit Wasser mischen, 20–30 Minuten quellen lassen (oder über Nacht im Kühlschrank), dann gut abtropfen. Kurz vorher mit 1 Prise Salz mischen.",
+        "quellen": [
+          "https://copykat.com/how-to-make-mcdonalds-hamburger-copycat-recipe/",
+          "https://forktospoon.com/wprm_print/copycat-mcdonalds-cheeseburger-recipe-better-than-the-drive-thru"
+        ]
+      },
+      {
+        "id": "brot_gedaempft",
+        "name": "Weiches, gedämpftes Brötchen",
+        "warum": "Viele Nachbauten scheitern am Brötchen. Im Original ist es innen angeröstet und außen weich und warm, weil der eingewickelte Burger kurz im eigenen Dampf ruht.",
+        "so_gehts": "Schnittflächen in einer trockenen Pfanne 30–45 Sekunden goldbraun rösten. Den fertigen Burger sofort in Backpapier oder Butterbrotpapier wickeln und 1–2 Minuten ruhen lassen. Alternativ die Außenseiten 10–20 Sekunden über einen Topf mit kochendem Wasser halten (Siebeinsatz).",
+        "quellen": [
+          "https://forktospoon.com/wprm_print/copycat-mcdonalds-cheeseburger-recipe-better-than-the-drive-thru"
+        ]
+      },
+      {
+        "id": "patty_duenn",
+        "name": "Dünne Rindfleisch-Patties",
+        "warum": "Die kleinen Patties wiegen roh etwa 45 g (10 Stück aus einem Pfund) und sind sehr dünn. Gewürzt wird erst auf der heißen Platte, nur mit Salz und Pfeffer.",
+        "so_gehts": "Rinderhack mit etwa 20 % Fett zu 45-g-Kugeln formen, zwischen zwei Lagen Backpapier mit einem flachen Topfboden auf 10–11 cm dünn drücken (größer als das Brötchen, weil es schrumpft), 15 Minuten ins Gefrierfach legen. In einer sehr heißen, trockenen Gusseisenpfanne 60–90 Sekunden braten, salzen und pfeffern, wenden, 30–45 Sekunden fertig braten.",
+        "quellen": [
+          "https://www.foodrepublic.com/2286887/mcdonalds-burger-patties-not-cooked-to-order/",
+          "https://mcdonalds.com/us/en-us/faq/how-do-you-make-your-beef-patties.html"
+        ]
+      },
+      {
+        "id": "sicher_frittieren",
+        "name": "Sicher frittieren",
+        "warum": "Pommes, Nuggets, Fisch und Hash Browns brauchen heißes Fett.",
+        "so_gehts": "Topf höchstens zu einem Drittel mit hitzebeständigem Pflanzenöl (Raps- oder Sonnenblumenöl) füllen, Temperatur mit einem Thermometer prüfen, Gargut abtupfen (Wasser spritzt), kleine Mengen frittieren, nie unbeaufsichtigt lassen. Ein Fettbrand wird mit einem Deckel erstickt, nie mit Wasser gelöscht. Geflügel im Kern mindestens 72 °C.",
+        "quellen": []
+      }
+    ],
+    "kategorien": [
+      {
+        "id": "rind",
+        "name": "Rindfleisch-Burger"
+      },
+      {
+        "id": "huhn",
+        "name": "Hähnchen"
+      },
+      {
+        "id": "fisch",
+        "name": "Fisch"
+      },
+      {
+        "id": "veggie",
+        "name": "Vegetarisch"
+      },
+      {
+        "id": "beilage",
+        "name": "Beilagen"
+      },
+      {
+        "id": "sauce",
+        "name": "Saucen und Dips"
+      },
+      {
+        "id": "fruehstueck",
+        "name": "Frühstück"
+      }
+    ],
+    "beliebteste_burger_de": {
+      "reihenfolge": [
+        "cheeseburger",
+        "chickenburger",
+        "doppeldecker_spezialsauce",
+        "doppel_cheeseburger",
+        "mcchicken_classic"
+      ],
+      "quelle": "https://www.mcdonalds.com/de/de-de/produkte/neuheiten.html"
+    },
+    "offene_punkte": [
+      "Deutsche Allergen-/Zutaten-PDFs der Kette waren nicht erreichbar. Mit Zugang zu mcdonalds.com/de lassen sich die Hinweise auf 'geprüft' für Deutschland heben.",
+      "Curry-Dip in Deutschland aktuell nicht bestätigt (status 'unsicher').",
+      "Weitere deutsche Dips mit Produktseite, aber ohne Zutaten im Suchauszug: zwei Fertigsaucen-Sorten (Mambo, Golden) und ein scharfer Pfeffer-Dip. Nicht aufgenommen.",
+      "Frühstück: Big-Morning-Burger, Wrap mit Rührei, Toast mit Bacon und Käse und das Butter-Croissant sind im Sortiment, aber nicht als Rezept aufgenommen (Aufbau nicht belegt).",
+      "Frühstücks-Muffin mit Hähnchen nicht aufgenommen (Aufbau nicht belegt).",
+      "Der große Rauch-Burger mit Bacon gehört zur wechselnden Plattform für große Burger (status 'wechselnd').",
+      "Reddit-Diskussionen konnten nicht direkt gelesen werden (siehe recherche_grenzen)."
+    ]
+  },
+  "produkte": [
+    {
+      "id": "cheeseburger",
+      "generischer_name": "Kleiner Käse-Burger",
+      "vorbild": "Cheeseburger",
+      "kategorie": "rind",
+      "status": "dauerhaft",
+      "was_es_ausmacht": "Laut Kette der meistverkaufte Burger in Deutschland. Ein dünnes, salziges Patty, eine geschmolzene Scheibe Schmelzkäse, dazu süßlicher Ketchup und milder Senf. Eine saure Gurkenscheibe und milde, eingeweichte Zwiebeln setzen Akzente. Das Brötchen ist klein, weich und warm. Der Reiz liegt im Gleichgewicht von süß, salzig und sauer und darin, dass alles kurz zusammen gedämpft wird.",
+      "offizielle_zutaten_hinweise": [
+        {
+          "fakt": "Platz 1 der beliebtesten Burger in Deutschland (vor Chickenburger, Doppeldecker mit Spezialsauce, Double Cheeseburger, Hähnchen-Burger Classic).",
+          "quelle": "https://www.mcdonalds.com/de/de-de/produkte/neuheiten.html"
+        },
+        {
+          "fakt": "Rindfleisch für die Burger stammt laut Kette zu 100 % aus Deutschland.",
+          "quelle": "https://www.mcdonalds.com/de/de-de/unsere-verantwortung/qualitaet-lieferkette/zutaten.html"
+        },
+        {
+          "fakt": "Seit Juli 2023: fluffigere Brötchen, Zwiebeln kommen schon auf dem Grill auf das Patty, geänderte Zubereitung auch bei Hamburger und Cheeseburger.",
+          "quelle": "https://www.mcdonalds.com/de/de-de/GermanyNewsroom/article/unsere-besten-jetzt-noch-besser.html"
+        },
+        {
+          "fakt": "Der Schmelzkäse (Cheddar-Art) kommt seit 1973 von einem Allgäuer Käsehersteller.",
+          "quelle": "https://www.mcdonalds.com/de/de-de/unsere-verantwortung/qualitaet-lieferkette/lieferanten/portraet-hochland.html"
+        },
+        {
+          "fakt": "Gewürzt wird das Patty nur mit Salz und Pfeffer, und zwar erst auf dem heißen Grill (Angabe der US-Seite).",
+          "quelle": "https://mcdonalds.com/us/en-us/faq/how-do-you-make-your-beef-patties.html"
+        }
+      ],
+      "rezept": {
+        "portionen": 4,
+        "zutaten": [
+          {
+            "name": "Rinderhackfleisch, ca. 20 % Fett",
+            "menge": 180,
+            "einheit": "g",
+            "hinweis": "4 × 45 g"
+          },
+          {
+            "name": "Kleine, weiche Burgerbrötchen ohne Sesam",
+            "menge": 180,
+            "einheit": "g",
+            "stueck": 4
+          },
+          {
+            "name": "Schmelzkäse-Scheiben, Cheddar-Art",
+            "menge": 70,
+            "einheit": "g",
+            "stueck": 4
+          },
+          {
+            "name": "Tomatenketchup",
+            "menge": 28,
+            "einheit": "g"
+          },
+          {
+            "name": "Milder gelber Senf",
+            "menge": 8,
+            "einheit": "g"
+          },
+          {
+            "name": "Gewürzgurke in dünnen Scheiben",
+            "menge": 16,
+            "einheit": "g",
+            "hinweis": "4 Scheiben"
+          },
+          {
+            "name": "Getrocknete Zwiebelwürfel",
+            "menge": 4,
+            "einheit": "g"
+          },
+          {
+            "name": "Wasser zum Einweichen",
+            "menge": 16,
+            "einheit": "ml"
+          },
+          {
+            "name": "Feines Salz",
+            "menge": 1,
+            "einheit": "g"
+          },
+          {
+            "name": "Schwarzer Pfeffer, fein gemahlen",
+            "menge": 0.3,
+            "einheit": "g"
+          }
+        ],
+        "schritte": [
+          "Zwiebelwürfel mit dem Wasser mischen und 20–30 Minuten quellen lassen, dann abtropfen.",
+          "Das Hack in vier Kugeln zu je 45 g teilen. Jede Kugel zwischen Backpapier auf 10–11 cm Durchmesser flach drücken und 15 Minuten ins Gefrierfach legen.",
+          "Brötchen aufschneiden und die Schnittflächen in einer trockenen Pfanne 30–45 Sekunden goldbraun rösten.",
+          "Auf jede obere Hälfte (Innenseite) Ketchup, einen Strich Senf, eine Gurkenscheibe und ein Viertel der Zwiebeln geben. Eine Käsescheibe darauflegen.",
+          "Gusseisenpfanne sehr stark erhitzen. Patties ohne Öl hineinlegen, 60–90 Sekunden braten, bis der Rand braun wird. Salzen, pfeffern, wenden und 30–45 Sekunden fertig braten.",
+          "Jedes Patty direkt auf den Käse der oberen Hälfte legen, die untere Hälfte daraufsetzen und den Burger umdrehen.",
+          "Sofort in Backpapier wickeln und 1–2 Minuten ruhen lassen. Dabei schmilzt der Käse und das Brötchen wird weich."
+        ],
+        "zeit_min": 30,
+        "kosten_ca_eur": 4.8,
+        "geraete": [
+          "Gusseisenpfanne oder Grillplatte",
+          "breiter, stabiler Pfannenwender",
+          "Backpapier",
+          "flacher Topfboden zum Pressen"
+        ]
+      },
+      "geheimtipps": [
+        {
+          "tipp": "Eingeweichte Trockenzwiebeln statt frischer Zwiebeln: Das ist der Duft des Originals.",
+          "konsens": "hoch",
+          "gegenstimmen": "Manche nehmen sehr fein gehackte frische Zwiebel, die eine Stunde in Wasser lag. Das kommt nahe heran, ist aber schärfer."
+        },
+        {
+          "tipp": "Das Patty dünner und breiter drücken als das Brötchen, weil es beim Braten schrumpft.",
+          "konsens": "hoch",
+          "gegenstimmen": "Smash-Burger-Fans drücken eine Kugel erst in der Pfanne flach. Das gibt mehr Kruste, aber einen unregelmäßigen Rand. Das Original ist gleichmäßig rund."
+        },
+        {
+          "tipp": "Erst nach dem Auflegen in der Pfanne würzen, nicht ins Hack mischen. Salz im Hack macht das Fleisch fest und wurstartig.",
+          "konsens": "hoch",
+          "gegenstimmen": ""
+        },
+        {
+          "tipp": "Einwickeln und kurz ruhen lassen ist der am häufigsten vergessene Schritt. Erst dadurch wird das Brötchen weich und der Käse schmilzt.",
+          "konsens": "hoch",
+          "gegenstimmen": "Wer ein knuspriges Brötchen mag, lässt das bewusst weg. Dann schmeckt es aber weniger nach Original."
+        },
+        {
+          "tipp": "Einfacher Schmelzkäse aus Scheiben, kein echter Cheddar: Nur er schmilzt so glatt.",
+          "konsens": "hoch",
+          "gegenstimmen": "Gereifter Cheddar schmeckt kräftiger, wird aber fettig und körnig."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Beliebteste Produkte (Kette, DE)",
+          "url": "https://www.mcdonalds.com/de/de-de/produkte/neuheiten.html",
+          "art": "offiziell"
+        },
+        {
+          "titel": "Unsere Besten jetzt noch besser (Pressemitteilung 2023)",
+          "url": "https://www.mcdonalds.com/de/de-de/GermanyNewsroom/article/unsere-besten-jetzt-noch-besser.html",
+          "art": "offiziell"
+        },
+        {
+          "titel": "Lieferantenporträt Käse (Kette, DE)",
+          "url": "https://www.mcdonalds.com/de/de-de/unsere-verantwortung/qualitaet-lieferkette/lieferanten/portraet-hochland.html",
+          "art": "offiziell"
+        },
+        {
+          "titel": "How do you make your beef patties? (US-FAQ)",
+          "url": "https://mcdonalds.com/us/en-us/faq/how-do-you-make-your-beef-patties.html",
+          "art": "offiziell"
+        },
+        {
+          "titel": "Nachbau-Rezept Cheeseburger (forktospoon)",
+          "url": "https://forktospoon.com/wprm_print/copycat-mcdonalds-cheeseburger-recipe-better-than-the-drive-thru",
+          "art": "blog"
+        },
+        {
+          "titel": "Nachbau Hamburger (copykat)",
+          "url": "https://copykat.com/how-to-make-mcdonalds-hamburger-copycat-recipe/",
+          "art": "blog"
+        }
+      ],
+      "sicherheit": "geprüft",
+      "sicherheit_hinweis": "Aufbau, Würzung und Änderungen von 2023 sind belegt. Die Reihenfolge beim Zusammenbauen und die Mengen sind eigene Annäherungen.",
+      "lieferanten_namen_nur_intern": [
+        "Hochland"
+      ],
+      "reihenfolge": 1
+    },
+    {
+      "id": "chickenburger",
+      "generischer_name": "Kleiner Knusper-Hähnchen-Burger",
+      "vorbild": "Chickenburger",
+      "kategorie": "huhn",
+      "status": "dauerhaft",
+      "was_es_ausmacht": "Laut Kette der zweitbeliebteste Burger in Deutschland. Ein kleines, paniertes Hähnchen-Patty mit knuspriger, feiner Hülle und weichem Inneren, dazu fruchtig-scharfe Sweet-Chili-Sauce, Salat und ein weiches Brötchen. Er ist günstig und leicht, und die Sauce gibt ihm eine süß-scharfe Note.",
+      "offizielle_zutaten_hinweise": [
+        {
+          "fakt": "Laut Produktseite: saftiges, paniertes Hähnchenfleisch, fruchtige Sweet-Chili-Sauce, knackiger Salat, extra fluffiges Brötchen.",
+          "quelle": "https://www.mcdonalds.com/de/de-de/product/chickenburger-2401.html"
+        },
+        {
+          "fakt": "Platz 2 der beliebtesten Burger in Deutschland.",
+          "quelle": "https://www.mcdonalds.com/de/de-de/produkte/neuheiten.html"
+        },
+        {
+          "fakt": "Österreichische Listen nennen ein Hähnchen-Patty in Tempura-Art, Salat und Sweet-Chili-Sauce. Das gilt für Österreich, nicht sicher für Deutschland.",
+          "quelle": "https://www.mcdonalds.at/wp-content/uploads/2026/04/standardprodukte-ab-21042026.pdf"
+        },
+        {
+          "fakt": "Es gibt auch eine doppelte Version mit zwei Patties.",
+          "quelle": "https://www.mcdonalds.com/de/de-de/product/doppel-chickenburger-200040.html"
+        }
+      ],
+      "rezept": {
+        "portionen": 4,
+        "zutaten": [
+          {
+            "name": "Hähnchenbrust ohne Haut",
+            "menge": 160,
+            "einheit": "g"
+          },
+          {
+            "name": "Hähnchenschenkel ohne Haut und Knochen",
+            "menge": 100,
+            "einheit": "g"
+          },
+          {
+            "name": "Feines Salz",
+            "menge": 3,
+            "einheit": "g"
+          },
+          {
+            "name": "Weißer Pfeffer",
+            "menge": 0.5,
+            "einheit": "g"
+          },
+          {
+            "name": "Zwiebelpulver",
+            "menge": 1,
+            "einheit": "g"
+          },
+          {
+            "name": "Knoblauchpulver",
+            "menge": 0.5,
+            "einheit": "g"
+          },
+          {
+            "name": "Weizenmehl",
+            "menge": 40,
+            "einheit": "g",
+            "hinweis": "Panade"
+          },
+          {
+            "name": "Ei (Größe M)",
+            "menge": 55,
+            "einheit": "g",
+            "stueck": 1,
+            "hinweis": "Panade"
+          },
+          {
+            "name": "Feines Paniermehl",
+            "menge": 60,
+            "einheit": "g",
+            "hinweis": "Panade"
+          },
+          {
+            "name": "Edelsüßes Paprikapulver",
+            "menge": 1,
+            "einheit": "g",
+            "hinweis": "Panade"
+          },
+          {
+            "name": "Raps- oder Sonnenblumenöl zum Frittieren",
+            "menge": 1500,
+            "einheit": "ml"
+          },
+          {
+            "name": "Kleine, weiche Burgerbrötchen ohne Sesam",
+            "menge": 180,
+            "einheit": "g",
+            "stueck": 4
+          },
+          {
+            "name": "Sweet-Chili-Sauce (fertig oder Unterrezept)",
+            "menge": 60,
+            "einheit": "g"
+          },
+          {
+            "name": "Eisbergsalat, in feinen Streifen",
+            "menge": 40,
+            "einheit": "g"
+          }
+        ],
+        "unterrezepte": [
+          {
+            "name": "Sweet-Chili-Sauce (ergibt ca. 150 g)",
+            "zutaten": [
+              {
+                "name": "Zucker",
+                "menge": 50,
+                "einheit": "g"
+              },
+              {
+                "name": "Reis- oder Weißweinessig",
+                "menge": 50,
+                "einheit": "ml"
+              },
+              {
+                "name": "Wasser",
+                "menge": 50,
+                "einheit": "ml"
+              },
+              {
+                "name": "Rote Chilischote, fein gehackt",
+                "menge": 4,
+                "einheit": "g"
+              },
+              {
+                "name": "Chiliflocken",
+                "menge": 1,
+                "einheit": "g"
+              },
+              {
+                "name": "Knoblauch, fein gerieben",
+                "menge": 4,
+                "einheit": "g"
+              },
+              {
+                "name": "Salz",
+                "menge": 1,
+                "einheit": "g"
+              },
+              {
+                "name": "Speisestärke",
+                "menge": 5,
+                "einheit": "g"
+              },
+              {
+                "name": "Kaltes Wasser für die Stärke",
+                "menge": 10,
+                "einheit": "ml"
+              }
+            ],
+            "schritte": [
+              "Zucker, Essig, Wasser, Chili, Knoblauch und Salz aufkochen und 5 Minuten köcheln lassen.",
+              "Stärke mit dem kalten Wasser glatt rühren, einrühren und 1 Minute köcheln lassen, bis die Sauce glänzt. Abkühlen lassen. Sie dickt beim Abkühlen nach."
+            ]
+          }
+        ],
+        "schritte": [
+          "Hähnchen in Würfel schneiden, 15 Minuten anfrieren und mit den Gewürzen im Mixer kurz zu einer groben Masse pulsen (nicht ganz glatt).",
+          "Mit nassen Händen vier Patties zu je 65 g formen, rund und flach (9 cm, 1 cm dick), auf Backpapier 30 Minuten ins Gefrierfach legen.",
+          "Panieren: erst in Mehl, dann in verquirltem Ei, dann im Paniermehl mit Paprika wenden und gut andrücken.",
+          "Öl auf 170 °C erhitzen. Patties 4–5 Minuten goldbraun frittieren, bis sie im Kern mindestens 72 °C haben. Auf einem Gitter abtropfen lassen.",
+          "Brötchen innen rösten. Unten das Patty, darauf Sweet-Chili-Sauce und Salat, oben den Deckel.",
+          "Kurz einwickeln und 1 Minute ruhen lassen."
+        ],
+        "zeit_min": 60,
+        "kosten_ca_eur": 6.2,
+        "geraete": [
+          "Topf oder Fritteuse",
+          "Frittierthermometer",
+          "Mixer oder Fleischwolf",
+          "Kuchengitter"
+        ]
+      },
+      "geheimtipps": [
+        {
+          "tipp": "Nur Brust wird trocken und bröselig. Etwas Schenkelfleisch macht das Patty saftig.",
+          "konsens": "hoch",
+          "gegenstimmen": "Für ein sehr helles, mageres Ergebnis nur Brust nehmen und 1 EL Eiswasser in die Masse geben."
+        },
+        {
+          "tipp": "Geformte Patties vor dem Panieren anfrieren, dann halten sie beim Frittieren die Form.",
+          "konsens": "hoch",
+          "gegenstimmen": ""
+        },
+        {
+          "tipp": "Paniermehl fein mahlen oder sieben: Die Hülle des Originals ist fein und gleichmäßig, nicht grob wie ein Schnitzel.",
+          "konsens": "mittel",
+          "gegenstimmen": "Die österreichische Angabe nennt Tempura. Wer es luftiger will, nimmt den Teig aus dem Nugget-Rezept."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Produktseite (Kette, DE)",
+          "url": "https://www.mcdonalds.com/de/de-de/product/chickenburger-2401.html",
+          "art": "offiziell"
+        },
+        {
+          "titel": "Standardprodukte Österreich 04/2026 (PDF)",
+          "url": "https://www.mcdonalds.at/wp-content/uploads/2026/04/standardprodukte-ab-21042026.pdf",
+          "art": "offiziell"
+        },
+        {
+          "titel": "Nachbau Hähnchen-Burger (eathealthy365)",
+          "url": "https://eathealthy365.com/a-copycat-mcdonalds-mcchicken-recipe/",
+          "art": "blog"
+        },
+        {
+          "titel": "Nachbau Hähnchen-Burger (feedgrump)",
+          "url": "https://feedgrump.com/mcdonalds-mcchicken-recipe/",
+          "art": "blog"
+        }
+      ],
+      "sicherheit": "geprüft",
+      "sicherheit_hinweis": "Der Aufbau mit Sweet-Chili-Sauce steht auf der deutschen Produktseite. Die Art der Panade und die Mengen sind eigene Annäherungen.",
+      "reihenfolge": 2
+    },
+    {
+      "id": "doppeldecker_spezialsauce",
+      "generischer_name": "Doppeldecker mit Spezialsauce",
+      "vorbild": "Big Mac",
+      "kategorie": "rind",
+      "status": "dauerhaft",
+      "was_es_ausmacht": "Ein Sesambrötchen in drei Teilen mit einer Brotscheibe in der Mitte. Dazwischen zwei dünne Patties, viel cremig-süßsaure Spezialsauce, fein geschnittener Eisbergsalat, eine Scheibe Käse, Gurken und Zwiebeln. Typisch sind das Verhältnis von viel Brot und Sauce zu wenig Fleisch und der kühle Salat neben dem warmen Patty.",
+      "offizielle_zutaten_hinweise": [
+        {
+          "fakt": "Laut Produktseite: knackiger Salat, zartschmelzender Käse, zwei Patties aus 100 % Rindfleisch aus Deutschland, die Spezialsauce und ein fluffiges Brötchen.",
+          "quelle": "https://www.mcdonalds.com/de/de-de/product/big-mac-2050.html"
+        },
+        {
+          "fakt": "Seit Juli 2023 bekommt er mehr Sauce, und die Zwiebeln kommen schon am Grill auf das Patty.",
+          "quelle": "https://www.mcdonalds.com/de/de-de/GermanyNewsroom/article/unsere-besten-jetzt-noch-besser.html"
+        },
+        {
+          "fakt": "Ein Schweizer Zutaten-PDF nennt Sesam im Brötchen (1,4 %), daneben Weizenmehl, Wasser, Zucker, Hefe, Rapsöl und Weizengluten. Das gilt für die Schweiz und nicht sicher für Deutschland.",
+          "quelle": "https://mcdonalds.com/content/dam/sites/ch/nfl/pdf/2024_06_04_Zutatenliste_und_Allergene_Internet_Big_Mac_Double_and_Bacon_Tenders_Sundae_Nutella.pdf"
+        },
+        {
+          "fakt": "Die Spezialsauce gibt es in Deutschland seit 1971.",
+          "quelle": "https://www.mcdonalds.com/de/de-de/product/big-mac-dip-25-ml-201141.html"
+        },
+        {
+          "fakt": "Laut Wikipedia: Sesambrötchen in drei Teilen, zwei Rindfleisch-Patties, eine Scheibe Käse, Eisbergsalat in Streifen, Gurken, fein gehackte Zwiebeln, Spezialsauce ähnlich Thousand Island. Erfunden 1967 von einem Franchisenehmer bei Pittsburgh, in den USA landesweit seit 1968.",
+          "quelle": "https://en.wikipedia.org/wiki/Big_Mac"
+        }
+      ],
+      "rezept": {
+        "portionen": 2,
+        "zutaten": [
+          {
+            "name": "Rinderhackfleisch, ca. 20 % Fett",
+            "menge": 180,
+            "einheit": "g",
+            "hinweis": "4 × 45 g"
+          },
+          {
+            "name": "Weiche Sesam-Burgerbrötchen (ca. 75 g)",
+            "menge": 225,
+            "einheit": "g",
+            "stueck": 3,
+            "hinweis": "2 ganze + 1 für die beiden Mittelscheiben"
+          },
+          {
+            "name": "Spezialsauce (Rezept: spezialsauce)",
+            "menge": 60,
+            "einheit": "g",
+            "verweis": "spezialsauce"
+          },
+          {
+            "name": "Eisbergsalat, sehr fein geschnitten (3 mm)",
+            "menge": 40,
+            "einheit": "g"
+          },
+          {
+            "name": "Schmelzkäse-Scheiben, Cheddar-Art",
+            "menge": 35,
+            "einheit": "g",
+            "stueck": 2
+          },
+          {
+            "name": "Gewürzgurke in dünnen Scheiben",
+            "menge": 16,
+            "einheit": "g",
+            "hinweis": "4 Scheiben"
+          },
+          {
+            "name": "Getrocknete Zwiebelwürfel",
+            "menge": 3,
+            "einheit": "g"
+          },
+          {
+            "name": "Wasser zum Einweichen",
+            "menge": 12,
+            "einheit": "ml"
+          },
+          {
+            "name": "Feines Salz",
+            "menge": 1,
+            "einheit": "g"
+          },
+          {
+            "name": "Schwarzer Pfeffer, fein gemahlen",
+            "menge": 0.3,
+            "einheit": "g"
+          }
+        ],
+        "schritte": [
+          "Spezialsauce möglichst am Vortag anrühren und kalt stellen. Zwiebeln einweichen, Salat fein schneiden und kalt stellen.",
+          "Mittelscheiben: Das dritte Brötchen waagerecht so schneiden, dass zwei etwa 1 cm dicke Scheiben ohne Kruste oben entstehen, oder aus Oberteil und Unterteil je eine flache Scheibe schneiden.",
+          "Vier Patties zu je 45 g auf 11 cm dünn pressen und anfrieren.",
+          "Alle Brotteile innen rösten, die Mittelscheiben auf beiden Seiten.",
+          "Patties in der sehr heißen, trockenen Pfanne braten: 60–90 Sekunden, salzen, pfeffern, wenden, 30–45 Sekunden.",
+          "Aufbau von unten: Boden, 15 g Sauce, Zwiebeln, Salat, Käse, Patty, Mittelscheibe, 15 g Sauce, Zwiebeln, Salat, zwei Gurkenscheiben, Patty, Deckel mit Sesam.",
+          "In Papier wickeln und 1 Minute ruhen lassen, damit alles zusammenhält."
+        ],
+        "zeit_min": 40,
+        "kosten_ca_eur": 4.8,
+        "geraete": [
+          "Gusseisenpfanne",
+          "Brotmesser",
+          "Backpapier"
+        ]
+      },
+      "geheimtipps": [
+        {
+          "tipp": "Die Mittelscheibe ist Pflicht. Sie saugt Sauce auf und gibt dem Burger seine Höhe und seinen weichen Biss. Sie lässt sich aus einem dritten Brötchen schneiden.",
+          "konsens": "hoch",
+          "gegenstimmen": ""
+        },
+        {
+          "tipp": "Salat sehr fein schneiden und eiskalt verwenden. Grob gezupfte Blätter rutschen und schmecken nach Salat statt nach Original.",
+          "konsens": "hoch",
+          "gegenstimmen": ""
+        },
+        {
+          "tipp": "Den Käse auf die untere Ebene legen und die Gurken auf die obere. So steht es in vielen Nachbauten, und so lässt es sich bei Bildern des Originals erkennen.",
+          "konsens": "mittel",
+          "gegenstimmen": "Manche legen den Käse oben hin, damit er schmilzt. Geschmacklich ist der Unterschied klein."
+        },
+        {
+          "tipp": "Die Sauce mindestens zwei Stunden, besser über Nacht ziehen lassen.",
+          "konsens": "hoch",
+          "gegenstimmen": ""
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Produktseite (Kette, DE)",
+          "url": "https://www.mcdonalds.com/de/de-de/product/big-mac-2050.html",
+          "art": "offiziell"
+        },
+        {
+          "titel": "Unsere Besten jetzt noch besser (2023)",
+          "url": "https://www.mcdonalds.com/de/de-de/GermanyNewsroom/article/unsere-besten-jetzt-noch-besser.html",
+          "art": "offiziell"
+        },
+        {
+          "titel": "Zutatenliste Schweiz (PDF)",
+          "url": "https://mcdonalds.com/content/dam/sites/ch/nfl/pdf/2024_06_04_Zutatenliste_und_Allergene_Internet_Big_Mac_Double_and_Bacon_Tenders_Sundae_Nutella.pdf",
+          "art": "offiziell"
+        },
+        {
+          "titel": "Nachbau (The Slow Roasted Italian)",
+          "url": "https://theslowroasteditalian.com/?p=121146",
+          "art": "blog"
+        },
+        {
+          "titel": "Wikipedia-Artikel zum Doppeldecker (englisch)",
+          "url": "https://en.wikipedia.org/wiki/Big_Mac",
+          "art": "lexikon"
+        }
+      ],
+      "sicherheit": "geprüft",
+      "sicherheit_hinweis": "Bestandteile laut deutscher Produktseite und Änderungen von 2023 sind belegt. Die genaue Schichtfolge stammt aus allgemeinem Wissen und Nachbauten.",
+      "reihenfolge": 3
+    },
+    {
+      "id": "doppel_cheeseburger",
+      "generischer_name": "Doppelter Käse-Burger",
+      "vorbild": "Double Cheeseburger",
+      "kategorie": "rind",
+      "status": "dauerhaft",
+      "was_es_ausmacht": "Zwei dünne Patties mit zwei Scheiben Käse, sonst wie der kleine Käse-Burger. Er schmeckt fleischiger und saftiger, weil der Käse zwischen den heißen Patties ganz schmilzt.",
+      "offizielle_zutaten_hinweise": [
+        {
+          "fakt": "Laut Kette auf Platz 4 der beliebtesten Burger in Deutschland.",
+          "quelle": "https://www.mcdonalds.com/de/de-de/produkte/neuheiten.html"
+        }
+      ],
+      "rezept": {
+        "portionen": 4,
+        "zutaten": [
+          {
+            "name": "Rinderhackfleisch, ca. 20 % Fett",
+            "menge": 360,
+            "einheit": "g",
+            "hinweis": "8 × 45 g"
+          },
+          {
+            "name": "Kleine, weiche Burgerbrötchen ohne Sesam",
+            "menge": 180,
+            "einheit": "g",
+            "stueck": 4
+          },
+          {
+            "name": "Schmelzkäse-Scheiben, Cheddar-Art",
+            "menge": 140,
+            "einheit": "g",
+            "stueck": 8
+          },
+          {
+            "name": "Tomatenketchup",
+            "menge": 32,
+            "einheit": "g"
+          },
+          {
+            "name": "Milder gelber Senf",
+            "menge": 10,
+            "einheit": "g"
+          },
+          {
+            "name": "Gewürzgurke in dünnen Scheiben",
+            "menge": 24,
+            "einheit": "g",
+            "hinweis": "6–8 Scheiben"
+          },
+          {
+            "name": "Getrocknete Zwiebelwürfel",
+            "menge": 4,
+            "einheit": "g"
+          },
+          {
+            "name": "Wasser zum Einweichen",
+            "menge": 16,
+            "einheit": "ml"
+          },
+          {
+            "name": "Feines Salz",
+            "menge": 2,
+            "einheit": "g"
+          },
+          {
+            "name": "Schwarzer Pfeffer, fein gemahlen",
+            "menge": 0.5,
+            "einheit": "g"
+          }
+        ],
+        "schritte": [
+          "Zwiebeln einweichen, acht Patties zu je 45 g dünn pressen und anfrieren (siehe Grundtechniken).",
+          "Brötchen innen rösten. Obere Hälften mit Ketchup, Senf, Gurke und Zwiebeln belegen.",
+          "Patties in zwei Runden braten: 60–90 Sekunden, würzen, wenden. Auf die Hälfte der Patties gleich eine Käsescheibe legen und ein zweites Patty daraufsetzen, darauf die zweite Käsescheibe.",
+          "Den Stapel auf die belegte obere Brötchenhälfte setzen, Boden auflegen, umdrehen.",
+          "Einwickeln und 1–2 Minuten ruhen lassen."
+        ],
+        "zeit_min": 35,
+        "kosten_ca_eur": 7.4,
+        "geraete": [
+          "Große Gusseisenpfanne oder Grillplatte",
+          "breiter Pfannenwender",
+          "Backpapier"
+        ]
+      },
+      "geheimtipps": [
+        {
+          "tipp": "Käse zwischen die Patties, solange beide noch in der Pfanne liegen: Dann verbindet er sie wie Kleber.",
+          "konsens": "hoch",
+          "gegenstimmen": ""
+        },
+        {
+          "tipp": "Bei acht Patties in Runden braten und die Pfanne zwischendurch wieder richtig heiß werden lassen, sonst kocht das Fleisch im eigenen Saft.",
+          "konsens": "hoch",
+          "gegenstimmen": ""
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Beliebteste Produkte (Kette, DE)",
+          "url": "https://www.mcdonalds.com/de/de-de/produkte/neuheiten.html",
+          "art": "offiziell"
+        },
+        {
+          "titel": "Nachbau Double Cheeseburger (forktospoon)",
+          "url": "https://forktospoon.com/wprm_print/mcdonalds-double-cheeseburger-recipe",
+          "art": "blog"
+        },
+        {
+          "titel": "Nachbau mit doppeltem Patty (Mashed)",
+          "url": "https://mashed.com/398651/copycat-mcdonalds-mcdouble-recipe",
+          "art": "blog"
+        }
+      ],
+      "sicherheit": "aus_wissen",
+      "sicherheit_hinweis": "Die deutsche Produktseite mit dem genauen Aufbau wurde nicht gefunden. Zwei Patties und zwei Scheiben Käse entsprechen dem Namen und dem bekannten Aufbau, sind für Deutschland aber nicht einzeln belegt.",
+      "reihenfolge": 4
+    },
+    {
+      "id": "mcchicken_classic",
+      "generischer_name": "Hähnchen-Burger Classic",
+      "vorbild": "McChicken Classic",
+      "kategorie": "huhn",
+      "status": "dauerhaft",
+      "was_es_ausmacht": "Ein größeres, paniertes Hähnchen-Patty mit milder, mayonnaiseartiger Sauce und viel fein geschnittenem Eisbergsalat. Er schmeckt mild und cremig, das Patty ist knusprig und der Salat kühl. Seit Herbst 2026 hat er in Deutschland eine runde Form.",
+      "offizielle_zutaten_hinweise": [
+        {
+          "fakt": "Seit 30.09.2026 rund statt länglich (Pressemitteilung zur Chicken-Plattform).",
+          "quelle": "https://www.mcdonalds.com/de/de-de/GermanyNewsroom/article/chicken-plattform-wird-weiter-ausgebaut.html"
+        },
+        {
+          "fakt": "Platz 5 der beliebtesten Burger in Deutschland.",
+          "quelle": "https://www.mcdonalds.com/de/de-de/produkte/neuheiten.html"
+        },
+        {
+          "fakt": "Österreichische Listen nennen ein größeres Brötchen, ein Hähnchen-Patty, Salat und eine Sandwich-Sauce. Das gilt für Österreich, nicht sicher für Deutschland.",
+          "quelle": "https://www.mcdonalds.at/wp-content/uploads/2025/06/standardprodukte-ab-06-2025.pdf"
+        }
+      ],
+      "rezept": {
+        "portionen": 2,
+        "zutaten": [
+          {
+            "name": "Hähnchenbrust ohne Haut",
+            "menge": 140,
+            "einheit": "g"
+          },
+          {
+            "name": "Hähnchenschenkel ohne Haut und Knochen",
+            "menge": 80,
+            "einheit": "g"
+          },
+          {
+            "name": "Feines Salz",
+            "menge": 2.5,
+            "einheit": "g"
+          },
+          {
+            "name": "Weißer Pfeffer",
+            "menge": 0.4,
+            "einheit": "g"
+          },
+          {
+            "name": "Zwiebelpulver",
+            "menge": 1,
+            "einheit": "g"
+          },
+          {
+            "name": "Knoblauchpulver",
+            "menge": 0.5,
+            "einheit": "g"
+          },
+          {
+            "name": "Weizenmehl",
+            "menge": 30,
+            "einheit": "g",
+            "hinweis": "Panade"
+          },
+          {
+            "name": "Ei (Größe M)",
+            "menge": 55,
+            "einheit": "g",
+            "stueck": 1,
+            "hinweis": "Panade"
+          },
+          {
+            "name": "Milch",
+            "menge": 15,
+            "einheit": "ml",
+            "hinweis": "Panade"
+          },
+          {
+            "name": "Feines Paniermehl",
+            "menge": 50,
+            "einheit": "g",
+            "hinweis": "Panade"
+          },
+          {
+            "name": "Edelsüßes Paprikapulver",
+            "menge": 1,
+            "einheit": "g",
+            "hinweis": "Panade"
+          },
+          {
+            "name": "Raps- oder Sonnenblumenöl zum Frittieren",
+            "menge": 1500,
+            "einheit": "ml"
+          },
+          {
+            "name": "Weiche Sesam-Burgerbrötchen (ca. 75 g)",
+            "menge": 150,
+            "einheit": "g",
+            "stueck": 2
+          },
+          {
+            "name": "Mayonnaise",
+            "menge": 40,
+            "einheit": "g",
+            "hinweis": "Sauce"
+          },
+          {
+            "name": "Zitronensaft",
+            "menge": 2,
+            "einheit": "ml",
+            "hinweis": "Sauce"
+          },
+          {
+            "name": "Zucker",
+            "menge": 1,
+            "einheit": "g",
+            "hinweis": "Sauce"
+          },
+          {
+            "name": "Eisbergsalat, in feinen Streifen",
+            "menge": 50,
+            "einheit": "g"
+          }
+        ],
+        "schritte": [
+          "Hähnchen würfeln, anfrieren und mit Salz und Gewürzen im Mixer grob pulsen.",
+          "Zwei runde Patties zu je 110 g formen (11 cm, gut 1 cm dick) und 30 Minuten anfrieren.",
+          "In Mehl, dann in Ei mit Milch, dann im Paniermehl mit Paprika wenden.",
+          "Bei 170 °C 5–6 Minuten frittieren, bis der Kern mindestens 72 °C hat.",
+          "Mayonnaise mit Zitronensaft und Zucker verrühren.",
+          "Brötchen innen rösten. Boden mit Patty belegen, Deckel innen mit Sauce bestreichen und mit Salat bedecken, zusammensetzen."
+        ],
+        "zeit_min": 60,
+        "kosten_ca_eur": 4.8,
+        "geraete": [
+          "Topf oder Fritteuse",
+          "Frittierthermometer",
+          "Mixer",
+          "Kuchengitter"
+        ]
+      },
+      "geheimtipps": [
+        {
+          "tipp": "Sauce und Salat auf den Deckel, Patty auf den Boden. So bleibt die Panade unten knusprig und wird nicht von der Sauce aufgeweicht.",
+          "konsens": "mittel",
+          "gegenstimmen": ""
+        },
+        {
+          "tipp": "Viel Salat in sehr feinen Streifen: Er macht den Burger frisch und ist ein großer Teil des Geschmacks.",
+          "konsens": "hoch",
+          "gegenstimmen": ""
+        },
+        {
+          "tipp": "Das Patty anfrieren, sonst läuft die weiche Masse in der Panade auseinander.",
+          "konsens": "hoch",
+          "gegenstimmen": ""
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Chicken-Plattform wird ausgebaut (Pressemitteilung 09/2026)",
+          "url": "https://www.mcdonalds.com/de/de-de/GermanyNewsroom/article/chicken-plattform-wird-weiter-ausgebaut.html",
+          "art": "offiziell"
+        },
+        {
+          "titel": "Standardprodukte Österreich 06/2025 (PDF)",
+          "url": "https://www.mcdonalds.at/wp-content/uploads/2025/06/standardprodukte-ab-06-2025.pdf",
+          "art": "offiziell"
+        },
+        {
+          "titel": "Nachbau (thefoodxp)",
+          "url": "https://thefoodxp.com/mcdonalds-mcchicken-copycat-recipe/",
+          "art": "blog"
+        },
+        {
+          "titel": "Nachbau (basicswithbails)",
+          "url": "https://basicswithbails.com/ingredients/chicken/homemade-healthy-copycat-mcchicken-recipe/",
+          "art": "blog"
+        }
+      ],
+      "sicherheit": "aus_wissen",
+      "sicherheit_hinweis": "Die neue runde Form ist belegt. Der Belag ist nur für Österreich belegt. Ob das Brötchen in Deutschland Sesam hat, ist nicht bestätigt.",
+      "reihenfolge": 5
+    },
+    {
+      "id": "pommes",
+      "generischer_name": "Dünne Pommes, zweimal frittiert",
+      "vorbild": "Pommes Frites",
+      "kategorie": "beilage",
+      "status": "dauerhaft",
+      "was_es_ausmacht": "Sehr dünne, gleichmäßig goldgelbe Stäbchen mit dünner, knuspriger Kruste und weichem, fast cremigem Inneren. Sie sind fein und kräftig gesalzen. In Deutschland werden sie nur in Pflanzenöl frittiert und haben kein Rindfleischaroma. Der typische Geschmack kommt also von Kartoffel, Zucker-Bräunung, Öl und Salz.",
+      "offizielle_zutaten_hinweise": [
+        {
+          "fakt": "Lieferant: ein niedersächsischer Kartoffelverarbeiter. Im Werk und in den Restaurants wird nur reines Pflanzenöl verwendet. Die Kartoffeln kommen vor allem aus der Hildesheimer Börde und werden aus der ganzen Kartoffel geschnitten.",
+          "quelle": "https://www.mcdonalds.com/de/de-de/unsere-verantwortung/qualitaet-lieferkette/lieferanten/portraet-agrarfrost.html"
+        },
+        {
+          "fakt": "Anders als in den USA sind die Pommes in Deutschland nicht mit Rindfleischaroma versehen.",
+          "quelle": "https://utopia.de/ratgeber/sind-pommes-vegan-das-solltest-du-wissen/"
+        },
+        {
+          "fakt": "Produktseite (mittlere Portion).",
+          "quelle": "https://www.mcdonalds.com/de/de-de/product/pommes-frites-mittel-3010.html"
+        },
+        {
+          "fakt": "Bis 1990 wurden die Pommes (in den USA) in Rindertalg frittiert, danach in Pflanzenöl.",
+          "quelle": "https://www.thedailymeal.com/make-fries-like-mcdonalds"
+        }
+      ],
+      "rezept": {
+        "portionen": 4,
+        "zutaten": [
+          {
+            "name": "Mehligkochende Kartoffeln, groß und länglich",
+            "menge": 900,
+            "einheit": "g",
+            "hinweis": "ergibt geschält ca. 750 g"
+          },
+          {
+            "name": "Wasser zum Wässern",
+            "menge": 3000,
+            "einheit": "ml"
+          },
+          {
+            "name": "Wasser zum Blanchieren",
+            "menge": 2000,
+            "einheit": "ml"
+          },
+          {
+            "name": "Traubenzucker (Dextrose)",
+            "menge": 20,
+            "einheit": "g",
+            "hinweis": "ins Blanchierwasser"
+          },
+          {
+            "name": "Raps- oder Sonnenblumenöl zum Frittieren",
+            "menge": 2000,
+            "einheit": "ml"
+          },
+          {
+            "name": "Sehr feines Salz",
+            "menge": 5,
+            "einheit": "g"
+          }
+        ],
+        "schritte": [
+          "Kartoffeln schälen und in 7 × 7 mm dicke, lange Stäbchen schneiden. Ein Pommesschneider macht sie gleichmäßig.",
+          "30 Minuten in kaltem Wasser wässern, das Wasser einmal wechseln. Das spült Stärke ab.",
+          "Blanchierwasser mit Traubenzucker aufkochen, Hitze reduzieren, die Stäbchen 3 Minuten bei kleinem Sieden garen. Sie sollen biegsam, aber nicht weich sein. Abgießen und auf einem Tuch 10 Minuten trocknen.",
+          "Erstes Frittieren: bei 160 °C 4–5 Minuten, in kleinen Mengen. Die Pommes sollen hell bleiben. Auf einem Gitter abkühlen lassen.",
+          "Auf einem Blech mindestens 1 Stunde einfrieren (sie halten so mehrere Wochen).",
+          "Zweites Frittieren: gefroren bei 180–185 °C 2,5–3 Minuten, bis sie gleichmäßig goldgelb sind.",
+          "Sofort in einer Schüssel mit dem feinen Salz schwenken und heiß servieren."
+        ],
+        "zeit_min": 120,
+        "kosten_ca_eur": 2.3,
+        "geraete": [
+          "Pommesschneider oder scharfes Messer",
+          "großer Topf oder Fritteuse",
+          "Frittierthermometer",
+          "Schaumlöffel",
+          "Blech mit Gitter"
+        ]
+      },
+      "geheimtipps": [
+        {
+          "tipp": "Traubenzucker ins Blanchierwasser: Er sorgt für die gleichmäßige goldgelbe Farbe des Originals.",
+          "konsens": "hoch",
+          "gegenstimmen": "Manche nehmen Haushaltszucker oder Glukosesirup. Das geht auch, bräunt aber etwas ungleichmäßiger."
+        },
+        {
+          "tipp": "Zweimal frittieren und dazwischen einfrieren. Beim Einfrieren reißen die Zellen auf, und das Innere wird später fluffig. So kommen die Pommes auch im Original an: vorfrittiert und gefroren.",
+          "konsens": "hoch",
+          "gegenstimmen": "Wer keine Zeit hat, frittiert zweimal ohne Einfrieren. Das Ergebnis ist etwas weniger fluffig."
+        },
+        {
+          "tipp": "Für den deutschen Geschmack kein Rindertalg und kein Brühwürfel: Das deutsche Original ist ohne tierisches Aroma. Talg-Tipps beziehen sich auf die US-Version.",
+          "konsens": "mittel",
+          "gegenstimmen": "Viele US-Nachbauten schwören auf Rindertalg oder Rinderbrühe, weil die US-Pommes ein Rindfleischaroma haben. Für Deutschland ist das ein anderes Produkt."
+        },
+        {
+          "tipp": "Sehr feines Salz direkt nach dem Frittieren: Es haftet besser als grobes Salz.",
+          "konsens": "hoch",
+          "gegenstimmen": ""
+        },
+        {
+          "tipp": "Abkürzung: Dünne Tiefkühl-Pommes, deren Zutatenliste Dextrose nennt, bei 180 °C frittieren, nicht im Ofen backen.",
+          "konsens": "mittel",
+          "gegenstimmen": "Die Heißluftfritteuse ist bequemer, erreicht aber nicht die Kruste aus dem Fett."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Lieferantenporträt Kartoffeln (Kette, DE)",
+          "url": "https://www.mcdonalds.com/de/de-de/unsere-verantwortung/qualitaet-lieferkette/lieferanten/portraet-agrarfrost.html",
+          "art": "offiziell"
+        },
+        {
+          "titel": "Produktseite Pommes mittel (Kette, DE)",
+          "url": "https://www.mcdonalds.com/de/de-de/product/pommes-frites-mittel-3010.html",
+          "art": "offiziell"
+        },
+        {
+          "titel": "Sind Pommes vegan? (Utopia)",
+          "url": "https://utopia.de/ratgeber/sind-pommes-vegan-das-solltest-du-wissen/",
+          "art": "presse"
+        },
+        {
+          "titel": "Pommes wie im Fastfood-Restaurant (The Daily Meal)",
+          "url": "https://www.thedailymeal.com/make-fries-like-mcdonalds",
+          "art": "blog"
+        },
+        {
+          "titel": "Nachbau-Rezept Pommes (The Daily Meal)",
+          "url": "https://www.thedailymeal.com/copycat-mcdonalds-french-fries-recipe/",
+          "art": "blog"
+        },
+        {
+          "titel": "Nachbau Pommes (Mashed)",
+          "url": "https://www.mashed.com/68896/make-perfect-mcdonalds-fries-recipe",
+          "art": "blog"
+        },
+        {
+          "titel": "Brühwürfel-Trick (Chowhound)",
+          "url": "https://www.chowhound.com/1844745/beef-stock-cube-ingredient-copycat-mcdonalds-fries",
+          "art": "blog"
+        },
+        {
+          "titel": "Nachbau Pommes (The Cozy Cook)",
+          "url": "https://thecozycook.com/mcdonalds-french-fries/",
+          "art": "blog"
+        }
+      ],
+      "sicherheit": "geprüft",
+      "sicherheit_hinweis": "Öl, Herkunft und das fehlende Rindfleischaroma sind für Deutschland belegt. Ob die deutschen Pommes Dextrose enthalten, wurde nicht gefunden. Den Traubenzucker nennen US-Nachbauten.",
+      "lieferanten_namen_nur_intern": [
+        "Agrarfrost"
+      ],
+      "reihenfolge": 6
+    },
+    {
+      "id": "nuggets",
+      "generischer_name": "Hähnchen-Nuggets",
+      "vorbild": "Chicken McNuggets",
+      "kategorie": "huhn",
+      "status": "dauerhaft",
+      "was_es_ausmacht": "Kleine Stücke aus fein zerkleinertem Hähnchenbrustfleisch in einer dünnen, glatten, knusprigen Teighülle. Innen sind sie gleichmäßig zart und fast ohne Fasern, außen mild gewürzt. Gegessen werden sie mit einem Dip.",
+      "offizielle_zutaten_hinweise": [
+        {
+          "fakt": "Laut deutscher Produktseite mit Hähnchenbrustfleisch zubereitet. Es gibt 4, 6, 9 oder 20 Stück.",
+          "quelle": "https://www.mcdonalds.com/de/de-de/product/6-chicken-mcnuggets-200023.html"
+        },
+        {
+          "fakt": "Die niederländische Kette beschreibt den Ablauf so: Hähnchenbrustfilet wird in Formen gebracht, paniert und in einer Mischung aus Sonnenblumen- und Rapsöl frittiert. Das gilt für die Niederlande.",
+          "quelle": "https://www.mcdonalds.com/nl/nl-nl/your-right-to-know/welke-ingredienten-zitten-er-in-de-kip-nuggets.html"
+        },
+        {
+          "fakt": "In Großbritannien laut Kette aus 100 % Hähnchenbrust.",
+          "quelle": "https://www.mcdonalds.com/gb/en-gb/help/faq/what-are-the-ingredients-of-chicken-mcnuggets.html"
+        }
+      ],
+      "rezept": {
+        "portionen": 4,
+        "zutaten": [
+          {
+            "name": "Hähnchenbrust ohne Haut",
+            "menge": 450,
+            "einheit": "g",
+            "hinweis": "ergibt ca. 26 Stück à 17 g"
+          },
+          {
+            "name": "Eiswasser",
+            "menge": 25,
+            "einheit": "ml"
+          },
+          {
+            "name": "Feines Salz",
+            "menge": 5,
+            "einheit": "g"
+          },
+          {
+            "name": "Weißer Pfeffer",
+            "menge": 0.5,
+            "einheit": "g"
+          },
+          {
+            "name": "Zwiebelpulver",
+            "menge": 1,
+            "einheit": "g"
+          },
+          {
+            "name": "Knoblauchpulver",
+            "menge": 0.5,
+            "einheit": "g"
+          },
+          {
+            "name": "Weizenmehl",
+            "menge": 60,
+            "einheit": "g",
+            "hinweis": "Teig"
+          },
+          {
+            "name": "Speisestärke",
+            "menge": 40,
+            "einheit": "g",
+            "hinweis": "Teig"
+          },
+          {
+            "name": "Backpulver",
+            "menge": 4,
+            "einheit": "g",
+            "hinweis": "Teig"
+          },
+          {
+            "name": "Salz",
+            "menge": 2,
+            "einheit": "g",
+            "hinweis": "Teig"
+          },
+          {
+            "name": "Edelsüßes Paprikapulver",
+            "menge": 1,
+            "einheit": "g",
+            "hinweis": "Teig"
+          },
+          {
+            "name": "Eiskaltes Sprudelwasser",
+            "menge": 130,
+            "einheit": "ml",
+            "hinweis": "Teig"
+          },
+          {
+            "name": "Speisestärke zum Bestäuben",
+            "menge": 40,
+            "einheit": "g"
+          },
+          {
+            "name": "Raps- oder Sonnenblumenöl zum Frittieren",
+            "menge": 1500,
+            "einheit": "ml"
+          }
+        ],
+        "schritte": [
+          "Hähnchen würfeln, 20 Minuten anfrieren, mit Eiswasser, Salz und Gewürzen im Mixer pulsen, bis eine feine, aber nicht ganz glatte Masse entsteht.",
+          "Mit einem Teelöffel und nassen Händen Stücke zu etwa 17 g abstechen, flach formen (Kugel, Glocke, Stiefel, Knochen) und auf Backpapier 45 Minuten ins Gefrierfach legen.",
+          "Teigzutaten außer Wasser mischen. Erst kurz vor dem Frittieren das eiskalte Sprudelwasser einrühren, nur kurz, Klümpchen sind in Ordnung.",
+          "Gefrorene Stücke in Stärke wenden, abklopfen, durch den Teig ziehen und abtropfen lassen.",
+          "Vorfrittieren: bei 175 °C 2 Minuten, bis der Teig fest und hellgelb ist. Auf einem Gitter abkühlen lassen (sie lassen sich jetzt auch einfrieren).",
+          "Fertig frittieren: bei 180 °C 2–3 Minuten goldgelb, Kern mindestens 72 °C. Sofort servieren."
+        ],
+        "zeit_min": 90,
+        "kosten_ca_eur": 5.7,
+        "geraete": [
+          "Mixer oder Küchenmaschine",
+          "Topf oder Fritteuse",
+          "Frittierthermometer",
+          "Kuchengitter",
+          "Backpapier"
+        ]
+      },
+      "geheimtipps": [
+        {
+          "tipp": "Fein zerkleinertes Fleisch gibt die typische, gleichmäßige Nugget-Textur. Gewürfelte Brust schmeckt eher wie ein Hähnchenstreifen.",
+          "konsens": "umstritten",
+          "gegenstimmen": "Einige Köche finden gewürfelte Brust besser, weil sie saftiger und weniger 'verarbeitet' wirkt. Dann ist es aber kein Nachbau mehr."
+        },
+        {
+          "tipp": "Erst Stärke, dann Teig: Die trockene Schicht lässt den Teig haften und gibt die glatte Hülle.",
+          "konsens": "hoch",
+          "gegenstimmen": ""
+        },
+        {
+          "tipp": "Eiskaltes Sprudelwasser im Teig macht die Hülle leicht und knusprig (Tempura-Art).",
+          "konsens": "hoch",
+          "gegenstimmen": ""
+        },
+        {
+          "tipp": "Zweimal frittieren: einmal vor, einmal fertig. So entsteht die feste, knusprige Hülle, die lange knusprig bleibt.",
+          "konsens": "hoch",
+          "gegenstimmen": ""
+        },
+        {
+          "tipp": "Heißluftfritteuse ist kein Ersatz für diesen nassen Teig. Er tropft ab und wird nicht knusprig.",
+          "konsens": "hoch",
+          "gegenstimmen": "Für die Heißluftfritteuse lieber mit feinem Paniermehl statt Teig panieren."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "6 Stück (Kette, DE)",
+          "url": "https://www.mcdonalds.com/de/de-de/product/6-chicken-mcnuggets-200023.html",
+          "art": "offiziell"
+        },
+        {
+          "titel": "Zutaten der Nuggets (Kette, NL)",
+          "url": "https://www.mcdonalds.com/nl/nl-nl/your-right-to-know/welke-ingredienten-zitten-er-in-de-kip-nuggets.html",
+          "art": "offiziell"
+        },
+        {
+          "titel": "Zutaten FAQ (Kette, UK)",
+          "url": "https://www.mcdonalds.com/gb/en-gb/help/faq/what-are-the-ingredients-of-chicken-mcnuggets.html",
+          "art": "offiziell"
+        },
+        {
+          "titel": "Nachbau (The Takeout)",
+          "url": "https://www.thetakeout.com/2214866/copycat-mcdonalds-mcnuggets-recipe/",
+          "art": "blog"
+        },
+        {
+          "titel": "Nachbau (Mashed)",
+          "url": "https://mashed.com/471575/copycat-mcdonalds-chicken-mcnuggets-recipe",
+          "art": "blog"
+        },
+        {
+          "titel": "Hausgemachte Nuggets (Not Quite Nigella, 2026)",
+          "url": "https://www.notquitenigella.com/2026/05/24/homemade-chicken-nuggets/",
+          "art": "blog"
+        },
+        {
+          "titel": "Wikipedia-Artikel zu den Nuggets (englisch)",
+          "url": "https://en.wikipedia.org/wiki/Chicken_McNuggets",
+          "art": "lexikon"
+        }
+      ],
+      "sicherheit": "geprüft",
+      "sicherheit_hinweis": "Dass Hähnchenbrust verwendet wird, ist für Deutschland belegt. Der Ablauf (formen, panieren, Öl) ist nur für die Niederlande belegt. Die vier Formen und das Vorfrittieren in der Fabrik stammen aus allgemeinem Wissen.",
+      "reihenfolge": 7
+    },
+    {
+      "id": "hamburger",
+      "generischer_name": "Kleiner Rindfleisch-Burger",
+      "vorbild": "Hamburger",
+      "kategorie": "rind",
+      "status": "dauerhaft",
+      "was_es_ausmacht": "Die schlichteste Form: dünnes Patty, Ketchup, Senf, Gurke, eingeweichte Zwiebeln, weiches Brötchen. Ohne Käse schmeckt man Gurke und Zwiebel deutlicher, und der Burger wirkt leichter und säuerlicher.",
+      "offizielle_zutaten_hinweise": [
+        {
+          "fakt": "Rindfleisch für die Burger stammt immer aus Deutschland.",
+          "quelle": "https://www.mcdonalds.com/de/de-de/unsere-verantwortung/qualitaet-lieferkette/zutaten.html"
+        },
+        {
+          "fakt": "Zubereitung seit 2023 geändert: fluffigeres Brötchen, Zwiebeln auf dem Patty am Grill.",
+          "quelle": "https://www.mcdonalds.com/de/de-de/GermanyNewsroom/article/unsere-besten-jetzt-noch-besser.html"
+        },
+        {
+          "fakt": "Die kleinen Patties sind der 10:1-Typ: zehn Stück aus einem Pfund Fleisch, also roh etwa 45 g. Sie werden tiefgekühlt angeliefert.",
+          "quelle": "https://www.foodrepublic.com/2286887/mcdonalds-burger-patties-not-cooked-to-order/"
+        }
+      ],
+      "rezept": {
+        "portionen": 4,
+        "zutaten": [
+          {
+            "name": "Rinderhackfleisch, ca. 20 % Fett",
+            "menge": 180,
+            "einheit": "g",
+            "hinweis": "4 × 45 g"
+          },
+          {
+            "name": "Kleine, weiche Burgerbrötchen ohne Sesam",
+            "menge": 180,
+            "einheit": "g",
+            "stueck": 4
+          },
+          {
+            "name": "Tomatenketchup",
+            "menge": 28,
+            "einheit": "g"
+          },
+          {
+            "name": "Milder gelber Senf",
+            "menge": 8,
+            "einheit": "g"
+          },
+          {
+            "name": "Gewürzgurke in dünnen Scheiben",
+            "menge": 16,
+            "einheit": "g",
+            "hinweis": "4 Scheiben"
+          },
+          {
+            "name": "Getrocknete Zwiebelwürfel",
+            "menge": 4,
+            "einheit": "g"
+          },
+          {
+            "name": "Wasser zum Einweichen",
+            "menge": 16,
+            "einheit": "ml"
+          },
+          {
+            "name": "Feines Salz",
+            "menge": 1,
+            "einheit": "g"
+          },
+          {
+            "name": "Schwarzer Pfeffer, fein gemahlen",
+            "menge": 0.3,
+            "einheit": "g"
+          }
+        ],
+        "schritte": [
+          "Zwiebelwürfel 20–30 Minuten im Wasser quellen lassen und abtropfen.",
+          "Hack in vier Portionen zu 45 g teilen, zwischen Backpapier auf 10–11 cm flach drücken und kurz anfrieren.",
+          "Brötchenhälften innen in einer trockenen Pfanne goldbraun rösten.",
+          "Patties in der sehr heißen, trockenen Pfanne 60–90 Sekunden braten, salzen, pfeffern, wenden. Die Zwiebeln jetzt auf die gebratene Seite streuen und 30–45 Sekunden mitgaren.",
+          "Obere Brötchenhälfte mit Ketchup, Senf und Gurkenscheibe belegen, Patty mit den Zwiebeln darauflegen, untere Hälfte aufsetzen.",
+          "In Backpapier wickeln und 1 Minute ruhen lassen."
+        ],
+        "zeit_min": 25,
+        "kosten_ca_eur": 4.2,
+        "geraete": [
+          "Gusseisenpfanne oder Grillplatte",
+          "breiter Pfannenwender",
+          "Backpapier"
+        ]
+      },
+      "geheimtipps": [
+        {
+          "tipp": "Ketchup und Senf in kleinen Tupfen statt flächig verteilen: So bleibt jeder Biss leicht anders, wie im Original.",
+          "konsens": "mittel",
+          "gegenstimmen": ""
+        },
+        {
+          "tipp": "Dünne, eher süßlich-saure Gurkenscheiben mit geriffeltem Rand kommen dem Original näher als kräftige Dill-Gurken.",
+          "konsens": "mittel",
+          "gegenstimmen": "Einige finden Dill-Gurken näher dran. Hier entscheidet der eigene Geschmack."
+        },
+        {
+          "tipp": "Sehr heiße, trockene Pfanne ohne Öl. Das Fett im Hack reicht, und so entsteht schnell eine Kruste, bevor das dünne Patty austrocknet.",
+          "konsens": "hoch",
+          "gegenstimmen": ""
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Unsere Zutaten (Kette, DE)",
+          "url": "https://www.mcdonalds.com/de/de-de/unsere-verantwortung/qualitaet-lieferkette/zutaten.html",
+          "art": "offiziell"
+        },
+        {
+          "titel": "Patties nicht frisch gebraten / 10:1 (Food Republic)",
+          "url": "https://www.foodrepublic.com/2286887/mcdonalds-burger-patties-not-cooked-to-order/",
+          "art": "presse"
+        },
+        {
+          "titel": "Nachbau Hamburger (copykat)",
+          "url": "https://copykat.com/how-to-make-mcdonalds-hamburger-copycat-recipe/",
+          "art": "blog"
+        },
+        {
+          "titel": "Nachbau Hamburger (Mashed)",
+          "url": "https://www.mashed.com/377351/mcdonalds-hamburger-copycat-recipe",
+          "art": "blog"
+        }
+      ],
+      "sicherheit": "geprüft",
+      "sicherheit_hinweis": "Fleischherkunft, Patty-Größe und die Änderungen von 2023 sind belegt. Die Mengen sind eigene Annäherungen.",
+      "reihenfolge": 8
+    },
+    {
+      "id": "viertelpfuender_kaese",
+      "generischer_name": "Viertelpfünder mit Käse",
+      "vorbild": "Hamburger Royal Käse",
+      "kategorie": "rind",
+      "status": "dauerhaft",
+      "was_es_ausmacht": "Ein dickeres, saftiges Patty von etwa einem Viertelpfund (roh gut 110 g) auf einem Sesambrötchen, mit zwei Scheiben Käse, Ketchup, Senf, Gurken und Zwiebeln. Er schmeckt mehr nach gebratenem Rindfleisch als die kleinen Burger, und der doppelte Käse macht ihn cremig.",
+      "offizielle_zutaten_hinweise": [
+        {
+          "fakt": "Deutsche Produktseiten für die einfache und die doppelte Version sind vorhanden. Das Patty ist aus 100 % Rindfleisch aus Deutschland.",
+          "quelle": "https://www.mcdonalds.com/de/de-de/product/hamburger-royal-kse-2040.html"
+        },
+        {
+          "fakt": "Die Kette beschreibt zwei Scheiben zartschmelzenden Käse.",
+          "quelle": "https://www.mcdonalds.com/de/de-de/product/hamburger-royal-kse-2040.html"
+        },
+        {
+          "fakt": "Österreichische Zutatenlisten nennen Zwiebel, Senf, Ketchup, Gewürzgurke und eine Salz-Pfeffer-Würzung. Das gilt für Österreich, nicht sicher für Deutschland.",
+          "quelle": "https://www.mcdonalds.at/wp-content/uploads/2025/06/standardprodukte-ab-06-2025.pdf"
+        },
+        {
+          "fakt": "Die US-Seite gibt für das Viertelpfund-Patty 4 Unzen (113 g) Rohgewicht an.",
+          "quelle": "https://www.mcdonalds.com/us/en-us/product/quarter-pounder.html"
+        }
+      ],
+      "rezept": {
+        "portionen": 2,
+        "zutaten": [
+          {
+            "name": "Rinderhackfleisch, ca. 20 % Fett",
+            "menge": 230,
+            "einheit": "g",
+            "hinweis": "2 × 115 g"
+          },
+          {
+            "name": "Weiche Sesam-Burgerbrötchen (ca. 75 g)",
+            "menge": 150,
+            "einheit": "g",
+            "stueck": 2
+          },
+          {
+            "name": "Schmelzkäse-Scheiben, Cheddar-Art",
+            "menge": 70,
+            "einheit": "g",
+            "stueck": 4
+          },
+          {
+            "name": "Tomatenketchup",
+            "menge": 20,
+            "einheit": "g"
+          },
+          {
+            "name": "Milder gelber Senf",
+            "menge": 8,
+            "einheit": "g"
+          },
+          {
+            "name": "Gewürzgurke in dünnen Scheiben",
+            "menge": 16,
+            "einheit": "g",
+            "hinweis": "4 Scheiben"
+          },
+          {
+            "name": "Weiße Zwiebel, sehr fein gewürfelt",
+            "menge": 16,
+            "einheit": "g",
+            "hinweis": "oder 3 g Trockenzwiebeln eingeweicht"
+          },
+          {
+            "name": "Feines Salz",
+            "menge": 1.5,
+            "einheit": "g"
+          },
+          {
+            "name": "Schwarzer Pfeffer, fein gemahlen",
+            "menge": 0.4,
+            "einheit": "g"
+          }
+        ],
+        "schritte": [
+          "Hack in zwei Portionen zu 115 g teilen, locker zu Kugeln formen und zwischen Backpapier auf 12 cm und etwa 8 mm Dicke drücken. In die Mitte eine flache Mulde drücken, damit das Patty sich nicht wölbt.",
+          "Brötchen innen goldbraun rösten.",
+          "Patties in der heißen Pfanne 2–3 Minuten braten, salzen, pfeffern, wenden, sofort eine Käsescheibe auflegen und noch 1,5–2 Minuten braten.",
+          "Aufbau von unten: Boden, Käsescheibe, Patty mit geschmolzenem Käse, Gurken, Zwiebeln, Senf, Ketchup, Deckel.",
+          "Einwickeln und 1 Minute ruhen lassen."
+        ],
+        "zeit_min": 25,
+        "kosten_ca_eur": 4.5,
+        "geraete": [
+          "Gusseisenpfanne",
+          "Pfannenwender",
+          "Backpapier"
+        ]
+      },
+      "geheimtipps": [
+        {
+          "tipp": "Eine Käsescheibe unter und eine über das Patty. So schmilzt der Käse von beiden Seiten in das Fleisch.",
+          "konsens": "hoch",
+          "gegenstimmen": ""
+        },
+        {
+          "tipp": "Mulde in die Mitte drücken, sonst wird das dickere Patty zur Kugel.",
+          "konsens": "hoch",
+          "gegenstimmen": ""
+        },
+        {
+          "tipp": "Für dieses Patty ruhig gutes, frisch gewolftes Rindfleisch nehmen: Wegen seiner Dicke schmeckt man das Fleisch hier stärker als bei den kleinen Burgern.",
+          "konsens": "mittel",
+          "gegenstimmen": "In den USA ist das Patty frisch, in Deutschland ist das nicht belegt."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Produktseite (Kette, DE)",
+          "url": "https://www.mcdonalds.com/de/de-de/product/hamburger-royal-kse-2040.html",
+          "art": "offiziell"
+        },
+        {
+          "titel": "Doppelte Version (Kette, DE)",
+          "url": "https://www.mcdonalds.com/de/de-de/product/double-hamburger-royal-kse-2575.html",
+          "art": "offiziell"
+        },
+        {
+          "titel": "Standardprodukte Österreich 06/2025 (PDF)",
+          "url": "https://www.mcdonalds.at/wp-content/uploads/2025/06/standardprodukte-ab-06-2025.pdf",
+          "art": "offiziell"
+        },
+        {
+          "titel": "Quarter Pounder (Kette, USA)",
+          "url": "https://www.mcdonalds.com/us/en-us/product/quarter-pounder.html",
+          "art": "offiziell"
+        },
+        {
+          "titel": "Nachbau Quarter Pounder with Cheese (Mashed)",
+          "url": "https://www.mashed.com/365490/mcdonalds-quarter-pounder-with-cheese-copycat-recipe/",
+          "art": "blog"
+        },
+        {
+          "titel": "Nachbau Quarter Pounder (copykat)",
+          "url": "https://copykat.com/mcdonalds-quarter-pounder/",
+          "art": "blog"
+        }
+      ],
+      "sicherheit": "geprüft",
+      "sicherheit_hinweis": "Zwei Käsescheiben und die Fleischherkunft sind für Deutschland belegt. Die Beläge sind nur für Österreich belegt, und das Gewicht von 113 g ist die US-Angabe.",
+      "reihenfolge": 9
+    },
+    {
+      "id": "fisch_burger",
+      "generischer_name": "Fisch-Burger mit Sauce Tartare",
+      "vorbild": "Filet-o-Fish",
+      "kategorie": "fisch",
+      "status": "dauerhaft",
+      "was_es_ausmacht": "Ein rechteckiges Stück Seelachs in feiner, knuspriger Panade auf einem sehr weichen, gedämpften Brötchen. Dazu eine säuerliche, stückige Sauce Tartare und etwas Schmelzkäse. Weich, mild und cremig, ohne Salat. Das Brötchen ist fast so weich wie ein Dampfbrötchen.",
+      "offizielle_zutaten_hinweise": [
+        {
+          "fakt": "Laut Produktseite: Fischfilet, Käse (Cheddar-Art), cremige Sauce Tartare, extra fluffiges Brötchen.",
+          "quelle": "https://www.mcdonalds.com/de/de-de/product/filet-o-fish-200021.html"
+        },
+        {
+          "fakt": "Der Fisch stammt seit Oktober 2011 zu 100 % aus MSC-zertifizierter Fischerei.",
+          "quelle": "https://www.mcdonalds.com/de/de-de/unsere-verantwortung/qualitaet/zutaten.html"
+        },
+        {
+          "fakt": "Die Fisch-Patties kommen von einem dänischen Fischverarbeiter.",
+          "quelle": "https://www.mcdonalds.com/de/de-de/unsere-verantwortung/qualitaet-lieferkette/lieferanten/portraet-espersen.html"
+        },
+        {
+          "fakt": "In der Schweiz: panierter Alaska-Seelachs, in Rapsöl frittiert. In Dänemark wird ein gedämpftes Brötchen genannt. Beides gilt nicht sicher für Deutschland.",
+          "quelle": "https://www.mcdonalds.com/ch/de-ch/product/filet-o-fish.html"
+        },
+        {
+          "fakt": "In den USA und Kanada gibt es nur eine halbe Scheibe Käse. Die Kette begründet das mit dem Gleichgewicht zu Sauce und Panade.",
+          "quelle": "https://www.thetakeout.com/2015814/mcdonalds-filet-o-fish-half-cheese-slice/"
+        },
+        {
+          "fakt": "Laut Wikipedia ist der Grundaufbau weltweit gleich geblieben: frittiertes, paniertes Fischfilet, gedämpftes Brötchen, Sauce Tartare, Schmelzkäse. Erfunden 1962, in den USA landesweit seit 1965.",
+          "quelle": "https://en.wikipedia.org/wiki/Filet-O-Fish"
+        }
+      ],
+      "rezept": {
+        "portionen": 4,
+        "zutaten": [
+          {
+            "name": "Seelachsfilet (Alaska-Seelachs), tiefgekühlt, MSC",
+            "menge": 220,
+            "einheit": "g",
+            "hinweis": "4 Stücke à 55 g"
+          },
+          {
+            "name": "Salz",
+            "menge": 1.5,
+            "einheit": "g"
+          },
+          {
+            "name": "Weizenmehl",
+            "menge": 30,
+            "einheit": "g",
+            "hinweis": "Panade"
+          },
+          {
+            "name": "Ei (Größe M)",
+            "menge": 55,
+            "einheit": "g",
+            "stueck": 1,
+            "hinweis": "Panade"
+          },
+          {
+            "name": "Feines Paniermehl (fein gemahlen)",
+            "menge": 60,
+            "einheit": "g",
+            "hinweis": "Panade"
+          },
+          {
+            "name": "Raps- oder Sonnenblumenöl zum Frittieren",
+            "menge": 1500,
+            "einheit": "ml"
+          },
+          {
+            "name": "Kleine, sehr weiche Burgerbrötchen ohne Sesam",
+            "menge": 180,
+            "einheit": "g",
+            "stueck": 4
+          },
+          {
+            "name": "Schmelzkäse-Scheiben, Cheddar-Art",
+            "menge": 35,
+            "einheit": "g",
+            "stueck": 2,
+            "hinweis": "je Burger eine halbe Scheibe"
+          },
+          {
+            "name": "Mayonnaise",
+            "menge": 60,
+            "einheit": "g",
+            "hinweis": "Sauce Tartare"
+          },
+          {
+            "name": "Gewürzgurke, sehr fein gehackt",
+            "menge": 15,
+            "einheit": "g",
+            "hinweis": "Sauce Tartare"
+          },
+          {
+            "name": "Kapern, fein gehackt",
+            "menge": 5,
+            "einheit": "g",
+            "hinweis": "Sauce Tartare"
+          },
+          {
+            "name": "Weiße Zwiebel, sehr fein gewürfelt",
+            "menge": 5,
+            "einheit": "g",
+            "hinweis": "Sauce Tartare"
+          },
+          {
+            "name": "Zitronensaft",
+            "menge": 3,
+            "einheit": "ml",
+            "hinweis": "Sauce Tartare"
+          },
+          {
+            "name": "Zucker",
+            "menge": 1,
+            "einheit": "g",
+            "hinweis": "Sauce Tartare"
+          },
+          {
+            "name": "Petersilie oder Dill, gehackt",
+            "menge": 1,
+            "einheit": "g",
+            "hinweis": "Sauce Tartare"
+          }
+        ],
+        "schritte": [
+          "Sauce Tartare verrühren und kalt stellen.",
+          "Den Fischblock 15 Minuten antauen lassen und mit einem großen Messer in vier rechteckige Stücke zu je 55 g schneiden (etwa 9 × 7 × 1,2 cm). Trocken tupfen und leicht salzen.",
+          "In Mehl, Ei und fein gemahlenem Paniermehl wenden.",
+          "Bei 175 °C 3–4 Minuten goldbraun frittieren, bis der Fisch innen gar ist.",
+          "Brötchen nicht rösten, sondern 15–20 Sekunden über kochendem Wasser im Siebeinsatz dämpfen, bis sie ganz weich sind.",
+          "Aufbau: Boden, Fisch, eine halbe Scheibe Käse, ein großer Löffel Sauce Tartare, Deckel. 1 Minute eingewickelt ruhen lassen."
+        ],
+        "zeit_min": 35,
+        "kosten_ca_eur": 5.6,
+        "geraete": [
+          "Topf mit Siebeinsatz zum Dämpfen",
+          "Topf oder Fritteuse",
+          "Frittierthermometer",
+          "großes Messer"
+        ]
+      },
+      "geheimtipps": [
+        {
+          "tipp": "Brötchen dämpfen statt rösten. Das macht den Unterschied: Es wird watteweich und klebt leicht an der Sauce.",
+          "konsens": "hoch",
+          "gegenstimmen": "Einige rösten die Schnittflächen ganz kurz an, damit die Sauce nicht durchweicht."
+        },
+        {
+          "tipp": "Den Fisch halb gefroren schneiden: So werden die Stücke gleichmäßig rechteckig wie im Original, das aus Fischblöcken geschnitten wird.",
+          "konsens": "mittel",
+          "gegenstimmen": ""
+        },
+        {
+          "tipp": "Nur eine halbe Scheibe Käse. Mehr überdeckt den milden Fisch.",
+          "konsens": "mittel",
+          "gegenstimmen": "Viele Fans bestellen absichtlich eine ganze Scheibe. In manchen Ländern gibt es gar keinen Käse."
+        },
+        {
+          "tipp": "Paniermehl fein mahlen, dann wird die Hülle dünn und gleichmäßig und nicht grob.",
+          "konsens": "mittel",
+          "gegenstimmen": ""
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Produktseite (Kette, DE)",
+          "url": "https://www.mcdonalds.com/de/de-de/product/filet-o-fish-200021.html",
+          "art": "offiziell"
+        },
+        {
+          "titel": "Herkunft der Rohwaren (Kette, DE)",
+          "url": "https://www.mcdonalds.com/de/de-de/unsere-verantwortung/qualitaet/zutaten.html",
+          "art": "offiziell"
+        },
+        {
+          "titel": "Lieferantenporträt Fisch (Kette, DE)",
+          "url": "https://www.mcdonalds.com/de/de-de/unsere-verantwortung/qualitaet-lieferkette/lieferanten/portraet-espersen.html",
+          "art": "offiziell"
+        },
+        {
+          "titel": "Produktseite Schweiz",
+          "url": "https://www.mcdonalds.com/ch/de-ch/product/filet-o-fish.html",
+          "art": "offiziell"
+        },
+        {
+          "titel": "Produktseite Dänemark",
+          "url": "https://www.mcdonalds.com/dk/da-dk/product/filet-o-fish.html",
+          "art": "offiziell"
+        },
+        {
+          "titel": "Warum nur eine halbe Scheibe Käse (The Takeout)",
+          "url": "https://www.thetakeout.com/2015814/mcdonalds-filet-o-fish-half-cheese-slice/",
+          "art": "presse"
+        },
+        {
+          "titel": "Wikipedia-Artikel zum Fisch-Burger (englisch)",
+          "url": "https://en.wikipedia.org/wiki/Filet-O-Fish",
+          "art": "lexikon"
+        }
+      ],
+      "sicherheit": "geprüft",
+      "sicherheit_hinweis": "Bestandteile und MSC-Herkunft sind für Deutschland belegt. Das gedämpfte Brötchen nennen Wikipedia (weltweiter Grundaufbau) und die dänische Seite. Die halbe Käsescheibe ist für die USA und Kanada belegt, für Deutschland nicht.",
+      "lieferanten_namen_nur_intern": [
+        "Espersen"
+      ],
+      "reihenfolge": 10
+    },
+    {
+      "id": "wrap_huhn",
+      "generischer_name": "Knuspriger Hähnchen-Wrap",
+      "vorbild": "McWrap Chicken (Mango-Curry / Honig-Senf)",
+      "kategorie": "huhn",
+      "status": "wechselnd",
+      "was_es_ausmacht": "Eine warme Weizentortilla mit knusprigen Hähnchenstücken, Gurke, Eisbergsalat und Röstzwiebeln und einer cremigen, fruchtigen Sauce. Der Wrap wird kurz erhitzt, damit er weich bleibt und sich schließt. Die Sorten wechseln, aufgebaut sind sie immer gleich.",
+      "offizielle_zutaten_hinweise": [
+        {
+          "fakt": "Seit April 2025 gibt es die Sorten Chicken Mango-Curry (knuspriges Hähnchen, Gurke, Eisbergsalat, Röstzwiebeln, Mango-Curry-Sauce), Chicken Honig-Senf und Mozzarella Balsamico.",
+          "quelle": "https://www.mcdonalds.com/de/de-de/GermanyNewsroom/article/mcwrap-varianten.html"
+        },
+        {
+          "fakt": "2026 kam eine Sorte mit cremiger Chipotle-Sauce dazu, in einer weichen Weizentortilla.",
+          "quelle": "https://www.mcdonalds.com/de/de-de/kampagnen/immergoldrichtig.html"
+        },
+        {
+          "fakt": "Seit Januar 2026 gibt es vegetarische Wraps mit Veggie-Patty (Honig-Senf, Mango-Curry).",
+          "quelle": "https://www.mcdonalds.com/de/de-de/GermanyNewsroom/article/veggie-lovers-welcome.html"
+        }
+      ],
+      "rezept": {
+        "portionen": 2,
+        "zutaten": [
+          {
+            "name": "Weizentortillas, 25 cm",
+            "menge": 130,
+            "einheit": "g",
+            "stueck": 2
+          },
+          {
+            "name": "Hähnchenbrust, in Streifen",
+            "menge": 200,
+            "einheit": "g"
+          },
+          {
+            "name": "Salz",
+            "menge": 2,
+            "einheit": "g"
+          },
+          {
+            "name": "Weißer Pfeffer",
+            "menge": 0.3,
+            "einheit": "g"
+          },
+          {
+            "name": "Weizenmehl",
+            "menge": 30,
+            "einheit": "g",
+            "hinweis": "Panade"
+          },
+          {
+            "name": "Ei (Größe M)",
+            "menge": 55,
+            "einheit": "g",
+            "stueck": 1,
+            "hinweis": "Panade"
+          },
+          {
+            "name": "Feines Paniermehl",
+            "menge": 50,
+            "einheit": "g",
+            "hinweis": "Panade"
+          },
+          {
+            "name": "Raps- oder Sonnenblumenöl zum Frittieren",
+            "menge": 1000,
+            "einheit": "ml"
+          },
+          {
+            "name": "Salatgurke in feinen Stiften",
+            "menge": 60,
+            "einheit": "g"
+          },
+          {
+            "name": "Eisbergsalat, in Streifen",
+            "menge": 50,
+            "einheit": "g"
+          },
+          {
+            "name": "Röstzwiebeln",
+            "menge": 10,
+            "einheit": "g"
+          },
+          {
+            "name": "Mayonnaise",
+            "menge": 40,
+            "einheit": "g",
+            "hinweis": "Mango-Curry-Sauce"
+          },
+          {
+            "name": "Naturjoghurt",
+            "menge": 30,
+            "einheit": "g",
+            "hinweis": "Mango-Curry-Sauce"
+          },
+          {
+            "name": "Mangochutney",
+            "menge": 30,
+            "einheit": "g",
+            "hinweis": "Mango-Curry-Sauce"
+          },
+          {
+            "name": "Mildes Currypulver",
+            "menge": 3,
+            "einheit": "g",
+            "hinweis": "Mango-Curry-Sauce"
+          },
+          {
+            "name": "Limettensaft",
+            "menge": 5,
+            "einheit": "ml",
+            "hinweis": "Mango-Curry-Sauce"
+          }
+        ],
+        "varianten": [
+          {
+            "name": "Honig-Senf",
+            "ersetzt": "Mango-Curry-Sauce",
+            "zutaten": [
+              {
+                "name": "Mayonnaise",
+                "menge": 40,
+                "einheit": "g"
+              },
+              {
+                "name": "Mittelscharfer Senf",
+                "menge": 20,
+                "einheit": "g"
+              },
+              {
+                "name": "Honig",
+                "menge": 20,
+                "einheit": "g"
+              },
+              {
+                "name": "Zitronensaft",
+                "menge": 3,
+                "einheit": "ml"
+              }
+            ]
+          }
+        ],
+        "schritte": [
+          "Sauce verrühren und kalt stellen.",
+          "Hähnchenstreifen salzen und pfeffern, in Mehl, Ei und Paniermehl wenden.",
+          "Bei 175 °C 3–4 Minuten goldbraun frittieren, Kern mindestens 72 °C. Abtropfen lassen.",
+          "Tortilla in einer trockenen, heißen Pfanne je Seite 15–20 Sekunden erwärmen, bis sie weich ist.",
+          "Unteres Drittel mit Sauce bestreichen, Salat, Gurke, Hähnchen und Röstzwiebeln darauflegen, etwas Sauce darüber.",
+          "Unten einschlagen, die Seiten einklappen und fest aufrollen. Mit der Naht nach unten 20 Sekunden in die Pfanne legen, damit er sich schließt."
+        ],
+        "zeit_min": 35,
+        "kosten_ca_eur": 4.6,
+        "geraete": [
+          "Pfanne",
+          "Topf oder Fritteuse",
+          "Frittierthermometer"
+        ]
+      },
+      "geheimtipps": [
+        {
+          "tipp": "Die Tortilla erst warm machen, sonst reißt sie beim Rollen.",
+          "konsens": "hoch",
+          "gegenstimmen": ""
+        },
+        {
+          "tipp": "Röstzwiebeln erst zuletzt einstreuen, dann bleiben sie knusprig.",
+          "konsens": "mittel",
+          "gegenstimmen": ""
+        },
+        {
+          "tipp": "Wer nicht frittieren will: Reste aus dem Nugget- oder Hähnchen-Burger-Rezept in Streifen schneiden.",
+          "konsens": "mittel",
+          "gegenstimmen": ""
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Die neuen Wrap-Sorten (Pressemitteilung 04/2025)",
+          "url": "https://www.mcdonalds.com/de/de-de/GermanyNewsroom/article/mcwrap-varianten.html",
+          "art": "offiziell"
+        },
+        {
+          "titel": "Kampagne Chicken 2026",
+          "url": "https://www.mcdonalds.com/de/de-de/kampagnen/immergoldrichtig.html",
+          "art": "offiziell"
+        },
+        {
+          "titel": "Veggie-Plattform (Pressemitteilung 01/2026)",
+          "url": "https://www.mcdonalds.com/de/de-de/GermanyNewsroom/article/veggie-lovers-welcome.html",
+          "art": "offiziell"
+        }
+      ],
+      "sicherheit": "geprüft",
+      "sicherheit_hinweis": "Die Bestandteile der Sorte Mango-Curry sind laut Pressemitteilung belegt. Die Saucenrezepte sind eigene Annäherungen, weil keine Zutatenliste der Sauce gefunden wurde.",
+      "reihenfolge": 11
+    },
+    {
+      "id": "veggie_burger",
+      "generischer_name": "Vegetarischer Knusper-Burger",
+      "vorbild": "McVeggie",
+      "kategorie": "veggie",
+      "status": "dauerhaft",
+      "was_es_ausmacht": "Ein paniertes, vegetarisches Patty auf Milchbasis mit knuspriger Hülle in einem weichen Brötchen. Er gehört zur Veggie-Reihe, die es seit Januar 2026 dauerhaft gibt. Vegetarisch, aber nicht vegan.",
+      "offizielle_zutaten_hinweise": [
+        {
+          "fakt": "Veggie-Reihe seit 07.01.2026 dauerhaft: zwei Veggie-Burger (einfach und mit Tomate und Salat), ein Salat mit Veggie-Patty-Streifen, zwei Veggie-Wraps. Dazu die pflanzlichen Nuggets, die aber nicht immer erhältlich sind.",
+          "quelle": "https://www.mcdonalds.com/de/de-de/GermanyNewsroom/article/veggie-lovers-welcome.html"
+        },
+        {
+          "fakt": "Keins der neuen Produkte ist vegan. Die Patties sind vegetarisch.",
+          "quelle": "https://www.tageskarte.io/gastronomie/detail/angebotserweiterung-bei-mcdonalds-neues-vegetarisches-sortiment-gestartet.html"
+        },
+        {
+          "fakt": "Die fleischfreien Patties liefert seit Anfang 2025 eine niederländische Molkereimarke.",
+          "quelle": "https://lebensmittelpraxis.de/industrie-aktuell/48181-kooperation-valess-liefert-jetzt-fleischfreie-patties-fuer-mcdonalds-deutschland.html"
+        },
+        {
+          "fakt": "Der pflanzliche Burger mit Fleischersatz ist in Deutschland nicht mehr im Sortiment.",
+          "quelle": "https://www.stuttgarter-zeitung.de/panorama/mcdonalds-streicht-veggie-burger-mcplant-mhsd-79226201.html"
+        }
+      ],
+      "rezept": {
+        "portionen": 4,
+        "zutaten": [
+          {
+            "name": "Magerquark, gut abgetropft",
+            "menge": 250,
+            "einheit": "g",
+            "hinweis": "Patty"
+          },
+          {
+            "name": "Zarte Haferflocken",
+            "menge": 60,
+            "einheit": "g",
+            "hinweis": "Patty"
+          },
+          {
+            "name": "Junger Gouda, fein gerieben",
+            "menge": 60,
+            "einheit": "g",
+            "hinweis": "Patty"
+          },
+          {
+            "name": "Ei (Größe M)",
+            "menge": 55,
+            "einheit": "g",
+            "stueck": 1,
+            "hinweis": "Patty"
+          },
+          {
+            "name": "Salz",
+            "menge": 3,
+            "einheit": "g",
+            "hinweis": "Patty"
+          },
+          {
+            "name": "Zwiebelpulver",
+            "menge": 1,
+            "einheit": "g",
+            "hinweis": "Patty"
+          },
+          {
+            "name": "Edelsüßes Paprikapulver",
+            "menge": 1,
+            "einheit": "g",
+            "hinweis": "Patty"
+          },
+          {
+            "name": "Weißer Pfeffer",
+            "menge": 0.3,
+            "einheit": "g",
+            "hinweis": "Patty"
+          },
+          {
+            "name": "Weizenmehl",
+            "menge": 30,
+            "einheit": "g",
+            "hinweis": "Panade"
+          },
+          {
+            "name": "Ei (Größe M)",
+            "menge": 55,
+            "einheit": "g",
+            "stueck": 1,
+            "hinweis": "Panade"
+          },
+          {
+            "name": "Feines Paniermehl",
+            "menge": 70,
+            "einheit": "g",
+            "hinweis": "Panade"
+          },
+          {
+            "name": "Raps- oder Sonnenblumenöl zum Frittieren",
+            "menge": 1500,
+            "einheit": "ml"
+          },
+          {
+            "name": "Weiche Burgerbrötchen",
+            "menge": 240,
+            "einheit": "g",
+            "stueck": 4
+          },
+          {
+            "name": "Mayonnaise",
+            "menge": 40,
+            "einheit": "g"
+          },
+          {
+            "name": "Eisbergsalat, in Streifen",
+            "menge": 40,
+            "einheit": "g"
+          },
+          {
+            "name": "Tomate in Scheiben",
+            "menge": 80,
+            "einheit": "g",
+            "hinweis": "für die Version mit Tomate und Salat"
+          }
+        ],
+        "schritte": [
+          "Quark in einem Tuch fest ausdrücken. Mit Haferflocken, Gouda, Ei und Gewürzen verkneten und 20 Minuten quellen lassen.",
+          "Vier Patties zu je 100 g formen (10 cm) und 30 Minuten anfrieren.",
+          "In Mehl, Ei und Paniermehl wenden, eventuell ein zweites Mal in Ei und Paniermehl, damit die Hülle dicht wird.",
+          "Bei 170 °C 4–5 Minuten goldbraun frittieren.",
+          "Brötchen innen rösten, Deckel mit Mayonnaise bestreichen, Salat (und Tomate) auflegen, Patty auf den Boden, zusammensetzen."
+        ],
+        "zeit_min": 60,
+        "kosten_ca_eur": 5.6,
+        "geraete": [
+          "Sauberes Küchentuch",
+          "Topf oder Fritteuse",
+          "Frittierthermometer"
+        ]
+      },
+      "geheimtipps": [
+        {
+          "tipp": "Den Quark sehr trocken ausdrücken. Sonst wird das Patty weich und platzt beim Frittieren auf.",
+          "konsens": "mittel",
+          "gegenstimmen": ""
+        },
+        {
+          "tipp": "Zweimal panieren schützt die weiche Masse und gibt eine dicke, knusprige Hülle.",
+          "konsens": "mittel",
+          "gegenstimmen": ""
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Veggie-Plattform (Pressemitteilung 01/2026)",
+          "url": "https://www.mcdonalds.com/de/de-de/GermanyNewsroom/article/veggie-lovers-welcome.html",
+          "art": "offiziell"
+        },
+        {
+          "titel": "Neues vegetarisches Sortiment (tageskarte.io)",
+          "url": "https://www.tageskarte.io/gastronomie/detail/angebotserweiterung-bei-mcdonalds-neues-vegetarisches-sortiment-gestartet.html",
+          "art": "presse"
+        },
+        {
+          "titel": "Neuer Lieferant für fleischfreie Patties (Lebensmittel Praxis)",
+          "url": "https://lebensmittelpraxis.de/industrie-aktuell/48181-kooperation-valess-liefert-jetzt-fleischfreie-patties-fuer-mcdonalds-deutschland.html",
+          "art": "presse"
+        },
+        {
+          "titel": "Pflanzlicher Burger gestrichen (Stuttgarter Zeitung)",
+          "url": "https://www.stuttgarter-zeitung.de/panorama/mcdonalds-streicht-veggie-burger-mcplant-mhsd-79226201.html",
+          "art": "presse"
+        }
+      ],
+      "sicherheit": "aus_wissen",
+      "sicherheit_hinweis": "Belegt sind die Reihe, dass das Patty vegetarisch und nicht vegan ist, und der Lieferant. Belag und Sauce des Originals wurden nicht gefunden. Das Quark-Patty ist eine eigene Annäherung an ein Patty auf Milchbasis, kein Nachbau der Rezeptur.",
+      "lieferanten_namen_nur_intern": [
+        "Valess"
+      ],
+      "reihenfolge": 12
+    },
+    {
+      "id": "big_tasty_bacon",
+      "generischer_name": "Großer Rauch-Burger mit Bacon",
+      "vorbild": "Big Tasty Bacon",
+      "kategorie": "rind",
+      "status": "wechselnd",
+      "was_es_ausmacht": "Ein großes Rindfleisch-Patty in einem großen Sesambrötchen mit rauchig-cremiger Sauce, mehreren Scheiben Käse, Bacon, Tomate, Salat und Zwiebeln. Er ist üppig und saftig, und die Sauce schmeckt deutlich nach Rauch.",
+      "offizielle_zutaten_hinweise": [
+        {
+          "fakt": "Teil der Plattform für große Burger. Im August 2026 wurde er als bereits bestehendes Produkt neben neuen Bacon-Burgern genannt.",
+          "quelle": "https://www.mcdonalds.com/de/de-de/GermanyNewsroom/article/fuer-den-big-mcdonalds-hunger.html"
+        },
+        {
+          "fakt": "Alle Burger der Plattform verwenden laut Kette 100 % Rindfleisch aus Deutschland.",
+          "quelle": "https://www.mcdonalds.com/de/de-de/GermanyNewsroom/article/dein-hunger-brauchts-big.html"
+        }
+      ],
+      "rezept": {
+        "portionen": 2,
+        "zutaten": [
+          {
+            "name": "Rinderhackfleisch, ca. 20 % Fett",
+            "menge": 300,
+            "einheit": "g",
+            "hinweis": "2 × 150 g"
+          },
+          {
+            "name": "Große Sesam-Burgerbrötchen (ca. 90 g)",
+            "menge": 180,
+            "einheit": "g",
+            "stueck": 2
+          },
+          {
+            "name": "Schmelzkäse-Scheiben",
+            "menge": 105,
+            "einheit": "g",
+            "stueck": 6
+          },
+          {
+            "name": "Frühstücksspeck (Bacon) in Scheiben",
+            "menge": 60,
+            "einheit": "g",
+            "hinweis": "ca. 6 Scheiben"
+          },
+          {
+            "name": "Tomate in Scheiben",
+            "menge": 60,
+            "einheit": "g"
+          },
+          {
+            "name": "Eisbergsalat, in Streifen",
+            "menge": 30,
+            "einheit": "g"
+          },
+          {
+            "name": "Weiße Zwiebel, fein gewürfelt",
+            "menge": 16,
+            "einheit": "g"
+          },
+          {
+            "name": "Mayonnaise",
+            "menge": 40,
+            "einheit": "g",
+            "hinweis": "Rauchsauce"
+          },
+          {
+            "name": "Naturjoghurt",
+            "menge": 10,
+            "einheit": "g",
+            "hinweis": "Rauchsauce"
+          },
+          {
+            "name": "Milder gelber Senf",
+            "menge": 3,
+            "einheit": "g",
+            "hinweis": "Rauchsauce"
+          },
+          {
+            "name": "Zucker",
+            "menge": 2,
+            "einheit": "g",
+            "hinweis": "Rauchsauce"
+          },
+          {
+            "name": "Geräuchertes Paprikapulver",
+            "menge": 1,
+            "einheit": "g",
+            "hinweis": "Rauchsauce"
+          },
+          {
+            "name": "Zwiebelpulver",
+            "menge": 0.5,
+            "einheit": "g",
+            "hinweis": "Rauchsauce"
+          },
+          {
+            "name": "Knoblauchpulver",
+            "menge": 0.3,
+            "einheit": "g",
+            "hinweis": "Rauchsauce"
+          },
+          {
+            "name": "Flüssiges Raucharoma (nach Wunsch)",
+            "menge": 0.2,
+            "einheit": "ml",
+            "hinweis": "Rauchsauce, 2–3 Tropfen"
+          },
+          {
+            "name": "Feines Salz",
+            "menge": 2,
+            "einheit": "g"
+          },
+          {
+            "name": "Schwarzer Pfeffer, fein gemahlen",
+            "menge": 0.5,
+            "einheit": "g"
+          }
+        ],
+        "schritte": [
+          "Alle Saucenzutaten verrühren und mindestens 30 Minuten kalt stellen.",
+          "Bacon in der kalten Pfanne langsam knusprig braten und auf Küchenpapier abtropfen lassen.",
+          "Hack in zwei Portionen zu 150 g teilen, auf 13 cm und etwa 1 cm Dicke drücken und eine Mulde in die Mitte drücken.",
+          "Patties im Bacon-Fett bei starker Hitze 3 Minuten braten, salzen, pfeffern, wenden, drei Scheiben Käse auflegen, 2–3 Minuten fertig braten (Deckel kurz auflegen, damit der Käse schmilzt).",
+          "Brötchen innen rösten. Aufbau von unten: Boden, Sauce, Zwiebeln, Patty mit Käse, Bacon, Tomate, Salat, Sauce, Deckel."
+        ],
+        "zeit_min": 35,
+        "kosten_ca_eur": 7.1,
+        "geraete": [
+          "Große Pfanne mit Deckel",
+          "Pfannenwender",
+          "Küchenpapier"
+        ]
+      },
+      "geheimtipps": [
+        {
+          "tipp": "Den Rauchgeschmack über die Sauce holen, nicht über das Fleisch: Geräuchertes Paprikapulver ist der einfachste Weg.",
+          "konsens": "mittel",
+          "gegenstimmen": "Flüssiges Raucharoma wirkt schnell zu stark. Lieber tropfenweise arbeiten."
+        },
+        {
+          "tipp": "Patty im ausgelassenen Bacon-Fett braten, dann schmeckt der ganze Burger nach Bacon.",
+          "konsens": "mittel",
+          "gegenstimmen": ""
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Plattform für große Burger (Pressemitteilung 08/2026)",
+          "url": "https://www.mcdonalds.com/de/de-de/GermanyNewsroom/article/fuer-den-big-mcdonalds-hunger.html",
+          "art": "offiziell"
+        },
+        {
+          "titel": "Neue Burger für den großen Hunger (Pressemitteilung)",
+          "url": "https://www.mcdonalds.com/de/de-de/GermanyNewsroom/article/dein-hunger-brauchts-big.html",
+          "art": "offiziell"
+        }
+      ],
+      "sicherheit": "aus_wissen",
+      "sicherheit_hinweis": "Ob das Produkt dauerhaft angeboten wird, ist nicht sicher, die Plattform wechselt ihre Burger. Aufbau, Käsesorte, Patty-Gewicht und Saucenrezept wurden nicht offiziell bestätigt. Sie beruhen auf allgemeinem Wissen und sind eine eigene Annäherung.",
+      "reihenfolge": 13
+    },
+    {
+      "id": "spezialsauce",
+      "generischer_name": "Spezialsauce für den Doppeldecker",
+      "vorbild": "Big Mac Sauce",
+      "kategorie": "sauce",
+      "status": "dauerhaft",
+      "was_es_ausmacht": "Eine cremige, hellorange Sauce auf Mayonnaise-Basis mit kleinen süßsauren Gurkenstückchen, etwas Senf und Zwiebel. Sie ist mild, leicht süß und säuerlich, mit einem Hauch Knoblauch. Ihre Farbe kommt von Paprika, nicht von Ketchup.",
+      "offizielle_zutaten_hinweise": [
+        {
+          "fakt": "In Deutschland seit 1971. Zeitweise auch als Dip im Becher erhältlich.",
+          "quelle": "https://www.mcdonalds.com/de/de-de/product/big-mac-dip-25-ml-201141.html"
+        },
+        {
+          "fakt": "Alle Saucen und Dips in Deutschland liefert ein großer bayerischer Saucenhersteller.",
+          "quelle": "https://www.mcdonalds.com/de/de-de/unsere-verantwortung/qualitaet-lieferkette/lieferanten/portraet-develey.html"
+        },
+        {
+          "fakt": "Laut Bericht über die US-Zutatenliste ohne Ketchup und ohne Tomate. Genannt werden Gurke, Senf, Knoblauch, Zwiebel, Paprika, Ei und Zucker.",
+          "quelle": "https://www.thedailymeal.com/1414327/mcdonalds-big-mac-sauce-no-ketchup"
+        },
+        {
+          "fakt": "Ein ehemaliger Konzernkoch sagt, die rosa Farbe komme von Paprika. Sein Nachbau beginnt mit Mayonnaise und enthält eine Prise Kurkuma und Glutamat.",
+          "quelle": "https://thetakeout.com/secret-to-big-mac-sauce-mcdonalds-chef-copycat-recipe-1849433775"
+        }
+      ],
+      "rezept": {
+        "portionen": 6,
+        "portionen_hinweis": "ergibt ca. 190 g, genug für 6 Doppeldecker",
+        "zutaten": [
+          {
+            "name": "Mayonnaise (mind. 50 % Fett)",
+            "menge": 120,
+            "einheit": "g"
+          },
+          {
+            "name": "Süßsaure Gewürzgurke, sehr fein gehackt",
+            "menge": 35,
+            "einheit": "g"
+          },
+          {
+            "name": "Gurkenwasser aus dem Glas",
+            "menge": 5,
+            "einheit": "ml"
+          },
+          {
+            "name": "Milder gelber Senf",
+            "menge": 10,
+            "einheit": "g"
+          },
+          {
+            "name": "Weißweinessig",
+            "menge": 5,
+            "einheit": "ml"
+          },
+          {
+            "name": "Zucker",
+            "menge": 5,
+            "einheit": "g"
+          },
+          {
+            "name": "Zwiebelpulver",
+            "menge": 1.5,
+            "einheit": "g"
+          },
+          {
+            "name": "Knoblauchpulver",
+            "menge": 0.5,
+            "einheit": "g"
+          },
+          {
+            "name": "Edelsüßes Paprikapulver",
+            "menge": 1.5,
+            "einheit": "g"
+          },
+          {
+            "name": "Salz",
+            "menge": 0.5,
+            "einheit": "g"
+          },
+          {
+            "name": "Kurkuma (nach Wunsch)",
+            "menge": 0.1,
+            "einheit": "g"
+          }
+        ],
+        "schritte": [
+          "Gurken sehr fein hacken, nicht pürieren. Kleine Stückchen gehören dazu.",
+          "Zucker und Salz im Essig und Gurkenwasser auflösen.",
+          "Alles mit der Mayonnaise glatt verrühren.",
+          "Abgedeckt mindestens 2 Stunden, besser über Nacht kalt stellen. Im Kühlschrank hält sie 5 Tage."
+        ],
+        "zeit_min": 10,
+        "zeit_hinweis": "plus mindestens 2 Stunden Ziehzeit",
+        "kosten_ca_eur": 1.0,
+        "geraete": [
+          "Schüssel",
+          "Schneebesen",
+          "scharfes Messer"
+        ]
+      },
+      "geheimtipps": [
+        {
+          "tipp": "Kein Ketchup. Die Farbe kommt von Paprika, das sagt auch ein ehemaliger Konzernkoch.",
+          "konsens": "umstritten",
+          "gegenstimmen": "Der bekannte Nachbau eines US-Rezeptsammlers nimmt French Dressing (eine süße, rote Salatsauce), andere Nachbauten Ketchup. Das schmeckt eher nach Thousand-Island-Sauce."
+        },
+        {
+          "tipp": "Süßsaure Gurken statt Dill-Gurken. Dill-Gurken machen die Sauce zu sauer.",
+          "konsens": "hoch",
+          "gegenstimmen": ""
+        },
+        {
+          "tipp": "Ziehen lassen: Frisch angerührt schmeckt sie nach Mayonnaise, am nächsten Tag nach Original.",
+          "konsens": "hoch",
+          "gegenstimmen": ""
+        },
+        {
+          "tipp": "Eine Prise Glutamat und Kurkuma bringt sie laut dem ehemaligen Konzernkoch näher ans Original.",
+          "konsens": "mittel",
+          "gegenstimmen": "Viele lassen Glutamat weg. Mit etwas mehr Salz und Zwiebelpulver geht es auch ohne."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Spezialsauce als Dip (Kette, DE)",
+          "url": "https://www.mcdonalds.com/de/de-de/product/big-mac-dip-25-ml-201141.html",
+          "art": "offiziell"
+        },
+        {
+          "titel": "Lieferantenporträt Saucen (Kette, DE)",
+          "url": "https://www.mcdonalds.com/de/de-de/unsere-verantwortung/qualitaet-lieferkette/lieferanten/portraet-develey.html",
+          "art": "offiziell"
+        },
+        {
+          "titel": "Was in der Sauce ist (US-FAQ)",
+          "url": "https://www.mcdonalds.com/us/en-us/faq/what-is-in-the-big-mac-sauce.html",
+          "art": "offiziell"
+        },
+        {
+          "titel": "Die Zutat, die fehlt: kein Ketchup (The Daily Meal)",
+          "url": "https://www.thedailymeal.com/1414327/mcdonalds-big-mac-sauce-no-ketchup",
+          "art": "presse"
+        },
+        {
+          "titel": "Ehemaliger Konzernkoch über die Sauce (The Takeout)",
+          "url": "https://thetakeout.com/secret-to-big-mac-sauce-mcdonalds-chef-copycat-recipe-1849433775",
+          "art": "presse"
+        },
+        {
+          "titel": "Nachbau mit French Dressing (Top Secret Recipes)",
+          "url": "https://topsecretrecipes.com/mcdonalds-special-sauce-big-mac-sauce-copycat-recipe.html",
+          "art": "blog"
+        },
+        {
+          "titel": "Nachbau mit Paprika (copykat)",
+          "url": "https://copykat.com/mcdonalds-secret-sauce/",
+          "art": "blog"
+        },
+        {
+          "titel": "Nachbau ohne Ketchup (Fox Valley Foodie)",
+          "url": "https://foxvalleyfoodie.com/big-mac-sauce-copycat-recipe",
+          "art": "blog"
+        },
+        {
+          "titel": "Nachbau (AmazingRibs)",
+          "url": "https://amazingribs.com/big-mac-sauce-recipe/",
+          "art": "blog"
+        }
+      ],
+      "sicherheit": "geprüft",
+      "sicherheit_hinweis": "Herkunft, Lieferant und 'kein Ketchup' sind belegt, Letzteres über Berichte zur US-Zutatenliste. Die deutsche Rezeptur ist nicht öffentlich. Die Mengen sind eine eigene Annäherung.",
+      "lieferanten_namen_nur_intern": [
+        "Develey"
+      ],
+      "reihenfolge": 14
+    },
+    {
+      "id": "suess_sauer",
+      "generischer_name": "Süßsauer-Dip mit Aprikose",
+      "vorbild": "Süßsauer Sauce",
+      "kategorie": "sauce",
+      "status": "dauerhaft",
+      "was_es_ausmacht": "Eine glatte, durchscheinend orange Sauce, fruchtig nach Aprikose und Pfirsich, deutlich süß mit klarer Essigsäure und einem leichten Hauch Sojasauce und Senf. Der klassische Dip zu Nuggets.",
+      "offizielle_zutaten_hinweise": [
+        {
+          "fakt": "Als Dip zu 25 ml (29 g) in einer Restaurant-Speisekarte aufgeführt. Eine eigene deutsche Produktseite wurde nicht gefunden.",
+          "quelle": "https://www.speisekarte.de/dresden/restaurant/mccafe/speisekarte"
+        },
+        {
+          "fakt": "Auch in der österreichischen Zutatenliste geführt.",
+          "quelle": "https://www.mcdonalds.at/wp-content/uploads/2023/01/standardprodukte-ab-01-2023.pdf"
+        },
+        {
+          "fakt": "2017 war sie eine von fünf Saucen, die es in Deutschland als große Flasche gab.",
+          "quelle": "https://www.horizont.net/marketing/nachrichten/Leos-Thjnk-Tank-McDonalds-feiert-die-Grillsaison-mit-Saucen-Festival-158395"
+        },
+        {
+          "fakt": "Der Saucenlieferant verkauft eine eigene Süßsauer-Sauce im Handel. Ob sie dem Restaurant-Dip gleicht, ist nicht belegt.",
+          "quelle": "https://www.rewe.de/shop/p/develey-suess-sauer-sauce-250ml/2103004"
+        }
+      ],
+      "rezept": {
+        "portionen": 8,
+        "portionen_hinweis": "ergibt ca. 240 g, also etwa acht Dip-Becher",
+        "zutaten": [
+          {
+            "name": "Aprikosenkonfitüre",
+            "menge": 120,
+            "einheit": "g"
+          },
+          {
+            "name": "Pfirsichkonfitüre (oder mehr Aprikose)",
+            "menge": 30,
+            "einheit": "g"
+          },
+          {
+            "name": "Glukosesirup oder heller Zuckerrübensirup",
+            "menge": 30,
+            "einheit": "g"
+          },
+          {
+            "name": "Weißweinessig",
+            "menge": 30,
+            "einheit": "ml"
+          },
+          {
+            "name": "Wasser",
+            "menge": 40,
+            "einheit": "ml"
+          },
+          {
+            "name": "Helle Sojasauce",
+            "menge": 5,
+            "einheit": "ml"
+          },
+          {
+            "name": "Milder gelber Senf",
+            "menge": 3,
+            "einheit": "g"
+          },
+          {
+            "name": "Knoblauchpulver",
+            "menge": 0.5,
+            "einheit": "g"
+          },
+          {
+            "name": "Salz",
+            "menge": 0.5,
+            "einheit": "g"
+          },
+          {
+            "name": "Speisestärke",
+            "menge": 5,
+            "einheit": "g"
+          },
+          {
+            "name": "Kaltes Wasser für die Stärke",
+            "menge": 10,
+            "einheit": "ml"
+          }
+        ],
+        "schritte": [
+          "Alles außer Stärke in einem kleinen Topf verrühren und mit dem Stabmixer ganz glatt pürieren.",
+          "Unter Rühren aufkochen und 3 Minuten leise köcheln lassen. Sie brennt schnell an.",
+          "Stärke mit dem kalten Wasser anrühren, einrühren, 1 Minute köcheln lassen, bis die Sauce klar glänzt.",
+          "Abkühlen lassen und kalt servieren. Im Kühlschrank hält sie etwa 1 Woche."
+        ],
+        "zeit_min": 15,
+        "kosten_ca_eur": 1.0,
+        "geraete": [
+          "Kleiner Topf",
+          "Stabmixer",
+          "Schneebesen"
+        ]
+      },
+      "geheimtipps": [
+        {
+          "tipp": "Aprikosenkonfitüre ist die Basis fast aller Nachbauten.",
+          "konsens": "hoch",
+          "gegenstimmen": "Einige nehmen Ananassaft. Das schmeckt fruchtiger und weniger nach Original."
+        },
+        {
+          "tipp": "Glatt pürieren: Das Original hat keine Fruchtstückchen.",
+          "konsens": "hoch",
+          "gegenstimmen": ""
+        },
+        {
+          "tipp": "Ein Spritzer Sojasauce und ein wenig Senf geben die würzige Tiefe hinter der Süße.",
+          "konsens": "mittel",
+          "gegenstimmen": ""
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Restaurant-Speisekarte mit Dip-Liste (speisekarte.de)",
+          "url": "https://www.speisekarte.de/dresden/restaurant/mccafe/speisekarte",
+          "art": "sonstige"
+        },
+        {
+          "titel": "Standardprodukte Österreich 01/2023 (PDF)",
+          "url": "https://www.mcdonalds.at/wp-content/uploads/2023/01/standardprodukte-ab-01-2023.pdf",
+          "art": "offiziell"
+        },
+        {
+          "titel": "Saucen-Festival 2017 (Horizont)",
+          "url": "https://www.horizont.net/marketing/nachrichten/Leos-Thjnk-Tank-McDonalds-feiert-die-Grillsaison-mit-Saucen-Festival-158395",
+          "art": "presse"
+        },
+        {
+          "titel": "Nachbau (Taste of Home)",
+          "url": "https://www.tasteofhome.com/recipes/copycat-mcdonalds-sweet-and-sour-sauce/print/",
+          "art": "blog"
+        },
+        {
+          "titel": "Nachbau (Joshua Weissman)",
+          "url": "https://www.joshuaweissman.com/recipes/mcdonalds-sweet-and-sour-sauce-copycat-recipe",
+          "art": "blog"
+        },
+        {
+          "titel": "Nachbau (food.com)",
+          "url": "https://www.food.com/recipe/mc-donalds-sweet-and-sour-sauce-335186",
+          "art": "blog"
+        }
+      ],
+      "sicherheit": "aus_wissen",
+      "sicherheit_hinweis": "Dass es den Dip in Deutschland gibt, zeigen nur eine Restaurant-Speisekarte und ältere Quellen. Farbe und Geschmack sind aus allgemeinem Wissen beschrieben, das Rezept stammt aus mehreren übereinstimmenden Nachbauten.",
+      "lieferanten_namen_nur_intern": [
+        "Develey"
+      ],
+      "reihenfolge": 15
+    },
+    {
+      "id": "barbecue_sauce",
+      "generischer_name": "Rauchiger Barbecue-Dip",
+      "vorbild": "Barbecue Sauce",
+      "kategorie": "sauce",
+      "status": "dauerhaft",
+      "was_es_ausmacht": "Ein dunkelroter, dicker Dip, süß und rauchig mit fruchtiger Säure und einem Hauch Zwiebel und Knoblauch. Er passt zu Nuggets, Pommes und Burgern.",
+      "offizielle_zutaten_hinweise": [
+        {
+          "fakt": "Als Dip zu 25 ml (29 g) in einer Restaurant-Speisekarte aufgeführt. Eine eigene deutsche Produktseite wurde nicht gefunden.",
+          "quelle": "https://www.speisekarte.de/dresden/restaurant/mccafe/speisekarte"
+        },
+        {
+          "fakt": "Schweizer Produktseite vorhanden.",
+          "quelle": "https://www.mcdonalds.com/ch/de-ch/product/barbecue-sauce.html"
+        },
+        {
+          "fakt": "Laut einem US-Nachbau enthält die US-Version keinen Ketchup.",
+          "quelle": "https://forktospoon.com/copycat-mcdonalds-tangy-bbq-sauce/"
+        }
+      ],
+      "rezept": {
+        "portionen": 8,
+        "portionen_hinweis": "ergibt ca. 230 g",
+        "zutaten": [
+          {
+            "name": "Tomatenmark",
+            "menge": 40,
+            "einheit": "g"
+          },
+          {
+            "name": "Brauner Zucker",
+            "menge": 40,
+            "einheit": "g"
+          },
+          {
+            "name": "Zuckerrübensirup",
+            "menge": 15,
+            "einheit": "g"
+          },
+          {
+            "name": "Apfelessig",
+            "menge": 30,
+            "einheit": "ml"
+          },
+          {
+            "name": "Wasser",
+            "menge": 70,
+            "einheit": "ml"
+          },
+          {
+            "name": "Geräuchertes Paprikapulver",
+            "menge": 2,
+            "einheit": "g"
+          },
+          {
+            "name": "Zwiebelpulver",
+            "menge": 1.5,
+            "einheit": "g"
+          },
+          {
+            "name": "Knoblauchpulver",
+            "menge": 1,
+            "einheit": "g"
+          },
+          {
+            "name": "Senfpulver oder 2 g Senf",
+            "menge": 0.5,
+            "einheit": "g"
+          },
+          {
+            "name": "Salz",
+            "menge": 1.5,
+            "einheit": "g"
+          },
+          {
+            "name": "Schwarzer Pfeffer",
+            "menge": 0.3,
+            "einheit": "g"
+          },
+          {
+            "name": "Flüssiges Raucharoma (nach Wunsch)",
+            "menge": 0.3,
+            "einheit": "ml"
+          },
+          {
+            "name": "Speisestärke",
+            "menge": 3,
+            "einheit": "g"
+          },
+          {
+            "name": "Kaltes Wasser für die Stärke",
+            "menge": 10,
+            "einheit": "ml"
+          }
+        ],
+        "schritte": [
+          "Alles außer Stärke und Raucharoma in einem Topf glatt rühren.",
+          "Aufkochen und 10 Minuten leise köcheln lassen, oft rühren.",
+          "Mit angerührter Stärke binden. Vom Herd nehmen und das Raucharoma tropfenweise einrühren.",
+          "Mindestens 1 Stunde kalt stellen, damit sich der Geschmack verbindet."
+        ],
+        "zeit_min": 20,
+        "kosten_ca_eur": 1.0,
+        "geraete": [
+          "Kleiner Topf",
+          "Schneebesen"
+        ]
+      },
+      "geheimtipps": [
+        {
+          "tipp": "Tomatenmark statt Ketchup, damit Süße und Säure einstellbar bleiben.",
+          "konsens": "mittel",
+          "gegenstimmen": "Der schnellste Weg ist eine Mischung aus zwei fertigen BBQ-Saucen mit etwas Sirup. Das kommt laut Nachbauten erstaunlich nahe."
+        },
+        {
+          "tipp": "Nach dem Kochen mindestens 1 Stunde ziehen lassen.",
+          "konsens": "hoch",
+          "gegenstimmen": ""
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Restaurant-Speisekarte mit Dip-Liste (speisekarte.de)",
+          "url": "https://www.speisekarte.de/dresden/restaurant/mccafe/speisekarte",
+          "art": "sonstige"
+        },
+        {
+          "titel": "Barbecue Sauce (Kette, Schweiz)",
+          "url": "https://www.mcdonalds.com/ch/de-ch/product/barbecue-sauce.html",
+          "art": "offiziell"
+        },
+        {
+          "titel": "Nachbau Tangy BBQ (forktospoon)",
+          "url": "https://forktospoon.com/copycat-mcdonalds-tangy-bbq-sauce/",
+          "art": "blog"
+        },
+        {
+          "titel": "Fertigsauce als Ersatz (Food Republic)",
+          "url": "https://www.foodrepublic.com/1952121/store-bought-dupe-mcdonalds-bbq-sauce/",
+          "art": "blog"
+        },
+        {
+          "titel": "Nachbau (eathealthy365)",
+          "url": "https://eathealthy365.com/easy-copycat-mcdonalds-barbecue-sauce/",
+          "art": "blog"
+        }
+      ],
+      "sicherheit": "aus_wissen",
+      "sicherheit_hinweis": "Dass es den Dip in Deutschland gibt, zeigt nur eine Restaurant-Speisekarte. Das Rezept ist eine eigene Annäherung.",
+      "reihenfolge": 16
+    },
+    {
+      "id": "sweet_chili_sauce",
+      "generischer_name": "Süß-scharfe Chili-Sauce",
+      "vorbild": "Sweet Chili Sauce",
+      "kategorie": "sauce",
+      "status": "dauerhaft",
+      "was_es_ausmacht": "Eine glänzende, rötliche, süß-scharfe Sauce mit Chili- und Knoblauchstückchen. Sie ist die Sauce im kleinen Knusper-Hähnchen-Burger und auch als Dip erhältlich.",
+      "offizielle_zutaten_hinweise": [
+        {
+          "fakt": "Deutsche Produktseite als Sauce vorhanden.",
+          "quelle": "https://www.mcdonalds.com/de/de-de/product/sweet-chili-sauce-2167.html"
+        },
+        {
+          "fakt": "Sauce im kleinen Hähnchen-Burger ('fruchtige Sweet Chili Sauce').",
+          "quelle": "https://www.mcdonalds.com/de/de-de/product/chickenburger-2401.html"
+        }
+      ],
+      "rezept": {
+        "portionen": 6,
+        "portionen_hinweis": "ergibt ca. 150 g",
+        "verweis": "chickenburger",
+        "zutaten": [
+          {
+            "name": "Zucker",
+            "menge": 50,
+            "einheit": "g"
+          },
+          {
+            "name": "Reis- oder Weißweinessig",
+            "menge": 50,
+            "einheit": "ml"
+          },
+          {
+            "name": "Wasser",
+            "menge": 50,
+            "einheit": "ml"
+          },
+          {
+            "name": "Rote Chilischote, fein gehackt",
+            "menge": 4,
+            "einheit": "g"
+          },
+          {
+            "name": "Chiliflocken",
+            "menge": 1,
+            "einheit": "g"
+          },
+          {
+            "name": "Knoblauch, fein gerieben",
+            "menge": 4,
+            "einheit": "g"
+          },
+          {
+            "name": "Salz",
+            "menge": 1,
+            "einheit": "g"
+          },
+          {
+            "name": "Speisestärke",
+            "menge": 5,
+            "einheit": "g"
+          },
+          {
+            "name": "Kaltes Wasser für die Stärke",
+            "menge": 10,
+            "einheit": "ml"
+          }
+        ],
+        "schritte": [
+          "Zucker, Essig, Wasser, Chili, Knoblauch und Salz aufkochen und 5 Minuten köcheln lassen.",
+          "Mit angerührter Stärke binden, 1 Minute köcheln lassen, abkühlen lassen."
+        ],
+        "zeit_min": 12,
+        "kosten_ca_eur": 0.6,
+        "geraete": [
+          "Kleiner Topf"
+        ]
+      },
+      "geheimtipps": [
+        {
+          "tipp": "Erst nach dem Abkühlen beurteilen. Die Sauce dickt stark nach.",
+          "konsens": "hoch",
+          "gegenstimmen": ""
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Produktseite Sweet Chili Sauce (Kette, DE)",
+          "url": "https://www.mcdonalds.com/de/de-de/product/sweet-chili-sauce-2167.html",
+          "art": "offiziell"
+        }
+      ],
+      "sicherheit": "aus_wissen",
+      "sicherheit_hinweis": "Dass es die Sauce gibt, ist belegt, ihre Zutaten wurden nicht gefunden. Das Rezept ist eine übliche Sweet-Chili-Sauce, keine Nachbildung der Rezeptur.",
+      "reihenfolge": 17
+    },
+    {
+      "id": "cocktail_dip",
+      "generischer_name": "Cocktail-Dip mit Joghurt",
+      "vorbild": "Cocktail Dip",
+      "kategorie": "sauce",
+      "status": "dauerhaft",
+      "was_es_ausmacht": "Ein rosafarbener, cremiger Dip aus Tomatenmark und Joghurt mit Sellerie und etwas Senf. Er ist leicht süß und säuerlich und frischer als eine reine Mayonnaise-Sauce.",
+      "offizielle_zutaten_hinweise": [
+        {
+          "fakt": "Laut Produktseite: fruchtiges Tomatenmark, cremiger Joghurt, aromatischer Sellerie und pikanter Senf. Größe 25 ml.",
+          "quelle": "https://www.mcdonalds.com/de/de-de/product/cocktail-dip-25-ml-6318.html"
+        }
+      ],
+      "rezept": {
+        "portionen": 5,
+        "portionen_hinweis": "ergibt ca. 130 g",
+        "zutaten": [
+          {
+            "name": "Mayonnaise",
+            "menge": 60,
+            "einheit": "g"
+          },
+          {
+            "name": "Naturjoghurt (3,5 %)",
+            "menge": 40,
+            "einheit": "g"
+          },
+          {
+            "name": "Tomatenmark",
+            "menge": 15,
+            "einheit": "g"
+          },
+          {
+            "name": "Zucker",
+            "menge": 4,
+            "einheit": "g"
+          },
+          {
+            "name": "Mittelscharfer Senf",
+            "menge": 5,
+            "einheit": "g"
+          },
+          {
+            "name": "Selleriesalz",
+            "menge": 1,
+            "einheit": "g"
+          },
+          {
+            "name": "Zitronensaft",
+            "menge": 3,
+            "einheit": "ml"
+          },
+          {
+            "name": "Edelsüßes Paprikapulver",
+            "menge": 0.5,
+            "einheit": "g"
+          }
+        ],
+        "schritte": [
+          "Tomatenmark mit Zucker, Zitronensaft und Selleriesalz glatt rühren.",
+          "Mayonnaise, Joghurt, Senf und Paprika unterrühren.",
+          "30 Minuten kalt stellen. Hält im Kühlschrank 3 Tage."
+        ],
+        "zeit_min": 5,
+        "kosten_ca_eur": 0.7,
+        "geraete": [
+          "Schüssel",
+          "Schneebesen"
+        ]
+      },
+      "geheimtipps": [
+        {
+          "tipp": "Selleriesalz bringt das Sellerie-Aroma, das auf der Produktseite genannt wird, ohne Stückchen.",
+          "konsens": "mittel",
+          "gegenstimmen": ""
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Produktseite Cocktail Dip (Kette, DE)",
+          "url": "https://www.mcdonalds.com/de/de-de/product/cocktail-dip-25-ml-6318.html",
+          "art": "offiziell"
+        }
+      ],
+      "sicherheit": "geprüft",
+      "sicherheit_hinweis": "Die Hauptzutaten stehen auf der deutschen Produktseite. Die Mengen sind eine eigene Annäherung.",
+      "reihenfolge": 18
+    },
+    {
+      "id": "curry_sauce",
+      "generischer_name": "Fruchtiger Curry-Dip",
+      "vorbild": "Curry Sauce",
+      "kategorie": "sauce",
+      "status": "unsicher",
+      "was_es_ausmacht": "Ein süßlich-fruchtiger, milder Curry-Dip mit glatter Konsistenz. Er schmeckt mehr nach Frucht und Gewürz als scharf. Er passt zu Nuggets und Pommes.",
+      "offizielle_zutaten_hinweise": [
+        {
+          "fakt": "2017 war eine Curry-Sauce eine der fünf Saucen in großer Flasche in Deutschland.",
+          "quelle": "https://www.horizont.net/marketing/nachrichten/Leos-Thjnk-Tank-McDonalds-feiert-die-Grillsaison-mit-Saucen-Festival-158395"
+        },
+        {
+          "fakt": "In der Schweiz gibt es eine eigene Produktseite. Eine aktuelle deutsche Produktseite wurde nicht gefunden.",
+          "quelle": "https://www.mcdonalds.com/ch/de-ch/product/curry-sauce.html"
+        }
+      ],
+      "rezept": {
+        "portionen": 8,
+        "portionen_hinweis": "ergibt ca. 230 g",
+        "zutaten": [
+          {
+            "name": "Apfelmus",
+            "menge": 60,
+            "einheit": "g"
+          },
+          {
+            "name": "Mangochutney",
+            "menge": 40,
+            "einheit": "g"
+          },
+          {
+            "name": "Tomatenmark",
+            "menge": 20,
+            "einheit": "g"
+          },
+          {
+            "name": "Zucker",
+            "menge": 15,
+            "einheit": "g"
+          },
+          {
+            "name": "Weißweinessig",
+            "menge": 20,
+            "einheit": "ml"
+          },
+          {
+            "name": "Wasser",
+            "menge": 60,
+            "einheit": "ml"
+          },
+          {
+            "name": "Mildes Currypulver",
+            "menge": 5,
+            "einheit": "g"
+          },
+          {
+            "name": "Edelsüßes Paprikapulver",
+            "menge": 1,
+            "einheit": "g"
+          },
+          {
+            "name": "Zwiebelpulver",
+            "menge": 1,
+            "einheit": "g"
+          },
+          {
+            "name": "Salz",
+            "menge": 1,
+            "einheit": "g"
+          },
+          {
+            "name": "Speisestärke",
+            "menge": 5,
+            "einheit": "g"
+          },
+          {
+            "name": "Kaltes Wasser für die Stärke",
+            "menge": 10,
+            "einheit": "ml"
+          }
+        ],
+        "schritte": [
+          "Currypulver in einem trockenen Topf 20 Sekunden anrösten, bis es duftet.",
+          "Alle übrigen Zutaten außer der Stärke dazugeben, glatt pürieren, aufkochen und 5 Minuten leise köcheln lassen.",
+          "Mit angerührter Stärke binden, 1 Minute köcheln lassen, abkühlen lassen."
+        ],
+        "zeit_min": 15,
+        "kosten_ca_eur": 1.2,
+        "geraete": [
+          "Kleiner Topf",
+          "Stabmixer"
+        ]
+      },
+      "geheimtipps": [
+        {
+          "tipp": "Frucht als Basis (Aprikose, Apfel oder Mango) statt Sahne: Das macht den süßen Fastfood-Curry-Geschmack aus.",
+          "konsens": "mittel",
+          "gegenstimmen": "Andere Rezepte setzen auf Mango statt Aprikose. Beides ist Annäherung, eine offizielle Rezeptur ist nicht bekannt."
+        },
+        {
+          "tipp": "Das Currypulver kurz trocken anrösten, sonst schmeckt es staubig.",
+          "konsens": "hoch",
+          "gegenstimmen": ""
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Saucen-Festival 2017 (Horizont)",
+          "url": "https://www.horizont.net/marketing/nachrichten/Leos-Thjnk-Tank-McDonalds-feiert-die-Grillsaison-mit-Saucen-Festival-158395",
+          "art": "presse"
+        },
+        {
+          "titel": "Curry Sauce (Kette, Schweiz)",
+          "url": "https://www.mcdonalds.com/ch/de-ch/product/curry-sauce.html",
+          "art": "offiziell"
+        },
+        {
+          "titel": "Nachbau mit Aprikose (Green Thickies)",
+          "url": "https://www.greenthickies.com/wprm_print/mcdonalds-curry-sauce-recipe-copycat-easy-delicious",
+          "art": "blog"
+        },
+        {
+          "titel": "Curry-Sauce mit Mango (REWE)",
+          "url": "https://www.rewe.de/rezepte/curry-sauce/",
+          "art": "blog"
+        }
+      ],
+      "sicherheit": "aus_wissen",
+      "sicherheit_hinweis": "Ob es den Dip in Deutschland dauerhaft gibt, ist nicht bestätigt. Der Geschmack ist aus der Erinnerung beschrieben, das Rezept ist eine eigene Annäherung.",
+      "reihenfolge": 19
+    },
+    {
+      "id": "muffin_bacon_ei",
+      "generischer_name": "Frühstücks-Muffin mit Bacon und Ei",
+      "vorbild": "McMuffin Bacon & Egg",
+      "kategorie": "fruehstueck",
+      "status": "dauerhaft",
+      "was_es_ausmacht": "Ein getoasteter, gebutterter Toasting-Muffin, darin ein rundes, im Ring gedämpftes Spiegelei mit festem Eigelb, knuspriger Bacon und eine Scheibe Schmelzkäse. Warm, salzig, buttrig und handlich. Das runde, hohe Ei ist das Markenzeichen.",
+      "offizielle_zutaten_hinweise": [
+        {
+          "fakt": "Laut Produktseite: knuspriger Bacon (100 % Schweinefleisch aus Deutschland), Ei und Käse.",
+          "quelle": "https://www.mcdonalds.com/de/de-de/product/mcmuffin-bacon-egg-1528.html"
+        },
+        {
+          "fakt": "Die Eier für das Frühstück kommen zu 100 % aus Freilandhaltung in Deutschland.",
+          "quelle": "https://www.mcdonalds.com/de/de-de/unsere-verantwortung/qualitaet-lieferkette/zutaten.html"
+        },
+        {
+          "fakt": "Österreichische Liste: Muffin (geröstet), Bacon, Ei, Cheddar-Schmelzkäse.",
+          "quelle": "https://www.mcdonalds.at/wp-content/uploads/2025/06/standardprodukte-ab-06-2025.pdf"
+        },
+        {
+          "fakt": "Frühstück gibt es seit April 2024 bundesweit einheitlich von 7:00 bis 10:30 Uhr. Den Muffin gibt es mit Bacon, Wurst-Patty, Hähnchen oder vegetarisch mit Ei und Käse.",
+          "quelle": "https://www.mcdonalds.com/de/de-de/GermanyNewsroom/article/fruestueck-ist-fertig.html"
+        },
+        {
+          "fakt": "Im Restaurant wird das Ei nicht gebraten, sondern im Ring auf der Platte mit Wasser und Deckel gedämpft, das Eigelb wird angestochen (laut Bericht).",
+          "quelle": "https://www.mashed.com/2298405/how-mcdonalds-mcmuffin-eggs-are-actually-prepared/"
+        }
+      ],
+      "rezept": {
+        "portionen": 2,
+        "zutaten": [
+          {
+            "name": "Toasting-Muffins (English Muffins)",
+            "menge": 120,
+            "einheit": "g",
+            "stueck": 2
+          },
+          {
+            "name": "Eier (Größe M), Freiland",
+            "menge": 110,
+            "einheit": "g",
+            "stueck": 2
+          },
+          {
+            "name": "Frühstücksspeck (Bacon) in Scheiben",
+            "menge": 40,
+            "einheit": "g",
+            "hinweis": "4 Scheiben"
+          },
+          {
+            "name": "Schmelzkäse-Scheiben, Cheddar-Art",
+            "menge": 35,
+            "einheit": "g",
+            "stueck": 2
+          },
+          {
+            "name": "Butter",
+            "menge": 10,
+            "einheit": "g"
+          },
+          {
+            "name": "Wasser zum Dämpfen",
+            "menge": 30,
+            "einheit": "ml"
+          },
+          {
+            "name": "Salz",
+            "menge": 0.3,
+            "einheit": "g"
+          },
+          {
+            "name": "Pfeffer",
+            "menge": 0.1,
+            "einheit": "g"
+          }
+        ],
+        "varianten": [
+          {
+            "name": "Vegetarisch mit Ei und Käse",
+            "ersetzt": "Bacon",
+            "zutaten": []
+          }
+        ],
+        "schritte": [
+          "Muffins mit einer Gabel rundum aufbrechen (nicht schneiden, so werden sie knuspriger) und toasten. Die Innenseiten mit der Hälfte der Butter bestreichen.",
+          "Bacon in einer beschichteten Pfanne bei mittlerer Hitze knusprig braten und abtropfen lassen.",
+          "Pfanne auswischen, die restliche Butter darin schmelzen, zwei gefettete Metallringe (ca. 9 cm) hineinstellen. In jeden Ring ein Ei schlagen und das Eigelb mit einer Gabel anstechen.",
+          "Das Wasser neben die Ringe gießen, sofort einen Deckel auflegen und 2,5–3 Minuten dämpfen, bis Eiweiß und Eigelb fest sind. Leicht salzen und pfeffern.",
+          "Aufbau: Muffin-Boden, Käse, Ei, Bacon, Muffin-Deckel.",
+          "In Papier wickeln und 1 Minute ruhen lassen, damit der Käse schmilzt."
+        ],
+        "zeit_min": 15,
+        "kosten_ca_eur": 2.4,
+        "geraete": [
+          "Beschichtete Pfanne mit Deckel",
+          "2 Metall-Eierringe oder Ringe von Einmachgläsern",
+          "Toaster"
+        ]
+      },
+      "geheimtipps": [
+        {
+          "tipp": "Wasser in die Pfanne und Deckel drauf: Das Ei wird gedämpft statt gebraten und bleibt hoch, weich und ohne braunen Rand.",
+          "konsens": "hoch",
+          "gegenstimmen": ""
+        },
+        {
+          "tipp": "Schwere Metallringe nehmen. Leichte Silikonringe schwimmen auf und das Eiweiß läuft darunter heraus. Ringe von Einmachgläsern gehen gut.",
+          "konsens": "hoch",
+          "gegenstimmen": ""
+        },
+        {
+          "tipp": "Eigelb anstechen, dann gart es gleichmäßig durch wie im Original.",
+          "konsens": "mittel",
+          "gegenstimmen": "Wer flüssiges Eigelb mag, lässt es ganz. Das ist dann bewusst anders als das Original."
+        },
+        {
+          "tipp": "Muffin aufbrechen statt schneiden: Die raue Fläche wird beim Toasten knuspriger und hält die Butter.",
+          "konsens": "mittel",
+          "gegenstimmen": ""
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Produktseite (Kette, DE)",
+          "url": "https://www.mcdonalds.com/de/de-de/product/mcmuffin-bacon-egg-1528.html",
+          "art": "offiziell"
+        },
+        {
+          "titel": "Unsere Zutaten (Kette, DE)",
+          "url": "https://www.mcdonalds.com/de/de-de/unsere-verantwortung/qualitaet-lieferkette/zutaten.html",
+          "art": "offiziell"
+        },
+        {
+          "titel": "Frühstück ist fertig (Pressemitteilung 04/2024)",
+          "url": "https://www.mcdonalds.com/de/de-de/GermanyNewsroom/article/fruestueck-ist-fertig.html",
+          "art": "offiziell"
+        },
+        {
+          "titel": "Standardprodukte Österreich 06/2025 (PDF)",
+          "url": "https://www.mcdonalds.at/wp-content/uploads/2025/06/standardprodukte-ab-06-2025.pdf",
+          "art": "offiziell"
+        },
+        {
+          "titel": "Wie die Eier zubereitet werden (Mashed)",
+          "url": "https://www.mashed.com/2298405/how-mcdonalds-mcmuffin-eggs-are-actually-prepared/",
+          "art": "presse"
+        },
+        {
+          "titel": "Einmachglas-Ring als Eierring (Mashed)",
+          "url": "https://www.mashed.com/1492544/mason-jar-ring-perfect-copycat-mcdonalds-sausage-mcmuffin-with-egg/",
+          "art": "blog"
+        },
+        {
+          "titel": "Nachbau (Taste of Home)",
+          "url": "https://www.tasteofhome.com/article/how-to-make-a-copycat-mcdonalds-egg-mcmuffin",
+          "art": "blog"
+        }
+      ],
+      "sicherheit": "geprüft",
+      "sicherheit_hinweis": "Bestandteile und Herkunft sind für Deutschland belegt, die Dampf-Methode laut Bericht. Die Schichtfolge ist eine eigene Annäherung.",
+      "reihenfolge": 20
+    },
+    {
+      "id": "muffin_wurst_ei",
+      "generischer_name": "Frühstücks-Muffin mit Wurst-Patty und Ei",
+      "vorbild": "McMuffin Sausage & Egg",
+      "kategorie": "fruehstueck",
+      "status": "dauerhaft",
+      "was_es_ausmacht": "Wie der Bacon-Muffin, aber mit einem dünnen, würzigen Patty aus Schweinehack. Das Patty schmeckt nach Pfeffer und leicht nach Salbei, das Ei ist rund und gedämpft, der Käse geschmolzen. Er ist herzhafter und saftiger als die Bacon-Version.",
+      "offizielle_zutaten_hinweise": [
+        {
+          "fakt": "Deutsche Produktseite vorhanden.",
+          "quelle": "https://www.mcdonalds.com/de/de-de/product/mcmuffin-sausage-egg.html"
+        },
+        {
+          "fakt": "Die Frühstücks-Pressemitteilung nennt den Muffin u. a. mit einem herzhaften Wurst-Patty.",
+          "quelle": "https://www.mcdonalds.com/de/de-de/GermanyNewsroom/article/fruestueck-ist-fertig.html"
+        },
+        {
+          "fakt": "Die Eier für das Frühstück kommen zu 100 % aus Freilandhaltung in Deutschland.",
+          "quelle": "https://www.mcdonalds.com/de/de-de/unsere-verantwortung/qualitaet-lieferkette/zutaten.html"
+        }
+      ],
+      "rezept": {
+        "portionen": 2,
+        "zutaten": [
+          {
+            "name": "Schweinehackfleisch (nicht gewürzt)",
+            "menge": 140,
+            "einheit": "g",
+            "hinweis": "2 × 70 g"
+          },
+          {
+            "name": "Salz",
+            "menge": 1.8,
+            "einheit": "g",
+            "hinweis": "Patty"
+          },
+          {
+            "name": "Schwarzer Pfeffer, fein",
+            "menge": 0.4,
+            "einheit": "g",
+            "hinweis": "Patty"
+          },
+          {
+            "name": "Getrockneter Salbei, gerebelt",
+            "menge": 0.4,
+            "einheit": "g",
+            "hinweis": "Patty"
+          },
+          {
+            "name": "Getrockneter Majoran",
+            "menge": 0.2,
+            "einheit": "g",
+            "hinweis": "Patty"
+          },
+          {
+            "name": "Zucker",
+            "menge": 0.5,
+            "einheit": "g",
+            "hinweis": "Patty"
+          },
+          {
+            "name": "Muskatnuss, gerieben",
+            "menge": 0.05,
+            "einheit": "g",
+            "hinweis": "Patty, eine Prise"
+          },
+          {
+            "name": "Toasting-Muffins (English Muffins)",
+            "menge": 120,
+            "einheit": "g",
+            "stueck": 2
+          },
+          {
+            "name": "Eier (Größe M), Freiland",
+            "menge": 110,
+            "einheit": "g",
+            "stueck": 2
+          },
+          {
+            "name": "Schmelzkäse-Scheiben, Cheddar-Art",
+            "menge": 35,
+            "einheit": "g",
+            "stueck": 2
+          },
+          {
+            "name": "Butter",
+            "menge": 10,
+            "einheit": "g"
+          },
+          {
+            "name": "Wasser zum Dämpfen",
+            "menge": 30,
+            "einheit": "ml"
+          }
+        ],
+        "schritte": [
+          "Hack mit Salz und Gewürzen kurz verkneten, zwei Kugeln zu 70 g formen und zwischen Backpapier auf 10 cm flach drücken.",
+          "Muffins aufbrechen, toasten, innen buttern.",
+          "Patties in einer heißen Pfanne je Seite 2–2,5 Minuten braun und durch braten (Kern 72 °C). Warm halten.",
+          "Eier wie beim Bacon-Muffin im gefetteten Ring mit Wasser und Deckel 2,5–3 Minuten dämpfen.",
+          "Aufbau: Boden, Käse, Patty, Ei, Deckel. Kurz eingewickelt ruhen lassen."
+        ],
+        "zeit_min": 20,
+        "kosten_ca_eur": 3.0,
+        "geraete": [
+          "Pfanne mit Deckel",
+          "2 Metall-Eierringe",
+          "Toaster",
+          "Backpapier"
+        ]
+      },
+      "geheimtipps": [
+        {
+          "tipp": "Den Käse direkt auf das heiße Patty legen, dann schmilzt er sofort.",
+          "konsens": "mittel",
+          "gegenstimmen": ""
+        },
+        {
+          "tipp": "Das Patty dünn und breiter als den Muffin drücken, weil es schrumpft.",
+          "konsens": "hoch",
+          "gegenstimmen": ""
+        },
+        {
+          "tipp": "Salbei ist das typische Gewürz in amerikanischen Frühstückswürsten. Sparsam dosieren, sonst schmeckt es nach Kräuterwurst.",
+          "konsens": "mittel",
+          "gegenstimmen": "Manche Nachbauten lassen Salbei ganz weg und nehmen nur Salz und viel Pfeffer."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Produktseite (Kette, DE)",
+          "url": "https://www.mcdonalds.com/de/de-de/product/mcmuffin-sausage-egg.html",
+          "art": "offiziell"
+        },
+        {
+          "titel": "Unsere Zutaten (Kette, DE)",
+          "url": "https://www.mcdonalds.com/de/de-de/unsere-verantwortung/qualitaet-lieferkette/zutaten.html",
+          "art": "offiziell"
+        },
+        {
+          "titel": "Einmachglas-Ring als Eierring (Mashed)",
+          "url": "https://www.mashed.com/1492544/mason-jar-ring-perfect-copycat-mcdonalds-sausage-mcmuffin-with-egg/",
+          "art": "blog"
+        },
+        {
+          "titel": "Nachbau (copykat)",
+          "url": "https://copykat.com/mcdonalds-egg-mcmuffin",
+          "art": "blog"
+        }
+      ],
+      "sicherheit": "aus_wissen",
+      "sicherheit_hinweis": "Dass es das Produkt in Deutschland gibt, ist belegt. Die Würzung des Patties und die Schichtfolge sind eigene Annäherungen.",
+      "reihenfolge": 21
+    },
+    {
+      "id": "hash_brown",
+      "generischer_name": "Kartoffel-Rösti-Taler",
+      "vorbild": "Hash Brown",
+      "kategorie": "beilage",
+      "status": "dauerhaft",
+      "was_es_ausmacht": "Ein ovaler, flacher Taler aus fein geraspelten, vorgegarten Kartoffeln, außen sehr knusprig und gleichmäßig goldbraun, innen weich und leicht klebrig. Er ist salzig und schmeckt deutlich nach Kartoffel und Öl. Anders als eine Rösti ist er gleichmäßig geformt und frittiert.",
+      "offizielle_zutaten_hinweise": [
+        {
+          "fakt": "Einzeln oder im Frühstücksmenü erhältlich.",
+          "quelle": "https://www.mcdonalds.com/de/de-de/product/hash-brown-1527.html"
+        },
+        {
+          "fakt": "In Deutschland seit 2021, laut Bericht von der Kette als vegan ausgewiesen, rund 147 kcal.",
+          "quelle": "https://www.desired.de/buzz/neu-bei-mcdonalds-kult-fruehstueck-aus-den-usa-jetzt-auch-in-deutschland/"
+        },
+        {
+          "fakt": "Frühstück gibt es seit April 2024 bundesweit einheitlich von 7:00 bis 10:30 Uhr.",
+          "quelle": "https://www.mcdonalds.com/de/de-de/GermanyNewsroom/article/fruestueck-ist-fertig.html"
+        },
+        {
+          "fakt": "Ein US-Nachbau stellt fest, dass die Zutatenliste des Originals weder Ei noch Mehl enthält.",
+          "quelle": "https://mashed.com/252236/copycat-mcdonalds-hash-browns-recipe-you-can-make-at-home"
+        }
+      ],
+      "rezept": {
+        "portionen": 4,
+        "zutaten": [
+          {
+            "name": "Mehligkochende Kartoffeln, geschält",
+            "menge": 350,
+            "einheit": "g"
+          },
+          {
+            "name": "Wasser zum Vorgaren",
+            "menge": 1500,
+            "einheit": "ml"
+          },
+          {
+            "name": "Salz fürs Wasser",
+            "menge": 10,
+            "einheit": "g"
+          },
+          {
+            "name": "Zucker fürs Wasser",
+            "menge": 5,
+            "einheit": "g"
+          },
+          {
+            "name": "Kartoffelpüree-Flocken",
+            "menge": 10,
+            "einheit": "g",
+            "hinweis": "bindet ohne Ei und Mehl"
+          },
+          {
+            "name": "Feines Maismehl oder Maisstärke",
+            "menge": 6,
+            "einheit": "g"
+          },
+          {
+            "name": "Feines Salz",
+            "menge": 2.5,
+            "einheit": "g"
+          },
+          {
+            "name": "Weißer Pfeffer",
+            "menge": 0.2,
+            "einheit": "g"
+          },
+          {
+            "name": "Raps- oder Sonnenblumenöl zum Frittieren",
+            "menge": 1500,
+            "einheit": "ml"
+          }
+        ],
+        "schritte": [
+          "Kartoffeln grob raspeln, kurz in kaltem Wasser abspülen.",
+          "Wasser mit Salz und Zucker aufkochen, die Raspel 3 Minuten darin vorgaren, abgießen, kalt abschrecken.",
+          "In einem Tuch sehr fest ausdrücken. Die Raspel dann etwas feiner hacken.",
+          "Mit Püreeflocken, Maismehl, Salz und Pfeffer vermischen.",
+          "Vier Taler zu etwa 60 g formen: in einen runden Ausstecher (8 cm) drücken, dann mit den Daumen zu einem Oval von etwa 9 × 6 cm und 1,2 cm Dicke schieben.",
+          "Auf Backpapier vollständig einfrieren, mindestens 2 Stunden.",
+          "Gefroren bei 175 °C 4–5 Minuten goldbraun frittieren, auf Küchenpapier abtropfen lassen, leicht nachsalzen."
+        ],
+        "zeit_min": 170,
+        "kosten_ca_eur": 1.3,
+        "geraete": [
+          "Grobe Reibe",
+          "Küchentuch",
+          "runder Ausstecher",
+          "Topf oder Fritteuse",
+          "Frittierthermometer"
+        ]
+      },
+      "geheimtipps": [
+        {
+          "tipp": "Ganz durchfrieren ist der wichtigste Schritt. Halb aufgetaute Taler fallen im Fett auseinander.",
+          "konsens": "hoch",
+          "gegenstimmen": ""
+        },
+        {
+          "tipp": "Vorgaren in Salz-Zucker-Wasser macht das Innere weich und hilft beim gleichmäßigen Bräunen.",
+          "konsens": "hoch",
+          "gegenstimmen": "Statt im Wasser 3–4 Minuten in der Mikrowelle vorgaren, das ist trockener und bindet besser."
+        },
+        {
+          "tipp": "Kein Ei und kein Weizenmehl: Das Original kommt ohne aus, und Ei macht den Taler zu einer Reibekuchen-Variante.",
+          "konsens": "mittel",
+          "gegenstimmen": "Viele Rezepte nehmen trotzdem Ei, weil es leichter zusammenhält."
+        },
+        {
+          "tipp": "Frittieren statt in der Pfanne braten: Nur so wird der Rand rundum gleich knusprig.",
+          "konsens": "mittel",
+          "gegenstimmen": "Im Backofen bei 220 °C mit etwas Öl geht es auch, sie werden aber weniger knusprig."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Produktseite (Kette, DE)",
+          "url": "https://www.mcdonalds.com/de/de-de/product/hash-brown-1527.html",
+          "art": "offiziell"
+        },
+        {
+          "titel": "Frühstück ist fertig (Pressemitteilung 04/2024)",
+          "url": "https://www.mcdonalds.com/de/de-de/GermanyNewsroom/article/fruestueck-ist-fertig.html",
+          "art": "offiziell"
+        },
+        {
+          "titel": "Hash Brown jetzt auch in Deutschland (desired.de)",
+          "url": "https://www.desired.de/buzz/neu-bei-mcdonalds-kult-fruehstueck-aus-den-usa-jetzt-auch-in-deutschland/",
+          "art": "presse"
+        },
+        {
+          "titel": "Nachbau Hash Browns (Mashed)",
+          "url": "https://mashed.com/252236/copycat-mcdonalds-hash-browns-recipe-you-can-make-at-home",
+          "art": "blog"
+        },
+        {
+          "titel": "Hash Browns zu Hause (The Takeout)",
+          "url": "https://thetakeout.com/how-to-make-mcdonald-s-hash-browns-at-home-1846142621",
+          "art": "blog"
+        },
+        {
+          "titel": "Nachbau Hash Browns (pickyeaterblog)",
+          "url": "https://pickyeaterblog.com/wprm_print/mcdonalds-hash-browns-recipe",
+          "art": "blog"
+        }
+      ],
+      "sicherheit": "geprüft",
+      "sicherheit_hinweis": "Dass es den Taler in Deutschland gibt, ist belegt, dass er vegan ist, laut Bericht. Püreeflocken und Maismehl sind eine eigene Annäherung an die US-Zutatenliste (aus allgemeinem Wissen, nicht verlinkt geprüft).",
+      "reihenfolge": 22
+    },
+    {
+      "id": "mini_pancakes",
+      "generischer_name": "Mini-Pfannkuchen",
+      "vorbild": "6 Mini Pancakes",
+      "kategorie": "fruehstueck",
+      "status": "dauerhaft",
+      "was_es_ausmacht": "Kleine, dicke, sehr fluffige Pfannkuchen mit glatter, gleichmäßig hellbrauner Oberfläche. Sie sind leicht süß und schmecken nach Vanille. Es gibt sie zu sechst oder zu zwölft.",
+      "offizielle_zutaten_hinweise": [
+        {
+          "fakt": "Im Frühstück als 6 oder 12 Mini Pancakes erhältlich.",
+          "quelle": "https://www.mcdonalds.com/de/de-de/kampagnen/fruehstueck.html"
+        },
+        {
+          "fakt": "Frühstück gibt es seit April 2024 bundesweit von 7:00 bis 10:30 Uhr.",
+          "quelle": "https://www.mcdonalds.com/de/de-de/GermanyNewsroom/article/fruestueck-ist-fertig.html"
+        }
+      ],
+      "rezept": {
+        "portionen": 4,
+        "portionen_hinweis": "ergibt ca. 24 Stück à 6 cm",
+        "zutaten": [
+          {
+            "name": "Weizenmehl Type 405",
+            "menge": 125,
+            "einheit": "g"
+          },
+          {
+            "name": "Zucker",
+            "menge": 20,
+            "einheit": "g"
+          },
+          {
+            "name": "Backpulver",
+            "menge": 6,
+            "einheit": "g"
+          },
+          {
+            "name": "Natron",
+            "menge": 1,
+            "einheit": "g"
+          },
+          {
+            "name": "Salz",
+            "menge": 1,
+            "einheit": "g"
+          },
+          {
+            "name": "Ei (Größe M)",
+            "menge": 55,
+            "einheit": "g",
+            "stueck": 1
+          },
+          {
+            "name": "Buttermilch",
+            "menge": 180,
+            "einheit": "ml",
+            "hinweis": "oder Milch mit 1 TL Zitronensaft"
+          },
+          {
+            "name": "Butter, geschmolzen",
+            "menge": 20,
+            "einheit": "g"
+          },
+          {
+            "name": "Vanilleextrakt",
+            "menge": 2,
+            "einheit": "ml"
+          },
+          {
+            "name": "Öl zum Auswischen der Pfanne",
+            "menge": 3,
+            "einheit": "ml"
+          },
+          {
+            "name": "Sirup zum Servieren (nach Wunsch)",
+            "menge": 40,
+            "einheit": "ml"
+          }
+        ],
+        "schritte": [
+          "Trockene Zutaten mischen. Ei, Buttermilch, Butter und Vanille verquirlen.",
+          "Flüssiges kurz unter das Trockene rühren, nur bis kein Mehl mehr zu sehen ist. Kleine Klümpchen bleiben drin. 10 Minuten ruhen lassen.",
+          "Beschichtete Pfanne auf mittlere Hitze bringen und mit einem ölgetränkten Küchenpapier nur hauchdünn auswischen.",
+          "Je 1 gehäuften Esslöffel Teig (ca. 15 g) setzen, so dass Kreise von 6 cm entstehen.",
+          "Wenden, sobald Blasen auf der Oberfläche platzen und die Ränder trocken aussehen (ca. 1,5 Minuten), dann noch 1 Minute backen.",
+          "Warm halten und mit Sirup servieren."
+        ],
+        "zeit_min": 30,
+        "kosten_ca_eur": 1.9,
+        "geraete": [
+          "Beschichtete Pfanne oder Crêpes-Platte",
+          "Schneebesen",
+          "Esslöffel",
+          "Küchenpapier"
+        ]
+      },
+      "geheimtipps": [
+        {
+          "tipp": "Teig nicht glatt rühren, sonst werden die Pfannkuchen zäh und flach.",
+          "konsens": "hoch",
+          "gegenstimmen": "Ein Rezept schlägt den Handmixer vor, um Luft unterzuschlagen. Das gibt aber eher eine feine, kuchenartige Krume."
+        },
+        {
+          "tipp": "Pfanne nur hauchdünn fetten. Das ergibt die gleichmäßig braune, glatte Oberfläche statt eines fleckigen, gebratenen Randes.",
+          "konsens": "mittel",
+          "gegenstimmen": ""
+        },
+        {
+          "tipp": "Mittlere Hitze und Geduld: Bei zu viel Hitze werden sie außen dunkel und bleiben innen roh.",
+          "konsens": "hoch",
+          "gegenstimmen": ""
+        },
+        {
+          "tipp": "Zum Vorbereiten auf dem Blech einzeln einfrieren und im Toaster aufbacken.",
+          "konsens": "mittel",
+          "gegenstimmen": ""
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Frühstücks-Kampagne (Kette, DE)",
+          "url": "https://www.mcdonalds.com/de/de-de/kampagnen/fruehstueck.html",
+          "art": "offiziell"
+        },
+        {
+          "titel": "Frühstück ist fertig (Pressemitteilung 04/2024)",
+          "url": "https://www.mcdonalds.com/de/de-de/GermanyNewsroom/article/fruestueck-ist-fertig.html",
+          "art": "offiziell"
+        },
+        {
+          "titel": "Nachbau Hotcakes (copykat)",
+          "url": "https://copykat.com/mcdonalds-pancakes/",
+          "art": "blog"
+        },
+        {
+          "titel": "Nachbau (Homemade Heather)",
+          "url": "https://homemadeheather.com/mcdonalds-pancake-recipe-copycat-hotcakes/",
+          "art": "blog"
+        },
+        {
+          "titel": "Nachbau (Laura Fuentes)",
+          "url": "https://www.laurafuentes.com/mcdonalds-pancakes/",
+          "art": "blog"
+        }
+      ],
+      "sicherheit": "aus_wissen",
+      "sicherheit_hinweis": "Produkt und Portionsgrößen sind belegt, die Zutaten nicht. Das Rezept ist eine Annäherung aus Nachbauten der größeren US-Variante, verkleinert auf Mini-Format.",
+      "reihenfolge": 23
+    }
+  ]
+}
