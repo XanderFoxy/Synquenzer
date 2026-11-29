@@ -8,6 +8,9 @@ Start: 2026-11-29
   app.js: Treffer-Gruppe „Themen“ vor den Notizen (Link #/t/key/abN, Klasse such-thema), Hinweistext der Suche ergänzt.
   Patches (idempotent, schon angewandt): scratchpad/koran14/patch_suche.py, scratchpad/koran14/patch_test.py (test.cjs prüft Göbekli-Tepe-Suche + 18 Dossier-Karten)
   Sicherungen vorher: scratchpad/koran14/app.vor-1.4.js, bau.vor-1.4.py, test.vor-1.4.cjs; Bau-Log scratchpad/koran14/bau.log
+  [x] bau.py erneut: OK, sw.js VERSION koran-1.4-d2efa2b2, suche-de.json 1.57 MB (vorher 1.45), Privatsphäre-Prüfung bestanden (Log scratchpad/koran14/bau2.log)
+  [x] test.cjs 111 ok „Alles ok“ (Testauswahl korrigiert: Klick auf Abschnitts-Treffer /ab…); test-arabisch.cjs 150 ok; test-netz.cjs 90 ok. Logs in scratchpad/koran14/
+  [x] Prüfbild Suche „Gilgamesch“ 428/926: Gruppe „Themen (1)“, kein Querscrollen, 0 Konsolenfehler (scratchpad/koran14/foto-suche.cjs)
 - [ ] Schritt 3: push/koran kopieren, node --check, Krypto-grep, Übersicht (index.html, apps.json, verlauf.json), einbetten.py, test.mjs, commit, push, ls-remote
 ## Nächster Schritt
-Schritt 2: bau.py erneut (Prüfsummen sw.js nach app.js-Änderung!), dann test.cjs, test-arabisch.cjs, test-netz.cjs
+Schritt 3 (Veröffentlichen)

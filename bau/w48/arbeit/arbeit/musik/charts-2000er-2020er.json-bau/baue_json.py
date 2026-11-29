@@ -145,7 +145,9 @@ for nr,v in sorted(roh.items(), key=lambda x:int(x[0])):
         jt=f" ({oa['jahr']})" if oa.get('jahr') else ''
         if kompil: hint=f"„{oa['titel']}“{jt} ist eine Zusammenstellung – nur nehmen, wenn Single und Studioalbum fehlen."
         elif sound: hint=f"Soundtrack „{oa['titel']}“{jt} – originale Quelle zum Film."
+        elif erst and erst['art'] in ('Album','EP') and 'ep' in typ.split(): hint=f"Ursprüngliche EP „{oa['titel']}“{jt} – hier erschien das Lied zuerst."
         elif erst and erst['art'] in ('Album','EP'): hint=f"Ursprüngliche{'s Album' if erst['art']=='Album' else ' EP'} „{oa['titel']}“{jt} – hier erschien das Lied zuerst."
+        elif typ.strip()=='ep' or typ.startswith('ep'): hint=f"EP „{oa['titel']}“{jt}: nächster Original-Weg, falls die Single digital fehlt."
         else: hint=f"Ursprüngliches Album „{oa['titel']}“{jt}: nächster Original-Weg, falls die Single digital fehlt."
         kaufen.append({'shop':'iTunes/Apple Music','art':art,'link':am(f"{ia} {oa['titel']}"),'hinweis':M.get('hinweis_album') or hint})
     if erst and erst['art'] in ('Album','EP') and M.get('single_spaeter'):

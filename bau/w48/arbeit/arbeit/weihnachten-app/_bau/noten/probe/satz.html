@@ -1,0 +1,20 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+body{background:#0b1a3c;color:#fff;font-family:sans-serif;margin:0;padding:8px}
+.blatt-nb{background:#fbf5e6;border-radius:14px;padding:8px 0;margin-bottom:10px}
+.nb-svg{display:block}
+.nb-tinte{fill:#1c1915;stroke:none}
+.nb-linie,.nb-hilfs,.nb-hals,.nb-takt-strich,.nb-strich,.nb-trenn{fill:none;stroke:#1c1915}
+.nb-linie{stroke-width:.9;stroke:#5a5248}.nb-hilfs{stroke-width:1.1}.nb-hals{stroke-width:1.2}.nb-takt-strich{stroke-width:1.1}.nb-trenn{stroke-width:1}
+.nb-strich{stroke-linecap:round;stroke-linejoin:round}
+.nb-loch{fill:#fbf5e6}
+.nb-takt{font:700 19px Georgia,serif;text-anchor:middle}
+.nb-silbe{font:12.5px sans-serif;text-anchor:middle}
+.nb-nr{font:italic 10px Georgia,serif;fill:#6b6257}
+.nb-cursor{fill:rgba(230,190,108,.0)}
+</style></head><body><div id="aus"></div>
+<script>window.WZ={$:function(s,w){return (w||document).querySelector(s)},$$:function(s,w){return Array.prototype.slice.call((w||document).querySelectorAll(s))},esc:function(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})},ico:function(){return ''}};</script>
+<script src="satz-test.js"></script>
+<script>
+var q=new URLSearchParams(location.search), b=+(q.get('b')||396), d=(q.get('d')||'stille-nacht-klavier.musicxml').split(',');
+SATZ_TEST(d,b).then(function(h){document.getElementById('aus').innerHTML=h;document.title='fertig'}).catch(function(e){document.title='FEHLER '+e.message;console.error(e)});
+</script></body></html>
