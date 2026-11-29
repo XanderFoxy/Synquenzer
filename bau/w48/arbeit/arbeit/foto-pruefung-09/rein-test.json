@@ -1,0 +1,71 @@
+{
+ "hautOhneModell": {
+  "treffer": 0.272,
+  "fehlgriff": 0,
+  "ms": 727,
+  "text": "Haut nach Farbe gewählt (ohne Modell) – bitte prüfen."
+ },
+ "himmel": {
+  "treffer": 0.998,
+  "fehlgriff": 0,
+  "ms": 617
+ },
+ "farbeHimmel": {
+  "treffer": 0.714,
+  "fehlgriff": 0,
+  "ms": 44
+ },
+ "luminanz": {
+  "ms": 32,
+  "anteil": 0.3196372985839844
+ },
+ "hautMitModell": {
+  "treffer": 0.986,
+  "fehlgriff": 0,
+  "ms": 652,
+  "info": {
+   "anteil": 0.07727130067114736,
+   "personen": 1,
+   "nr": 1,
+   "ohneModell": false,
+   "text": ""
+  }
+ },
+ "nurKlassenHaut": {
+  "treffer": 0.771,
+  "fehlgriff": 0.0012
+ },
+ "hautTol20": {
+  "treffer": 0.986,
+  "fehlgriff": 0,
+  "ms": 414
+ },
+ "hautTol80": {
+  "treffer": 0.986,
+  "fehlgriff": 0.0006,
+  "ms": 365
+ },
+ "person": {
+  "treffer": 0.994,
+  "fehlgriff": 0.0013,
+  "ms": 157
+ },
+ "himmelMitModell": {
+  "treffer": 0.997,
+  "fehlgriff": 0,
+  "ms": 441
+ },
+ "kombi": {
+  "ms": 69,
+  "b": 2048,
+  "anteil": 0.147,
+  "neu": [
+   true,
+   true
+  ]
+ },
+ "hautOhneModellTippArm": {
+  "treffer": 0.632,
+  "fehlgriff": 0
+ }
+}

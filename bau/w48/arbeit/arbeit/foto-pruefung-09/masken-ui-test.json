@@ -1,0 +1,743 @@
+{
+ "ok": true,
+ "punkte": [
+  {
+   "name": "428x926: Reiter heißt „Masken“",
+   "ok": true
+  },
+  {
+   "name": "428x926: 6 automatische + 6 Hand-Werkzeuge",
+   "ok": true
+  },
+  {
+   "name": "428x926: „Neue Maske“ in der Werkzeugleiste",
+   "ok": true
+  },
+  {
+   "name": "428x926: „Haut“ legt Maske mit Start-Vorlage an (sofort sichtbar)",
+   "ok": true,
+   "info": {
+    "ms": 964,
+    "maske": {
+     "id": "s-mx1abhmm-6-dqz2",
+     "name": "Maske 1 – Haut",
+     "regler": {
+      "klarheit": -22,
+      "tiefen": 12,
+      "belichtung": 0.12,
+      "schaerfe": -15,
+      "temp": 4
+     },
+     "menge": 100,
+     "teile": [
+      {
+       "q": "haut",
+       "m": "plus",
+       "tol": 50,
+       "raster": true
+      }
+     ],
+     "rid": "maske-mx1abgyr-xqpf~1qsuoct",
+     "weich": 0,
+     "umk": false
+    }
+   }
+  },
+  {
+   "name": "428x926: Maske im Rendern vorhanden",
+   "ok": true
+  },
+  {
+   "name": "428x926: ganze Haut (inkl. Unterarm im Schatten + Hand) – Treffer ≥ 0,95, Fehlgriff ≤ 1 %",
+   "ok": true,
+   "info": {
+    "treffer": 0.981,
+    "fehlgriff": 0.0007
+   }
+  },
+  {
+   "name": "428x926: Ansicht „Anpassen“ mit Vorlagen und Reglern",
+   "ok": true
+  },
+  {
+   "name": "428x926: Bildleiste hat „Maske“",
+   "ok": true
+  },
+  {
+   "name": "428x926: rote Überlagerung an",
+   "ok": true
+  },
+  {
+   "name": "428x926: rote Überlagerung aus",
+   "ok": true
+  },
+  {
+   "name": "428x926: Belichtung der Maske angehoben",
+   "ok": true,
+   "info": {
+    "klarheit": -22,
+    "tiefen": 12,
+    "belichtung": 0.86,
+    "schaerfe": -15,
+    "temp": 4
+   }
+  },
+  {
+   "name": "428x926: Vorlage „Plastisch“ setzt die Regler",
+   "ok": true,
+   "info": {
+    "kontrast": 16,
+    "lichter": -12,
+    "tiefen": 12,
+    "klarheit": 32,
+    "schaerfe": 30
+   }
+  },
+  {
+   "name": "428x926: Teile-Liste zeigt „Haut“",
+   "ok": true
+  },
+  {
+   "name": "428x926: Toleranz-Regler für Haut",
+   "ok": true
+  },
+  {
+   "name": "428x926: Toleranz geändert, Teil neu gerechnet und gesichert",
+   "ok": true,
+   "info": [
+    {
+     "q": "haut",
+     "m": "plus",
+     "tol": 33,
+     "raster": true
+    }
+   ]
+  },
+  {
+   "name": "428x926: „Minus“ + „Kreis“ zieht Teil ab",
+   "ok": true,
+   "info": [
+    {
+     "q": "haut",
+     "m": "plus",
+     "tol": 33,
+     "raster": true
+    },
+    {
+     "q": "verlauf",
+     "m": "minus",
+     "raster": false,
+     "art": "radial"
+    }
+   ]
+  },
+  {
+   "name": "428x926: Modus-Knopf wechselt zu „Schnitt“",
+   "ok": true
+  },
+  {
+   "name": "428x926: Umkehren",
+   "ok": true
+  },
+  {
+   "name": "428x926: Rückgängig nimmt „Umkehren“ zurück",
+   "ok": true
+  },
+  {
+   "name": "428x926: alte Fassung wird aus dem Rezept neu gebaut",
+   "ok": true
+  },
+  {
+   "name": "428x926: „Himmel“ – Treffer ≥ 0,95, Fehlgriff ≤ 1 %, Vorlage „Himmel tiefer“",
+   "ok": true,
+   "info": {
+    "treffer": 0.998,
+    "fehlgriff": 0,
+    "name": "Maske 2 – Himmel"
+   }
+  },
+  {
+   "name": "428x926: Farbe wartet aufs Antippen",
+   "ok": true
+  },
+  {
+   "name": "428x926: Farbe angetippt → Maske mit Toleranz + weicher Kante",
+   "ok": true,
+   "info": {
+    "id": "s-mx1abpz9-a-6g42",
+    "name": "Maske 3 – Farbe",
+    "regler": {},
+    "menge": 100,
+    "teile": [
+     {
+      "q": "farbe",
+      "m": "plus",
+      "tol": 35,
+      "raster": false
+     }
+    ],
+    "rid": "maske-mx1abpra-a584~ca5dl3",
+    "weich": 0,
+    "umk": false
+   }
+  },
+  {
+   "name": "428x926: Pinsel legt Maske an, zweiter Strich kommt dazu",
+   "ok": true,
+   "info": {
+    "id": "s-mx1abr1e-b-lb3n",
+    "name": "Maske 4 – Pinsel",
+    "regler": {},
+    "menge": 100,
+    "teile": [
+     {
+      "q": "pinsel",
+      "m": "plus",
+      "raster": false
+     }
+    ],
+    "rid": "maske-mx1abqts-2cjo~h4o5oe",
+    "weich": 0,
+    "umk": false
+   }
+  },
+  {
+   "name": "428x926: zwei Striche im Pinsel-Teil",
+   "ok": true,
+   "info": {
+    "striche": 2
+   }
+  },
+  {
+   "name": "428x926: Maske 1 aus der Liste gewählt",
+   "ok": true
+  },
+  {
+   "name": "428x926: Auge blendet Maske aus",
+   "ok": true
+  },
+  {
+   "name": "428x926: Tippflächen ≥ 44 px",
+   "ok": true,
+   "info": []
+  },
+  {
+   "name": "428x926: kein waagerechtes Überlaufen",
+   "ok": true
+  },
+  {
+   "name": "428x926: Tippflächen ≥ 44 px (Kacheln)",
+   "ok": true,
+   "info": []
+  },
+  {
+   "name": "428x926: keine Konsolenfehler",
+   "ok": true,
+   "info": []
+  },
+  {
+   "name": "926x428: Reiter heißt „Masken“",
+   "ok": true
+  },
+  {
+   "name": "926x428: 6 automatische + 6 Hand-Werkzeuge",
+   "ok": true
+  },
+  {
+   "name": "926x428: „Neue Maske“ in der Werkzeugleiste",
+   "ok": true
+  },
+  {
+   "name": "926x428: „Haut“ legt Maske mit Start-Vorlage an (sofort sichtbar)",
+   "ok": true,
+   "info": {
+    "ms": 960,
+    "maske": {
+     "id": "s-mx1abxyq-6-9hyr",
+     "name": "Maske 1 – Haut",
+     "regler": {
+      "klarheit": -22,
+      "tiefen": 12,
+      "belichtung": 0.12,
+      "schaerfe": -15,
+      "temp": 4
+     },
+     "menge": 100,
+     "teile": [
+      {
+       "q": "haut",
+       "m": "plus",
+       "tol": 50,
+       "raster": true
+      }
+     ],
+     "rid": "maske-mx1abxbk-6sip~m556pk",
+     "weich": 0,
+     "umk": false
+    }
+   }
+  },
+  {
+   "name": "926x428: Maske im Rendern vorhanden",
+   "ok": true
+  },
+  {
+   "name": "926x428: ganze Haut (inkl. Unterarm im Schatten + Hand) – Treffer ≥ 0,95, Fehlgriff ≤ 1 %",
+   "ok": true,
+   "info": {
+    "treffer": 0.981,
+    "fehlgriff": 0.0007
+   }
+  },
+  {
+   "name": "926x428: Ansicht „Anpassen“ mit Vorlagen und Reglern",
+   "ok": true
+  },
+  {
+   "name": "926x428: Bildleiste hat „Maske“",
+   "ok": true
+  },
+  {
+   "name": "926x428: rote Überlagerung an",
+   "ok": true
+  },
+  {
+   "name": "926x428: rote Überlagerung aus",
+   "ok": true
+  },
+  {
+   "name": "926x428: Belichtung der Maske angehoben",
+   "ok": true,
+   "info": {
+    "klarheit": -22,
+    "tiefen": 12,
+    "belichtung": 1.1400000000000001,
+    "schaerfe": -15,
+    "temp": 4
+   }
+  },
+  {
+   "name": "926x428: Vorlage „Plastisch“ setzt die Regler",
+   "ok": true,
+   "info": {
+    "kontrast": 16,
+    "lichter": -12,
+    "tiefen": 12,
+    "klarheit": 32,
+    "schaerfe": 30
+   }
+  },
+  {
+   "name": "926x428: Teile-Liste zeigt „Haut“",
+   "ok": true
+  },
+  {
+   "name": "926x428: Toleranz-Regler für Haut",
+   "ok": true
+  },
+  {
+   "name": "926x428: Toleranz geändert, Teil neu gerechnet und gesichert",
+   "ok": true,
+   "info": [
+    {
+     "q": "haut",
+     "m": "plus",
+     "tol": 27,
+     "raster": true
+    }
+   ]
+  },
+  {
+   "name": "926x428: „Minus“ + „Kreis“ zieht Teil ab",
+   "ok": true,
+   "info": [
+    {
+     "q": "haut",
+     "m": "plus",
+     "tol": 27,
+     "raster": true
+    },
+    {
+     "q": "verlauf",
+     "m": "minus",
+     "raster": false,
+     "art": "radial"
+    }
+   ]
+  },
+  {
+   "name": "926x428: Modus-Knopf wechselt zu „Schnitt“",
+   "ok": true
+  },
+  {
+   "name": "926x428: Umkehren",
+   "ok": true
+  },
+  {
+   "name": "926x428: Rückgängig nimmt „Umkehren“ zurück",
+   "ok": true
+  },
+  {
+   "name": "926x428: alte Fassung wird aus dem Rezept neu gebaut",
+   "ok": true
+  },
+  {
+   "name": "926x428: „Himmel“ – Treffer ≥ 0,95, Fehlgriff ≤ 1 %, Vorlage „Himmel tiefer“",
+   "ok": true,
+   "info": {
+    "treffer": 0.998,
+    "fehlgriff": 0,
+    "name": "Maske 2 – Himmel"
+   }
+  },
+  {
+   "name": "926x428: Farbe wartet aufs Antippen",
+   "ok": true
+  },
+  {
+   "name": "926x428: Farbe angetippt → Maske mit Toleranz + weicher Kante",
+   "ok": true,
+   "info": {
+    "id": "s-mx1ac92x-a-9f20",
+    "name": "Maske 3 – Farbe",
+    "regler": {},
+    "menge": 100,
+    "teile": [
+     {
+      "q": "farbe",
+      "m": "plus",
+      "tol": 35,
+      "raster": false
+     }
+    ],
+    "rid": "maske-mx1ac8qz-fw5l~1cqz3oj",
+    "weich": 0,
+    "umk": false
+   }
+  },
+  {
+   "name": "926x428: Pinsel legt Maske an, zweiter Strich kommt dazu",
+   "ok": true,
+   "info": {
+    "id": "s-mx1acaxl-b-3crw",
+    "name": "Maske 4 – Pinsel",
+    "regler": {},
+    "menge": 100,
+    "teile": [
+     {
+      "q": "pinsel",
+      "m": "plus",
+      "raster": false
+     }
+    ],
+    "rid": "maske-mx1acalc-48zx~16ul8vk",
+    "weich": 0,
+    "umk": false
+   }
+  },
+  {
+   "name": "926x428: zwei Striche im Pinsel-Teil",
+   "ok": true,
+   "info": {
+    "striche": 2
+   }
+  },
+  {
+   "name": "926x428: Maske 1 aus der Liste gewählt",
+   "ok": true
+  },
+  {
+   "name": "926x428: Auge blendet Maske aus",
+   "ok": true
+  },
+  {
+   "name": "926x428: Tippflächen ≥ 44 px",
+   "ok": true,
+   "info": []
+  },
+  {
+   "name": "926x428: kein waagerechtes Überlaufen",
+   "ok": true
+  },
+  {
+   "name": "926x428: Tippflächen ≥ 44 px (Kacheln)",
+   "ok": true,
+   "info": []
+  },
+  {
+   "name": "926x428: keine Konsolenfehler",
+   "ok": true,
+   "info": []
+  },
+  {
+   "name": "760x1000: Reiter heißt „Masken“",
+   "ok": true
+  },
+  {
+   "name": "760x1000: 6 automatische + 6 Hand-Werkzeuge",
+   "ok": true
+  },
+  {
+   "name": "760x1000: „Neue Maske“ in der Werkzeugleiste",
+   "ok": true
+  },
+  {
+   "name": "760x1000: „Haut“ legt Maske mit Start-Vorlage an (sofort sichtbar)",
+   "ok": true,
+   "info": {
+    "ms": 866,
+    "maske": {
+     "id": "s-mx1aci91-6-dhb6",
+     "name": "Maske 1 – Haut",
+     "regler": {
+      "klarheit": -22,
+      "tiefen": 12,
+      "belichtung": 0.12,
+      "schaerfe": -15,
+      "temp": 4
+     },
+     "menge": 100,
+     "teile": [
+      {
+       "q": "haut",
+       "m": "plus",
+       "tol": 50,
+       "raster": true
+      }
+     ],
+     "rid": "maske-mx1acho3-y6m9~9ek940",
+     "weich": 0,
+     "umk": false
+    }
+   }
+  },
+  {
+   "name": "760x1000: Maske im Rendern vorhanden",
+   "ok": true
+  },
+  {
+   "name": "760x1000: ganze Haut (inkl. Unterarm im Schatten + Hand) – Treffer ≥ 0,95, Fehlgriff ≤ 1 %",
+   "ok": true,
+   "info": {
+    "treffer": 0.981,
+    "fehlgriff": 0.0007
+   }
+  },
+  {
+   "name": "760x1000: Ansicht „Anpassen“ mit Vorlagen und Reglern",
+   "ok": true
+  },
+  {
+   "name": "760x1000: Bildleiste hat „Maske“",
+   "ok": true
+  },
+  {
+   "name": "760x1000: rote Überlagerung an",
+   "ok": true
+  },
+  {
+   "name": "760x1000: rote Überlagerung aus",
+   "ok": true
+  },
+  {
+   "name": "760x1000: Belichtung der Maske angehoben",
+   "ok": true,
+   "info": {
+    "klarheit": -22,
+    "tiefen": 12,
+    "belichtung": 0.53,
+    "schaerfe": -15,
+    "temp": 4
+   }
+  },
+  {
+   "name": "760x1000: Vorlage „Plastisch“ setzt die Regler",
+   "ok": true,
+   "info": {
+    "kontrast": 16,
+    "lichter": -12,
+    "tiefen": 12,
+    "klarheit": 32,
+    "schaerfe": 30
+   }
+  },
+  {
+   "name": "760x1000: Teile-Liste zeigt „Haut“",
+   "ok": true
+  },
+  {
+   "name": "760x1000: Toleranz-Regler für Haut",
+   "ok": true
+  },
+  {
+   "name": "760x1000: Toleranz geändert, Teil neu gerechnet und gesichert",
+   "ok": true,
+   "info": [
+    {
+     "q": "haut",
+     "m": "plus",
+     "tol": 41,
+     "raster": true
+    }
+   ]
+  },
+  {
+   "name": "760x1000: „Minus“ + „Kreis“ zieht Teil ab",
+   "ok": true,
+   "info": [
+    {
+     "q": "haut",
+     "m": "plus",
+     "tol": 41,
+     "raster": true
+    },
+    {
+     "q": "verlauf",
+     "m": "minus",
+     "raster": false,
+     "art": "radial"
+    }
+   ]
+  },
+  {
+   "name": "760x1000: Modus-Knopf wechselt zu „Schnitt“",
+   "ok": true
+  },
+  {
+   "name": "760x1000: Umkehren",
+   "ok": true
+  },
+  {
+   "name": "760x1000: Rückgängig nimmt „Umkehren“ zurück",
+   "ok": true
+  },
+  {
+   "name": "760x1000: alte Fassung wird aus dem Rezept neu gebaut",
+   "ok": true
+  },
+  {
+   "name": "760x1000: „Himmel“ – Treffer ≥ 0,95, Fehlgriff ≤ 1 %, Vorlage „Himmel tiefer“",
+   "ok": true,
+   "info": {
+    "treffer": 0.998,
+    "fehlgriff": 0,
+    "name": "Maske 2 – Himmel"
+   }
+  },
+  {
+   "name": "760x1000: Farbe wartet aufs Antippen",
+   "ok": true
+  },
+  {
+   "name": "760x1000: Farbe angetippt → Maske mit Toleranz + weicher Kante",
+   "ok": true,
+   "info": {
+    "id": "s-mx1ad6cu-a-kxtv",
+    "name": "Maske 3 – Farbe",
+    "regler": {},
+    "menge": 100,
+    "teile": [
+     {
+      "q": "farbe",
+      "m": "plus",
+      "tol": 35,
+      "raster": false
+     }
+    ],
+    "rid": "maske-mx1ad5ge-lmn3~selsyd",
+    "weich": 0,
+    "umk": false
+   }
+  },
+  {
+   "name": "760x1000: Pinsel legt Maske an, zweiter Strich kommt dazu",
+   "ok": true,
+   "info": {
+    "id": "s-mx1adbc4-b-6v3o",
+    "name": "Maske 4 – Pinsel",
+    "regler": {},
+    "menge": 100,
+    "teile": [
+     {
+      "q": "pinsel",
+      "m": "plus",
+      "raster": false
+     }
+    ],
+    "rid": "maske-mx1adadd-1v1j~19df4cw",
+    "weich": 0,
+    "umk": false
+   }
+  },
+  {
+   "name": "760x1000: zwei Striche im Pinsel-Teil",
+   "ok": true,
+   "info": {
+    "striche": 2
+   }
+  },
+  {
+   "name": "760x1000: Maske 1 aus der Liste gewählt",
+   "ok": true
+  },
+  {
+   "name": "760x1000: Auge blendet Maske aus",
+   "ok": true
+  },
+  {
+   "name": "760x1000: Tippflächen ≥ 44 px",
+   "ok": true,
+   "info": []
+  },
+  {
+   "name": "760x1000: kein waagerechtes Überlaufen",
+   "ok": true
+  },
+  {
+   "name": "760x1000: Tippflächen ≥ 44 px (Kacheln)",
+   "ok": true,
+   "info": []
+  },
+  {
+   "name": "760x1000: keine Konsolenfehler",
+   "ok": true,
+   "info": []
+  }
+ ],
+ "428x926": {
+  "msHaut": 964,
+  "haut": {
+   "treffer": 0.981,
+   "fehlgriff": 0.0007
+  },
+  "himmel": {
+   "treffer": 0.998,
+   "fehlgriff": 0
+  },
+  "langeAufgaben200": 24
+ },
+ "926x428": {
+  "msHaut": 960,
+  "haut": {
+   "treffer": 0.981,
+   "fehlgriff": 0.0007
+  },
+  "himmel": {
+   "treffer": 0.998,
+   "fehlgriff": 0
+  },
+  "langeAufgaben200": 53
+ },
+ "760x1000": {
+  "msHaut": 866,
+  "haut": {
+   "treffer": 0.981,
+   "fehlgriff": 0.0007
+  },
+  "himmel": {
+   "treffer": 0.998,
+   "fehlgriff": 0
+  },
+  "langeAufgaben200": 53
+ }
+}
