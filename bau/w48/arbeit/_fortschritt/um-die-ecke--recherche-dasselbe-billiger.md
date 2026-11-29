@@ -8,3 +8,4 @@
 - b1_putzen.json fertig (db01–db07). zeit = aktive Arbeitszeit (Schätzung).
 - b2_bad_garten.json fertig (db08–db11).
 - b3_basteln.json fertig (db12–db16).
+- b4_apotheke.json fertig (db17–db19).

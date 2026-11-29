@@ -28,5 +28,7 @@ Arbeitsordner: scratchpad/arbeit/weihnachten-app/
 - [x] _bau/test-b.js geschrieben (19 KB, noch nicht gelaufen/geprüft)
 - [x] test-b 428: OK 55 FEHLER 0 (Fixes: .segmente a min-height 44 in style.css; Vorlesen lange Strophen in 4-Zeilen-Häppchen; Test-Korrekturen Jh.-Sortierung, Vorlesen ohne Sprachmodul = Hinweis)
 - [x] Prüfbilder 428 angesehen; Fixes: Segmente volle Breite (style.css .kopf.mit-suche), Quellen-Titel aus Wiki-URL (app.js quellenHtml), Noten-Schutzhinweis klarer (_bau/patch-b4.py auf 03-lieder.js), bereiche.js neu gebaut
-## Nächster Schritt
-- test-b alle 3 Geräte + alter test.js, dann SW-Liste prüfen, Bericht in Bausteinen _bau/b-teile/01-kopf.js, 02-welt.js, 03-lieder.js, 04-rezepte.js, 05-gedichte.js, 06-suche.js (+ _bau/bereiche-bauen.sh fügt zusammen)
+- [x] test-b 3 Geräte: OK 165 FEHLER 0 (_bau/test-b-ergebnis.txt); alter test.js: OK 89 FEHLER 0 (_bau/test-ergebnis-nachB.txt); _bau/test-b-klein.js Tippflächen Detailseiten ok
+- [x] SW wz-2: alle Dateien in KERN/REST (nur fonts/LIZENZ.txt nicht, unnötig)
+## Status: FERTIG, Bericht abgegeben
+- offen: keine Weltkarte (optional weggelassen); Klavier-Lernhilfe hat keinen URL-Parameter -> nur Download in Bausteinen _bau/b-teile/01-kopf.js, 02-welt.js, 03-lieder.js, 04-rezepte.js, 05-gedichte.js, 06-suche.js (+ _bau/bereiche-bauen.sh fügt zusammen)

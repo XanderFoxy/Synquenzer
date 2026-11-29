@@ -21,3 +21,5 @@ README.md, AGENTS.md, CLAUDE.md, index.md, ueber-mich.md, log.md, 00-inbox/neuig
 - Nächster Schritt: README.md, index.md, log.md, vorlagen/*
 - Zeitstempel in quellen geprüft (nur echte Überschriften aus _quellen), Kurzlinks im Eingang klickbar
 - Nächster Schritt: README.md, index.md (Summaries der Geschwister-Dateien nutzen), log.md, vorlagen/*
+- FERTIG: README.md, index.md
+- Nächster Schritt: log.md, vorlagen/* (6), dann Lint (Links, Größen, Datenschutz-grep)
