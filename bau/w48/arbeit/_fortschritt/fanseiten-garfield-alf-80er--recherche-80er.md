@@ -29,3 +29,4 @@ DE: Pumuckl, Schwarzwaldklinik, Traumschiff, Lindenstraße, Kir Royal, Monaco Fr
 - k2.json (6) + sf.json (6) fertig. Summe 36. Weiter: Zeichentrick z1/z2 (19) – Wiki-Texte liegen in wiki/, nur Streaming-Suchen fehlen. Danach DE-Serien de.json (14), dann bau.py (Zusammenführen + Prüfen).
 - z1.json fertig (10: He-Man, She-Ra, Saber Rider, Captain Future, Es war einmal, Gummibären, DuckTales, Schlümpfe, ThunderCats, Chip&Chap). Summe 46.
 - Weiter: z2 (BraveStarr, Transformers, Real Ghostbusters, Turtles, Inspector Gadget, Fraggles, Kwak, Nils, Garfield) – Suchen; dann de.json.
+- z2.json fertig (9). Summe 55. Weiter: de.json (14 deutsche Serien; Wiki-Texte liegen schon in wiki/), danach bau.py.

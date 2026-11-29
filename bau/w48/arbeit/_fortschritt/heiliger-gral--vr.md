@@ -20,3 +20,6 @@
 - Dream Air SE 2560x2560 105 Grad <150 g 899$; Crystal Light 2880x2880 35 PPD ~899$; MeganeX 8K MkII 3552x3840 179 g 1900$
 - Varjo XR-4 FE 51 PPD 120x105 (Enterprise); Pimax 12K weiter "in progress"
 - [x] Recherche fast fertig -> naechster Schritt JSON
+- DE-Preise Meta seit 19.04.2026 (heise): Q3 620 EUR, Q3S 128 GB 360 EUR, 256 GB 470 EUR; PSVR2 ~395 EUR + PC-Adapter 59,99 EUR
+- Crystal Super Optiken laut Pimax: 57 PPD ~106-120 Grad, 50 PPD ~127-135, Ultrawide ~140; ~815 g mit Kopfband
+- [ ] JETZT: vr-ar.json schreiben (Kategorien festgelegt: gesamtpaket, sichtfeld, aufloesung, leicht, kabellos, apple, pc_sim, ar_video_3d, ohne_brille_3d, zukunft)
