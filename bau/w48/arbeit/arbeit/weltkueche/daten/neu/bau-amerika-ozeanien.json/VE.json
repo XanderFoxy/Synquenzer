@@ -1,61 +1,156 @@
 {
-"land": "Venezuela", "iso2": "VE",
-"referenz": {
- "name_des_gerichts": "Pabellón criollo (Reis, gezupftes Rindfleisch, schwarze Bohnen)",
- "schon_vorhanden": true,
- "warum": "Der Pabellón criollo wird in der englischen Wikipedia und allgemein als Nationalgericht Venezuelas bezeichnet. Ehrlich zum Streit: Die Arepa (vorhanden) ist im Alltag noch allgegenwärtiger und im Ausland bekannter, gilt aber eher als Nationalbrot; zu Weihnachten ist die Hallaca (jetzt ergänzt) das Festgericht.",
- "q": ["National dish – Wikipedia (englisch)|https://en.wikipedia.org/wiki/National_dish", "Venezuelan cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Venezuelan_cuisine"]
-},
-"korrekturen": [],
-"weltberuehmt_vorhandene": [],
-"neue_gerichte": [
-{
- "name": "Hallaca (Weihnachts-Maispastete im Bananenblatt)",
- "original": "Hallaca",
- "kurz": "Ein Maisteig, gefüllt mit einem Schmorragout aus Rind, Schwein und Huhn, Oliven, Rosinen und Kapern, in Bananenblätter geschnürt und gekocht – Venezuelas Weihnachtsessen, das ganze Familien gemeinsam zubereiten.",
- "herkunft": "Die Hallaca ist das wichtigste Weihnachtsgericht Venezuelas. Sie verbindet die indigene Tradition, Maisteig in Blättern zu garen, mit Zutaten aus Europa wie Oliven, Rosinen, Kapern und Mandeln. Eine verbreitete Erzählung sagt, Versklavte hätten sie aus den Resten der Festessen ihrer Herren erfunden; Historiker halten das für unwahrscheinlich, weil die Zutaten damals teuer waren. Gemacht werden Hallacas meist an einem Tag im Dezember gemeinsam in der Familie, jede mit ihrem eigenen Rezept; 2019 wurde die Hallaca in Venezuela zum Kulturerbe erklärt, zusammen mit Arepa und Pabellón.",
- "urrezept": "Ein Ragout (guiso) aus Rind-, Schweine- und Hühnerfleisch mit Paprika, Zwiebel, Lauch, Wein und Gewürzen wird auf einen mit Achiote gefärbten Maisteig gelegt, mit Oliven, Rosinen, Kapern, Paprikastreifen und Mandeln belegt, in Bananenblätter eingeschlagen, verschnürt und in Wasser gekocht.",
- "heute": "Zur Weihnachtszeit mit Pan de jamón (Schinkenbrot), Hühnersalat und Schweinebraten; Familien tauschen Hallacas untereinander und vergleichen sie.",
- "echt_tipps": ["Guiso am Vortag kochen, dann ist er fester und lässt sich besser verteilen", "Maisteig mit Hühnerbrühe und Achiote-Schmalz geschmeidig kneten", "Bananenblätter abwischen und über der Flamme weich machen", "Fest verschnüren, damit kein Wasser eindringt"],
- "bv": [],
- "z": ["400|g|Rindfleisch, fein gewürfelt", "400|g|Schweinefleisch, fein gewürfelt", "400|g|Hähnchenfleisch, gewürfelt", "2|Stk|Zwiebeln", "2|Stk|rote Paprika", "1|Stange|Lauch", "4|Zehen|Knoblauch", "3|Stk|Tomaten", "200|ml|süßer Rotwein", "2|EL|Kapern", "1|EL|Zucker", "1|TL|Kreuzkümmel", "2|TL|Salz", "600|g|vorgegartes weißes Maismehl", "800|ml|Hühnerbrühe", "100|g|Schmalz mit 1 EL Achiote erhitzt (Achiote-Fett)", "12|Blatt|Bananenblätter (je 30 x 30 cm)", "80|g|grüne Oliven", "60|g|Rosinen", "50|g|Mandeln", "1|Stk|rote Paprika in Streifen", "1|Stk|Küchengarn"],
- "portionen": 12,
- "schritte": ["Für den Guiso Zwiebeln, Paprika, Lauch und Knoblauch fein würfeln und anschwitzen, Fleisch zugeben und anbraten, Tomaten, Wein, Kapern, Zucker, Kreuzkümmel und Salz zugeben und 1 Stunde schmoren, bis es dick ist. Über Nacht kühlen.", "Maismehl mit Brühe und der Hälfte des Achiote-Fetts zu einem weichen, glatten Teig kneten.", "Bananenblätter mit Achiote-Fett bestreichen. Eine Kugel Teig (80 g) dünn in der Mitte ausstreichen.", "2 EL Guiso daraufgeben, mit Oliven, Rosinen, Mandeln und Paprikastreifen belegen.", "Blatt so falten, dass der Teig die Füllung umschließt, in ein zweites Blatt wickeln und kreuzweise fest verschnüren.", "In kochendem Salzwasser 1 Stunde garen, herausnehmen, abtropfen lassen und in den Blättern servieren."],
- "zeit_min": 240, "schwierigkeit": "anspruchsvoll",
- "q": ["Hallaca – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Hallaca", "Venezuelan cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Venezuelan_cuisine"],
- "wb": false, "wbg": "Außerhalb Venezuelas kaum bekannt."
-},
-{
- "name": "Cachapa (süßer Maispfannkuchen mit Handkäse)",
- "original": "Cachapa con queso de mano",
- "kurz": "Ein dicker, leicht süßer Pfannkuchen aus frisch gemahlenem jungem Mais, zusammengeklappt um weichen, salzigen Handkäse – ein venezolanisches Frühstück vom Straßenrand.",
- "herkunft": "Cachapas werden in Venezuela aus jungem, frischem Mais gemacht, der gemahlen und auf einer heißen Platte (budare) gebacken wird. Die Maisküche geht auf die indigene Bevölkerung zurück; Käse kam mit den Europäern. Besonders bekannt sind die Cachapa-Stände an den Landstraßen, etwa auf dem Weg von Caracas ans Meer. 2019 wurde die Cachapa in Venezuela zum Kulturerbe erklärt, zusammen mit Arepa, Hallaca und Pabellón.",
- "urrezept": "Frische Maiskörner werden mit etwas Salz, Zucker und Milch zu einem dicken Teig gemahlen, auf dem Budare gebacken und mit Queso de mano, einem weichen Frischkäse aus geknetetem Bruch, gefüllt.",
- "heute": "Mit Queso de mano oder Queso telita, Butter, gebratenem Schweinefleisch oder Schinken; an Ständen und zum Frühstück zu Hause.",
- "echt_tipps": ["Frischen jungen Mais nehmen; tiefgekühlter Mais geht, braucht aber etwas Maismehl zum Binden", "Teig nicht zu glatt pürieren – ein paar Stückchen sind gewünscht", "Nur leicht gefettete, mittelheiße Pfanne", "Mozzarella oder junger Gouda ersetzen den Queso de mano"],
- "bv": [],
- "z": ["600|g|Maiskörner (frisch oder tiefgekühlt)", "60|ml|Milch", "2|EL|Zucker", "0.5|TL|Salz", "40|g|vorgegartes Maismehl", "30|g|Butter", "300|g|Queso de mano oder Mozzarella, in Scheiben"],
- "portionen": 4,
- "schritte": ["Mais mit Milch, Zucker und Salz im Mixer grob pürieren.", "Maismehl einrühren, bis ein dicker, aber gießfähiger Teig entsteht; 10 Minuten ruhen lassen.", "Pfanne bei mittlerer Hitze leicht buttern, eine Kelle Teig zu einem Kreis von 15 cm verteilen.", "3–4 Minuten backen, bis die Unterseite goldbraun ist, vorsichtig wenden und 3 Minuten weiterbacken.", "Käse auf eine Hälfte legen, zusammenklappen, mit etwas Butter bestreichen und sofort servieren."],
- "zeit_min": 35, "schwierigkeit": "leicht",
- "q": ["Cachapa – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Cachapa", "Venezuelan cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Venezuelan_cuisine"],
- "wb": false, "wbg": "Außerhalb Venezuelas kaum bekannt."
-},
-{
- "name": "Tequeños (Käsestangen im Teigmantel)",
- "original": "Tequeños",
- "kurz": "Stangen aus weißem Käse, spiralförmig in Teig gewickelt und goldbraun frittiert – der Partysnack, ohne den in Venezuela keine Feier auskommt.",
- "herkunft": "Der Name wird meist von der Stadt Los Teques südwestlich von Caracas abgeleitet, wo die Käsestangen im 19. oder frühen 20. Jahrhundert entstanden sein sollen; belegt ist die genaue Herkunft nicht. Heute sind Tequeños das Party- und Hochzeitshäppchen Venezuelas schlechthin und werden mit der Auswanderung vieler Venezolaner inzwischen auch in Spanien, Kolumbien und den USA verkauft, oft tiefgekühlt.",
- "urrezept": "Ein Teig aus Weizenmehl, Butter, Ei und Wasser wird dünn ausgerollt, in Streifen geschnitten und spiralförmig um Stangen aus festem weißem Käse (queso blanco duro) gewickelt; die Stangen werden frittiert.",
- "heute": "Auf Geburtstagen und Hochzeiten, in Bäckereien und als Fertigware; dazu Guasacaca (Avocadosoße) oder süß-scharfe Soßen.",
- "echt_tipps": ["Fester, salziger weißer Käse, der beim Frittieren nicht zerläuft (Halloumi kommt nah heran)", "Teig sehr dünn ausrollen und straff wickeln, Enden gut verschließen", "Vor dem Frittieren 20 Minuten kühlen", "Öl 180 °C – sie sollen schnell goldbraun werden, bevor der Käse ausläuft"],
- "bv": [],
- "z": ["300|g|Weizenmehl", "1|TL|Backpulver", "1|TL|Zucker", "0.5|TL|Salz", "60|g|kalte Butter", "1|Stk|Ei", "100|ml|Wasser", "400|g|fester weißer Käse (Queso blanco duro oder Halloumi), in 1 x 1 x 8 cm Stangen", "1|l|Öl zum Frittieren"],
- "portionen": 6,
- "schritte": ["Mehl, Backpulver, Zucker und Salz mischen, Butter einreiben, Ei und Wasser zugeben und zu einem glatten Teig kneten. 30 Minuten ruhen lassen.", "Teig sehr dünn (2 mm) ausrollen und in 1,5 cm breite Streifen schneiden.", "Einen Streifen an einem Käse-Ende andrücken und spiralförmig, leicht überlappend, um die Stange wickeln; beide Enden gut verschließen.", "Tequeños 20 Minuten kühlen.", "Bei 180 °C portionsweise 2–3 Minuten goldbraun frittieren und abtropfen lassen.", "Warm mit Dip servieren."],
- "zeit_min": 75, "schwierigkeit": "mittel",
- "q": ["Tequeño – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Teque%C3%B1o", "Venezuelan cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Venezuelan_cuisine"],
- "wb": false, "wbg": "Durch die venezolanische Auswanderung in einigen Ländern bekannt geworden, aber nicht weltweit verbreitet."
-}
-]
+ "land": "Venezuela",
+ "iso2": "VE",
+ "referenz": {
+  "name_des_gerichts": "Pabellón criollo (Reis, gezupftes Rindfleisch, schwarze Bohnen)",
+  "schon_vorhanden": true,
+  "warum": "Der Pabellón criollo wird in der englischen Wikipedia und allgemein als Nationalgericht Venezuelas bezeichnet. Ehrlich zum Streit: Die Arepa (vorhanden) ist im Alltag noch allgegenwärtiger und im Ausland bekannter, gilt aber eher als Nationalbrot; zu Weihnachten ist die Hallaca (jetzt ergänzt) das Festgericht.",
+  "q": [
+   "National dish – Wikipedia (englisch)|https://en.wikipedia.org/wiki/National_dish",
+   "Venezuelan cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Venezuelan_cuisine"
+  ]
+ },
+ "korrekturen": [],
+ "weltberuehmt_vorhandene": [],
+ "neue_gerichte": [
+  {
+   "name": "Hallaca (Weihnachts-Maispastete im Bananenblatt)",
+   "original": "Hallaca",
+   "kurz": "Ein Maisteig, gefüllt mit einem Schmorragout aus Rind, Schwein und Huhn, Oliven, Rosinen und Kapern, in Bananenblätter geschnürt und gekocht – Venezuelas Weihnachtsessen, das ganze Familien gemeinsam zubereiten.",
+   "herkunft": "Die Hallaca ist das wichtigste Weihnachtsgericht Venezuelas. Ihr Ursprung ist indigen – Maisteig in Blättern zu garen, war lange vor den Spaniern üblich, manche vermuten den Ursprung in der Orinoco-Region –, ab dem 16. Jahrhundert kamen mit den Siedlern von der Iberischen Halbinsel Rosinen, Kapern, Oliven und Speck hinzu. Eine verbreitete Erzählung sagt, Versklavte hätten sie in der Kolonialzeit aus Fleischresten der Festessen ihrer Herren erfunden; belegt ist das nicht. Gemacht werden Hallacas meist an einem Tag im Dezember gemeinsam in der Familie, jede mit ihrem eigenen Rezept.",
+   "urrezept": "Ein Ragout (guiso) aus Rind-, Schweine- und Hühnerfleisch mit Paprika, Zwiebel, Lauch, Wein und Gewürzen wird auf einen mit Achiote gefärbten Maisteig gelegt, mit Oliven, Rosinen, Kapern, Paprikastreifen und Mandeln belegt, in Bananenblätter eingeschlagen, verschnürt und in Wasser gekocht.",
+   "heute": "Zur Weihnachtszeit mit Pan de jamón (Schinkenbrot), Hühnersalat und Schweinebraten; Familien tauschen Hallacas untereinander und vergleichen sie.",
+   "echt_tipps": [
+    "Guiso am Vortag kochen, dann ist er fester und lässt sich besser verteilen",
+    "Maisteig mit Hühnerbrühe und Achiote-Schmalz geschmeidig kneten",
+    "Bananenblätter abwischen und über der Flamme weich machen",
+    "Fest verschnüren, damit kein Wasser eindringt"
+   ],
+   "bv": [],
+   "z": [
+    "400|g|Rindfleisch, fein gewürfelt",
+    "400|g|Schweinefleisch, fein gewürfelt",
+    "400|g|Hähnchenfleisch, gewürfelt",
+    "2|Stk|Zwiebeln",
+    "2|Stk|rote Paprika",
+    "1|Stange|Lauch",
+    "4|Zehen|Knoblauch",
+    "3|Stk|Tomaten",
+    "200|ml|süßer Rotwein",
+    "2|EL|Kapern",
+    "1|EL|Zucker",
+    "1|TL|Kreuzkümmel",
+    "2|TL|Salz",
+    "600|g|vorgegartes weißes Maismehl",
+    "800|ml|Hühnerbrühe",
+    "100|g|Schmalz mit 1 EL Achiote erhitzt (Achiote-Fett)",
+    "12|Blatt|Bananenblätter (je 30 x 30 cm)",
+    "80|g|grüne Oliven",
+    "60|g|Rosinen",
+    "50|g|Mandeln",
+    "1|Stk|rote Paprika in Streifen",
+    "1|Stk|Küchengarn"
+   ],
+   "portionen": 12,
+   "schritte": [
+    "Für den Guiso Zwiebeln, Paprika, Lauch und Knoblauch fein würfeln und anschwitzen, Fleisch zugeben und anbraten, Tomaten, Wein, Kapern, Zucker, Kreuzkümmel und Salz zugeben und 1 Stunde schmoren, bis es dick ist. Über Nacht kühlen.",
+    "Maismehl mit Brühe und der Hälfte des Achiote-Fetts zu einem weichen, glatten Teig kneten.",
+    "Bananenblätter mit Achiote-Fett bestreichen. Eine Kugel Teig (80 g) dünn in der Mitte ausstreichen.",
+    "2 EL Guiso daraufgeben, mit Oliven, Rosinen, Mandeln und Paprikastreifen belegen.",
+    "Blatt so falten, dass der Teig die Füllung umschließt, in ein zweites Blatt wickeln und kreuzweise fest verschnüren.",
+    "In kochendem Salzwasser 1 Stunde garen, herausnehmen, abtropfen lassen und in den Blättern servieren."
+   ],
+   "zeit_min": 240,
+   "schwierigkeit": "anspruchsvoll",
+   "q": [
+    "Hallaca – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Hallaca",
+    "Venezuelan cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Venezuelan_cuisine"
+   ],
+   "wb": false,
+   "wbg": "Außerhalb Venezuelas kaum bekannt."
+  },
+  {
+   "name": "Cachapa (süßer Maispfannkuchen mit Handkäse)",
+   "original": "Cachapa con queso de mano",
+   "kurz": "Ein dicker, leicht süßer Pfannkuchen aus frisch gemahlenem jungem Mais, zusammengeklappt um weichen, salzigen Handkäse – ein venezolanisches Frühstück vom Straßenrand.",
+   "herkunft": "Cachapas werden in Venezuela aus jungem, frischem Mais gemacht, der gemahlen und auf einer heißen Platte (budare) gebacken wird. Die Maisküche geht auf die indigene Bevölkerung zurück; Käse kam mit den Europäern. Traditionell isst man sie mit Queso de mano, einem weichen, frischen weißen Käse; wie Arepas sind sie an Ständen entlang der Landstraßen besonders beliebt. Füllungen wie gebratenes Schweinefleisch haben erst Restaurants eingeführt.",
+   "urrezept": "Frische Maiskörner werden mit etwas Salz, Zucker und Milch zu einem dicken Teig gemahlen, auf dem Budare gebacken und mit Queso de mano, einem weichen Frischkäse aus geknetetem Bruch, gefüllt.",
+   "heute": "Mit Queso de mano oder Queso telita, Butter, gebratenem Schweinefleisch oder Schinken; an Ständen und zum Frühstück zu Hause.",
+   "echt_tipps": [
+    "Frischen jungen Mais nehmen; tiefgekühlter Mais geht, braucht aber etwas Maismehl zum Binden",
+    "Teig nicht zu glatt pürieren – ein paar Stückchen sind gewünscht",
+    "Nur leicht gefettete, mittelheiße Pfanne",
+    "Mozzarella oder junger Gouda ersetzen den Queso de mano"
+   ],
+   "bv": [],
+   "z": [
+    "600|g|Maiskörner (frisch oder tiefgekühlt)",
+    "60|ml|Milch",
+    "2|EL|Zucker",
+    "0.5|TL|Salz",
+    "40|g|vorgegartes Maismehl",
+    "30|g|Butter",
+    "300|g|Queso de mano oder Mozzarella, in Scheiben"
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Mais mit Milch, Zucker und Salz im Mixer grob pürieren.",
+    "Maismehl einrühren, bis ein dicker, aber gießfähiger Teig entsteht; 10 Minuten ruhen lassen.",
+    "Pfanne bei mittlerer Hitze leicht buttern, eine Kelle Teig zu einem Kreis von 15 cm verteilen.",
+    "3–4 Minuten backen, bis die Unterseite goldbraun ist, vorsichtig wenden und 3 Minuten weiterbacken.",
+    "Käse auf eine Hälfte legen, zusammenklappen, mit etwas Butter bestreichen und sofort servieren."
+   ],
+   "zeit_min": 35,
+   "schwierigkeit": "leicht",
+   "q": [
+    "Cachapa – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Cachapa",
+    "Venezuelan cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Venezuelan_cuisine"
+   ],
+   "wb": false,
+   "wbg": "Außerhalb Venezuelas kaum bekannt."
+  },
+  {
+   "name": "Tequeños (Käsestangen im Teigmantel)",
+   "original": "Tequeños",
+   "kurz": "Stangen aus weißem Käse, spiralförmig in Teig gewickelt und goldbraun frittiert – der Partysnack, ohne den in Venezuela keine Feier auskommt.",
+   "herkunft": "Der Name kommt von der Stadt Los Teques südwestlich von Caracas. Nach der verbreitetsten Version erfanden die Schwestern Báez in Los Teques die Käsestangen im Jahr 1912; eine andere Erzählung verlegt die Entstehung ins 19. Jahrhundert, als die Köchin einer wohlhabenden Familie sie in den Ferien in Los Teques servierte. Belegt ist keine der beiden. Heute sind Tequeños das Party- und Hochzeitshäppchen Venezuelas schlechthin und werden mit der Auswanderung vieler Venezolaner auch in Spanien, Kolumbien und den USA verkauft, oft tiefgekühlt.",
+   "urrezept": "Ein Teig aus Weizenmehl, Butter, Ei und Wasser wird dünn ausgerollt, in Streifen geschnitten und spiralförmig um Stangen aus festem weißem Käse (queso blanco duro) gewickelt; die Stangen werden frittiert.",
+   "heute": "Auf Geburtstagen und Hochzeiten, in Bäckereien und als Fertigware; dazu Guasacaca (Avocadosoße) oder süß-scharfe Soßen.",
+   "echt_tipps": [
+    "Fester, salziger weißer Käse, der beim Frittieren nicht zerläuft (Halloumi kommt nah heran)",
+    "Teig sehr dünn ausrollen und straff wickeln, Enden gut verschließen",
+    "Vor dem Frittieren 20 Minuten kühlen",
+    "Öl 180 °C – sie sollen schnell goldbraun werden, bevor der Käse ausläuft"
+   ],
+   "bv": [],
+   "z": [
+    "300|g|Weizenmehl",
+    "1|TL|Backpulver",
+    "1|TL|Zucker",
+    "0.5|TL|Salz",
+    "60|g|kalte Butter",
+    "1|Stk|Ei",
+    "100|ml|Wasser",
+    "400|g|fester weißer Käse (Queso blanco duro oder Halloumi), in 1 x 1 x 8 cm Stangen",
+    "1|l|Öl zum Frittieren"
+   ],
+   "portionen": 6,
+   "schritte": [
+    "Mehl, Backpulver, Zucker und Salz mischen, Butter einreiben, Ei und Wasser zugeben und zu einem glatten Teig kneten. 30 Minuten ruhen lassen.",
+    "Teig sehr dünn (2 mm) ausrollen und in 1,5 cm breite Streifen schneiden.",
+    "Einen Streifen an einem Käse-Ende andrücken und spiralförmig, leicht überlappend, um die Stange wickeln; beide Enden gut verschließen.",
+    "Tequeños 20 Minuten kühlen.",
+    "Bei 180 °C portionsweise 2–3 Minuten goldbraun frittieren und abtropfen lassen.",
+    "Warm mit Dip servieren."
+   ],
+   "zeit_min": 75,
+   "schwierigkeit": "mittel",
+   "q": [
+    "Tequeño – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Teque%C3%B1o",
+    "Venezuelan cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Venezuelan_cuisine"
+   ],
+   "wb": false,
+   "wbg": "Durch die venezolanische Auswanderung in einigen Ländern bekannt geworden, aber nicht weltweit verbreitet."
+  }
+ ]
 }

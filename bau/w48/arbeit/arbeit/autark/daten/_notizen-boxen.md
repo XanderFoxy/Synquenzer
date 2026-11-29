@@ -49,3 +49,25 @@ Netz: rtings, farnell, thomann.de ebenfalls gesperrt -> ab jetzt NUR WebSearch (
 - 200 W Klasse-D, 8" + 1"; -3 dB 57 Hz–20 kHz, -10 dB 50 Hz; 90°x60°; Wechselakku Li-Ion bis 12 h; Gewicht 8 kg (Händler) / 9,5 kg (Datenblatt 08/21)
 - Max SPL: unklar (115 dB evtl. anderes Modell) -> prüfen
 - Quellen: https://www.thomann.co.uk/mackie_thump_go.htm , https://www.sweetwater.com/store/detail/ThumpGo , https://www.adorama.com/mathumpgo.html
+## Thump GO Nachtrag
+- Max Peak SPL 115 dB (Händler/Mackie-Angabe, Spitze); BT 5.0; 2 Kanäle Wide-Z Combo; XLR-Out; Wechselakku; USB-Ladeausgang nicht belegt
+- Kritik: BT-Klang mäßig, BT nicht am XLR-Ausgang, Plastikgehäuse – https://homedjstudio.com/mackie-thump-go-review/ , https://www.long-mcquade.com/244346/Pro-Audio---Recording/PA-Speaker-Cabinets/Mackie/Thump-GO-8---Portable-Battery-Powered-Loudspeaker.htm
+## iLoud MM Pro: KEIN Bluetooth (KVR, gearnews) – https://www.kvraudio.com/ik-multimedia-iloud-micro-pro-review , https://www.gearnews.com/?p=192989 ; Eingänge XLR/TRS-Kombi + Cinch (gearnews)
+## iLoud MM (alt): 3,5 mm Klinke + Cinch + Bluetooth; Netzteil (gemeinsam), kein Akku
+## Bose S1 Pro+
+- Akku Li-Ion bis 11 h, Wechselakku (~159 $), Laden ~5 h, Netzkabel (kein USB-C-Laden belegt), USB-Ladebuchse fürs Handy (Currys)
+- 62 Hz–17 kHz ±3 dB; Max SPL berechnet 109 dB @1 m (Bose), 103 dB Dauer/109 Spitze; RTINGS gemessen 105,3 dB
+- 6,5 kg; ~649 € (aio.lv), 599–699 $
+- Funkempfänger für Bose-Stecksender; ToneMatch über App; 3 Kanäle (2 Combo XLR/6,3 + 1x 3,5/6,3 Aux) – Pro+-Detail noch nicht belegt
+- Quellen: https://boseprofessional.com/en_us/products/portable/s1/s1_pro_system.html , https://www.rtings.com/speaker/reviews/bose/s1-pro-plus , https://www.sweetwater.com/store/detail/S1ProP
+## JBL EON ONE Compact
+- 120 W dauer/150 W Spitze; 112 dB Spitze; 37,5 Hz–20 kHz ±3 dB; 100x60°
+- Akku bis 12 h, wechselbar ohne Werkzeug, Laden 2,5 h, laden im Betrieb; 2x USB-Ladebuchse
+- 2x Combo XLR/TRS mit Phantom, 1x 6,3 Hi-Z, 1x 3,5 Aux, BT; Effekte Reverb/Chorus/Delay, 4-Band-EQ
+- 8 kg; 399x291x255 mm
+- Quelle: https://jblpro.com/en/products/eon-one-compact
+## Yamaha STAGEPAS 1K mkII (kein Akku, Netz)
+- 1100 W (Sub 500 + Säule 600), 12" Sub + 10x 1,5" Linienquelle; 125 dB SPL (Yamaha Europa); 37 Hz–20 kHz (-10 dB); 170°x30°
+- 5 Kanäle (3 mono + 1 stereo), BT ja (Händler-FAQ); Leistungsaufnahme 25 W Leerlauf / 91 W bei 1/8 Leistung
+- Quellen: https://europe.yamaha.com/en/audio/portable-pa/products/portable-pa-systems/stagepas-1k-mkii/ , https://uk.yamaha.com/en/business/audio/products/portable-pa-systems/stagepas-1k-mkii/specs.html
+- Gewicht/Preis noch offen

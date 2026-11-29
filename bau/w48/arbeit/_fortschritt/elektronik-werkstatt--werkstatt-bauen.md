@@ -15,3 +15,6 @@ Ordner App: arbeit/elektronik/app/  · Bau-Skripte: arbeit/elektronik/bau/ (nich
 - Baustein 2: app/speicher.js, app/grafik.js
 - Baustein 2 FERTIG: app/speicher.js (laden/speichern/loeschen async, localStorage try/catch), app/grafik.js (icon, symbol, bauteil, werkzeug, stecker, motiv, bild, abzeichen, lampeG, batterieG, ledG, punkteG, widerstandG, GLOW_DEF), app/app.css
 - Nächster: Baustein 3 app/index.html + app.js
+- Baustein 3 FERTIG (ungetestet): app/index.html, app/app.js (Router #/ #/l/<id>/<lernen|ueben|quiz> #/hilfe[/baum/knoten] #/fehler/<id> #/faelle #/fall/<id> #/teile[/id] #/sicher #/mehr; Abzeichen; Quiz; SW-Registrierung mit Update-Knopf)
+  uebungen.js Schnittstelle: starte(box, teil, ctx{lektion, ruhig(), piep(f,d), toast, mischen, esc, fertig(text)})
+- Nächster: Baustein 4 app/uebungen.js

@@ -477,8 +477,10 @@ async function init() {
       if (reg.waiting && navigator.serviceWorker.controller) zeig(reg.waiting);
       reg.addEventListener('updatefound', () => { const w = reg.installing; w?.addEventListener('statechange', () => { if (w.state === 'installed' && navigator.serviceWorker.controller) zeig(w); }); });
     }).catch(() => { /* ohne Offline-Modus */ });
+    // Nur nach „Jetzt laden“ neu laden – nicht beim allerersten Einrichten (dort übernimmt der Worker still).
+    const hatteSW = !!navigator.serviceWorker.controller;
     let neu = false;
-    navigator.serviceWorker.addEventListener('controllerchange', () => { if (neu) return; neu = true; location.reload(); });
+    navigator.serviceWorker.addEventListener('controllerchange', () => { if (!hatteSW || neu) return; neu = true; location.reload(); });
   }
 }
 init();
