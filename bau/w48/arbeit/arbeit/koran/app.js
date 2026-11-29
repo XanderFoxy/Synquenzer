@@ -1342,6 +1342,8 @@
     b: [['Erwähnt in', 'مذكورة في'], ['Erwähnt in Notizen bei …', 'مذكورة في تعليقات عند …']],
   };
   const netzT = (t, lang) => T(NETZ_TXT[t][lang][0], NETZ_TXT[t][lang][1]);
+  // liegt die Stelle z ("3:85" oder "3:83-85") in der Notiz-Angabe r ("2:111-113, 2:120")? – dann gehört deren Gegenstimme dazu
+  const refIn = (r, z) => { const [s, v] = refTeile(z); return String(r || '').split(/,\s*/).some((p) => { const [s2, v2] = refTeile(p); const bis = +(p.split('-')[1] || v2); return s === s2 && v >= v2 && v <= bis; }); };
   const refZeigen = (z) => (einst.arUI ? String(z).replace(/\d/g, (d) => ARZ[d]).replace(/-/g, '–') : refHuebsch(z));
 
   // Legende: Balken, Rahmen, Netz – erklärt in eigenen Worten
@@ -1483,7 +1485,7 @@
         if (gruppen.has(k)) gruppen.get(k).z.push(z); else gruppen.set(k, { z: [z], b });
       });
       const li = [...gruppen.values()].map(({ z: zs, b }) => `<li class="nz-karte nz-${t}"><div class="nz-kopf">${zs.map((z) => sprung(z, t)).join('')}<small>${[...new Set(zs.map(sname))].join(' · ')}</small></div>
-          ${b.map(({ q, satz }) => `<div class="nz-beleg">${satz ? `<p class="nz-satz">${inline(satz)}</p>` : ''}${quelle(q)}${q.gg && t !== 'g' ? `<p class="nz-gegen"><b>${NETZ_IK.g}Gegenstimme in der Notiz:</b> ${inline(q.gg)}</p>` : ''}</div>`).join('')}</li>`).join('');
+          ${b.map(({ q, satz }) => `<div class="nz-beleg">${satz ? `<p class="nz-satz">${inline(satz)}</p>` : ''}${quelle(q)}${q.gg && t !== 'g' && [`${nr}:${a}`, ...zs].some((z) => refIn(q.r, z)) ? `<p class="nz-gegen"><b>${NETZ_IK.g}Gegenstimme in der Notiz:</b> ${inline(q.gg)}</p>` : ''}</div>`).join('')}</li>`).join('');
       return `<h2 class="abschnitt-titel nz-titel nz-${t}" id="nz-${t}"${RTL()}>${NETZ_IK[t]}${netzT(t, 1)} <small>${zl(m.size)}</small></h2><ul class="nz-liste" lang="de" dir="ltr">${li}</ul>`;
     };
     const gruppen = x && x.gs.length ? `<h2 class="abschnitt-titel nz-titel nz-t" id="nz-t"${RTL()}>${NETZ_IK.t}${netzT('t', 1)} <small>${zl(x.gs.length)}</small></h2>

@@ -302,7 +302,7 @@ export function maskenUI(ctx) {
       status(`${WZ_ID[id].titel} wird gewählt …`);
       const t = await neuerTeil(id, 'plus', p); if (!t) return;
       const nr = Math.max(0, ...masken().map((s) => s.nr || 0)) + 1;
-      const ref = { v: 2, id: `maske-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 6)}`, teile: [t], weich: 0, verfeinern: !WZ_ID[id].auto && id !== 'objekt', umkehren: false };
+      const ref = { v: 2, id: `maske-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 6)}`, teile: [t], weich: 0, verfeinern: id === 'farbe' || id === 'luminanz', umkehren: false };   // Verlauf/Pinsel bleiben glatt (Pinsel: „Kanten folgen“)
       const r = await rechne(ref, true);
       const vor = VORLAGEN.find((v) => v.id === START[id]);
       const s = neuerSchritt(ART.LOKAL, { regler: { ...(vor?.werte || {}) }, menge: 100 }, { maske: r.ref, name: `Maske ${nr} – ${WZ_ID[id].titel}` });

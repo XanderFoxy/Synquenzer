@@ -17,7 +17,12 @@ for k, v in P.items():
     w = v.get('wikitext') or ''
     if not w or v.get('fehlt'): continue
     rows = []
+    heads = [(m.start(), m.group(1)) for m in re.finditer(r'(?m)^=+\s*(.*?)\s*=+\s*$', w)]
     for t in alle_vorlagen(w, ['Charteintrag']):
+        p = w.find(t); h = ''
+        for hp, ht in heads:
+            if hp < p: h = ht
+        if re.search(r'(?i)alben|album|kompilation|EPs|boxset|video', h) and not re.search(r'(?i)single', h): continue
         f = felder(t); jahr = klar(f.get('jahr', ''))
         for i in [''] + [str(x) for x in range(2, 12)]:
             ti = f.get('titel' + i)

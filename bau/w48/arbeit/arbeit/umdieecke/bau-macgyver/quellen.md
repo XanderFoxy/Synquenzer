@@ -38,3 +38,9 @@
 - Mineralwasser statt Teil Milch -> knuspriger (weniger Fett, Kohlensäure); Eiweiß steif unterheben; Eisen mit Öl einstreichen; auf Gitter abkühlen https://www.fuersie.de/kochen-backen/knusprige-waffeln-die-besten-tipps-13601.html ; https://www.lecker.de/waffelteig-so-geht-das-einfache-grundrezept-50352.html ; Bubble-Waffeln brauchen Spezialeisen https://www.rewe.de/rezepte/bubblewaffles/
 ## Eischnee
 - Fett/Eigelbspuren verhindern Schnee; Säure+Salz stabilisieren; Schüssel fettfrei https://www.lecker.de/eischnee-schlagen-so-gehts-schritt-fuer-schritt-49558.html ; https://www.rewe.de/ernaehrung/eischnee ; Kupferschüssel nicht belegt
+## Fast-Food-Preise (unsicher!)
+- Lieferdienst-Listung: große Pommes 4,79 € (Ulm) https://wolt.com/de/deu/ulm/restaurant/mcdonalds-ulm-albert-einstein ; 6 Nuggets Sondersorte 6,49 € (Berlin) -> nur als Richtwert, Restaurantpreise abweichend; keine verlässliche Liste -> als Schätzung markieren
+## Kühlakku
+- nasser Schwamm im Gefrierbeutel, >=12 h, frischen Schwamm nehmen https://www.familie.de/familienleben/warum-ihr-euren-spuelschwamm-im-sommer-einfrieren-solltet--01KZ88NDN29K1Y1RTSX17FAYS8 ; Salzwasserflasche https://utopia.de/ratgeber/kuehlpad-selber-machen-so-gehts-ohne-schaedliche-gele_384628/
+## Mayo
+- 1–2 min, ganzes Ei geht, Stab unten ansetzen langsam hochziehen, Zutaten zimmerwarm; Risikogruppen kein rohes Ei https://www.oekotest.de/essen-trinken/mayonnaise-selber-machen-so-geht-s-viel-einfacher-als-gedacht_13968_1.html ; https://www.rewe.de/lexikon/mayonnaise/ ; vegane Mayo (Sojamilch/Aquafaba) https://www.heidelberg24.de/ratgeber/machen-rezept-fuer-vegane-mayo-ganz-einfach-selber-zr-90785685.html

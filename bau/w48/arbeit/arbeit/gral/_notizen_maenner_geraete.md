@@ -62,3 +62,20 @@
 ## Penis-Vibrator schlaff
 - Satisfyer Men Heat Vibration: breite Öffnung, auch nicht erigiert (Galaxus). Men Vibration+ (App) shop-apotheke 59,56 €; Men Vibration eBay ~48 €.
 - Le Wand Rechargeable: shop-apotheke 149,99 € (Pearl White), medizinfuchs 143,61 €; 20 Modi/10 Stufen. Europe Magic Wand (Netz) ~100 € (testberichte.de 102,44 €).
+- Lovense Edge 2: Geizhals.at ab 124,27 €; Galaxus 15283653.
+- Tenga Egg: 6er Variety ~36 € (shop-apotheke/eBay), einzeln ~8–9 € (Galaxus). Galaxus 62748917.
+- Arcwave Pow: manuell, Saugventil, Reviews gemischt (T3, Lifehacker AU), 69–79 $; Lyko: ausgelaufen.
+## Kategorie-Plan (final)
+1 einweg-eier (Gral Tenga Egg 6er; P/L 6er statt einzeln; Geheimtipp ehrlich: keiner -> Umstieg)
+2 huellen-wiederverwendbar (Gral Flip Zero [verweis], P/L Tenga Spinner, Geheimtipp Arcwave Voy [verweis], weitere Durex, Pow)
+3 vibrierende (Gral Flip Zero EV, P/L Satisfyer Men Heat Vibration?, Geheimtipp Lelo F1S V3 m. Warnung)
+4 penis-vibratoren (Gral Pulse Solo Lux, P/L Satisfyer Men Vibration, Geheimtipp Pulse Solo Essential)
+5 wand+aufsaetze (Gral Le Wand Rechargeable + Stroke, P/L Europe Magic Wand, Geheimtipp Le Wand Loop / Easytoys-Aufsatz)
+6 automatische-stroker (Gral Solace Pro, P/L Handy 2, Geheimtipp ORCTAN, weitere Keon, Autoblow AI Ultra, Handy 2 Pro)
+7 luftdruck-saugen (Gral Arcwave Ion, P/L Lovense Max 2, Geheimtipp keiner, weitere Ion 2, VacuGlide, Svakom-Warnung)
+8 freihaendig-halterungen (Gral Fleshlight Shower Mount, P/L Handy 2 verweis, Tipp Kissen)
+9 prostata (Gral Lelo Hugo 2, P/L Aneros Helix Syn Trident, Geheimtipp We-Vibe Vector+, weitere Edge 2, Billy 2, Helix Syn V)
+10 die-leisesten (Rangliste dB-Herstellerangaben)
++ top-level orktan_raetsel
+- Satisfyer Men Heat Vibration: dm 21,95 € (Battery Series, nicht lieferbar) https://www.dm.de/p/d/3143296/ ; sonst eBay 54,90 €, SI 79,95 €.
+- Fleshlight Shower Mount: ~29,49–29,99 € (aio.lv, Kaufland), Flight-Adapter 16,95 €; Quickshot-Adapter bei shop-apotheke.

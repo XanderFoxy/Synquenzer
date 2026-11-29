@@ -5,6 +5,7 @@ Vorhanden in erotik-ab18.json (Doppelungen vermeiden): Gral Tenga Flip Zero, P/L
 Kategorien geplant: huellen-einweg, huellen-wiederverwendbar, vibrierende-masturbatoren, penis-vibratoren-oszillation, wand-vibratoren+aufsaetze, automatische-stroker, luftdruck-saug, freihaendig-halterungen, prostata, die-leisesten, orktan-raetsel
 Notizen-Datei: arbeit/gral/_notizen_maenner_geraete.md
 Erledigt:
-- [ ] Recherche
+- [x] Recherche (Notizen: arbeit/gral/_notizen_maenner_geraete.md)
+Nächster Schritt: JSON direkt schreiben nach Kategorie-Plan in Notizen
 - [ ] JSON
 - [ ] Prüfung

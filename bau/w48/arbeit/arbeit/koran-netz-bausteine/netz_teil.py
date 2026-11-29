@@ -158,7 +158,9 @@ def netz_gegen(e):
     for fld in ('text', 'vgl', 'psy', 'wiss'):
         for satz in netz_saetze(e.get(fld, '')):
             if NETZ_G.search(satz) and len(satz) > 25:
-                return netz_auszug(satz, 260)
+                satz = re.sub(r'^(?:Muslimische )?(?:Gegenstimme|Gegenposition)( im Koran selbst)?\s*:\s*',
+                              lambda m: 'Im Koran selbst: ' if m[1] else '', satz)
+                return netz_auszug(satz[:1].upper() + satz[1:], 260)
     return ''
 
 

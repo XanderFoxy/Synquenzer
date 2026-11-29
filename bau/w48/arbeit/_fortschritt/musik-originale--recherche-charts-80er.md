@@ -29,3 +29,4 @@ Bausteine: /tmp/claude-0/-home-user-Deutsch-Mit-Xander/9f6e2ea9-5438-5564-bb39-6
 - texte_A.txt fertig (1-56)
 - texte_B.txt fertig (57-112)
 - en_art.json fertig (358), tabelle.json gebaut (257 Lieder inkl. 39 Ergänzungen; 26 ohne de/en-Artikel)
+- texte_C.txt (113-170), texte_D.txt (171-218) fertig; Alben-Abruf en_alben.txt -> en_alben.json läuft
