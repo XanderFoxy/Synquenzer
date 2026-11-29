@@ -181,8 +181,8 @@
     }
     drin.sort((a, b) => b[0] - a[0] || a[1].land.lf.localeCompare(b[1].land.lf) || a[1].nr - b[1].nr);
     let h = `<p class="treffer-info">${drin.length ? `${drin.length} ${drin.length === 1 ? 'Treffer' : 'Treffer'}` : 'Nichts gefunden'}${S.filter !== 'alle' ? ` in ${esc(S.kontName[S.filter])}` : ''}</p>`;
-    // Erst die ersten Zeilen (mehr als ein Bildschirm), den Rest gleich danach – so stockt das Tippen nicht
-    if (drin.length) { h += `<ul class="zeilen">${drin.slice(0, 24).map(([, g]) => zeile(g)).join('')}</ul>`; S.suchRest = drin.slice(24, 120).map(([, g]) => zeile(g)).join(''); }
+    // Erst die ersten Zeilen (mehr als ein Bildschirm), den Rest gleich danach in kleinen Stücken – so stockt das Tippen nicht
+    if (drin.length) { h += `<ul class="zeilen">${drin.slice(0, 24).map(([, g]) => zeile(g)).join('')}</ul>`; S.suchRest = drin.slice(24, 120).map(([, g]) => zeile(g)); }
     if (S.filter !== 'alle' && draussen.length) {
       h += `<div class="leer"><p>${draussen.length} weitere Treffer in anderen Kontinenten.</p><button type="button" class="knopf zweit" data-f="alle">In allen Ländern suchen</button></div>`;
     } else if (!drin.length) {
@@ -194,10 +194,15 @@
   let restTakt = 0;
   function zeigeStartInhalt() {
     const q = falten(S.suche.trim());
-    clearTimeout(restTakt); S.suchRest = '';
+    clearTimeout(restTakt); S.suchRest = [];
     const box = $('#start-inhalt');
     box.innerHTML = q ? suchErgebnis(q) : uebersicht();
-    if (S.suchRest) restTakt = setTimeout(() => { const ul = $('.zeilen', box); if (ul) ul.insertAdjacentHTML('beforeend', S.suchRest); S.suchRest = ''; }, 30);
+    const stueck = () => {
+      const ul = $('.zeilen', box); if (!ul || !S.suchRest.length) return;
+      ul.insertAdjacentHTML('beforeend', S.suchRest.splice(0, 24).join(''));
+      if (S.suchRest.length) restTakt = setTimeout(stueck, 40);
+    };
+    if (S.suchRest.length) restTakt = setTimeout(stueck, 40);
   }
 
   function zeigeStart() {

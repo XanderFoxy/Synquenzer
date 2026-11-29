@@ -33,7 +33,7 @@ for e in d['lieder']:
     if not e['quellen'] or not all(q.startswith('https://') and 'wikipedia.org' in q for q in e['quellen']): f('quellen')
     if e['sicherheit'] not in ('geprüft', 'aus_wissen'): f('sicherheit')
     for feld in ('titel', 'interpret', 'hintergrund'):
-        if re.search(r'\[\[|\]\]|\{\{|\}\}|&nbsp;|<ref|\'\'', e[feld]): f('Wiki-Reste in ' + feld)
+        if re.search(r'\[\[|\]\]|\{\{|\}\}|&nbsp;|<ref|\'\'|\||\{|\}|<|>', e[feld]): f('Wiki-Reste in ' + feld)
 print('Lieder', len(d['lieder']), 'Fehler', len(fehler))
 for x in fehler[:60]: print(' ', x)
 from collections import Counter

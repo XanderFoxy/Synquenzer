@@ -182,5 +182,32 @@ g['bilder_hinweis'] = ('Gezeigt werden nur frei verwendbare Bilder von Wikimedia
                        'Fotos von Garfield-Statuen oder -Ballons sind Abbildungen einer geschützten Figur – dafür gibt es Links zum offiziellen Archiv. '
                        'Die Bilder kommen beim ersten Ansehen von Wikimedia und sind danach auch offline da.')
 
+# 5) Gemeinfreie Strips 1976–78 (Commons, „PD US no notice“) für den Blätterer + zwei Einzelbilder
+import re
+js = json.load(open(os.path.join(H, 'jon-strips.json')))
+ein = []
+for k, v in js.items():
+    m = re.match(r'File:(Jon|Garfield) - (\d{4}-\d\d-\d\d)\.png$', k)
+    pf = re.match(r'https://upload\.wikimedia\.org/wikipedia/commons/(\w/\w\w)/', v['url']).group(1)
+    assert v['meta'].get('LicenseShortName') == 'Public domain', k
+    ein.append([m.group(2), m.group(1)[0], pf, v['w'], v['h']])
+ein.sort()
+g['strips']['streifen'] = {
+    'titel': 'Garfield vor Garfield: die Ur-Strips 1976–78',
+    'intro': '%d gemeinfreie Wochenstrips aus der Pendleton Times – blättern, Zufall ziehen, antippen zum Vergrößern.' % len(ein),
+    'quelle_text': 'Zeichnung: Jim Davis · gemeinfrei (in den USA ohne Copyright-Vermerk erschienen)',
+    'eintraege': ein, 'liste_quelle': 'https://commons.wikimedia.org/wiki/Category:Jon_(comic_strip)'}
+g['bilder'] += [
+    {'id': 'garfield-1976', 'datei_url': 'https://upload.wikimedia.org/wikipedia/commons/8/8c/And_this_is_my_cat_Garfield%2C_first_panel_from_Jon_%281976-01-08%29.png',
+     'seite_url': 'https://commons.wikimedia.org/wiki/File:And_this_is_my_cat_Garfield,_first_panel_from_Jon_(1976-01-08).png',
+     'titel': 'Garfields allererster Auftritt: „And this is my cat Garfield“ – erstes Bild des Strips „Jon“ vom 8. Januar 1976',
+     'urheber': 'Jim Davis (Pendleton Times)', 'lizenz': 'gemeinfrei (USA, ohne Copyright-Vermerk)', 'lizenz_url': None,
+     'passt_zu': 'figur:Garfield', 'form': 'panel', 'wort': 'Zeichnung'},
+    {'id': 'graffito-2018', 'datei_url': 'https://upload.wikimedia.org/wikipedia/commons/e/e5/Sovereign_House_-_graffiti_-_geograph.org.uk_-_5854795.jpg',
+     'seite_url': 'https://commons.wikimedia.org/wiki/File:Sovereign_House_-_graffiti_-_geograph.org.uk_-_5854795.jpg',
+     'titel': 'Garfield als Graffito an einer Hauswand in England (2018) – Fan-Kunst, nicht offiziell',
+     'urheber': 'Evelyn Simak (Geograph)', 'lizenz': 'CC BY-SA 2.0', 'lizenz_url': 'https://creativecommons.org/licenses/by-sa/2.0',
+     'passt_zu': 'strips:welt'},
+]
 json.dump(g, open(os.path.join(F, 'daten', 'garfield.json'), 'w'), ensure_ascii=False, indent=1)
 print('Figuren', len(g['figuren']), 'Spiele', len(g['spiele']))

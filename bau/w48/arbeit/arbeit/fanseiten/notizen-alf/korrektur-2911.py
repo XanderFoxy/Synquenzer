@@ -55,6 +55,12 @@ for x in a['fan_theorien_easter_eggs']:
 a['meta']['grenzen_der_recherche'].append(
     'Faktenprüfung 29.11.2026: 30 zentrale Aussagen erneut gegen Wikipedia (de/en) und Presseberichte geprüft – 25 bestätigt, 4 berichtigt, 1 als unsicher markiert (Haartrockner-Version der Melmac-Explosion).')
 
+a['bilder_hinweise'][0] = ('Von ALF selbst, Paul Fusco, Andrea Elson, Benji Gregory, Liz Sheridan, John LaMotta und Michu Meszaros gibt es auf Wikipedia/Commons '
+    'kein frei lizenziertes Foto (nur „Fair use“ oder gar keins) – darum hier nicht eingebunden. Die Figur ALF wird weder gezeigt noch nachgezeichnet; '
+    '„Bild ansehen“ führt zu Wikipedia-Artikeln mit Bild.')
+a['bilder_hinweise'][3] = ('Alle 11 eingebundenen Fotos am 29.11.2026 über die Wikipedia-Schnittstelle geprüft: Datei vorhanden, Urheber und Lizenz stimmen. '
+    'Sie werden beim Öffnen von Wikimedia geladen.')
+
 # --- Überschriften für Zeitleiste und Kurioses (vorher ohne Titel) ---
 ZL = {
     '1984': 'Die Idee mit der Handpuppe', 'vor 1986': 'Der Nieser, der die Serie verkaufte', '22.09.1986': 'Start bei NBC',

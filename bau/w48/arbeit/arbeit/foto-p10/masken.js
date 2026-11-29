@@ -323,6 +323,8 @@ function teilHimmel(c, p) {
     for (const j of [x > 0 ? i - 1 : -1, x < b - 1 ? i + 1 : -1, y > 0 ? i - b : -1, y < h - 1 ? i + b : -1]) {
       if (j < 0 || drin[j] || s[j] < schwelle) continue;
       if (Math.abs(L[j] - L[i]) > kL || Math.abs(A[j] - A[i]) + Math.abs(B[j] - B[i]) > kC) continue;
+      // 0.9.1: Sprung über zwei Pixel – beim Verkleinern verteilt sich eine Kante auf 2 px (Schnee-Hügel vor hellem Himmel lief sonst durch)
+      const k2 = 2 * j - i; if (k2 >= 0 && k2 < n && Math.abs((k2 % b) - (j % b)) <= 1 && (Math.abs(L[k2] - L[i]) > kL * 1.3 || Math.abs(A[k2] - A[i]) + Math.abs(B[k2] - B[i]) > kC * 1.3)) continue;
       drin[j] = 1; stapel[sp++] = j;
     }
   }

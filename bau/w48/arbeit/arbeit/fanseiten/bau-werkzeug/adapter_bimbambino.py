@@ -313,6 +313,10 @@ def baue(r, info):
     B.karten(karten, intro='Fragen, die sich viele stellen – mit Antworten zum Nachprüfen.')
 
     # ---------- Kurioses ----------
+    # Überschriften (29.11.): jede Karte – und damit jede „Wusstest du?“-Karte – sagt, worum es geht
+    KURIOSES_TITEL = ['Woher hat Katze Lucy ihren Namen?', 'Benjamin Blümchen zu Besuch', '2009: Kommt Bino zurück?', 'Bino in Amerika',
+                      'Binos erster Puppenspieler', 'Zu erfolgreich für Tele 5?', 'Ein sprechendes Pferd im Programm', 'Bony und Anja: Medien erklärt',
+                      'Saber Rider kam zu spät', 'Kabauter oder Klabautermann?', 'Spätere Fernsehgesichter', 'Eine kleine Zirkus-Sendung']
     B = S.bereich('kurioses', 'Kurioses', 'Erstaunliches rund um Bino', 'stern')
     karten = []
     for i, x in enumerate(r['kurioses']):
@@ -320,7 +324,7 @@ def baue(r, info):
         if 'Markennamen' in text:
             _AUS_PFAD.add('/kurioses[%d]/text' % i)
             text = 'Auf Tele 5 lief im Rahmen von Bim Bam Bino auch eine kleine Zirkus-Sendung, deren Titel einen Markennamen enthielt.'
-        karten.append(B.karte(None, text, plakette=stufe_nicht_hoch(x.get('vertrauen')), q=Q(x['quelle'])))
+        karten.append(B.karte(KURIOSES_TITEL[i] if i < len(KURIOSES_TITEL) else None, text, plakette=stufe_nicht_hoch(x.get('vertrauen')), q=Q(x['quelle'])))
     B.karten(karten)
 
     # ---------- Videos ----------
@@ -353,5 +357,5 @@ def baue(r, info):
                     S.wusst(satz(k['text']), 'kurioses/' + k['id'])
         if b['id'] == 'zeitleiste':
             for k in b['bloecke'][0]['karten'][1::3]:
-                S.wusst(k['jahr'] + ': ' + satz(k['text']), 'zeitleiste/' + k['id'])
+                S.wusst(satz(k['text']), 'zeitleiste/' + k['id'], titel=k.get('titel'))
     return S

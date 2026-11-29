@@ -224,6 +224,8 @@ for l in L:
     autor = re.sub(r'^(Musik|Text):\s*', '', autor)
     if autor.lower().startswith('traditional'): autor = ''
     # englische Reste aus der en-Infobox eindeutschen
+    if '(A-side)' in autor: autor = autor.split('(A-side)')[0]
+    autor = re.sub(r'\s*\|\s*', ', ', autor).strip(' ,')
     autor = autor.lstrip('* ').strip()
     for a, b in [('(English lyrics)', '(englischer Text)'), ('(music)', '(Musik)'), ('(lyrics)', '(Text)'), ('(words)', '(Text)'), ('(arrangement)', '(Bearbeitung)'), ('(as ', '(als ')]:
         autor = autor.replace(a, b)
