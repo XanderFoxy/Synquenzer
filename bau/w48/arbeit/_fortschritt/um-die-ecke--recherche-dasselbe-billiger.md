@@ -6,3 +6,4 @@
 - Endgültige Aufteilung: A putzen 7, B bad_garten 4, C basteln 5, D apotheke 3, E eigenmarken 3, F technik 6 (+Akku tauschen), G irrtuemer 7 = 35. Präfix ids: db01..db35. Builder: arbeit/umdieecke/bau-dasselbe-billiger.py
 - Preis-Lücken recherchiert (quellen.md „Nachträge 2. Lauf“). Nächster Schritt: Bausteine b1_putzen.json ... b7_irrtuemer.json schreiben, dann bau-dasselbe-billiger.py.
 - b1_putzen.json fertig (db01–db07). zeit = aktive Arbeitszeit (Schätzung).
+- b2_bad_garten.json fertig (db08–db11).

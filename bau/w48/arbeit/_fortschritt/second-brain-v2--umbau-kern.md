@@ -17,3 +17,7 @@ README.md, AGENTS.md, CLAUDE.md, index.md, ueber-mich.md, log.md, 00-inbox/neuig
 - FERTIG: 20-bereiche/entwicklung/kompetenz-landkarte.md, einstufungsfragen.md, einstufungsfragen-themen.md, offene-fragen.md (Skript umbau_entwicklung.py)
 - FERTIG: 00-inbox/neuigkeiten.md (Skript umbau_inbox.py, 23 alte Zeilen + 2 neue, Spalte Status), CLAUDE.md
 - Nächster Schritt: AGENTS.md, README.md, ueber-mich.md, index.md, log.md, vorlagen/*
+- FERTIG: AGENTS.md (150 Zeilen), ueber-mich.md (60 Zeilen, <4 KB)
+- Nächster Schritt: README.md, index.md, log.md, vorlagen/*
+- Zeitstempel in quellen geprüft (nur echte Überschriften aus _quellen), Kurzlinks im Eingang klickbar
+- Nächster Schritt: README.md, index.md (Summaries der Geschwister-Dateien nutzen), log.md, vorlagen/*
