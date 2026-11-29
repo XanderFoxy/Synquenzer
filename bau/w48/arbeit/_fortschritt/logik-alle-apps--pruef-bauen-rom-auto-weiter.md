@@ -11,3 +11,5 @@ Rom app.js Quiz/Zeitreise/Karten lesen, Fehlerfälle nachspielen.
 - Rom gebaut rom-2-2599fb06, pruefung.js 185 ok (Alles ok).
 - Weltküche Gegenprobe (gegen-rw/wk_gegen.js): BEFUND+BEHOBEN stil.css .zeilen grid minmax(0,1fr): Suchtreffer + Merkliste waren breiter als der Bildschirm (bis 536 px seitlich scrollbar, Pfeil/Entfernen-X außerhalb, auch alte Fassung) -> jetzt 0 in allen 3 Größen.
 - Offen WK: Merkliste-X Doppeltipp-Sperre, Zurück nach Seiten-Wegwurf (verlauf in sessionStorage), Suche-Longtasks 4x 57-70 ms nachmessen.
+- BEHOBEN WK app.js: Merkliste-Entfernen Doppeltipp-Sperre 400 ms (vorher 2 Gerichte weg); Verlauf in sessionStorage wk.verlauf (Zurück nach Seiten-Wegwurf = Merkliste); Kochmodus nach Neuladen schließen -> history.back wenn Gericht davor (kein toter Zurück-Tipp); Suchtreffer in Stücken zu 24 (Longtasks 4x vorher 50-80 ms, jetzt meist keine, max 54 unter Last).
+- WK gebaut weltkueche-6-3cf23bd7 (Daten unverändert). Nächster Schritt: pruefung.js, pruefung_offline.js, pruefung_logik.js; README ergänzen.
