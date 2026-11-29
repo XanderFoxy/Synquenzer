@@ -119,8 +119,8 @@ Zur Referenz-Skizze: Sie ist absichtlich grob. Motiv-Lichter +0,35 EV, Umgebung 
 | 1:1-Ausschnitt 640 px: Feindetail / lok. Kontrast 8 px / Überschwinger | ×1,03 / ×1,21 / 0,75 % | ×1,00 / ×1,12 / 0,13 % | ×1,03 / ×1,11 / 0,41 % | ×0,99 / ×1,11 / 0,15 % |
 | Zum Vergleich: Schärfen in Vorschau-Pixeln (CPU, Kasten r1 ×3, 80 %): Feindetail / Haare / Kanten | ×1,52 / ×1,67 / ×1,36 | ×1,31 / ×1,60 / ×1,49 | ×1,53 / ×1,44 / ×1,16 | ×1,46 / – / ×1,48 |
 
-- **Warum man nichts sieht:** Die Schärfe wirkt auf Bänder, die in Quellpixeln festgelegt sind. Bei 12 MP zeigt die Vorschau fein/haare/textur nur zu etwa 9/16/27 % (`L.bandSichtbarkeit`).
-  - Die Auto-Werte sind mit fein 32–42 und haare 69–75 kräftig. Sie liegen aber in Bändern, die verkleinert verschwinden. Die sichtbaren Bänder textur (26) und kanten (28–37) sind schwach.
+- **Warum man nichts sieht:** Die Schärfe wirkt auf Bänder, die in Quellpixeln festgelegt sind. Bei 12 MP zeigt die Vorschau fein/haare/textur nur zu etwa 20/36/61 % (1284 Gerätepixel) bzw. 9/16/27 % (428 pt), laut `L.bandSichtbarkeit`.
+  - Die Auto-Werte sind mit fein 32–50 und haare 64–75 kräftig. Sie liegen aber in Bändern, die verkleinert verschwinden. Die sichtbaren Bänder textur (26–40) und kanten (28–38) sind schwach.
   - Wer das gesicherte 12-MP-Bild später auf dem Handy ansieht, sieht es ebenfalls verkleinert. Die feine Schärfe ist dann genauso unsichtbar.
 - **Die Vorschau selbst ist weicher als nötig** (`verkleinern-10.json`). Sie liest das Arbeitsbild (2048 px, Kasten-Mittel aus 12 MP) und verkleinert dann noch einmal.
   - Die Kanten sind dadurch **9–15 % weicher** als bei einer Lanczos-3-Verkleinerung des 12-MP-Bildes und 4–6 % weicher als bei einem Kasten direkt aus 12 MP.
