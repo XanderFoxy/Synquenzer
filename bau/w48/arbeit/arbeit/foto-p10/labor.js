@@ -369,10 +369,11 @@ void main(){ vec4 p = E(); vec3 c = max(p.rgb, 0.0); float l = F(Lt);
   vec4 w = gP*sp*vec4(br, br, br, 1.0 - 0.7*smoothstep(0.2, 0.6, spG));               // Kanten-Band: harte Kanten sind schon scharf
   float e = l + w.x*cb.x + w.y*cb.y + w.z*cb.z;
   // Halo-Begrenzung: Überschwinger nur bis zu einem Anteil der örtlichen Spanne über das Min/Max (5×5) hinaus
-  if (mitMM == 1){ float dk = 0.0015 + ueber*spK*(1.0 - 0.65*smoothstep(0.2, 0.6, spK)); e = clamp(e, lk.x - dk, lk.y + dk); }
+  // 0.9.1: an harten Kanten (Arm vor Himmel) fast kein Überschwingen mehr – dort entstand ein heller/dunkler Saum
+  if (mitMM == 1){ float dk = 0.0015 + ueber*spK*(1.0 - 0.95*smoothstep(0.15, 0.45, spK)); e = clamp(e, lk.x - dk, lk.y + dk); }
   e -= gN.x*d1 + gN.y*d2 + gN.z*d3;                                                  // negative Regler: Band beruhigen
   float e1 = e; e += w.w*cb.w;
-  if (mitMM == 1){ float dg = 0.0015 + ueber*spG*(1.0 - 0.8*smoothstep(0.15, 0.5, spG)); e = clamp(e, min(e1, min(l, lg.x) - dg), max(e1, max(l, lg.y) + dg)); }
+  if (mitMM == 1){ float dg = 0.0015 + ueber*spG*(1.0 - 0.95*smoothstep(0.12, 0.4, spG)); e = clamp(e, min(e1, min(l, lg.x) - dg), max(e1, max(l, lg.y) + dg)); }
   e -= gN.w*d4;
   float c5 = 0.0;
   if (mit5 == 1){ float lc = clamp(e, 0.0, 1.0); c5 = F4(k5).r*(0.35 + 0.65*(1.0 - pow(abs(2.0*lc - 1.0), 2.0))); e += g5*c5*(g5 > 0.0 ? 1.0 - 0.4*hs : 1.0); }
@@ -532,7 +533,7 @@ void main(){ vec4 p = E(); vec3 c = max(p.rgb, 0.0); float l = F(Lt);
   // 4) Mehrband-Details: entkernt unter der Rauschschwelle, Akzente betont, Haut geschont; Überschwinger auf das örtliche Min/Max
   float a2 = F(G2), a3 = F(G3), d1 = l - a1, d2 = a1 - a2, d3 = a2 - a3;
   float det = st*kF.z*wO*(gB.x*kern(d1, tau.x)*(1.0 + 0.9*Ak)*(1.0 - 0.5*Hs) + gB.y*kern(d2, tau.y)*(1.0 + 0.6*Ak)*(1.0 - 0.7*Hs) + gB.z*kern(d3, tau.z)*(1.0 - 0.85*Hs));
-  vec2 mn = F4(mm).rg; float span = max(mn.y - mn.x, 0.0), dk = 0.002 + ueber*span*(1.0 - 0.65*smoothstep(0.2, 0.6, span));
+  vec2 mn = F4(mm).rg; float span = max(mn.y - mn.x, 0.0), dk = 0.002 + ueber*span*(1.0 - 0.95*smoothstep(0.15, 0.45, span));
   e += clamp(l + det, mn.x - dk, mn.y + dk) - l;
   // 5) sanfte S-Kurve um die Bildmitte (Tiefe ohne HDR-Look)
   float ec = clamp(e, 0.0, 1.0), sk = 2.0*ec*(1.0 - ec)*(ec - anker.z); if (sk < 0.0) sk *= smoothstep(0.02, 0.16, ec); e += kKurve*st*sk*(1.0 - 0.6*Hs);
