@@ -31833,7 +31833,7 @@ const LOGO_SVG='<svg role="img" aria-label="One Day in Rome" shape-rendering="ge
 
 
 
-const VERSION = '4.99.0';
+const VERSION = '4.99.1';
 const clamp=(v,a,b)=>(v<a?a:v>b?b:v);
 const isNum=v=>typeof v==='number'&&Number.isFinite(v);
 const deep=o=>(o==null?o:JSON.parse(JSON.stringify(o)));
@@ -71735,7 +71735,7 @@ if(!o.pre&&o.vorlauf.ersterEinsatz>.005)o.pre={in:o.vorlauf.in,sec:o.vorlauf.ers
 /* 4.94: ohne eigene Wahl ist „↻ gefaltet“ Standard für Gesang-Clips mit gesetztem Vorlauf (Vorlauf-Fähnchen gezogen/erkannt oder Gesang vor der 1) */
 const vl2ModeOf=c=>(c&&VL2_MODES.includes(c.vorlaufModus)?c.vorlaufModus:(vrnDef(c)?'gefaltet':'einmal'));
 /* 4.94: gefaltet beginnt der Vorlauf genau am Vorlauf-Fähnchen (Ton = Bild) */
-const vl2PreOf=(c,a)=>{const md=vl2ModeOf(c);if(md==='aus')return 0;if(md==='gefaltet'&&c&&a&&a.at<=1e-6){const p=vrnPre(c,a);if(p>0)return p;}return(a&&a.v3e&&vl3Sec(c,a))||g3PreOf(a);};
+const vl2PreOf=(c,a)=>{const md=vl2ModeOf(c);if(md==='aus')return 0;if(md==='gefaltet'&&c&&a&&a.at<=1e-6){const p=vrnPre(c,a);if(p>0)return p;}return(a&&a.v3e&&vl3Sec(c,a))||vtqPreQ(c,g3PreOf(a),vl3Max(c,a));};
 function vl2Vor(a){const m=a&&S.takes&&S.takes[a.take],v=m&&m.vorlauf;return v&&Math.abs(v.in-a.in)<1e-4?v:null;}
 
 function vl2ClipBars(c,a,bpb){
@@ -72007,7 +72007,7 @@ const lim=vl3Max(x.c,x.a);if(!(lim>=spb()*.25))return 0;
 if(!(g3PreOf(x.a)>.003)&&!vl2Vor(x.a)&&!(x.c.vl3s>0))return 0;
 return lim;
 }
-function vl3Pos(x,lim){const q=spb()*.25;return clamp(x.c.vl3s>0&&(x.a.v3e||vl2ModeOf(x.c)!=='einmal')?x.c.vl3s:(g3PreOf(x.a)||spb()),q,lim);}
+function vl3Pos(x,lim){const q=spb()*.25,s=clamp(x.c.vl3s>0&&(x.a.v3e||vl2ModeOf(x.c)!=='einmal')?x.c.vl3s:(g3PreOf(x.a)||spb()),q,lim);return x.a.v3e&&x.c.vl3s>0?s:vtqPreQ(x.c,s,lim);}
 function vl3PreB(){
 const x=vl3Ref(),lim=x?vl3Lim(x):0;if(!lim)return 0;
 const f=ED.roll?ED.roll.fol():null,ppb=f&&f.ppb>0?f.ppb:48;
@@ -72068,13 +72068,14 @@ const x=vl3Ref(),lim=x?vl3Lim(x):0;if(!lim)return;
 vl3MenuClose();VL3.shown=true;
 try{h.setPointerCapture(e.pointerId);}catch(_){}
 const s0=vl3Pos(x,lim);
-VL3.drag={id:e.pointerId,cx:e.clientX,s0,sec:s0,moved:false,t:x.t,s:x.s,lim};
+VL3.drag={id:e.pointerId,cx:e.clientX,s0,sec:s0,moved:false,t:x.t,s:x.s,lim,c:x.c,fine:false};vtqHold(()=>VL3.drag,VL3.drag);
 });
 h.addEventListener('pointermove',e=>{
 const d=VL3.drag;if(!d||d.id!==e.pointerId)return;e.preventDefault();e.stopPropagation();
 const dx=e.clientX-d.cx;if(!d.moved&&Math.abs(dx)<7)return;d.moved=true;
-const f=ED.roll.fol(),sp=spb(),q=sp*.25,want=d.s0-dx/f.ppb*sp;
-d.sec=clamp(Math.round(want/q)*q,q,Math.max(q,Math.floor(d.lim/q+1e-6)*q));VL3.sig='';
+const f=ED.roll.fol(),sp=spb(),want=d.s0-dx/f.ppb*sp;
+let q=vtqStep(vl3Bar(d.c)/sp,f.ppb,d.fine)*sp;if(q>d.lim+1e-6)q=sp;if(q>d.lim+1e-6)q=sp*.25;
+const ns=clamp(Math.round(want/q)*q,q,Math.max(q,Math.floor(d.lim/q+1e-6)*q));if(Math.abs(ns-d.sec)>1e-9&&q>=sp-1e-9)haptic('tick');d.sec=ns;VL3.sig='';
 });
 const end=(e,ok)=>{
 const d=VL3.drag;if(!d||d.id!==e.pointerId)return;e.preventDefault();e.stopPropagation();
@@ -72098,7 +72099,7 @@ if(f.x0>want+1e-3&&!f.busy)api.showPage(want);
 if(now-VL3.t0>900)VL3.shown=true;
 }
 const g=api.fol(),X=b=>(b-g.x0)*g.ppb,xf=X(-sec/sp),x1=X(0),xl=X(-lim/sp);
-const sig=[g.x0,g.ppb,g.W,cM.offsetLeft,cM.offsetTop,cM.offsetWidth,cM.offsetHeight,sec,lim,md,x.a.take,x.a.in].join('|');
+const sig=[g.x0,g.ppb,g.W,cM.offsetLeft,cM.offsetTop,cM.offsetWidth,cM.offsetHeight,sec,lim,md,x.a.take,x.a.in,!!d].join('|');
 let o=VL3.o;
 if(sig===VL3.sig&&o&&o.isConnected&&!o.hidden)return;
 VL3.sig=sig;
@@ -72110,7 +72111,7 @@ if(o._lim!==lim&&vl3Env(o,x,lim))o._lim=lim;
 o._e.style.left=xl+'px';o._e.style.width=Math.max(0,x1-xl)+'px';
 o._z.style.left=xf+'px';o._z.style.width=Math.max(0,x1-xf)+'px';
 o._p.style.left=xf+'px';vtrGrip(o._h,xf,cM.offsetWidth,false);o._t.style.left=xf+'px';
-const lb=VL2_LBL[md];if(o._t.textContent!==lb)o._t.textContent=lb;
+const lb=d?vtqPreLbl(sec,x.c):VL2_LBL[md];if(o._t.textContent!==lb)o._t.textContent=lb;
 }
 function vl3Menu(){
 vl3MenuClose();const o=VL3.o,x=vl3Ref();if(!o||!x)return;
@@ -72210,11 +72211,12 @@ const a=x.a,sp=spb(),L=clipB(x.c);if(!(sp>0)||!(L>0))return null;
 const segA=Math.min(a.at,L),dur=(a.out-a.in)/sp,segB=Math.min(L,segA+dur);if(!(segB>segA+1e-6))return null;
 const post=Math.abs(segA+dur-L)<=1e-3?vtrPostRaw(a):0,nE=segB+post/sp,v=vtrW(a),bt=T=>a.at+(T-a.in)/sp,a0=a.in,at=a.at;
 /* 4.93: das Ende-Fähnchen reicht bis ans Ende der Wellenform (wE); ohne Schnitt steht es genau dort */
-const wE=vtrWEnd(x,bt,nE);
-const eB=v&&v.e!=null?clamp(bt(v.e),segA,wE):wE,aB=v&&v.a!=null?clamp(bt(v.a),segA,eB):segA;
+const wE=vtrWEnd(x,bt,nE),bp=x.c.len>0?L/x.c.len:g10aBpb(),eA=Math.max(segA+.25,vtqEndB(x.c,a)),hiE=Math.max(eA,vtqCeil(wE,bp));
+/* 4.99.1: ohne eigenes Ende-Fähnchen steht es automatisch am Taktstrich nach dem letzten Ton; ziehen geht bis zum Taktstrich hinter dem Ende der Wellenform */
+const eB=v&&v.e!=null?clamp(bt(v.e),segA,hiE):eA,aB=v&&v.a!=null?clamp(bt(v.a),segA,eB):segA;
 /* 4.94: rl = Loop-Ende minus Vorlauf (dort beginnt gefaltet der Vorlauf der nächsten Runde) */
 const V=typeof vrnSpec==='function'?vrnSpec(x.c,a,null):null,rl=V&&V.rl>segA+1e-6?V.rl:null;
-return{sp,L,segA,segB,post,nE,wE,eB,aB,rl,bpb:x.c.len>0?L/x.c.len:g10aBpb(),tm:b=>a0+(b-at)*sp};
+return{sp,L,segA,segB,post,nE,wE,eA,hiE,eB,aB,rl,bpb:bp,tm:b=>a0+(b-at)*sp};
 }
 /* Ende der Wellenform im Gesang-Editor (Schläge): Ende des letzten gezeigten Stücks, vor der Analyse das Ende der Aufnahme – nie vor Loop-Ende/Nachlauf */
 function vtrWEnd(x,bt,lo){
@@ -72227,7 +72229,7 @@ return isFinite(w)&&w>lo?w:lo;
 function vtrOver(G,eB){return G.post>.003&&eB>G.segB+1e-6;}
 function vtrToLoop(label){
 const y=vtrRef(),g=y?vtrGeo(y):null;if(!y||!g)return false;
-return vtrSet(y.t,y.s,{e:g.segB>=g.wE-1e-6?null:g.tm(g.segB)},label||'Gesang-Ende auf Loop-Ende');
+return vtrSet(y.t,y.s,{e:Math.abs(g.segB-g.eA)<1e-6?null:g.tm(g.segB)},label||'Gesang-Ende auf Loop-Ende');
 }
 function vtrStartOn(x){
 const v=vtrW(x.a);if(v&&v.a!=null)return true;
@@ -72256,9 +72258,9 @@ vtrCss();const par=cM.parentElement;if(getComputedStyle(par).position==='static'
 const o=document.createElement('div');o.className='vtro';
 o.innerHTML='<div class="vtre"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d=""/></svg></div>'+
 '<div class="vtrn"></div><div class="vtrr" hidden></div><span class="vtrrt" hidden>↻ nächste Runde</span><div class="vtrz e"></div><div class="vtrp e"></div><span class="vtrt e"></span>'+
-'<button type="button" class="vtrh e" aria-label="Ende vom Gesang: ziehen kürzt oder verlängert den Nachlauf, tippen zeigt ganze Länge"><svg viewBox="0 0 28 22" aria-hidden="true"><path d="M27 1H2L8 8L2 15H27Z" fill="currentColor"/></svg></button>'+
+'<button type="button" class="vtrh e" aria-label="Ende vom Gesang: ziehen rastet an den Taktstrichen ein, lange halten für Zählzeiten, tippen zeigt automatisch"><svg viewBox="0 0 28 22" aria-hidden="true"><path d="M27 1H2L8 8L2 15H27Z" fill="currentColor"/></svg></button>'+
 '<div class="vtra"><div class="vtrz a"></div><div class="vtrp a"></div><span class="vtrt a"></span>'+
-'<button type="button" class="vtrh a" aria-label="Anfang vom Gesang: ziehen schneidet den Beginn weg, tippen zeigt ganze Länge"><svg viewBox="0 0 28 22" aria-hidden="true"><path d="M1 1H26L20 8L26 15H1Z" fill="currentColor"/></svg></button></div>';
+'<button type="button" class="vtrh a" aria-label="Anfang vom Gesang: ziehen rastet an den Taktstrichen ein, lange halten für Zählzeiten, tippen zeigt ganze Länge"><svg viewBox="0 0 28 22" aria-hidden="true"><path d="M1 1H26L20 8L26 15H1Z" fill="currentColor"/></svg></button></div>';
 o.insertAdjacentHTML('beforeend','<button type="button" class="mbtn rb vtrc" aria-label="Ende vom Gesang auf das Loop-Ende setzen: der Nachlauf bleibt in der Loop-Klammer">Ende auf Loop-Ende</button>');
 par.appendChild(o);
 const q=k=>o.querySelector(k);
@@ -72274,7 +72276,7 @@ const x=vtrRef(),G=x?vtrGeo(x):null;if(!G)return;
 vtrMenuClose();if(typeof VL3==='object')VL3.shown=true;
 try{h.setPointerCapture(e.pointerId);}catch(_){}
 const b0=k==='e'?G.eB:G.aB;
-VTR.drag={id:e.pointerId,k,cx:e.clientX,b0,b:b0,moved:false,t:x.t,s:x.s,G};
+VTR.drag={id:e.pointerId,k,cx:e.clientX,b0,b:b0,moved:false,t:x.t,s:x.s,G,fine:false};vtqHold(()=>VTR.drag,VTR.drag);
 });
 h.addEventListener('pointermove',e=>{
 const d=VTR.drag;if(!d||d.id!==e.pointerId)return;e.preventDefault();e.stopPropagation();
@@ -72297,22 +72299,19 @@ o._c.addEventListener('click',e=>{e.stopPropagation();vtrMenuClose();if(vtrToLoo
 return o;
 }
 function vtrSnap(d,want,ppb){
-const G=d.G,g=VTR_G[ROLLP&&ROLLP.grid],st=g==null?.25:g,mn=Math.max(.25,st),mag=12/ppb;
-const lo=d.k==='e'?G.aB+mn:G.segA,hi=d.k==='e'?G.wE:G.eB-mn;if(hi<lo)return d.b0;
-let b=st>0?Math.round(want/st)*st:Math.round(want*G.sp/.005)*.005/G.sp;
-/* Takt-Grenzen rasten ein, die Loop-Klammer (Clip-Ende) und die ganze Länge noch stärker */
-const bp=G.bpb>0?G.bpb:4,kb=Math.round(want/bp)*bp;if(Math.abs(want-kb)<=mag&&kb>=lo-1e-9&&kb<=hi+1e-9)b=kb;
-/* 4.94: auch „Loop-Ende minus Vorlauf“ zieht stark – dort endet die Runde taktgleich; der nächste Magnet gewinnt */
-let bm=Infinity;for(const m of d.k==='e'?[G.wE,G.segB,G.rl]:[G.segA])if(m!=null&&m>=lo-1e-9&&m<=hi+1e-9&&Math.abs(want-m)<=mag*1.5&&Math.abs(want-m)<bm){bm=Math.abs(want-m);b=m;}
-/* über das Ende der Wellenform hinaus gezogen: bleibt am Ende stehen (eingerastet) */
-if(d.k==='e'&&want>=G.wE)b=G.wE;
+const G=d.G,bp=G.bpb>0?G.bpb:4,st=vtqStep(bp,ppb,d.fine),mn=Math.max(.25,Math.min(st,bp)),mag=12/ppb;
+const lo=d.k==='e'?G.aB+mn:G.segA,hi=d.k==='e'?G.hiE:G.eB-mn;if(hi<lo)return d.b0;
+/* 4.99.1: Fähnchen rasten am Taktgrid (Takte; lange gehalten oder nah herangezoomt die Zählzeiten) – nicht am Ende der Wellenform */
+let b=Math.round(want/st)*st;
+/* Loop-Klammer (Clip-Ende) und „Loop-Ende minus Vorlauf“ ziehen zusätzlich; der nächste Magnet gewinnt */
+let bm=Infinity;for(const m of d.k==='e'?[G.segB,G.rl]:[G.segA])if(m!=null&&m>=lo-1e-9&&m<=hi+1e-9&&Math.abs(want-m)<=mag*1.5&&Math.abs(want-m)<bm){bm=Math.abs(want-m);b=m;}
 b=clamp(b,lo,hi);
-if(d.k==='e'&&(Math.abs(b-G.segB)<1e-9||Math.abs(b-G.wE)<1e-9||(G.rl!=null&&Math.abs(b-G.rl)<1e-9))&&Math.abs(d.b-b)>1e-9)haptic('tick');
+if(Math.abs(d.b-b)>1e-9&&(st>=1-1e-9||(d.k==='e'&&(Math.abs(b-G.segB)<1e-9||(G.rl!=null&&Math.abs(b-G.rl)<1e-9)))))haptic('tick');
 return b;
 }
 function vtrCommit(d){
 const G=d.G;
-if(d.k==='e')return vtrSet(d.t,d.s,{e:d.b>=G.wE-1e-6?null:G.tm(d.b)},'Gesang-Ende verschoben');
+if(d.k==='e')return vtrSet(d.t,d.s,{e:Math.abs(d.b-G.eA)<1e-6?null:G.tm(d.b)},'Gesang-Ende verschoben');
 return vtrSet(d.t,d.s,{a:d.b<=G.segA+1e-6?null:G.tm(d.b)},'Gesang-Anfang verschoben');
 }
 function vtrEnv(o,x,G){
@@ -72341,7 +72340,7 @@ if(!G||!(f.W>0)||!(f.ppb>0)||!cM.isConnected){if(VTR.o)VTR.o.hidden=true;vtrMenu
 const d=VTR.drag,eB=d&&d.k==='e'?d.b:G.eB,aB=d&&d.k==='a'?d.b:G.aB,sOn=vtrStartOn(x);
 /* Start-Fähnchen (Vorlauf oder Anfang) ganz nah am Ende-Fähnchen: Ende-Griff + Text rücken nach unten, damit sich nichts überdeckt */
 const vo=typeof VL3==='object'&&VL3.o&&VL3.o.isConnected&&!VL3.o.hidden?VL3.o:null,vx=vo?vo._p.style.left:'';
-const sig=[f.x0,f.ppb,f.W,cM.offsetLeft,cM.offsetTop,cM.offsetWidth,cM.offsetHeight,eB,aB,G.nE,G.wE,G.segA,G.segB,G.rl,sOn,x.a.take,x.a.in,x.a.out,VX1E.col,!!d,vx].join('|');
+const sig=[f.x0,f.ppb,f.W,cM.offsetLeft,cM.offsetTop,cM.offsetWidth,cM.offsetHeight,eB,aB,G.nE,G.wE,G.eA,G.segA,G.segB,G.rl,sOn,x.a.take,x.a.in,x.a.out,VX1E.col,!!d,d&&d.k,vx].join('|');
 let o=VTR.o;
 if(sig===VTR.sig&&o&&o.isConnected&&!o.hidden)return;
 VTR.sig=sig;
@@ -72355,7 +72354,7 @@ o._ep.style.left=xe+'px';vtrGrip(o._eh,xe,OW,true);o._et.style.left=xe+'px';
 /* 4.94: beim Ziehen des Ende-Fähnchens zeigt eine Linie, wo der Vorlauf der nächsten Runde beginnt (Magnet) */
 const rlOn=!!(d&&d.k==='e'&&G.rl!=null&&G.rl>aB&&G.rl<=G.wE+1e-9);o._r.hidden=o._rt.hidden=!rlOn;
 if(rlOn){const xr=X(G.rl);o._r.style.left=xr+'px';o._rt.style.left=xr+'px';o._rt.classList.toggle('r',xr+(o._rt.offsetWidth||110)+10>OW);}
-const et=vtrTxt('Ende',(G.wE-eB)*G.sp,'−');if(o._et.textContent!==et)o._et.textContent=et;
+const et=d&&d.k==='e'?'Ende · '+vtqLbl(eB,G.bpb):Math.abs(eB-G.eA)<1e-6?'Ende':'Ende · '+vtqLbl(eB,G.bpb);if(o._et.textContent!==et)o._et.textContent=et;
 o._et.classList.toggle('r',lo||xe-o._et.offsetWidth-10<0);
 /* Nachlauf hinter der Loop-Klammer: getönt, mit einem Tipp aufs Loop-Ende begrenzbar */
 const ov=vtrOver(G,eB);o._n.hidden=!ov;if(ov){o._n.style.left=xb+'px';o._n.style.width=Math.max(0,xe-xb)+'px';}
@@ -72371,13 +72370,13 @@ const xa=X(aB),x0=X(G.segA);
 o._a.classList.toggle('full',aB<=G.segA+1e-6);
 o._az.style.left=x0+'px';o._az.style.width=Math.max(0,xa-x0)+'px';
 o._ap.style.left=xa+'px';vtrGrip(o._ah,xa,OW,false);o._at.style.left=xa+'px';
-const at=vtrTxt('Anfang',(aB-G.segA)*G.sp,'+');if(o._at.textContent!==at)o._at.textContent=at;
+const at=d&&d.k==='a'?'Anfang · '+vtqLbl(aB,G.bpb):vtrTxt('Anfang',(aB-G.segA)*G.sp,'+');if(o._at.textContent!==at)o._at.textContent=at;
 o._at.classList.toggle('r',xa+o._at.offsetWidth+10>cM.offsetWidth||(xe-xa<o._at.offsetWidth+o._et.offsetWidth+24&&xa-o._at.offsetWidth-10>=0));
 }
 }
 function vtrMenu(k){
 vtrMenuClose();const o=VTR.o,x=vtrRef(),G=x?vtrGeo(x):null;if(!o||!G)return;
-const B=k==='e'?[['full','ganze Länge',G.eB>=G.wE-1e-6]].concat(G.post>.003?[['loop','Ende auf Loop-Ende',Math.abs(G.eB-G.segB)<1e-6]]:[]):[['full','ganze Länge',G.aB<=G.segA+1e-6]];
+const B=k==='e'?[['full','automatisch',Math.abs(G.eB-G.eA)<1e-6]].concat(G.post>.003?[['loop','Ende auf Loop-Ende',Math.abs(G.eB-G.segB)<1e-6]]:[]):[['full','ganze Länge',G.aB<=G.segA+1e-6]];
 const m=document.createElement('div');m.className='vtrm';m.setAttribute('role','group');m.setAttribute('aria-label',k==='e'?'Ende vom Gesang':'Anfang vom Gesang');
 m.innerHTML=B.map(([v,l,on])=>`<button type="button" class="mbtn rb${on?' on':''}" data-v="${v}" aria-pressed="${on}">${l}</button>`).join('');
 const par=o.parentElement;par.appendChild(m);
@@ -72388,7 +72387,7 @@ m.addEventListener('click',e=>{
 e.stopPropagation();const b=e.target.closest('button');if(!b)return;
 const y=vtrRef(),g=y?vtrGeo(y):null;
 if(y&&g){
-if(b.dataset.v==='full')vtrSet(y.t,y.s,{[k]:null},k==='e'?'Gesang-Ende: ganze Länge':'Gesang-Anfang: ganze Länge');
+if(b.dataset.v==='full')vtrSet(y.t,y.s,{[k]:null},k==='e'?'Gesang-Ende: automatisch':'Gesang-Anfang: ganze Länge');
 else if(b.dataset.v==='loop')vtrToLoop('Gesang-Ende auf Loop-Ende');
 }
 vtrMenuClose();VTR.sig='';
@@ -72412,10 +72411,52 @@ function vtrFitR(){
 const x=vtrRef(),G=x?vtrGeo(x):null;if(!G)return null;
 let b0=G.segA;const y=typeof vl3Ref==='function'?vl3Ref():null,lim=y?vl3Lim(y):0;
 if(lim)b0=Math.min(b0,y.a.at-vl3Pos(y,lim)/G.sp);
-return[b0,Math.max(G.wE,G.segB)];
+return[b0,Math.max(G.wE,G.segB,G.eB)];
 }
 function vtrSpanB(){const r=vtrFitR();return r?Math.max(r[1]+1,(r[1]-r[0])/.88+.5):0;}
 /* VTRIM-END */
+/* VTQ-BEGIN ===== 4.99.1: Gesang-Fähnchen am Taktgrid =====
+   Start, Ende und Vorlauf rasten an den Taktstrichen (Takte zählen ab Clip-Anfang), nicht am Ende der Wellenform.
+   Ohne eigenes Fähnchen gilt automatisch: Ende = Taktstrich nach dem letzten Ton (Ende des Nachlaufs, nie vor dem Loop-Ende),
+   Vorlauf = ganze Takte vor der 1 (Taktstrich vor dem Auftakt). Die Aufnahme selbst bleibt unverändert. */
+function vtqCeil(b,bp){return Math.ceil(b/bp-1e-6)*bp;}
+function vtqBpb(c){const L=c?clipB(c):0;return c&&c.len>0&&L>0?L/c.len:g10aBpb();}
+/* automatisches Ende (Schläge der Clip-Zeit): Taktstrich nach dem letzten Ton = Ende des Stücks plus gemessener Nachlauf;
+   füllt die Aufnahme den Clip genau (ohne Nachlauf), ist das das Loop-Ende. Auch nach einem Tempowechsel (Stück kürzer/länger als der Clip) auf dem Taktstrich. */
+function vtqEndB(c,a){
+const sp=spb(),L=c?clipB(c):0;if(!(sp>0)||!(L>0)||!a||!isNum(a.in)||!isNum(a.out))return null;
+const segA=Math.min(a.at||0,L),dur=(a.out-a.in)/sp,segB=Math.min(L,segA+dur);
+return Math.max(segB,vtqCeil(segA+dur+vtrPostRaw(a)/sp,vtqBpb(c)));
+}
+/* automatischer Vorlauf (s vor der 1): ganze Takte; reicht die Aufnahme vor der 1 dafür nicht oder wäre er so lang wie der ganze Clip
+   (1-Takt-Loop: dann spielt die Runde ihn nicht mehr gefaltet), die nächste Zählzeit */
+function vtqPreQ(c,s,lim){
+if(!(s>0)||!(lim>0))return s;
+const bar=vl3Bar(c),sp=spb(),L=c?clipB(c):0,cap=Math.min(lim,L>0?(L-.25)*sp-1e-4:Infinity),n=vtqCeil(s,bar);if(n<=cap+1e-6)return n;
+const q=vtqCeil(s,sp);return q<=cap+1e-6?q:s;
+}
+/* Raster beim Ziehen (Schläge): ganze Takte; lange gehalten oder nah herangezoomt (Schlag ≥ 100 px) die Zählzeiten,
+   ganz nah (Schlag ≥ 240 px) das eingestellte Raster des Editors */
+function vtqStep(bp,ppb,fine){
+const g=VTR_G[ROLLP&&ROLLP.grid],gs=g>0?Math.min(1,g):1;
+if(ppb>=240)return gs;
+if(fine||ppb>=100)return Math.min(1,bp);
+return bp;
+}
+function vtqNum(z){return Math.abs(z-Math.round(z))<1e-6?String(Math.round(z)):fmtDec(z,2);}
+/* Stelle als Takt-Angabe: „Taktstrich 3“ (Beginn von Takt 3) oder „Takt 3 · 2“ (Zählzeit 2) */
+function vtqLbl(b,bp){
+const k=b/bp,n=Math.round(k);if(Math.abs(k-n)<1e-6)return'Taktstrich '+(n+1);
+const t=Math.floor(k+1e-9);return'Takt '+(t+1)+' · '+vtqNum(b-t*bp+1);
+}
+function vtqPreLbl(s,c){
+const sp=spb(),bar=vl3Bar(c),k=s/bar,n=Math.round(k);
+if(n>=1&&Math.abs(k-n)<1e-6)return'Vorlauf '+n+(n>1?' Takte':' Takt');
+const z=s/sp;return'Vorlauf '+vtqNum(z)+(Math.abs(z-1)<1e-6?' Schlag':' Schläge');
+}
+/* langes Halten eines Fähnchens (ohne Bewegung) schaltet für diesen Zug auf die Zählzeiten */
+function vtqHold(get,d){setTimeout(()=>{if(get()===d&&!d.moved){d.fine=true;haptic('tick');VTR.sig='';VL3.sig='';}},450);}
+/* VTQ-END */
 /* VRN-BEGIN ===== 4.94: Gesang-Runde mit Fähnchen im Haupt-Transport (Matrix, Loop, Song, Mixdown) =====
    Ein Gesang-Clip mit Vorlauf-Fähnchen (↻ gefaltet, jetzt Standard) klingt in jeder Runde genau vom Vorlauf- bis zum Ende-Fähnchen.
    Die Runde bleibt so lang wie der Clip (taktgleich mit den anderen Spuren): der Vorlauf der nächsten Runde beginnt bei „Loop-Ende minus Vorlauf“.
@@ -72430,7 +72471,7 @@ function vrnPre(c,a){
 if(!c||!a||!S.takes||!S.takes[a.take])return 0;
 const sp=spb(),q=sp*.25,lim=vl3Max(c,a);if(!(lim>=q))return 0;
 if(!(g3PreOf(a)>.003)&&!vl2Vor(a)&&!(c.vl3s>0))return 0;
-return clamp(c.vl3s>0?c.vl3s:(g3PreOf(a)||sp),q,lim);
+const s=clamp(c.vl3s>0?c.vl3s:(g3PreOf(a)||sp),q,lim);return a.v3e&&c.vl3s>0?s:vtqPreQ(c,s,lim);
 }
 /* Runde eines Gesang-Clips: Vorlauf (s und Schläge), Ende in der Aufnahme (s) und in Schlägen ab der 1, rl = Loop-Ende minus Vorlauf. null = nicht gefaltet oder kein Vorlauf */
 function vrnSpec(c,a,buf){
@@ -72439,7 +72480,8 @@ const pre=vrnPre(c,a);if(!(pre>.003))return null;
 const sp=spb(),L=clipB(c),preB=pre/sp;if(!(sp>0)||!(L>0)||!(preB<L-.25))return null;
 const m=S.takes[a.take],dur=buf?buf.duration:m.len/m.sr,v=vtrW(a);
 /* ohne Schnitt: Ende der Wellenform = Ende der Aufnahme (höchstens das Nachlauf-Fenster hinter dem Loop-Ende) */
-let E=v&&v.e!=null?v.e:Math.min(dur,a.out+g3PostCap()+.5);
+/* 4.99.1: ohne eigenes Ende-Fähnchen am Taktstrich nach dem letzten Ton (wie das Fähnchen im Gesang-Editor) – kein Leerlauf dahinter */
+let E=v&&v.e!=null?v.e:a.in+(vtqEndB(c,a)-a.at)*sp;
 E=Math.min(E,dur);if(!(E>a.in-pre+.02))return null;
 return{pre,preB,E,eB:(E-a.in)/sp,L,sp,rl:L-preB};
 }
@@ -115256,14 +115298,17 @@ if(VX1E.pb&&!one)VX1E.pb.textContent='■';
 }
 function vx1rRound(p,t,S0,E0){
 const ctx=AU.ctx,a=p.a,sp=p.sp,buf=p.buf;if(!ctx)return null;
-let T0=a.in+(S0-a.at)*sp;const T1=Math.min(buf.duration,a.in+(E0-a.at)*sp);
-if(T0<0){S0-=T0/sp;T0=0;}
-const d=T1-T0;if(!(d>.02))return null;
-const src=ctx.createBufferSource(),g=ctx.createGain(),F=.003;
+/* 4.99.1: die Runde ist immer genau so lang wie der Bereich der Fähnchen (taktgenau); vor dem Anfang und hinter dem Ende der Aufnahme klingt Stille */
+const T0=a.in+(S0-a.at)*sp,d=(E0-S0)*sp;if(!(d>.02))return null;
+const lag=Math.max(0,-T0),T=Math.max(0,T0),dp=Math.min(d-lag,buf.duration-T);
+if(!(dp>.02)&&!p.loop)return null;
+const r={t,d,S:S0,E:E0,T0,src:null,g:null};p.rounds.push(r);
+if(!(dp>.02))return r;
+const src=ctx.createBufferSource(),g=ctx.createGain(),F=.003,t1=t+lag;
 src.buffer=buf;src.connect(g);g.connect(AU.masterSum||ctx.destination);
-g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(p.G,t+F);g.gain.setValueAtTime(p.G,t+d-F);g.gain.linearRampToValueAtTime(0,t+d);
-try{src.start(t,T0,d);}catch(e){logErr(e);try{src.disconnect();g.disconnect();}catch(_){}return null;}
-const r={t,d,S:S0,E:S0+d/sp,T0,src,g};p.rounds.push(r);
+g.gain.setValueAtTime(0,t1);g.gain.linearRampToValueAtTime(p.G,t1+F);g.gain.setValueAtTime(p.G,t1+dp-F);g.gain.linearRampToValueAtTime(0,t1+dp);
+try{src.start(t1,T,dp);}catch(e){logErr(e);try{src.disconnect();g.disconnect();}catch(_){}p.rounds.pop();return null;}
+r.src=src;r.g=g;
 src.onended=()=>{try{src.disconnect();g.disconnect();}catch(_){}if(!p.loop&&VX1E.pv===p&&p.rounds[p.rounds.length-1]===r){VX1E.pv=null;if(VX1E.pb)VX1E.pb.textContent='▶';if(ED.roll&&!R.playing)ED.roll.playhead(-1);}};
 return r;
 }
@@ -115294,6 +115339,7 @@ const x=(b-f.x0)*f.ppb;if(x>=0&&x<=f.W-6)return;
 ED.roll.showPage(b-16/f.ppb);
 }
 function vx1rRoundKill(r,fade){
+if(!r.src)return;
 try{r.src.onended=null;}catch(e){}
 const c=AU.ctx,now=c?c.currentTime:0;
 try{if(fade&&c&&r.t<now){r.g.gain.cancelScheduledValues(now);r.g.gain.setValueAtTime(r.g.gain.value,now);r.g.gain.linearRampToValueAtTime(0,now+fade);r.src.stop(now+fade+.002);}else r.src.stop();}catch(e){}
