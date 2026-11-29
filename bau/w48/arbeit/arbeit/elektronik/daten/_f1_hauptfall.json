@@ -213,11 +213,13 @@
    "verweis": "beschaffen:schlachtgeraet"
   },
   {
-   "text": "Vorgängermodell als Spender: Laut Fan-Seite ist der Bildschirm gleich. Ein US-Händler führt für den Vorgänger das LCD mit der Teilenummer WK480900 (Typ EDMMUG2BNF, zum Suchzeitpunkt etwa 266 US-Dollar, ohne Blenden). Für dieses Modell ist die Passung nicht bestätigt.",
+   "text": "Vorgängermodell als Spender: Laut Fan-Seite ist der Bildschirm gleich. Ein US-Händler führt für den Vorgänger das LCD mit der Teilenummer WK480900 (Typ EDMMUG2BNF, zum Suchzeitpunkt etwa 266 US-Dollar, ohne Blenden). Auch der Vorgänger hat laut Datenblatt ein Grafik-LCD mit 240 x 320 Punkten. Für dieses Modell ist die Passung nicht bestätigt.",
    "status": "unbestaetigt",
    "quellen": [
     "fan-psr8000",
-    "fc-wk480900"
+    "fc-wk480900",
+    "afz-psr7000",
+    "ym-ir-7000"
    ],
    "id": "vorgaenger"
   },
@@ -403,6 +405,7 @@
     "sicherheit:dokumentieren"
    ],
    "quellen": [
+    "om-psr8000-pdf",
     "ym-manuals",
     "ymf-sm"
    ]

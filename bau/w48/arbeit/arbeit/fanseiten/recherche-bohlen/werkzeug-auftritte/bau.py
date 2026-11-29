@@ -30,7 +30,19 @@ def e(datum, kuenstler, art, anlass, ort=None, stadt=None, land='Deutschland', q
     d = {'datum': datum, 'datum_text': datum_text, 'kuenstler': kuenstler, 'art': art, 'ort': ort, 'stadt': stadt, 'land': land,
          'anlass': anlass, 'titel': titel, 'quelle': quelle if isinstance(quelle, list) else [quelle], 'beleg': beleg,
          'setlist_link': setlist_link, 'hinweis': hinweis}
-    return {k: v for k, v in d.items() if v is not None}
+    return {k: v for k, v in d.items() if v is not None or k in PFLICHT}
+
+PFLICHT = ('datum', 'ort', 'stadt', 'land', 'anlass', 'quelle', 'setlist_link')
+MON = ['Januar', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli', 'August', 'September', 'Oktober', 'November', 'Dezember']
+def sortkey(x):
+    if x.get('datum'): return x['datum']
+    t = x.get('datum_text') or ''
+    m = re.search(r'(\d{2})\.(\d{2})\.(\d{4})', t)
+    if m: return '%s-%s-%s' % (m.group(3), m.group(2), m.group(1))
+    y = re.search(r'(\d{4})', t); y = y.group(1) if y else '9999'
+    for i, mo in enumerate(MON):
+        if mo in t: return '%s-%02d-99' % (y, i + 1)
+    return y + '-13'
 
 # ---------------- TV ----------------
 tv = []
@@ -236,8 +248,8 @@ daten = {
         'Nichts ergänzt, was nicht in einer Quelle stand; Unsicheres ist als Belegstufe C/D markiert.',
     ],
     'setlist_kuenstlerseiten': {'Blue System': SL_BS, 'Modern Talking': SL_MT, 'Dieter Bohlen': SL_DB},
-    'tv_auftritte': sorted(tv, key=lambda x: (x.get('datum') or x.get('datum_text') or '9999')),
-    'konzerte_und_tourneen': sorted(k, key=lambda x: (x.get('datum') or re.sub(r'.*?(\d{4}).*', r'\1', x.get('datum_text', '9999'), count=1))),
+    'tv_auftritte': sorted(tv, key=sortkey),
+    'konzerte_und_tourneen': sorted(k, key=sortkey),
     'aktuelle_und_kuenftige_termine': kuenftig,
     'kandidaten_staubelsbad': kand,
     'kandidaten_staubelsbad_nur_lautaehnlich_ohne_beleg': kand_unbelegt,

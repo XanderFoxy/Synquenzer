@@ -97,7 +97,7 @@ function spiel(view, fragen) {
     view.querySelector('[data-punkte]').textContent = punkte;
     view.querySelector('.quiz-rueck').innerHTML = `<div class="rueck ${ok ? 'gut' : 'schlecht'}">${ok ? SYM.haken : SYM.kreuz}<div><b>${k == null ? 'Zeit vorbei.' : ok ? `Richtig! +${p}` : 'Leider nicht.'}</b>${ok ? '' : `<p>Richtig: „${esc(opts[soll])}“</p>`}${f.u.erklaerung ? `<p class="erkl">${esc(f.u.erklaerung)}</p>` : ''}</div></div>
       <button class="knopf haupt breit" data-weiter>${i < fragen.length - 1 ? 'Nächste Frage' : 'Ergebnis'}</button>`;
-    const wk = view.querySelector('[data-weiter]'), stelle = i;
+    const wk = view.querySelector('[data-weiter]'), stelle = i; neuGezeigt();   // Doppeltipp auf eine Kachel trifft nicht gleich „Nächste Frage“
     const weiter = () => { if (stelle !== i || vorbei) return; uhr?.halt(); uhr = null; i++; if (i < fragen.length) frage(); else ende(); };
     wk.addEventListener('click', weiter); zeigeRueck(view.querySelector('.quiz-rueck .rueck'), wk);
     uhr?.halt(); uhr = autoWeiter(wk, view.querySelector('.quiz'), weiterZeit(ok, f.u.erklaerung), weiter);

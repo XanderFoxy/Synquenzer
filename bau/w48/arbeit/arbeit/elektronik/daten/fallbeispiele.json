@@ -35,7 +35,7 @@
    "plan_schritte": 24,
    "weitere_fehler_hauptfall": 8,
    "offene_fragen": 13,
-   "quellen": 71,
+   "quellen": 74,
    "status": {
     "belegt-widerspruechlich": 2,
     "belegt": 23,
@@ -263,11 +263,13 @@
      "verweis": "beschaffen:schlachtgeraet"
     },
     {
-     "text": "Vorgängermodell als Spender: Laut Fan-Seite ist der Bildschirm gleich. Ein US-Händler führt für den Vorgänger das LCD mit der Teilenummer WK480900 (Typ EDMMUG2BNF, zum Suchzeitpunkt etwa 266 US-Dollar, ohne Blenden). Für dieses Modell ist die Passung nicht bestätigt.",
+     "text": "Vorgängermodell als Spender: Laut Fan-Seite ist der Bildschirm gleich. Ein US-Händler führt für den Vorgänger das LCD mit der Teilenummer WK480900 (Typ EDMMUG2BNF, zum Suchzeitpunkt etwa 266 US-Dollar, ohne Blenden). Auch der Vorgänger hat laut Datenblatt ein Grafik-LCD mit 240 x 320 Punkten. Für dieses Modell ist die Passung nicht bestätigt.",
      "status": "unbestaetigt",
      "quellen": [
       "fan-psr8000",
-      "fc-wk480900"
+      "fc-wk480900",
+      "afz-psr7000",
+      "ym-ir-7000"
      ],
      "id": "vorgaenger"
     },
@@ -453,6 +455,7 @@
       "sicherheit:dokumentieren"
      ],
      "quellen": [
+      "om-psr8000-pdf",
       "ym-manuals",
       "ymf-sm"
      ]
@@ -1227,9 +1230,23 @@
    "sprache": "en",
    "abgerufen": false
   },
+  "afz-psr7000": {
+   "titel": "Technisches Datenblatt Vorgängermodell: Grafik-LCD 240 x 320",
+   "url": "https://en.audiofanzine.com/keyboard-arranger/yamaha/psr-7000/",
+   "art": "Datenbank",
+   "sprache": "en",
+   "abgerufen": false
+  },
   "ym-ir-9000": {
    "titel": "Hersteller-Sammlung: Nachfolgemodell, letztes Gerät der Portatone-Reihe",
    "url": "https://www.yamaha.com/en/about/experience/innovation-road/collection/detail/2089",
+   "art": "Hersteller",
+   "sprache": "en",
+   "abgerufen": false
+  },
+  "ym-ir-7000": {
+   "titel": "Hersteller-Sammlung: Vorgängermodell",
+   "url": "https://www.yamaha.com/en/about/experience/innovation-road/collection/detail/2070",
    "art": "Hersteller",
    "sprache": "en",
    "abgerufen": false
@@ -1261,6 +1278,14 @@
    "art": "Handbuch",
    "sprache": "en",
    "abgerufen": false
+  },
+  "om-psr8000-pdf": {
+   "titel": "Hersteller-PDF der Bedienungsanleitung (englisch)",
+   "url": "https://fr.yamaha.com/files/download/other_assets/2/317132/PSR8000E.pdf",
+   "art": "Hersteller",
+   "sprache": "en",
+   "abgerufen": false,
+   "hinweis": "Download-Server war in der Bau-Umgebung nicht erreichbar."
   },
   "ym-manuals": {
    "titel": "Beispiel für eine Hersteller-Handbuchbibliothek (Bedienungsanleitungen zum Herunterladen)",

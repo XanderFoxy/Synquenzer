@@ -70,7 +70,7 @@ FALL = {
   F("Neu vom Hersteller: Lieferbarkeit unklar. Ein Besitzer schreibt, Teile für dieses Modell, besonders Displays, seien schwer zu finden.", "teilweise", ["psrt-problems", "ym-de-service"], id="hersteller"),
   F("Nachbau-Displays: Für viele spätere Modelle und für den Nachfolger werden Nachbauten angeboten, für dieses Modell wurde keiner gefunden.", "nicht-gefunden", ["ebay-9000-lcd"], id="nachbau"),
   F("Gebraucht aus einem Schlachtgerät: defekte Geräte gleichen Typs mit heilem Display suchen; vorher Typnummer des Moduls vergleichen.", "unbelegt-typisch", [], id="schlachtgeraet", verweis="beschaffen:schlachtgeraet"),
-  F("Vorgängermodell als Spender: Laut Fan-Seite ist der Bildschirm gleich. Ein US-Händler führt für den Vorgänger das LCD mit der Teilenummer WK480900 (Typ EDMMUG2BNF, zum Suchzeitpunkt etwa 266 US-Dollar, ohne Blenden). Für dieses Modell ist die Passung nicht bestätigt.", "unbestaetigt", ["fan-psr8000", "fc-wk480900"], id="vorgaenger"),
+  F("Vorgängermodell als Spender: Laut Fan-Seite ist der Bildschirm gleich. Ein US-Händler führt für den Vorgänger das LCD mit der Teilenummer WK480900 (Typ EDMMUG2BNF, zum Suchzeitpunkt etwa 266 US-Dollar, ohne Blenden). Auch der Vorgänger hat laut Datenblatt ein Grafik-LCD mit 240 x 320 Punkten. Für dieses Modell ist die Passung nicht bestätigt.", "unbestaetigt", ["fan-psr8000", "fc-wk480900", "afz-psr7000", "ym-ir-7000"], id="vorgaenger"),
   F("Nachfolger-Display (Teilenummer WQ352000, zum Suchzeitpunkt etwa 302 US-Dollar; auch Nachbauten werden angeboten): eigene Teilenummer, Passung nicht belegt. Nicht ohne Vergleich der Typnummern kaufen.", "unbestaetigt", ["fc-wq352000", "ebay-9000-lcd"], id="nachfolger"),
   F("Kleinanzeigen und Musikerforen: gezielt nach der Typnummer des Moduls fragen.", "unbelegt-typisch", ["psrt-forum", "ymf-forum"], id="foren", verweis="beschaffen:foren")
  ],
@@ -125,7 +125,7 @@ FALL = {
            "Platz mit weicher Decke, Schälchen für Schrauben, Handy für Fotos, Erdungsband.",
            "Wenn es noch geht: Mit Kopfhörern prüfen, ob das Gerät noch klingt. Das zeigt, ob nur das Display betroffen ist."],
    "achtung": ["Splitter: nur mit Handschuhen arbeiten."],
-   "verweise": ["sicherheit:dokumentieren"], "quellen": ["ym-manuals", "ymf-sm"]},
+   "verweise": ["sicherheit:dokumentieren"], "quellen": ["om-psr8000-pdf", "ym-manuals", "ymf-sm"]},
   {"nr": 1, "titel": "Gerät sicher öffnen", "ziel": "Stromlos und ohne Schaden an Gehäuse oder Kabeln öffnen.",
    "tun": ["Netzstecker ziehen und alle Kabel abziehen.",
            "Die vier Babyzellen aus dem Bodenfach nehmen und dabei auf ausgelaufene Zellen achten.",
