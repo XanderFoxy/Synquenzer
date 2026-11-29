@@ -9,3 +9,7 @@ Nächster Schritt: Wikipedia-Diskografie Dieter Bohlen abrufen
 ## Stand 1 (Rohdaten geladen)
 - roh/de-bohlen.wiki, roh/de-liste.wiki (Wikipedia-Liste Autorenbeteiligungen, ~2900 Zeilen), roh/de-diskografie.wiki (Charts als Autor/Produzent)
 - Nächster Schritt: Parser werkzeug/parse.py schreiben (Liste + Charts zusammenführen, MT/BS/Bohlen selbst raus)
+## Stand 2
+- werkzeug/parse_liste.py -> teil-liste.json (1313 Zeilen, 1072 Werke, inkl. MT/BS/Bohlen selbst – später rausfiltern)
+- werkzeug/parse_charts.py -> teil-charts.json (172 Charteinträge, 159 mit DE)
+- Nächster Schritt: Discogs-API testen (Credits Alphaville/Marian Gold), dann werkzeug/merge.py
