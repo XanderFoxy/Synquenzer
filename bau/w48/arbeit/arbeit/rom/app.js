@@ -129,6 +129,14 @@
   const speichern = () => { try { localStorage.setItem(SP_KEY, JSON.stringify(sp)); } catch (e) { /* privat/voll: dann eben nur für diese Sitzung */ } };
   const liste = (k) => (Array.isArray(sp[k]) ? sp[k] : (sp[k] = []));
   const hat = (k, id) => liste(k).includes(id);
+  // Laufende Quiz-Runde nur für diese Sitzung: wirft das iPhone die Seite im Hintergrund weg (Mitteilung, App-Wechsel,
+  // Anruf), geht es nach dem Neuladen bei derselben Frage mit demselben Punktestand weiter. Wer die App ganz schließt
+  // oder in der App woandershin geht, beginnt neu.
+  const LAUF_KEY = 'roma-laufend';
+  const lauf = {
+    lies: () => { try { return JSON.parse(sessionStorage.getItem(LAUF_KEY)) || null; } catch (e) { return null; } },
+    schreib: (o) => { try { if (o) sessionStorage.setItem(LAUF_KEY, JSON.stringify(o)); else sessionStorage.removeItem(LAUF_KEY); } catch (e) { /* egal */ } },
+  };
   function umschalten(k, id) {
     const l = liste(k);
     const i = l.indexOf(id);
@@ -581,9 +589,15 @@
     stufe = +stufe;
     if (!STUFEN[stufe]) return nichtGefunden('Diese Stufe gibt es nicht.', '#/lernen');
     const G = await ladeG();
-    const runde = mischen(G.quiz.filter((x) => x.stufe === stufe)).slice(0, 10);
-    let i = 0, punkte = 0;
+    const alle = G.quiz;
+    let runde, i = 0, punkte = 0, fortgesetzt = false;
     const fehler = [];
+    const alt = lauf.lies();
+    if (alt && alt.art === 'quiz' && alt.stufe === stufe && Date.now() - alt.t < 6 * 3600e3 && Array.isArray(alt.ids) && Array.isArray(alt.f)
+      && alt.i > 0 && alt.i < alt.ids.length && alt.ids.every((n) => alle[n] && alle[n].stufe === stufe) && alt.f.every((n) => alle[n])) {
+      runde = alt.ids.map((n) => alle[n]); i = alt.i; punkte = +alt.p || 0; alt.f.forEach((n) => fehler.push(alle[n])); fortgesetzt = true;
+    } else runde = mischen(alle.filter((x) => x.stufe === stufe)).slice(0, 10);
+    const merken = () => lauf.schreib({ art: 'quiz', stufe, ids: runde.map((x) => alle.indexOf(x)), i: i + 1, p: punkte, f: fehler.map((x) => alle.indexOf(x)), t: Date.now() });
     const html = `<div id="quiz"></div>`;
     return {
       tab: 'lernen', titel: `Quiz · ${STUFEN[stufe].name}`, zurueck: '#/lernen', html,
@@ -613,6 +627,7 @@
           const f = runde[i];
           const gut = k === f.richtig;
           if (gut) punkte++; else fehler.push(f);
+          if (i < runde.length - 1) merken();
           const ant = $('#antworten');
           ant.classList.add('fertig');
           $$('.antwort', ant).forEach((b) => {
@@ -652,6 +667,7 @@
         };
         const ende = () => {
           zustand = 'ende';
+          lauf.schreib(null);
           const st = punkte >= 9 ? 3 : punkte >= 7 ? 2 : punkte >= 5 ? 1 : 0;
           sp.quiz = sp.quiz || {};
           const neu = st > (sp.quiz[stufe] || 0);
@@ -669,13 +685,14 @@
             ${fehler.length ? `<section class="abschnitt"><h2>${ic('lorbeer')}Das solltest du dir merken</h2><div class="fehler-liste">${fehler.map((f) => `<div class="karte"><b>${esc(f.frage)}</b><span>${esc(f.antworten[f.richtig])}</span><p class="leise klein-text" style="margin:4px 0 0">${esc(f.erklaerung || '')}</p></div>`).join('')}</div></section>` : ''}</div>`;
           window.scrollTo(0, 0);
         };
+        ctx.aufraeumen.push(() => { if (zustand !== 'ende') lauf.schreib(null); });   // in der App weggegangen: neue Runde beim nächsten Mal
         box.addEventListener('pointerdown', (ev) => { if (!ev.target.closest('.knopf-reihe')) anhalten(); });
         box.addEventListener('click', (ev) => {
           const a = ev.target.closest('.antwort');
           if (a) { if (!a.disabled) antwort(+a.dataset.k); return; }
           if (ev.target.closest('[data-q="weiter"]')) weiter(schritt);
         });
-        if (runde.length) frage(); else box.innerHTML = '<p class="leer">Keine Fragen vorhanden.</p>';
+        if (runde.length) { frage(); if (fortgesetzt) meldung(`Weiter bei Frage ${i + 1} – ${punkte} richtig bisher`); } else box.innerHTML = '<p class="leer">Keine Fragen vorhanden.</p>';
       },
     };
   }

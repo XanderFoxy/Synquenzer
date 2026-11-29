@@ -29,3 +29,4 @@ Arbeitsordner: arbeit/koran/ (Stand 1.2, SW koran-1.2-08635766). Bausteine: arbe
 ## Schritt 3: App-Patch angewendet (noch ungetestet)
 - arbeit/koran-netz-bausteine/patch_app13.py (Ausgang app-1.2.js/index-1.2.html/stil-1.2.css + baustein-netz-leit.js + stil-netz.css) -> koran/app.js, index.html, stil.css
 - node --check app.js OK. Nächster Schritt: bau.py (Prüfsummen), dann werkzeug/test.cjs + test-arabisch.cjs laufen lassen, neuen Test test-netz.cjs schreiben, Fotos ansehen.
+- test-netz.cjs neu: alles ok bis auf Playwright-SW-Warnung (gefiltert). Fotos in arbeit/koran-netz-bausteine/fotos/. test.cjs ok. test-arabisch: SW-Prüfung auf Fassung aus index.json umgestellt.

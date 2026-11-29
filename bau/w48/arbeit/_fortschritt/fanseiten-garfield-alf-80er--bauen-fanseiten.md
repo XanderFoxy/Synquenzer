@@ -14,3 +14,6 @@ Datenstruktur analysieren
 - Architektur: Rohdaten -> adapter_*.py -> Normformat "fanseite-1" -> baue.py kopiert kern/ + thema -> garfield/ alf/ achtziger/
 - [x] bau-werkzeug/fs_hilfe.py, normalisiere.py, adapter_garfield.py fertig (FEHLT-Prüfung: 0 echte Lücken). Ausgabe normiert/garfield.json
 - nächster: adapter_alf.py, adapter_achtziger.py, dann kern/
+- [x] adapter_alf.py, adapter_achtziger.py fertig (FEHLT 0). normiert/*.json werden von normalisiere.py erzeugt.
+- Plan Kern: index.html mit Start-JSON inline; daten/<bereich>.json lazy; Hash-Routen #/start #/b/<id>[/<anker>][?g=&v=&h=] #/suche #/merken
+- nächster: kern/kern.css, kern/kern.js, kern/sw-vorlage.js, themen/*.json, bau-werkzeug/baue.py

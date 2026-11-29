@@ -27,7 +27,7 @@ const warte = (ms) => new Promise((r) => setTimeout(r, ms));
       const page = await ctx.newPage();
       const konsole = [];
       const geladen = [];
-      page.on('console', (m) => { if (m.type() === 'error' || m.type() === 'warning') konsole.push(m.type() + ': ' + m.text()); });
+      page.on('console', (m) => { if ((m.type() === 'error' || m.type() === 'warning') && !/blocked by Playwright/.test(m.text())) konsole.push(m.type() + ': ' + m.text()); });
       page.on('pageerror', (e) => konsole.push('pageerror: ' + e.message));
       page.on('request', (r) => geladen.push(r.url().replace(BASIS, '')));
       const foto = async (n) => { if (BILDER) await page.screenshot({ path: path.join(BILDER, `${w}x${h}-${n}.png`) }); };
