@@ -428,4 +428,64 @@ mark{background:var(--mark);color:inherit;border-radius:3px;padding:0 1px}
 .motiv svg{display:block;width:100%;height:auto}
 .motiv figcaption{padding:8px 14px 10px;font-size:13px;line-height:1.4;color:var(--text2)}
 
+/* Katalog (29.11.): große Listen mit Filtergruppen, Aufklappen, Karte */
+.kat .filter-titel:first-of-type{margin-top:4px}
+.kat-schalter{display:flex;gap:4px;padding:4px;margin:0 0 12px;border-radius:26px;background:var(--flaeche);border:1px solid var(--rand);width:max-content;max-width:100%;overflow-x:auto;scrollbar-width:none}
+.kat-schalter::-webkit-scrollbar{display:none}
+.kat-schalter button{flex:none;min-height:44px;min-width:44px;display:inline-flex;align-items:center;gap:6px;padding:0 16px;border:0;border-radius:22px;background:transparent;color:var(--text);font:inherit;font-weight:800;font-size:15px;cursor:pointer}
+.kat-schalter button .sym{width:18px;height:18px}
+.kat-schalter button[aria-pressed="true"]{background:var(--akzent-stark);color:var(--akzent-stark-text)}
+.kat-sort{margin:2px 0 6px}
+.kat-sort button{font-size:14px}
+.kat-ort{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:6px 0;padding:8px 8px 8px 14px;border-radius:var(--r);background:var(--flaeche2);border:1px solid var(--rand)}
+.kat-ort[hidden]{display:none}
+.kat-ort span{display:inline-flex;align-items:center;gap:6px}
+.kat-ort .sym{width:18px;height:18px}
+.kat-liste{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:minmax(0,1fr);gap:8px}
+.kat-liste>li{background:var(--flaeche);border:1px solid var(--rand);border-radius:var(--r-s);box-shadow:var(--schatten);overflow:hidden;animation:kz-ein .28s ease-out both}
+.kat-liste>li.kz-unsicher{border-style:dashed;border-color:var(--gelb-rand)}
+.kat-liste>li.offen{border-color:var(--akzent)}
+@keyframes kz-ein{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.kz{display:flex;align-items:center;gap:12px;width:100%;min-height:60px;padding:8px 12px;border:0;background:transparent;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.kz:active{transform:scale(.99)}
+.kz-jahr{flex:none;min-width:44px;font-weight:900;font-size:14px;color:var(--akzent-stark);font-variant-numeric:tabular-nums}
+.kz-text{flex:1;min-width:0}
+.kz-text b{display:block;font-weight:800;line-height:1.25;overflow-wrap:anywhere}
+.kz-text small{display:block;color:var(--text2);font-size:13px;line-height:1.3;margin-top:2px;overflow-wrap:anywhere}
+.kz-chart{flex:none;display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:40px;height:40px;padding:0 4px;border-radius:12px;background:var(--grau-bg);font-weight:900;font-size:15px;line-height:1;font-variant-numeric:tabular-nums}
+.kz-chart small{font-size:9px;letter-spacing:.08em;opacity:.75;margin-bottom:2px}
+.kz-chart.top{background:var(--akzent2);color:var(--akzent2-text)}
+.kz-chart.eins{background:var(--stern);color:#1a1200}
+.kz>.sym{flex:none;width:18px;height:18px;color:var(--text2);transition:transform .2s}
+.kz[aria-expanded="true"]>.sym{transform:rotate(180deg)}
+.kz-mehr{padding:4px 14px 6px;border-top:1px solid var(--rand);animation:kz-ein .22s ease-out both}
+.kz-mehr>p{margin:10px 0 0;font-size:15px}
+.kz-mehr dl{display:grid;grid-template-columns:minmax(84px,auto) minmax(0,1fr);gap:6px 12px;margin:10px 0 4px;font-size:14px;line-height:1.4}
+.kz-mehr dt{color:var(--text2);font-weight:800}
+.kz-mehr dd{margin:0;overflow-wrap:anywhere}
+.kz-mehr dd ul{margin:0;padding-left:18px}
+.kz-links a{flex:1 1 auto;justify-content:center}
+.kz-fuss{display:flex;align-items:flex-start;justify-content:space-between;gap:8px}
+.kz-fuss .merk{margin-top:2px}
+.kat-mehr{margin:12px 0 0;text-align:center}
+.kat-mehr .knopf i{font-style:normal;font-size:13px;opacity:.75;margin-left:4px}
+.kat-karte{margin:0 0 12px}
+.kat-karte[hidden]{display:none}
+.kk-rahmen{border-radius:var(--r);overflow:hidden;background:var(--karte-meer,var(--flaeche));border:1px solid var(--rand);box-shadow:var(--schatten)}
+.kk{display:block;width:100%;height:auto;max-height:min(68vh,620px);touch-action:manipulation;cursor:pointer}
+.kk-land{fill:var(--karte-land,var(--flaeche2));stroke:var(--karte-kueste,var(--rand));stroke-width:1;vector-effect:non-scaling-stroke}
+.kk-grenze{fill:none;stroke:var(--karte-grenze,var(--rand));stroke-width:.7;vector-effect:non-scaling-stroke;stroke-dasharray:2 2}
+.kk-p{fill:var(--karte-punkt,var(--akzent-stark));fill-opacity:.78;stroke:var(--grund);stroke-width:1;vector-effect:non-scaling-stroke;transform-box:fill-box;transform-origin:center;animation:kk-ein .45s ease-out both}
+.kk-p.an{fill:var(--stern);fill-opacity:1;stroke:var(--text);stroke-width:2}
+@keyframes kk-ein{from{opacity:0;transform:scale(.3)}to{opacity:1;transform:none}}
+.kk-t{fill:var(--text);font-weight:800;paint-order:stroke;stroke:var(--grund);stroke-width:3px;stroke-linejoin:round;pointer-events:none}
+.kk-t.an{fill:var(--stern)}
+.kk-hilfe{display:flex;gap:6px;align-items:flex-start;font-size:13px;color:var(--text2);margin:8px 0 6px}
+.kk-hilfe .sym{flex:none;width:16px;height:16px;margin-top:2px}
+.kk-zoom{margin:0 0 8px}
+@media (min-width:700px){.kat-liste{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}}
+@media (min-width:1100px){.kat-liste{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (prefers-reduced-motion:reduce){.kat-liste>li,.kz-mehr,.kk-p{animation:none}}
+.kat-liste>li{scroll-margin-top:calc(env(safe-area-inset-top) + 72px)}
+
 @font-face{font-family:Fredoka;src:url(schrift/fredoka.woff2) format('woff2');font-weight:300 700;font-style:normal;font-display:swap}h1,h2,h3,.kachel b,.kopf-titel,.zl-jahr{font-weight:700}body{background-image:radial-gradient(circle at 10px 10px,rgba(255,200,61,.22) 2.5px,transparent 3px),radial-gradient(circle at 30px 30px,rgba(61,165,255,.16) 2.5px,transparent 3px);background-size:40px 40px}.buehne{min-height:236px;border:4px solid #1D2747;box-shadow:0 6px 0 #1D2747}.buehne-text{max-width:62%}.buehne h1{letter-spacing:.5px;line-height:1.02}.buehne p{text-shadow:0 2px 0 #1D2747,1px 0 0 #1D2747,-1px 0 0 #1D2747}@media (min-width:700px){.buehne-text{max-width:56%}}.kachel{border:3px solid #1D2747;box-shadow:0 4px 0 #1D2747;border-radius:22px}.kachel:active{transform:translateY(3px) scale(.98);box-shadow:0 1px 0 #1D2747}.kachel::after{display:none}.b-kopf .ikon{border:3px solid #1D2747;box-shadow:0 3px 0 #1D2747}.karte,.text-block,.fakten,.pg-tag,.punkte-block,.links-block{border-width:2px;border-color:rgba(29,39,71,.18)}.pg-tag{--pg-kopf:#1D2747;--pg-kopf-text:#FFC83D}.pg-tag:nth-child(4n+2){--pg-kopf:#E8414A;--pg-kopf-text:#FFFFFF}.pg-tag:nth-child(4n+3){--pg-kopf:#3DA5FF;--pg-kopf-text:#0B1B33}.pg-tag:nth-child(4n+4){--pg-kopf:#3FB96B;--pg-kopf-text:#0B2414}.lt-tele5{background:#FFE7E8;color:#A8202B}.lt-kabel1{background:#DDEBFD;color:#1C5FC4}.lt-karte{background:#FFF0BF;color:#7A5200}.wk{border:3px solid #1D2747;box-shadow:0 5px 0 #FFC83D}.motiv figure{border:3px solid #1D2747;box-shadow:0 5px 0 #1D2747}

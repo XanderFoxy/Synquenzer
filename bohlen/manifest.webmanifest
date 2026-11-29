@@ -1,0 +1,29 @@
+{
+ "name": "Dieter Bohlen – Fan-Archiv",
+ "short_name": "Bohlen-Archiv",
+ "description": "Dieter Bohlen, Modern Talking und Blue System: Leben, alle offiziellen Veröffentlichungen mit Autoren und Produzenten, über 1.000 Lieder für andere, Auftritte und Termine – mit Quellen.",
+ "lang": "de",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#FBF2FF",
+ "theme_color": "#FBF2FF",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
