@@ -7,4 +7,5 @@ Erledigt: teil1.json (L1-5 Grundlagen) OK
 Erledigt: teil2.json (L6-15 Bildaufbau) OK
 Erledigt: teil3.json (L16-22 Licht) OK
 Erledigt: teil4.json (L23-27 Kamera-Funktionen) OK
-Naechster Schritt: teile/teil5.json (L28-36 Genres)
+Erledigt: teil5.json (L28-36 Genres) OK
+Naechster Schritt: teile/teil6.json (L37-43 Bearbeitung inkl. Dodge and Burn, Schaerfe, Grenzen der Tonwerte)

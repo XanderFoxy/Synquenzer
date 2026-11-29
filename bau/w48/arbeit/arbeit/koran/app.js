@@ -527,14 +527,14 @@
     if (vers > S.v) vers = S.v;
     const titel = T(`${nr} · ${S.de}`, `سورة ${arName(nr)}`);
     if (ansicht.typ === 'sure' && ansicht.nr === nr && SD && SD.nr === nr && $('#verse')) {
-      kopfSetzen(titel, 'lesen', true, ortZeigen() && !!ORT);
-      if (vers && !ohneScroll && vers !== ansicht.vers) springe(vers, !nid);
+      kopfSetzen(titel, 'lesen', true, true);
+      if (vers && !ohneScroll && vers !== ansicht.vers) springe(vers, !nid, !istZurueck);
       if (!ohneScroll) ansicht.vers = vers;
       kopfOrt(obersterVers() || vers || 1);
       if (nid) notizOeffnen(nid); else if (blattArt === 'notiz' || blattArt === 'netz') blattZu();
       return;
     }
-    kopfSetzen(titel, 'lesen', true);
+    kopfSetzen(titel, 'lesen', true, true);
     ansicht = { typ: 'sure', nr, vers };
     ladeAnzeige();
     // Netz parallel holen: ist es vor der Sure da, steht es gleich im ersten Bild, sonst wird es nachgetragen
@@ -549,9 +549,9 @@
     SD.nachId = {};
     d.notizen.forEach((n, i) => { SD.nachId[n.id] = i; });
     if (einst.uth && !u) toast(T('Mushaf-Text gerade nicht erreichbar – einfache Schrift', 'تعذّر تحميل الرسم العثماني – يظهر الخط الإملائي'));
-    kopfSetzen(T(`${nr} · ${S.de}`, `سورة ${arName(nr)}`), 'lesen', true, ortZeigen() && !!ORT);
+    kopfSetzen(T(`${nr} · ${S.de}`, `سورة ${arName(nr)}`), 'lesen', true, true);
     sureAufbauen(vers);
-    if (vers) springe(vers, !nid);
+    if (vers) springe(vers, !nid, !istZurueck);
     else window.scrollTo(0, 0);
     kopfOrt(vers || 1);
     if (nid) notizOeffnen(nid);
@@ -716,7 +716,9 @@
     const klebt = uk && getComputedStyle(uk).position === 'sticky';
     return kopf.offsetHeight + (klebt ? uk.offsetHeight : 0) + 6;
   }
-  function springe(a, blitz) {
+  // kontext: Ankunft von außen (Dossier, Suche, Netz …) – hochkant bleibt der Schluss des Vorverses sichtbar, damit man
+  // den Zusammenhang sieht (quer mit wenig Höhe steht der Zielvers oben); der Kopf nennt Sure und „Vers x von y“.
+  function springe(a, blitz, kontext) {
     let el = document.getElementById('v' + a);
     if (!el && SD) { // noch nicht angehängt: bis dahin sofort einfügen
       const box = $('#verse');
@@ -725,7 +727,9 @@
       el = document.getElementById('v' + a);
     }
     if (!el) return;
-    const y = el.getBoundingClientRect().top + window.scrollY - versOffset();
+    let y = el.getBoundingClientRect().top + window.scrollY - versOffset();
+    const vor = kontext && a > 1 && window.innerHeight > 560 ? el.previousElementSibling : null;
+    if (vor) y -= Math.min(vor.offsetHeight * 0.45, window.innerHeight * 0.2);
     window.scrollTo(0, Math.max(0, y));
     if (blitz) { el.classList.remove('ziel'); void el.offsetWidth; el.classList.add('ziel'); }
     Sp.set('zuletzt', { s: SD.nr, a });
@@ -734,7 +738,7 @@
   // Ortszeile beim Scrollen nachführen (gedrosselt, nur im Mushaf-/Arabisch-Modus)
   let ortT = 0;
   window.addEventListener('scroll', () => {
-    if (ortT || ansicht.typ !== 'sure' || !SD || !ORT || !ortZeigen()) return;
+    if (ortT || ansicht.typ !== 'sure' || !SD) return;
     ortT = setTimeout(() => { ortT = 0; if (ansicht.typ === 'sure') kopfOrt(obersterVers()); }, 140);
   }, { passive: true });
   // Leseposition merken (für „Weiterlesen“)
@@ -780,7 +784,7 @@
       const a = obersterVers() || ansicht.vers || 0;
       await arabVorbereiten(SD.nr).then((u) => { if (u) SD.u = u; });
       if (ansicht.typ !== 'sure' || !SD) return;
-      kopfSetzen(T(`${SD.nr} · ${SUREN[SD.nr].de}`, `سورة ${arName(SD.nr)}`), 'lesen', true, ortZeigen() && !!ORT);
+      kopfSetzen(T(`${SD.nr} · ${SUREN[SD.nr].de}`, `سورة ${arName(SD.nr)}`), 'lesen', true, true);
       sureAufbauen(a);
       if (a) springe(a, false); else { window.scrollTo(0, 0); kopfOrt(1); }
       if (blattArt === 'einst') einstBlatt();
@@ -945,7 +949,7 @@
     if (k === 'uth' || k === 'mk') {
       ansichtWechsel().then(() => {
         if (ansicht.typ !== 'sure' || !SD) return;
-        kopfSetzen(T(`${SD.nr} · ${SUREN[SD.nr].de}`, `سورة ${arName(SD.nr)}`), 'lesen', true, ortZeigen() && !!ORT);
+        kopfSetzen(T(`${SD.nr} · ${SUREN[SD.nr].de}`, `سورة ${arName(SD.nr)}`), 'lesen', true, true);
         kopfOrt(obersterVers());
       });
     } else neuZeichnenAmOrt();
