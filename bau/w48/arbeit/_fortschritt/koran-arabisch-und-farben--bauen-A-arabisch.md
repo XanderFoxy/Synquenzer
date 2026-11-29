@@ -28,3 +28,10 @@ Arbeitsordner: arbeit/koran/ (Stand 1.1). Daten/Plan: religion/v2/arabisch/ (PLA
   Startseite mit Reitern (reiterZeigen juz/hizb/seite) + arabische Surenzeile FERTIG. Zwischenstand: arbeit/koran-ar-bausteine/app-wip.js
 - Noch: Sure (zeigeSure/sureAufbauen/basmala/versHTML Mushaf+Randmarken), Einstellungen, Sprungblatt, Suche, Fähnchen, Über,
   Klick-Verteiler (sprache, reiter, sprungblatt, vers-Kopie Kurzlink), index.html Pille, CSS (Baustein 2 noch offen!)
+
+## Baustein 2+3 im Kasten (Stand vor erstem Test)
+- stil.css: logische Ränder (margin-inline-start usw.) + Zusatzblock aus arbeit/koran-ar-bausteine/stil-arabisch.css angehängt
+- index.html: Pille #knopf-sprache (data-act="sprache")
+- app.js: Sure (arabVorbereiten, arabHTML Mushaf ۝, randHTML), Einstellungen (uth/mk/arUI), sprungBlatt, Suche (deute, kein 1,4-MB-Index bei arab. Eingabe),
+  Fähnchen arabisch, Über (ar-box + Abschnitt „Arabischer Text und Orientierung“ + Lizenzen Uthmani/Metadaten/Amiri OFL), Klick: sprache/sprungblatt/sprung-tipp/reiter/vers-Kurzlink
+## Nächster Schritt: bau.py laufen lassen, node werkzeug/test.cjs, dann werkzeug/test-arabisch.cjs schreiben + Fotos ansehen
