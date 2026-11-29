@@ -1,9 +1,106 @@
 {
- "nur_daten": ["Joker Bra", "El Profesor", "Huntr/x", "Band Aid 30 Germany", "Bees & Honey", "Deutschland sucht den Superstar"],
- "erster_fix": {},
- "herkunft": {},
- "stil": {"El Profesor": ["Dance", "Volkslied-Bearbeitung"], "Huntr/x": ["K-Pop", "Filmmusik"], "Band Aid 30 Germany": ["Pop", "Benefizlied"], "Deutschland sucht den Superstar": ["Pop"]},
- "aktiv_seit": {},
- "vor2000": ["Alex C.", "ATB", "Atomic Kitten", "Beyoncé", "CeeLo Green", "Daft Punk", "Destiny’s Child", "Eminem", "Faith Hill", "Gigi D’Agostino", "Gwen Stefani", "HIM", "Höhner", "Ich + Ich", "Israel Kamakawiwoʻole", "James Newton Howard", "Jennifer Lopez", "Joe", "Juanes", "Justin Timberlake", "Kid Rock", "Lil Wayne", "Lil’ Kim", "Luis Fonsi", "Marit Larsen", "Melanie C", "Metallica", "Missy Elliott", "Mýa", "Nightcrawlers", "OutKast", "Pharrell Williams", "Pur", "Robbie Williams", "Rosenstolz", "RZA", "Sean Paul", "Shakira", "Snoop Dogg", "The Rasmus", "Tiësto", "Train", "Udo Lindenberg", "Usher", "Ville Valo", "Gnarls Barkley"],
- "aus_wissen": []
+ "nur_daten": [
+  "Joker Bra",
+  "El Profesor",
+  "Huntr/x",
+  "Band Aid 30 Germany",
+  "Bees & Honey",
+  "Deutschland sucht den Superstar"
+ ],
+ "erster_fix": {
+  "Alex C.": "Du hast den schönsten Arsch der Welt"
+ },
+ "herkunft": {
+  "French Affair": "Deutschland / Frankreich",
+  "Band Aid 30 Germany": "Deutschland",
+  "Cassö": "Maidenhead, England",
+  "De Randfichten": "Erzgebirge, Sachsen",
+  "Die Gerd Show": "Deutschland",
+  "Eff": "Deutschland (Mark Forster und Felix Jaehn)",
+  "Deutschland sucht den Superstar": "Deutschland",
+  "6PM Records": "Deutschland",
+  "Camila Cabello": "Kuba (laut englischer Wikipedia Cojímar bei Havanna; die deutsche Wikipedia nennt Mexiko-Stadt)",
+  "Huntr/x": "fiktive Gruppe (Animationsfilm aus den USA)",
+  "Bees & Honey": "Berlin, Deutschland"
+ },
+ "stil": {
+  "El Profesor": [
+   "Dance",
+   "Volkslied-Bearbeitung"
+  ],
+  "Huntr/x": [
+   "K-Pop",
+   "Filmmusik"
+  ],
+  "Band Aid 30 Germany": [
+   "Pop",
+   "Benefizlied"
+  ],
+  "Deutschland sucht den Superstar": [
+   "Pop"
+  ]
+ },
+ "aktiv_seit": {
+  "Bees & Honey": 2025,
+  "Huntr/x": 2025,
+  "Band Aid 30 Germany": 2014,
+  "Deutschland sucht den Superstar": 2002,
+  "Eff": 2015,
+  "Joker Bra": 2020
+ },
+ "vor2000": [
+  "ATB",
+  "Alex C.",
+  "Atomic Kitten",
+  "Ayman",
+  "Beyoncé",
+  "CeeLo Green",
+  "Daft Punk",
+  "Destiny’s Child",
+  "Die 3. Generation",
+  "Die Gerd Show",
+  "Eminem",
+  "Faith Hill",
+  "Gigi D’Agostino",
+  "Gnarls Barkley",
+  "Gwen Stefani",
+  "HIM",
+  "Höhner",
+  "Ich + Ich",
+  "Israel Kamakawiwoʻole",
+  "James Newton Howard",
+  "Jennifer Lopez",
+  "Joe",
+  "Juanes",
+  "Justin Timberlake",
+  "Kid Rock",
+  "Lil Wayne",
+  "Lil’ Kim",
+  "Luis Fonsi",
+  "Marit Larsen",
+  "Melanie C",
+  "Metallica",
+  "Missy Elliott",
+  "Mýa",
+  "Nightcrawlers",
+  "OutKast",
+  "Pharrell Williams",
+  "Pur",
+  "RZA",
+  "Robbie Williams",
+  "Rosenstolz",
+  "Sean Paul",
+  "Shakira",
+  "Snoop Dogg",
+  "The Rasmus",
+  "Tiësto",
+  "Train",
+  "Udo Lindenberg",
+  "Usher",
+  "Ville Valo"
+ ],
+ "aus_wissen": [
+  "El Profesor",
+  "6PM Records"
+ ]
 }

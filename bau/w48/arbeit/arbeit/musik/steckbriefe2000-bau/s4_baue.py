@@ -136,7 +136,8 @@ def herkunft(x, f):
     if hk and ',' not in hk and he and ',' in he and hk in LAENDER: hk = he
     if hk:
         hk = hk.replace('Vereinigte Staaten von Amerika', 'USA').replace('Vereinigte Staaten', 'USA').replace('Vereinigtes Königreich', 'Großbritannien')
-        hk = re.sub(r'\s+', ' ', re.sub(r'\[.*?\]|\(.*?\)', '', hk)).strip(' ,;/')
+        hk = re.sub(r'\[.*?\]', '', hk); hk = re.sub(r'\((?:[^()]*(?:heute|damals|now|formerly|\d)[^()]*)\)', '', hk)
+        hk = re.sub(r'\s+,', ',', re.sub(r'\s+', ' ', hk)).strip(' ,;/')
         hk = re.sub(r',\s*(England|Schottland|Wales), Großbritannien$', r', \1', hk)
     return HERKUNFT_FIX.get(x['name'], hk or None)
 
@@ -144,11 +145,19 @@ def aktiv(x, f):
     b = f.get('de_band') or {}; e = f.get('en_info') or {}
     return AKTIV_FIX.get(x['name']) or jahr1(e.get('years_active')) or jahr1(b.get('aktive jahre')) or jahr1(b.get('gründung')) or f.get('de_gruendung')
 
+GFIX = {'Independent': 'Indie', 'Christian': 'Christliche Popmusik', 'Folk-pop': 'Folk-Pop', 'Comedy hip-hop': 'Comedy-Hip-Hop', 'Bass': 'Bass Music',
+        'Psychedelic soul': 'Psychedelic Soul', 'Electro swing': 'Electro-Swing', 'Bubblegum': 'Bubblegum-Pop', 'Bubblegum pop': 'Bubblegum-Pop', 'German hip hop': 'Deutscher Hip-Hop',
+        'Hip-pop': 'Hip-Pop', 'Pop-rap': 'Pop-Rap', 'Hardcore rap': 'Hardcore-Rap', 'Dirty rap': 'Dirty Rap', 'Electronic': 'Elektronische Musik', 'Hip hop': 'Hip-Hop',
+        'Elektronische Popmusik': 'Elektropop', 'Electronica': 'Electronica', 'Pop rock': 'Pop-Rock', 'Folk rock': 'Folk-Rock', 'Soft rock': 'Soft Rock', 'Indie pop': 'Indie-Pop',
+        'Contemporary R&B': 'R&B', 'Deutschrap': 'Deutscher Hip-Hop', 'Rap': 'Rap', 'Popmusik': 'Pop', 'Electro-House': 'Electro House', 'Elektro': 'Electro'}
 def stil(x, f):
     if x['name'] in STIL_FIX: return STIL_FIX[x['name']]
     b = f.get('de_band') or {}; e = f.get('en_info') or {}
-    sd = stil_de(b.get('genre'))
-    ge = [g for g in re.split(r'\s*/\s*|,\s*', e.get('genre') or '') if g]
+    sd = []
+    for g in re.split(r'\s*\|\s*|,\s*|\s*/\s*|;\s*', b.get('genre') or ''):
+        g = g.strip(' .')
+        if g and len(g) < 40: sd.append(H.GENRE.get(g.lower(), g[0].upper() + g[1:]))
+    ge = [g for g in re.split(r'\s*\|\s*|\s*/\s*|,\s*', e.get('genre') or '') if g.strip()]
     out = list(sd)
     for g in stil_en(ge) if ge else []:
         if len(out) >= 4: break
@@ -157,6 +166,7 @@ def stil(x, f):
     st = []
     for g in out:
         c = canon(g)
+        c = GFIX.get(c, c) if c else c
         if c and c not in st and not re.search(r'(?i)list|discograph|^\W*$', c): st.append(c)
     return st[:4]
 
@@ -166,9 +176,10 @@ for x in I:
     eh, eh_urls = erster_hit(x, f)
     if eh and eh.get('datum_einstieg'): stat['mit_datum'] += 1
     if not eh:
-        l0 = x['lieder'][0]
+        l0 = x['lieder'][0]; ch = l0.get('chart') or {}
         eh = {'titel': l0['titel'], 'jahr': l0['jahr'], 'jahr_art': 'Jahr im Hit-Archiv', 'datum_einstieg': None, 'hoechster_platz': None,
-              'beleg': 'Hit-Archiv (keine deutsche Chartplatzierung belegt)', 'unsicher': True}
+              'beleg': 'keine Platzierung in den deutschen Single-Charts gefunden', 'unsicher': True, 'in_de_charts_belegt': False,
+              'hinweis': f"In den abgerufenen Quellen keine deutsche Chartplatzierung; der Titel steht im Hit-Archiv über die {ch.get('land') or 'US'}-Liste (dort Platz {ch.get('platz')})."}
         stat['ohne_chartbeleg'] += 1
     hk = herkunft(x, f); ak = aktiv(x, f); geschaetzt = False
     if not ak:
@@ -191,7 +202,7 @@ for x in I:
                 if u not in Q: Q.append(u)
     schon = bool(nn(t['vorher']) or nn(t['frueher'])) or bool(ak and eh and ak < eh['jahr'])
     vorher = {'schon_vorher_aktiv': schon, 'frueherer_name': nn(t['frueher']), 'erste_veroeffentlichung': nn(t['erste']), 'notiz': nn(t['vorher'])}
-    vor2000 = name in VOR2000 or bool(eh and eh['jahr'] < 2000)
+    vor2000 = name in VOR2000 or bool(eh and not eh.get('unsicher') and (eh['jahr'] <= 1998 or (eh['jahr'] == 1999 and eh['jahr_art'] != 'Erscheinungsjahr laut Diskografie')))
     if vor2000: stat['vor2000'] += 1
     belegt = bool((f.get('de_titel') or f.get('en_titel')) and eh and not eh.get('unsicher'))
     sich = 'geprüft' if belegt and hk and name not in FIX.get('aus_wissen', []) else 'aus_wissen'

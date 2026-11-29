@@ -136,7 +136,7 @@ S('afrobeat', 'Afrobeat', 1970, 'Lagos, Nigeria', ['funk', 'jazz', 'soul'],
   ['de:Afrobeat', 'en:Afrobeat'],
   hinweis='Weitere Wurzeln: Highlife aus Ghana und Nigeria sowie Yoruba-Musik. Nicht zu verwechseln mit dem späteren „Afrobeats“.'),
 
-S('disco', 'Disco', 1974, 'New York und Philadelphia, USA', ['philly_soul', 'funk', 'soul'],
+S('disco', 'Disco', 1972, 'New York (Clubs) und Philadelphia, USA', ['philly_soul', 'funk', 'soul'],
   'Musik nur für die Tanzfläche: ein durchgehender Vierviertel-Puls auf der Bassdrum, zischende Hi-Hat, Streicher und lange Fassungen, die DJs nahtlos ineinander mischen. Zuerst gefeiert in Clubs schwarzer, lateinamerikanischer und schwuler New Yorker.',
   ['Maxi-Single (30 cm) mit verlängerter Tanzfassung', 'zwei Plattenspieler mit Tempo-Regler für nahtlose Übergänge', 'Bassdrum auf jedem Viertel', 'Lichtanlage und Spiegelkugel in der Diskothek'],
   [('George McCrae', 'Rock Your Baby', 1974), ('Gloria Gaynor', 'Never Can Say Goodbye', 1974), ('Van McCoy', 'The Hustle', 1975), ('Donna Summer', 'Love to Love You Baby', 1975)],

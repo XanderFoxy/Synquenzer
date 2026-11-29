@@ -67,9 +67,18 @@ def norm(t):
 def titel_kern(t):
     t = re.sub(r'\([^)]*\)', ' ', t)
     return norm(t)
+def titel_schluessel(t):
+    out = set()
+    for teil in [t] + t.split('/'):
+        for k in (norm(teil), titel_kern(teil)):
+            k = re.sub(r'\bpart\b', 'pt', k)
+            k = re.sub(r'^the ', '', k)
+            if k: out.add(k)
+    return out
 STOP = {'the', 'and', 'feat', 'featuring', 'with', 'vs', 'x', 'und', 'de', 'la', 'le', 'los', 'das', 'die', 'der', 'mit', 'of', 'a', 'mc', 'dj'}
 def worte(i):
-    return {w for w in norm(i).split() if w not in STOP and len(w) > 1}
+    w = {w for w in norm(i).split() if w not in STOP and len(w) > 1}
+    return w or {norm(i)}
 
 korpus = []
 for f in CHARTS:
@@ -79,33 +88,47 @@ for f in CHARTS:
                        'erst': (l.get('erstveroeffentlichung') or {}).get('jahr'), 'datei': f})
 index = {}
 for k in korpus:
-    for key in {norm(k['titel']), titel_kern(k['titel'])}:
+    for key in titel_schluessel(k['titel']):
         index.setdefault(key, []).append(k)
 
-def finde(lied, interpret):
-    kand = index.get(norm(lied), []) + index.get(titel_kern(lied), [])
+def finde(lied, interpret, jahr):
+    kand = []
+    for key in titel_schluessel(lied):
+        kand += index.get(key, [])
     wi = worte(interpret)
-    best = None
-    for k in kand:
-        if wi & worte(k['interpret']):
-            if best is None or (k['land'] == 'DE' and best['land'] != 'DE'):
-                best = k
-    return best
+    passend = [k for k in kand if wi & worte(k['interpret'])
+               and not (k['erst'] and abs(k['erst'] - jahr) > 3)]   # andere Fassung (z. B. Neuaufnahme) ausschliessen
+    if not passend: return None
+    return min(passend, key=lambda k: (abs((k['jahr'] or jahr) - jahr), k['land'] != 'DE'))
+
+# Jahre, bei denen die eigene Angabe bewusst von der Erstveröffentlichung in der Chart-Datei abweicht
+EIGENES_JAHR = {
+    ('One Kiss', 2018): 'Single erschien im April 2018',
+    ('Butterfly', 2000): 'Single-Fassung 2000 (Album 1999)',
+    ('Macarena (Bayside Boys Remix)', 1995): 'der Remix erschien 1995, das Original 1993',
+    ('Waves (Robin Schulz Remix)', 2014): 'der Remix erschien 2014, das Original 2013',
+    ('Missing (Todd Terry Remix)', 1995): 'der Remix erschien 1995, das Original 1994',
+    ("Hips Don't Lie", 2006): 'Single erschien Anfang 2006',
+}
 
 treffer, jahrabw, gesamt = 0, [], 0
 for s in stile:
     for liste in ('wegbereiter', 'typische_hits'):
         for h in s[liste]:
             gesamt += 1
-            k = finde(h['lied'], h['interpret'])
+            k = finde(h['lied'], h['interpret'], h['jahr'])
             if k:
                 treffer += 1
                 h['chart_id'] = k['id']
                 h['chart_jahr'] = k['jahr']
                 h['chart_land'] = k['land']
                 h['chart_datei'] = k['datei']
-                if k['erst'] and abs(k['erst'] - h['jahr']) >= 1:
-                    jahrabw.append('%s/%s: %s – %s: hier %s, Chart-Datei Erstveröffentlichung %s (Chart-Jahr %s)' % (s['id'], liste, h['interpret'], h['lied'], h['jahr'], k['erst'], k['jahr']))
+                if k['erst'] and k['erst'] != h['jahr']:
+                    if (h['lied'], h['jahr']) in EIGENES_JAHR:
+                        jahrabw.append('BEHALTEN %s: %s – %s %s (Chart-Datei %s): %s' % (s['id'], h['interpret'], h['lied'], h['jahr'], k['erst'], EIGENES_JAHR[(h['lied'], h['jahr'])]))
+                    else:
+                        jahrabw.append('ANGEPASST %s: %s – %s %s -> %s' % (s['id'], h['interpret'], h['lied'], h['jahr'], k['erst']))
+                        h['jahr'] = k['erst']
 
 # --- Ausgabe ---
 kanten = sum(len(s['wurzeln']) for s in stile)

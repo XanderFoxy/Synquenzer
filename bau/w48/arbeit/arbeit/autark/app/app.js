@@ -6,7 +6,7 @@ import * as speicher from './speicher.js';
 export const VERSION = '1.0.0';
 
 // ---------- Zustand ----------
-export const Z = { ids: [], gem: {}, box: null, tab: 'setup', w: {}, stunden: 3, handy: false, einkauf: '', ruhig: false, haupt: null, bf: {} };
+export const Z = { ids: [], gem: {}, box: null, tab: 'setup', w: {}, aus: {}, stunden: 3, handy: false, einkauf: '', eigen: {}, ruhig: false, haupt: null, bf: {} };
 const $ = (s, el = document) => el.querySelector(s);
 export const esc = (t) => String(t ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 export { IC, L };

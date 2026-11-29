@@ -151,7 +151,7 @@ S('latin_pop', 'Latin-Pop', 1985, 'Miami (USA), Spanien und Lateinamerika', ['da
   'Lateinamerikanische Rhythmen wie Salsa, Cumbia oder Samba verbinden sich mit moderner Pop-Produktion – gesungen auf Spanisch, Portugiesisch oder Englisch. In Wellen erobern Sommerhits und Tanzmoden wie Lambada oder Macarena die Welt.',
   ['Perkussion (Congas, Timbales)', 'Bläsersatz und Akustikgitarre', 'Tanz-Choreografien zum Mitmachen'],
   [('Gloria Estefan & Miami Sound Machine', 'Conga', 1985), ('Kaoma', 'Lambada', 1989)],
-  [('Macarena (Bayside Boys Remix)', 'Los del Río', 1996), ('La copa de la vida', 'Ricky Martin', 1998), ("Livin' la Vida Loca", 'Ricky Martin', 1999),
+  [('Macarena (Bayside Boys Remix)', 'Los del Río', 1995), ('La copa de la vida', 'Ricky Martin', 1998), ("Livin' la Vida Loca", 'Ricky Martin', 1999),
    ('Mambo No. 5', 'Lou Bega', 1999), ('Smooth', 'Santana feat. Rob Thomas', 1999), ('Whenever, Wherever', 'Shakira', 2001),
    ('The Ketchup Song (Aserejé)', 'Las Ketchup', 2002), ('La camisa negra', 'Juanes', 2005), ("Hips Don't Lie", 'Shakira feat. Wyclef Jean', 2006),
    ('Waka Waka (This Time for Africa)', 'Shakira feat. Freshlyground', 2010), ('Ai Se Eu Te Pego!', 'Michel Teló', 2011)],

@@ -24,9 +24,9 @@
  },
  "zahlen": {
   "stile": 101,
-  "kanten": 286,
+  "kanten": 285,
   "lieder": 870,
-  "davon_in_chart_dateien": 502,
+  "davon_in_chart_dateien": 505,
   "aeltester_stil": 1895,
   "juengster_stil": 2013
  },
@@ -264,7 +264,7 @@
     {
      "lied": "Junge, komm bald wieder",
      "interpret": "Freddy Quinn",
-     "jahr": 1963,
+     "jahr": 1962,
      "chart_id": "h1963-020",
      "chart_jahr": 1963,
      "chart_land": "DE",
@@ -273,7 +273,7 @@
     {
      "lied": "Ganz in Weiß",
      "interpret": "Roy Black",
-     "jahr": 1966,
+     "jahr": 1965,
      "chart_id": "h1966-044",
      "chart_jahr": 1966,
      "chart_land": "DE",
@@ -282,7 +282,7 @@
     {
      "lied": "Mama",
      "interpret": "Heintje",
-     "jahr": 1968,
+     "jahr": 1967,
      "chart_id": "h1968-238",
      "chart_jahr": 1968,
      "chart_land": "DE",
@@ -300,7 +300,7 @@
     {
      "lied": "Griechischer Wein",
      "interpret": "Udo Jürgens",
-     "jahr": 1975,
+     "jahr": 1974,
      "chart_id": "h1975-144",
      "chart_jahr": 1975,
      "chart_land": "DE",
@@ -492,8 +492,7 @@
     "ort": "New York und Hollywood, USA"
    },
    "wurzeln": [
-    "jazz",
-    "swing"
+    "jazz"
    ],
    "was_neu_war": "Statt in den Saal zu schmettern, singen die Sänger leise und nah am Mikrofon – wie im persönlichen Gespräch. Der Sänger wird wichtiger als das Orchester.",
    "technik": [
@@ -576,7 +575,8 @@
      "titel": "Wikipedia (en): Traditional pop",
      "url": "https://en.wikipedia.org/wiki/Traditional_pop"
     }
-   ]
+   ],
+   "hinweis": "Viele Crooner begannen als Sänger in Swing-Orchestern; der Stil entstand aber zeitgleich mit dem Swing."
   },
   {
    "id": "gospel",
@@ -693,7 +693,6 @@
     }
    ],
    "weiterentwicklung": [
-    "crooner",
     "rhythm_and_blues",
     "easy_listening"
    ],
@@ -746,7 +745,7 @@
     {
      "lied": "Michael",
      "interpret": "The Highwaymen",
-     "jahr": 1961,
+     "jahr": 1960,
      "chart_id": "h1961-305",
      "chart_jahr": 1961,
      "chart_land": "US",
@@ -975,7 +974,7 @@
     {
      "lied": "Theme from A Summer Place",
      "interpret": "Percy Faith",
-     "jahr": 1960,
+     "jahr": 1959,
      "chart_id": "h1960-294",
      "chart_jahr": 1960,
      "chart_land": "US",
@@ -1002,7 +1001,7 @@
     {
      "lied": "Il Silenzio",
      "interpret": "Nini Rosso",
-     "jahr": 1965,
+     "jahr": 1964,
      "chart_id": "h1965-039",
      "chart_jahr": 1965,
      "chart_land": "DE",
@@ -1175,10 +1174,10 @@
      "lied": "The Twist",
      "interpret": "Chubby Checker",
      "jahr": 1960,
-     "chart_id": "charts-1980er.json#100",
-     "chart_jahr": 1988,
-     "chart_land": "DE",
-     "chart_datei": "charts-1980er.json"
+     "chart_id": "h1960-302",
+     "chart_jahr": 1960,
+     "chart_land": "US",
+     "chart_datei": "charts-1960er-1970er.json"
     },
     {
      "lied": "Moonlight",
@@ -1478,8 +1477,8 @@
     "philly_soul",
     "reggae",
     "afrobeat",
-    "hip_hop",
     "disco",
+    "hip_hop",
     "deep_house",
     "r_n_b",
     "trip_hop",
@@ -2028,7 +2027,7 @@
     {
      "lied": "House of the Rising Sun",
      "interpret": "Frijid Pink",
-     "jahr": 1970,
+     "jahr": 1969,
      "chart_id": "h1970-093",
      "chart_jahr": 1970,
      "chart_land": "DE",
@@ -2345,8 +2344,8 @@
    ],
    "weiterentwicklung": [
     "afrobeat",
-    "hip_hop",
     "disco",
+    "hip_hop",
     "post_punk",
     "dance_pop",
     "electro",
@@ -2623,7 +2622,7 @@
     {
      "lied": "Dizzy",
      "interpret": "Tommy Roe",
-     "jahr": 1969,
+     "jahr": 1968,
      "chart_id": "h1969-377",
      "chart_jahr": 1969,
      "chart_land": "US",
@@ -2641,7 +2640,7 @@
     {
      "lied": "Chirpy Chirpy Cheep Cheep",
      "interpret": "Middle of the Road",
-     "jahr": 1971,
+     "jahr": 1970,
      "chart_id": "h1971-252",
      "chart_jahr": 1971,
      "chart_land": "DE",
@@ -2712,7 +2711,11 @@
     {
      "lied": "Another Brick in the Wall, Part 2",
      "interpret": "Pink Floyd",
-     "jahr": 1979
+     "jahr": 1979,
+     "chart_id": "charts-1980er.json#3",
+     "chart_jahr": 1980,
+     "chart_land": "DE",
+     "chart_datei": "charts-1980er.json"
     },
     {
      "lied": "Life Is for Living",
@@ -2910,7 +2913,7 @@
     {
      "lied": "Sweet Child o' Mine",
      "interpret": "Guns N' Roses",
-     "jahr": 1988,
+     "jahr": 1987,
      "chart_id": "charts-1980er.json#257",
      "chart_jahr": 1988,
      "chart_land": "US",
@@ -2919,7 +2922,7 @@
     {
      "lied": "Wind of Change",
      "interpret": "Scorpions",
-     "jahr": 1991,
+     "jahr": 1990,
      "chart_id": "h1991-011",
      "chart_jahr": 1991,
      "chart_land": "DE",
@@ -3140,7 +3143,11 @@
     {
      "interpret": "Desmond Dekker & the Aces",
      "lied": "Israelites",
-     "jahr": 1968
+     "jahr": 1968,
+     "chart_id": "h1969-083",
+     "chart_jahr": 1969,
+     "chart_land": "DE",
+     "chart_datei": "charts-1960er-1970er.json"
     },
     {
      "interpret": "Jimmy Cliff",
@@ -3176,7 +3183,7 @@
     {
      "lied": "Sunshine Reggae",
      "interpret": "Laid Back",
-     "jahr": 1983,
+     "jahr": 1982,
      "chart_id": "charts-1980er.json#40",
      "chart_jahr": 1983,
      "chart_land": "DE",
@@ -3194,7 +3201,7 @@
     {
      "lied": "Kingston Town",
      "interpret": "UB40",
-     "jahr": 1990,
+     "jahr": 1989,
      "chart_id": "h1990-097",
      "chart_jahr": 1990,
      "chart_land": "DE",
@@ -3342,7 +3349,7 @@
     {
      "lied": "You're Beautiful",
      "interpret": "James Blunt",
-     "jahr": 2005,
+     "jahr": 2004,
      "chart_id": "n2006-300",
      "chart_jahr": 2006,
      "chart_land": "US",
@@ -3870,7 +3877,7 @@
     {
      "lied": "Fox on the Run",
      "interpret": "The Sweet",
-     "jahr": 1975,
+     "jahr": 1974,
      "chart_id": "h1975-146",
      "chart_jahr": 1975,
      "chart_land": "DE",
@@ -3891,6 +3898,205 @@
     {
      "titel": "Wikipedia (en): Glam rock",
      "url": "https://en.wikipedia.org/wiki/Glam_rock"
+    }
+   ]
+  },
+  {
+   "id": "disco",
+   "name": "Disco",
+   "entstanden": {
+    "jahr_von": 1972,
+    "ort": "New York (Clubs) und Philadelphia, USA"
+   },
+   "wurzeln": [
+    "philly_soul",
+    "funk",
+    "soul"
+   ],
+   "was_neu_war": "Musik nur für die Tanzfläche: ein durchgehender Vierviertel-Puls auf der Bassdrum, zischende Hi-Hat, Streicher und lange Fassungen, die DJs nahtlos ineinander mischen. Zuerst gefeiert in Clubs schwarzer, lateinamerikanischer und schwuler New Yorker.",
+   "technik": [
+    "Maxi-Single (30 cm) mit verlängerter Tanzfassung",
+    "zwei Plattenspieler mit Tempo-Regler für nahtlose Übergänge",
+    "Bassdrum auf jedem Viertel",
+    "Lichtanlage und Spiegelkugel in der Diskothek"
+   ],
+   "wegbereiter": [
+    {
+     "interpret": "George McCrae",
+     "lied": "Rock Your Baby",
+     "jahr": 1974,
+     "chart_id": "h1974-140",
+     "chart_jahr": 1974,
+     "chart_land": "DE",
+     "chart_datei": "charts-1960er-1970er.json"
+    },
+    {
+     "interpret": "Gloria Gaynor",
+     "lied": "Never Can Say Goodbye",
+     "jahr": 1974
+    },
+    {
+     "interpret": "Van McCoy",
+     "lied": "The Hustle",
+     "jahr": 1975
+    },
+    {
+     "interpret": "Donna Summer",
+     "lied": "Love to Love You Baby",
+     "jahr": 1975,
+     "chart_id": "h1976-477",
+     "chart_jahr": 1976,
+     "chart_land": "US",
+     "chart_datei": "charts-1960er-1970er.json"
+    }
+   ],
+   "typische_hits": [
+    {
+     "lied": "Lady Marmalade",
+     "interpret": "Labelle",
+     "jahr": 1974,
+     "chart_id": "h1975-480",
+     "chart_jahr": 1975,
+     "chart_land": "DE",
+     "chart_datei": "charts-1960er-1970er.json"
+    },
+    {
+     "lied": "Shame, Shame, Shame",
+     "interpret": "Shirley & Company",
+     "jahr": 1974,
+     "chart_id": "h1975-147",
+     "chart_jahr": 1975,
+     "chart_land": "DE",
+     "chart_datei": "charts-1960er-1970er.json"
+    },
+    {
+     "lied": "That's the Way (I Like It)",
+     "interpret": "KC and the Sunshine Band",
+     "jahr": 1975,
+     "chart_id": "h1975-479",
+     "chart_jahr": 1975,
+     "chart_land": "DE",
+     "chart_datei": "charts-1960er-1970er.json"
+    },
+    {
+     "lied": "A Fifth of Beethoven",
+     "interpret": "Walter Murphy & The Big Apple Band",
+     "jahr": 1976,
+     "chart_id": "h1976-448",
+     "chart_jahr": 1976,
+     "chart_land": "US",
+     "chart_datei": "charts-1960er-1970er.json"
+    },
+    {
+     "lied": "Disco Inferno",
+     "interpret": "The Trammps",
+     "jahr": 1976,
+     "chart_id": "h1977-482",
+     "chart_jahr": 1977,
+     "chart_land": "US",
+     "chart_datei": "charts-1960er-1970er.json"
+    },
+    {
+     "lied": "Don't Leave Me This Way",
+     "interpret": "Thelma Houston",
+     "jahr": 1976,
+     "chart_id": "h1977-455",
+     "chart_jahr": 1977,
+     "chart_land": "US",
+     "chart_datei": "charts-1960er-1970er.json"
+    },
+    {
+     "lied": "Stayin’ Alive",
+     "interpret": "Bee Gees",
+     "jahr": 1977,
+     "chart_id": "h1978-284",
+     "chart_jahr": 1978,
+     "chart_land": "DE",
+     "chart_datei": "charts-1960er-1970er.json"
+    },
+    {
+     "lied": "Night Fever",
+     "interpret": "Bee Gees",
+     "jahr": 1977,
+     "chart_id": "h1978-286",
+     "chart_jahr": 1978,
+     "chart_land": "DE",
+     "chart_datei": "charts-1960er-1970er.json"
+    },
+    {
+     "lied": "Y.M.C.A.",
+     "interpret": "Village People",
+     "jahr": 1978,
+     "chart_id": "h1978-185",
+     "chart_jahr": 1978,
+     "chart_land": "DE",
+     "chart_datei": "charts-1960er-1970er.json"
+    },
+    {
+     "lied": "Le Freak",
+     "interpret": "Chic",
+     "jahr": 1978,
+     "chart_id": "h1979-469",
+     "chart_jahr": 1979,
+     "chart_land": "US",
+     "chart_datei": "charts-1960er-1970er.json"
+    },
+    {
+     "lied": "I Will Survive",
+     "interpret": "Gloria Gaynor",
+     "jahr": 1978,
+     "chart_id": "h1979-472",
+     "chart_jahr": 1979,
+     "chart_land": "US",
+     "chart_datei": "charts-1960er-1970er.json"
+    },
+    {
+     "lied": "Ring My Bell",
+     "interpret": "Anita Ward",
+     "jahr": 1979,
+     "chart_id": "h1979-474",
+     "chart_jahr": 1979,
+     "chart_land": "US",
+     "chart_datei": "charts-1960er-1970er.json"
+    },
+    {
+     "lied": "Born to Be Alive",
+     "interpret": "Patrick Hernandez",
+     "jahr": 1978,
+     "chart_id": "h1979-189",
+     "chart_jahr": 1979,
+     "chart_land": "DE",
+     "chart_datei": "charts-1960er-1970er.json"
+    },
+    {
+     "lied": "Funkytown",
+     "interpret": "Lipps, Inc.",
+     "jahr": 1979,
+     "chart_id": "charts-1980er.json#7",
+     "chart_jahr": 1980,
+     "chart_land": "DE",
+     "chart_datei": "charts-1980er.json"
+    }
+   ],
+   "weiterentwicklung": [
+    "hip_hop",
+    "eurodisco",
+    "new_wave",
+    "italo_disco",
+    "synthpop",
+    "hi_nrg",
+    "dance_pop",
+    "house",
+    "french_house"
+   ],
+   "quellen": [
+    {
+     "titel": "Wikipedia (de): Disco (Musik)",
+     "url": "https://de.wikipedia.org/wiki/Disco_(Musik)"
+    },
+    {
+     "titel": "Wikipedia (en): Disco",
+     "url": "https://en.wikipedia.org/wiki/Disco"
     }
    ]
   },
@@ -3971,7 +4177,7 @@
     {
      "lied": "Let's Talk About Sex",
      "interpret": "Salt-N-Pepa",
-     "jahr": 1991,
+     "jahr": 1990,
      "chart_id": "h1992-014",
      "chart_jahr": 1992,
      "chart_land": "DE",
@@ -4106,205 +4312,6 @@
     }
    ],
    "hinweis": "DJ Kool Herc brachte die Sound-System-Tradition aus Jamaika in die Bronx."
-  },
-  {
-   "id": "disco",
-   "name": "Disco",
-   "entstanden": {
-    "jahr_von": 1974,
-    "ort": "New York und Philadelphia, USA"
-   },
-   "wurzeln": [
-    "philly_soul",
-    "funk",
-    "soul"
-   ],
-   "was_neu_war": "Musik nur für die Tanzfläche: ein durchgehender Vierviertel-Puls auf der Bassdrum, zischende Hi-Hat, Streicher und lange Fassungen, die DJs nahtlos ineinander mischen. Zuerst gefeiert in Clubs schwarzer, lateinamerikanischer und schwuler New Yorker.",
-   "technik": [
-    "Maxi-Single (30 cm) mit verlängerter Tanzfassung",
-    "zwei Plattenspieler mit Tempo-Regler für nahtlose Übergänge",
-    "Bassdrum auf jedem Viertel",
-    "Lichtanlage und Spiegelkugel in der Diskothek"
-   ],
-   "wegbereiter": [
-    {
-     "interpret": "George McCrae",
-     "lied": "Rock Your Baby",
-     "jahr": 1974,
-     "chart_id": "h1974-140",
-     "chart_jahr": 1974,
-     "chart_land": "DE",
-     "chart_datei": "charts-1960er-1970er.json"
-    },
-    {
-     "interpret": "Gloria Gaynor",
-     "lied": "Never Can Say Goodbye",
-     "jahr": 1974
-    },
-    {
-     "interpret": "Van McCoy",
-     "lied": "The Hustle",
-     "jahr": 1975
-    },
-    {
-     "interpret": "Donna Summer",
-     "lied": "Love to Love You Baby",
-     "jahr": 1975,
-     "chart_id": "h1976-477",
-     "chart_jahr": 1976,
-     "chart_land": "US",
-     "chart_datei": "charts-1960er-1970er.json"
-    }
-   ],
-   "typische_hits": [
-    {
-     "lied": "Lady Marmalade",
-     "interpret": "Labelle",
-     "jahr": 1974,
-     "chart_id": "h1975-480",
-     "chart_jahr": 1975,
-     "chart_land": "DE",
-     "chart_datei": "charts-1960er-1970er.json"
-    },
-    {
-     "lied": "Shame, Shame, Shame",
-     "interpret": "Shirley & Company",
-     "jahr": 1974,
-     "chart_id": "h1975-147",
-     "chart_jahr": 1975,
-     "chart_land": "DE",
-     "chart_datei": "charts-1960er-1970er.json"
-    },
-    {
-     "lied": "That's the Way (I Like It)",
-     "interpret": "KC and the Sunshine Band",
-     "jahr": 1975,
-     "chart_id": "h1975-479",
-     "chart_jahr": 1975,
-     "chart_land": "DE",
-     "chart_datei": "charts-1960er-1970er.json"
-    },
-    {
-     "lied": "A Fifth of Beethoven",
-     "interpret": "Walter Murphy & The Big Apple Band",
-     "jahr": 1976,
-     "chart_id": "h1976-448",
-     "chart_jahr": 1976,
-     "chart_land": "US",
-     "chart_datei": "charts-1960er-1970er.json"
-    },
-    {
-     "lied": "Disco Inferno",
-     "interpret": "The Trammps",
-     "jahr": 1976,
-     "chart_id": "h1977-482",
-     "chart_jahr": 1977,
-     "chart_land": "US",
-     "chart_datei": "charts-1960er-1970er.json"
-    },
-    {
-     "lied": "Don't Leave Me This Way",
-     "interpret": "Thelma Houston",
-     "jahr": 1976,
-     "chart_id": "h1977-455",
-     "chart_jahr": 1977,
-     "chart_land": "US",
-     "chart_datei": "charts-1960er-1970er.json"
-    },
-    {
-     "lied": "Stayin’ Alive",
-     "interpret": "Bee Gees",
-     "jahr": 1977,
-     "chart_id": "h1978-284",
-     "chart_jahr": 1978,
-     "chart_land": "DE",
-     "chart_datei": "charts-1960er-1970er.json"
-    },
-    {
-     "lied": "Night Fever",
-     "interpret": "Bee Gees",
-     "jahr": 1978,
-     "chart_id": "h1978-286",
-     "chart_jahr": 1978,
-     "chart_land": "DE",
-     "chart_datei": "charts-1960er-1970er.json"
-    },
-    {
-     "lied": "Y.M.C.A.",
-     "interpret": "Village People",
-     "jahr": 1978,
-     "chart_id": "h1978-185",
-     "chart_jahr": 1978,
-     "chart_land": "DE",
-     "chart_datei": "charts-1960er-1970er.json"
-    },
-    {
-     "lied": "Le Freak",
-     "interpret": "Chic",
-     "jahr": 1978,
-     "chart_id": "h1979-469",
-     "chart_jahr": 1979,
-     "chart_land": "US",
-     "chart_datei": "charts-1960er-1970er.json"
-    },
-    {
-     "lied": "I Will Survive",
-     "interpret": "Gloria Gaynor",
-     "jahr": 1978,
-     "chart_id": "h1979-472",
-     "chart_jahr": 1979,
-     "chart_land": "US",
-     "chart_datei": "charts-1960er-1970er.json"
-    },
-    {
-     "lied": "Ring My Bell",
-     "interpret": "Anita Ward",
-     "jahr": 1979,
-     "chart_id": "h1979-474",
-     "chart_jahr": 1979,
-     "chart_land": "US",
-     "chart_datei": "charts-1960er-1970er.json"
-    },
-    {
-     "lied": "Born to Be Alive",
-     "interpret": "Patrick Hernandez",
-     "jahr": 1979,
-     "chart_id": "h1979-189",
-     "chart_jahr": 1979,
-     "chart_land": "DE",
-     "chart_datei": "charts-1960er-1970er.json"
-    },
-    {
-     "lied": "Funkytown",
-     "interpret": "Lipps, Inc.",
-     "jahr": 1979,
-     "chart_id": "charts-1980er.json#7",
-     "chart_jahr": 1980,
-     "chart_land": "DE",
-     "chart_datei": "charts-1980er.json"
-    }
-   ],
-   "weiterentwicklung": [
-    "hip_hop",
-    "eurodisco",
-    "new_wave",
-    "italo_disco",
-    "synthpop",
-    "hi_nrg",
-    "dance_pop",
-    "house",
-    "french_house"
-   ],
-   "quellen": [
-    {
-     "titel": "Wikipedia (de): Disco (Musik)",
-     "url": "https://de.wikipedia.org/wiki/Disco_(Musik)"
-    },
-    {
-     "titel": "Wikipedia (en): Disco",
-     "url": "https://en.wikipedia.org/wiki/Disco"
-    }
-   ]
   },
   {
    "id": "ambient",
@@ -4783,7 +4790,7 @@
     {
      "lied": "Heart of Glass",
      "interpret": "Blondie",
-     "jahr": 1979,
+     "jahr": 1978,
      "chart_id": "h1979-187",
      "chart_jahr": 1979,
      "chart_land": "DE",
@@ -4792,7 +4799,11 @@
     {
      "lied": "Pop Muzik",
      "interpret": "M",
-     "jahr": 1979
+     "jahr": 1979,
+     "chart_id": "h1979-190",
+     "chart_jahr": 1979,
+     "chart_land": "DE",
+     "chart_datei": "charts-1960er-1970er.json"
     },
     {
      "lied": "My Sharona",
@@ -5109,7 +5120,7 @@
     {
      "lied": "Angel",
      "interpret": "Shaggy feat. Rayvon",
-     "jahr": 2001,
+     "jahr": 2000,
      "chart_id": "h2001-025",
      "chart_jahr": 2001,
      "chart_land": "DE",
@@ -5118,7 +5129,7 @@
     {
      "lied": "Get Busy",
      "interpret": "Sean Paul",
-     "jahr": 2003,
+     "jahr": 2002,
      "chart_id": "n2003-284",
      "chart_jahr": 2003,
      "chart_land": "US",
@@ -5127,7 +5138,7 @@
     {
      "lied": "Temperature",
      "interpret": "Sean Paul",
-     "jahr": 2006,
+     "jahr": 2005,
      "chart_id": "n2006-298",
      "chart_jahr": 2006,
      "chart_land": "US",
@@ -5197,11 +5208,7 @@
     {
      "interpret": "The Sisters of Mercy",
      "lied": "Temple of Love",
-     "jahr": 1983,
-     "chart_id": "h1992-135",
-     "chart_jahr": 1992,
-     "chart_land": "DE",
-     "chart_datei": "charts-1990er.json"
+     "jahr": 1983
     }
    ],
    "typische_hits": [
@@ -5305,7 +5312,7 @@
     {
      "lied": "Guardian Angel",
      "interpret": "Masquerade",
-     "jahr": 1984,
+     "jahr": 1983,
      "chart_id": "charts-1980er.json#161",
      "chart_jahr": 1984,
      "chart_land": "DE",
@@ -5378,7 +5385,7 @@
     {
      "lied": "Goldener Reiter",
      "interpret": "Joachim Witt",
-     "jahr": 1981,
+     "jahr": 1980,
      "chart_id": "charts-1980er.json#140",
      "chart_jahr": 1982,
      "chart_land": "DE",
@@ -5396,7 +5403,7 @@
     {
      "lied": "Eisbär",
      "interpret": "Grauzone",
-     "jahr": 1982,
+     "jahr": 1981,
      "chart_id": "charts-1980er.json#146",
      "chart_jahr": 1982,
      "chart_land": "DE",
@@ -5405,7 +5412,7 @@
     {
      "lied": "Der Kommissar",
      "interpret": "Falco",
-     "jahr": 1982,
+     "jahr": 1981,
      "chart_id": "charts-1980er.json#25",
      "chart_jahr": 1982,
      "chart_land": "DE",
@@ -5459,7 +5466,7 @@
     {
      "lied": "Major Tom (völlig losgelöst)",
      "interpret": "Peter Schilling",
-     "jahr": 1983,
+     "jahr": 1982,
      "chart_id": "charts-1980er.json#33",
      "chart_jahr": 1983,
      "chart_land": "DE",
@@ -5468,7 +5475,7 @@
     {
      "lied": "Bruttosozialprodukt",
      "interpret": "Geier Sturzflug",
-     "jahr": 1983,
+     "jahr": 1982,
      "chart_id": "charts-1980er.json#36",
      "chart_jahr": 1983,
      "chart_land": "DE",
@@ -5566,7 +5573,7 @@
     {
      "lied": "Maid of Orleans",
      "interpret": "OMD (Orchestral Manoeuvres in the Dark)",
-     "jahr": 1982,
+     "jahr": 1981,
      "chart_id": "charts-1980er.json#28",
      "chart_jahr": 1982,
      "chart_land": "DE",
@@ -5643,7 +5650,7 @@
     {
      "lied": "Axel F",
      "interpret": "Harold Faltermeyer",
-     "jahr": 1985,
+     "jahr": 1984,
      "chart_id": "charts-1980er.json#171",
      "chart_jahr": 1985,
      "chart_land": "DE",
@@ -5652,7 +5659,7 @@
     {
      "lied": "Take on Me",
      "interpret": "a-ha",
-     "jahr": 1985,
+     "jahr": 1984,
      "chart_id": "charts-1980er.json#67",
      "chart_jahr": 1985,
      "chart_land": "DE",
@@ -5661,7 +5668,7 @@
     {
      "lied": "West End Girls",
      "interpret": "Pet Shop Boys",
-     "jahr": 1985,
+     "jahr": 1984,
      "chart_id": "charts-1980er.json#181",
      "chart_jahr": 1986,
      "chart_land": "DE",
@@ -5770,7 +5777,7 @@
     {
      "lied": "Eisbär",
      "interpret": "Grauzone",
-     "jahr": 1982,
+     "jahr": 1981,
      "chart_id": "charts-1980er.json#146",
      "chart_jahr": 1982,
      "chart_land": "DE",
@@ -5967,7 +5974,7 @@
     {
      "lied": "What's Up?",
      "interpret": "4 Non Blondes",
-     "jahr": 1993,
+     "jahr": 1992,
      "chart_id": "h1993-026",
      "chart_jahr": 1993,
      "chart_land": "DE",
@@ -5976,7 +5983,7 @@
     {
      "lied": "Runaway Train",
      "interpret": "Soul Asylum",
-     "jahr": 1993,
+     "jahr": 1992,
      "chart_id": "h1993-145",
      "chart_jahr": 1993,
      "chart_land": "DE",
@@ -6158,7 +6165,7 @@
     {
      "interpret": "Michael Jackson",
      "lied": "Billie Jean",
-     "jahr": 1983,
+     "jahr": 1982,
      "chart_id": "charts-1980er.json#152",
      "chart_jahr": 1983,
      "chart_land": "DE",
@@ -6377,7 +6384,7 @@
     {
      "lied": "Die längste Single der Welt",
      "interpret": "Wolfgang Petry",
-     "jahr": 1997,
+     "jahr": 1996,
      "chart_id": "h1997-174",
      "chart_jahr": 1997,
      "chart_land": "DE",
@@ -6520,7 +6527,7 @@
     {
      "lied": "King of My Castle",
      "interpret": "Wamdue Project",
-     "jahr": 1999,
+     "jahr": 1997,
      "chart_id": "h1999-195",
      "chart_jahr": 1999,
      "chart_land": "DE",
@@ -6604,7 +6611,7 @@
     {
      "lied": "Macarena (Bayside Boys Remix)",
      "interpret": "Los del Río",
-     "jahr": 1996,
+     "jahr": 1995,
      "chart_id": "h1996-058",
      "chart_jahr": 1996,
      "chart_land": "DE",
@@ -6613,7 +6620,11 @@
     {
      "lied": "La copa de la vida",
      "interpret": "Ricky Martin",
-     "jahr": 1998
+     "jahr": 1998,
+     "chart_id": "h1998-078",
+     "chart_jahr": 1998,
+     "chart_land": "DE",
+     "chart_datei": "charts-1990er.json"
     },
     {
      "lied": "Livin' la Vida Loca",
@@ -6663,7 +6674,7 @@
     {
      "lied": "La camisa negra",
      "interpret": "Juanes",
-     "jahr": 2005,
+     "jahr": 2004,
      "chart_id": "h2005-096",
      "chart_jahr": 2005,
      "chart_land": "DE",
@@ -6825,7 +6836,7 @@
     {
      "lied": "Vois sur ton chemin (Techno Mix)",
      "interpret": "Bennett",
-     "jahr": 2024,
+     "jahr": 2023,
      "chart_id": "h2024-467",
      "chart_jahr": 2024,
      "chart_land": "DE",
@@ -7091,7 +7102,7 @@
     {
      "lied": "Waterfalls",
      "interpret": "TLC",
-     "jahr": 1995,
+     "jahr": 1994,
      "chart_id": "h1995-x220",
      "chart_jahr": 1995,
      "chart_land": "US",
@@ -7136,7 +7147,7 @@
     {
      "lied": "Say My Name",
      "interpret": "Destiny's Child",
-     "jahr": 2000,
+     "jahr": 1999,
      "chart_id": "n2000-271",
      "chart_jahr": 2000,
      "chart_land": "US",
@@ -7645,7 +7656,7 @@
     {
      "lied": "Somebody Dance with Me",
      "interpret": "DJ BoBo",
-     "jahr": 1993,
+     "jahr": 1992,
      "chart_id": "h1993-143",
      "chart_jahr": 1993,
      "chart_land": "DE",
@@ -7654,7 +7665,7 @@
     {
      "lied": "The Rhythm of the Night",
      "interpret": "Corona",
-     "jahr": 1994,
+     "jahr": 1993,
      "chart_id": "h1994-e250",
      "chart_jahr": 1994,
      "chart_land": "DE",
@@ -7663,7 +7674,7 @@
     {
      "lied": "Saturday Night",
      "interpret": "Whigfield",
-     "jahr": 1994,
+     "jahr": 1992,
      "chart_id": "h1994-038",
      "chart_jahr": 1994,
      "chart_land": "DE",
@@ -7672,7 +7683,7 @@
     {
      "lied": "Another Night",
      "interpret": "Real McCoy",
-     "jahr": 1994,
+     "jahr": 1993,
      "chart_id": "h1994-e251",
      "chart_jahr": 1994,
      "chart_land": "DE",
@@ -7726,7 +7737,7 @@
     {
      "lied": "Mr. Saxobeat",
      "interpret": "Alexandra Stan",
-     "jahr": 2011,
+     "jahr": 2010,
      "chart_id": "h2011-204",
      "chart_jahr": 2011,
      "chart_land": "DE",
@@ -8425,7 +8436,7 @@
     {
      "lied": "Don't Look Back in Anger",
      "interpret": "Oasis",
-     "jahr": 1996,
+     "jahr": 1995,
      "chart_id": "h1996-x228",
      "chart_jahr": 1996,
      "chart_land": "UK",
@@ -8452,7 +8463,7 @@
     {
      "lied": "Brimful of Asha",
      "interpret": "Cornershop",
-     "jahr": 1998,
+     "jahr": 1997,
      "chart_id": "h1998-x238",
      "chart_jahr": 1998,
      "chart_land": "UK",
@@ -8773,7 +8784,7 @@
     {
      "lied": "Praise You",
      "interpret": "Fatboy Slim",
-     "jahr": 1999,
+     "jahr": 1998,
      "chart_id": "h1999-x241",
      "chart_jahr": 1999,
      "chart_land": "UK",
