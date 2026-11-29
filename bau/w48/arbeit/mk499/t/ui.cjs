@@ -13,7 +13,7 @@ await p.evaluate(()=>ensureAudio());for(let k=0;k<20;k++){await sleep(200);if(aw
 await p.evaluate(()=>{window.__msg=[];const E=AU.synth[R.selT];if(E&&E.node){const o=E.node.port.postMessage.bind(E.node.port);E.node.port.postMessage=(m,...a)=>{if(m&&m.mkSolo!=null)__msg.push(m.mkSolo);return o(m,...a);};}});
 const info=()=>p.evaluate(()=>MKUI.panelInfo());
 const vis=async id=>{const I=await info(),e=I.elements.find(x=>x.id===id),r=I.rahmen;if(!e||!e.px)return null;const cx=e.px.x+e.px.w/2,cy=e.px.y+e.px.h/2;return cx>r.x+2&&cx<r.x+r.w-2&&cy>r.y+2&&cy<r.y+r.h-2?{x:cx,y:cy,w:e.px.w,h:e.px.h}:null;};
-const find=async id=>{let c=await vis(id);if(!c){await p.evaluate(()=>{try{MKUI.toOverview();}catch(e){}});await sleep(500);c=await vis(id);}for(let t=0;t<2&&!c;t++){const I=await info(),r=I.rahmen,d=t?1:-1;await T.down(r.x+r.w*.5,r.y+r.h*.5);for(let k=1;k<=8;k++){await T.move(r.x+r.w*.5+d*k*30,r.y+r.h*.5);await sleep(16);}await T.up();await sleep(500);c=await vis(id);}if(!c)throw new Error('nicht sichtbar: '+id);return c;};
+const find=async id=>{let c=await vis(id);if(!c){await p.evaluate(()=>{try{MKUI.toOverview();}catch(e){}});await sleep(500);c=await vis(id);}for(let t=0;t<4&&!c;t++){const I=await info(),r=I.rahmen,d=t%2?1:-1,y=r.y+r.h*[.985,.985,.015,.015][t],x0=r.x+r.w*(d<0?.8:.2);await T.down(x0,y);for(let k=1;k<=8;k++){await T.move(x0+d*k*30,y);await sleep(16);}await T.up();await sleep(500);c=await vis(id);}if(!c)throw new Error('nicht sichtbar: '+id);return c;};
 const tapId=async id=>{const c=await find(id);await T.tap(c.x,c.y);await sleep(180);return c;};
 const G=q=>p.evaluate(([i,q])=>SQMK.mkPathGet(sndOf(i).p.mk,q),[ti,q]);
 const set=(q,v)=>p.evaluate(([i,q,v])=>{SYNQUENZER.mkSet(i,q,v);MKUI.renderSoon();},[ti,q,v]);

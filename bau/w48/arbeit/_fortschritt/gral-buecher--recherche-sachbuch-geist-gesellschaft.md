@@ -9,3 +9,5 @@ Nächster Schritt: Recherche per WebSearch
 Nächster Schritt: bgg_teil1.py schreiben
 - [x] bgg_hilfe.py + bgg_teil1.py (5 Kat.: philosophie-einstieg, philosophie-grundwerke, psychologie, wirtschaft-einstieg, wirtschaft-klassiker) fertig + importierbar
 Nächster Schritt: bgg_teil2.py (geschichte-welt, geschichte-deutschland, antike-rom, politik-staat, soziologie, religionen)
+- [x] bgg_teil2.py (6 Kat.: geschichte-welt, geschichte-deutschland, geschichte-antike-rom, politik-staat, soziologie, religionen-vergleichend) fertig + importierbar
+Nächster Schritt: bgg_teil3.py (rechtschreibung, stil-schreiben, rhetorik, recht-laien, kunstgeschichte, musikgeschichte), dann bgg_bau.py
