@@ -175,8 +175,6 @@ def baue(roh, info):
     B.karten(karten)
 
     B = S.bereich('spiele', 'Spiele', 'Was es gab und was es noch gibt', 'spiel')
-    B.text(g['spiele_hinweis']['warum_spiele_verschwinden'], titel='Warum gute Spiele verschwinden', ton='frage',
-           q=g['spiele_hinweis']['quellen'])
     sh = g['spiele_hinweis']
     B.text(sh['vollstaendig'], titel='Sind wirklich alle Spiele dabei?', ton='hinweis', q=[q for q in sh['quellen'] if 'merchandise' in q])
     B.block('punkte', titel='Die neuesten Spiele', punkte=['%s – „%s“ (%s; %s)' % (x['neu'], x['titel'], x['plattform'], x.get('entwickler') or '')
@@ -197,6 +195,8 @@ def baue(roh, info):
             chips.append({'t': 'das Urlaubs-Fressspiel', 'ton': 'akzent'})
         karten.append(B.karte(x['titel'], x['warum_besonders'], unter=unter, plakette=pl, mehr=mehr, chips=chips, f=gruppe, q=qs(x)))
     B.karten(karten, titel='Alle %d Spiele, neueste zuerst' % len(karten), filter='jahrzehnt')
+    B.text(g['spiele_hinweis']['warum_spiele_verschwinden'], titel='Warum gute Spiele verschwinden', ton='frage',
+           q=[q for q in g['spiele_hinweis']['quellen'] if 'merchandise' not in q and q != 'https://en.wikipedia.org/wiki/Garfield'])
     B.block('punkte', titel='Heute noch neu zu bekommen', punkte=[x['titel'] + ' (' + x['jahr'] + ')' for x in g['spiele']
                                                               if spiel_plakette(x['status'])['t'] == 'erhältlich'], stil='haken')
     bl = g['spiele_bestenliste']

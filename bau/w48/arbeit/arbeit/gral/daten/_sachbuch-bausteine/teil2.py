@@ -213,7 +213,7 @@ K.append({
   "preis_hinweis": "ca., Taschenbuch; Schätzung; Lieferbarkeit neu nicht geprüft, gebraucht gut erhältlich",
   "warum": "Einer der führenden deutschen Astrophysiker – früher Direktor an Max-Planck-Instituten, dann Wissenschaftsdirektor der ESA – erzählt die Geschichte des Universums vom Urknall über Sterne und Schwarze Löcher bis zu seinem fernen Ende. Er erklärt Dunkle Materie und Dunkle Energie aus erster Hand. Das Buch wurde von bild der wissenschaft als bestes Überblicksbuch des Jahres ausgezeichnet.",
   "einzigartig": {
-   "was_nur_er_kann": "Ein Forscher, der selbst Röntgen- und Gammateleskope mitgeplant hat, erzählt auf Deutsch den ganzen Bogen vom Anfang bis zum Ende.",
+   "was_nur_er_kann": "Ein Forscher, der selbst jahrzehntelang mit Röntgenteleskopen gearbeitet hat, erzählt auf Deutsch den ganzen Bogen vom Anfang bis zum Ende.",
    "gegenueber": "Hawkings ‚Eine kurze Geschichte der Zeit‘ ist der Weltbestseller, aber älter (1988) und abstrakter; Hasinger ist aktueller und anschaulicher in der Beobachtung. Ganz neue Ergebnisse (z. B. James-Webb-Teleskop) fehlen.",
    "beleg": "Wikipedia ‚Wissensbuch des Jahres‘: 2008, Kategorie Überblick; Wikipedia ‚Günther Hasinger‘: C.H. Beck (4. Aufl. 2009), Goldmann-Taschenbuch 2009, Laufbahn MPE/IPP/ESA."
   },

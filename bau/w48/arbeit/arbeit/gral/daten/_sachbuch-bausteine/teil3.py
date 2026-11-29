@@ -112,7 +112,7 @@ K.append({
   "deutsche_ausgabe": "Erstausgabe Aufbau, Berlin 1947; Reclams Universal-Bibliothek (Leipzig) seit 1966; Neuausgabe 2010 hg. von Elke Fröhlich.",
   "preis_ca_eur": 12,
   "preis_hinweis": "Reclam-Taschenbuch, Schätzung",
-  "warum": "Der Dresdner Romanist überlebte die NS-Zeit als verfolgter Jude und notierte heimlich, wie die Nazis die Sprache veränderten – ‚fanatisch‘ wurde Lob, ‚Volk‘ und ‚Sonder‘ bekamen neue Bedeutungen. Er zeigt, dass Propaganda weniger durch Reden als durch ständig wiederholte Wörter wirkt. Erschreckend aktuell für jeden, der Nachrichten und soziale Medien liest.",
+  "warum": "Der Dresdner Romanist überlebte die NS-Zeit als verfolgter Jude und notierte heimlich, wie die Nazis die Sprache veränderten – Wörter wie ‚fanatisch‘ wurden plötzlich zum Lob. Er zeigt, dass Propaganda weniger durch Reden als durch ständig wiederholte Wörter wirkt. Erschreckend aktuell für jeden, der Nachrichten und soziale Medien liest.",
   "einzigartig": {
    "was_nur_er_kann": "Analysiert die Diktatur über ihre Wörter – aus der Sicht eines Opfers, das täglich mitschrieb.",
    "gegenueber": "Haffner deutet den Mann an der Spitze; Klemperer zeigt, wie die Diktatur in den Alltag und in die Köpfe kroch.",
@@ -169,7 +169,7 @@ K.append({
   "hersteller": "Ewald Frie",
   "jahr": 2023,
   "preis_ca_eur": 23,
-  "preis_hinweis": "gebunden, Schätzung; kurz (rund 190 Seiten, aus Wissen) und in Bibliotheken oft vorhanden",
+  "preis_hinweis": "gebunden, Schätzung; kurz und in Bibliotheken oft vorhanden",
   "warum": "Ein Historiker erzählt den Wandel der Bundesrepublik am Beispiel seiner eigenen Familie: elf Kinder auf einem Bauernhof im Münsterland, die in ganz unterschiedliche Leben aufbrechen. Kurz, zugänglich und bewegend – mehr Gesellschaftsgeschichte pro Seite bekommt man kaum. Ausgezeichnet mit dem Deutschen Sachbuchpreis 2023.",
   "links": links("Ein Hof und elf Geschwister", "Ewald Frie")
  },
@@ -186,7 +186,7 @@ K.append({
    "gegenueber": "Beck beschreibt die Moderne der 1980er-Jahre; Reckwitz die der sozialen Medien.",
    "beleg": "aus Wissen"
   },
-  "worauf_die_leute_schwoeren": "Sinngemäß: erklärt, warum Instagram-Urlaub und Landflucht zusammengehören. (sinngemäß aus Wissen)",
+  "worauf_die_leute_schwoeren": "Sinngemäß: erklärt, warum perfekte Urlaubsfotos im Netz und der Frust auf dem Land zusammengehören. (sinngemäß aus Wissen)",
   "links": links("Die Gesellschaft der Singularitäten", "Reckwitz")
  },
  "alternativen": [
@@ -198,7 +198,7 @@ K.append({
  "lesezeit_ca_h": 14,
  "gemeinfrei": False,
  "kostenlos_lesen_url": None,
- "worauf_achten": ["Beck ist Wissenschaftsprosa: lieber kapitelweise lesen, Kapitel 3 und 4 (Individualisierung) sind am zugänglichsten (aus Wissen).", "Wer es leichter mag, beginnt mit Frie."],
+ "worauf_achten": ["Beck ist Wissenschaftsprosa: lieber kapitelweise lesen; der Teil über Individualisierung ist am zugänglichsten (aus Wissen).", "Wer es leichter mag, beginnt mit Frie."],
  "vermeiden": ["Untergangs-Pamphlete, die mit Angst statt mit Daten arbeiten"],
  "quellen": [
   wp("Wikipedia: Risikogesellschaft", "https://de.wikipedia.org/wiki/Risikogesellschaft"),
@@ -223,7 +223,7 @@ K.append({
   "deutsche_ausgabe": "Droemer, München (März 2021); später als Taschenbuch (aus Wissen).",
   "preis_ca_eur": 20,
   "preis_hinweis": "ca., gebunden; Schätzung",
-  "warum": "Die promovierte Chemikerin und Wissenschaftsjournalistin nimmt sich Streitthemen vor – Legalisierung von Drogen, Gender-Pay-Gap, Videospiele und Gewalt, Tierversuche, Impfpflicht – und zeigt, was die Forschung wirklich sagt und wo Meinung beginnt. Dabei lernt man nebenbei Statistik und wissenschaftliches Denken. Das Buch stand bei Erscheinen auf Platz 1 der Spiegel-Liste und wurde von bild der wissenschaft ausgezeichnet.",
+  "warum": "Die promovierte Chemikerin und Wissenschaftsjournalistin nimmt sich Streitthemen vor – etwa Legalisierung von Drogen, Gender-Pay-Gap, Videospiele und Gewalt, Tierversuche, Impfpflicht – und zeigt, was die Forschung wirklich sagt und wo Meinung beginnt. Dabei lernt man nebenbei Statistik und wissenschaftliches Denken. Das Buch stand bei Erscheinen auf Platz 1 der Spiegel-Liste und wurde von bild der wissenschaft ausgezeichnet.",
   "einzigartig": {
    "was_nur_er_kann": "Bringt jedem bei, wie man einen Konsens erkennt – an genau den Themen, über die am Esstisch gestritten wird.",
    "gegenueber": "Hans Roslings ‚Factfulness‘ zeigt, dass die Welt besser ist, als wir denken; Nguyen-Kim zeigt, wie man im Einzelfall prüft, was stimmt.",
@@ -361,7 +361,7 @@ K.append({
   "warum": "Kommer erklärt mit Forschungsergebnissen, warum die meisten aktiv gemanagten Fonds nach Kosten schlechter abschneiden als ein breiter, billiger Indexfonds – und wie man daraus Schritt für Schritt ein eigenes Depot baut. Das Buch ist nüchtern, gründlich und frei von Reich-werden-schnell-Versprechen. Es wurde über 150.000 Mal verkauft und 2016 mit dem Deutschen Finanzbuchpreis ausgezeichnet.",
   "einzigartig": {
    "was_nur_er_kann": "Die gründlichste deutschsprachige Begründung für passives Investieren – mit Zahlen, Quellen und einer konkreten Bauanleitung fürs Depot.",
-   "gegenueber": "Viele Finanzbestseller verkaufen Motivation oder Einzelaktien-Tipps; Kommer ist trockener, aber belastbar. Hinweis: Der Autor gründete 2017 eine eigene Vermögensverwaltung – das Buch empfiehlt allerdings ausdrücklich den Selbstbau.",
+   "gegenueber": "Viele Finanzbestseller verkaufen Motivation oder Einzelaktien-Tipps; Kommer ist trockener, aber belastbar. Hinweis: Der Autor gründete 2017 eine eigene Vermögensverwaltung – das Buch selbst ist eine Anleitung zum Selbermachen.",
    "beleg": "Wikipedia ‚Gerd Kommer‘: Campus seit 2002, über 150.000 Exemplare, sieben Auflagen (zuletzt 2025), Deutscher Finanzbuchpreis 2016; Gründung der Gerd Kommer Invest GmbH 2017."
   },
   "links": links("Souverän investieren mit Indexfonds und ETFs", "Kommer")
@@ -380,10 +380,10 @@ K.append({
   "produkt": "Das Finanztip-Buch. Wie Sie mit wenig Aufwand viel Geld sparen",
   "hersteller": "Hermann-Josef Tenhagen",
   "jahr": 2017,
-  "deutsche_ausgabe": "Berlin 2017 (Verlag laut Wikipedia nicht genannt; aus Wissen: Ullstein)",
+  "deutsche_ausgabe": "Berlin 2017 (Verlag nicht geprüft)",
   "preis_ca_eur": 15,
   "preis_hinweis": "Schätzung; neuere Auflagen nicht geprüft",
-  "warum": "Der langjährige Chefredakteur von Finanztest und Finanztip zeigt, wo Haushalte am meisten Geld verlieren: zu teure Versicherungen, Strom- und Handyverträge, Kontogebühren, schlechte Altersvorsorge. Jedes Kapitel endet mit konkreten Handgriffen. Weniger bekannt als die großen Börsenbücher, aber im Alltag oft wirksamer.",
+  "warum": "Der Chef von Finanztip (früher Chefredakteur der Zeitschrift Finanztest, aus Wissen) zeigt, wo Haushalte am meisten Geld verlieren: zu teure Versicherungen, Strom- und Handyverträge, Kontogebühren, schlechte Altersvorsorge. Jedes Kapitel endet mit konkreten Handgriffen. Weniger bekannt als die großen Börsenbücher, aber im Alltag oft wirksamer.",
   "einzigartig": {
    "was_nur_er_kann": "Ein Sparbuch im wörtlichen Sinn: deckt den ganzen Haushalt ab, nicht nur die Geldanlage.",
    "gegenueber": "Kommer ist Spezialist für Geldanlage; Tenhagen sorgt dafür, dass überhaupt Geld zum Anlegen übrig bleibt.",
@@ -425,7 +425,7 @@ K.append({
   "deutsche_ausgabe": "Erstausgabe Wien 1949 (Borotha-Schoeler, aus Wissen); als dtv-Taschenbuch (u. a. 1998, Band 20225).",
   "preis_ca_eur": 11,
   "preis_hinweis": "ca., Taschenbuch; Schätzung; gebraucht sehr günstig",
-  "warum": "Der spätere Nobelpreisträger erzählt von seinen Graugänsen, Dohlen, Wasserspitzmäusen und Hunden – und davon, wie man Tiere beobachtet, ohne sie zu vermenschlichen. Die Geschichte vom Gänseküken, das ihn für seine Mutter hält, machte die ‚Prägung‘ weltberühmt. Die Royal Institution nahm das Buch 2006 in die engere Wahl für das beste populäre Wissenschaftsbuch aller Zeiten.",
+  "warum": "Der spätere Nobelpreisträger erzählt von seinen Graugänsen, Dohlen, Wasserspitzmäusen und Hunden – und davon, wie man Tiere beobachtet, ohne sie zu vermenschlichen. Seine Graugansküken, die ihn für ihre Mutter hielten, machten die ‚Prägung‘ weltberühmt. Die Royal Institution nahm das Buch 2006 in die engere Wahl für das beste populäre Wissenschaftsbuch aller Zeiten.",
   "einzigartig": {
    "was_nur_er_kann": "Der Begründer der Verhaltensforschung erzählt seine Entdeckungen als Anekdoten aus dem eigenen Haus und Garten.",
    "gegenueber": "Frans de Waals Bücher sind auf neuerem Stand und vorsichtiger; Lorenz ist lebendiger und hat das Fach erst populär gemacht. Wichtig: Lorenz war ab 1938 NSDAP-Mitglied und vertrat rassenbiologische Ideen – das Buch selbst ist davon frei, die Biografie gehört aber zur Einordnung.",
@@ -445,10 +445,10 @@ K.append({
   "produkt": "Raben. Das Geheimnis ihrer erstaunlichen Intelligenz und sozialen Fähigkeiten",
   "hersteller": "Thomas Bugnyar",
   "jahr": 2022,
-  "deutsche_ausgabe": "Verlag nicht geprüft (aus Wissen: Brandstätter, Wien)",
+  "deutsche_ausgabe": "Verlag nicht geprüft",
   "preis_ca_eur": 25,
   "preis_hinweis": "Schätzung",
-  "warum": "Ein Wiener Kognitionsbiologe, der seit Jahrzehnten Raben erforscht, zeigt, wie diese Vögel planen, sich Freunde merken, Futter verstecken und einander täuschen. Moderne Verhaltensforschung aus erster Hand – und ein schöner Anschluss an Lorenz, der an derselben Forschungsstation in Grünau begann (aus Wissen).",
+  "warum": "Ein Wiener Kognitionsbiologe, der seit Jahrzehnten Raben erforscht, zeigt, wie diese Vögel planen, sich Freunde merken, Futter verstecken und einander täuschen. Moderne Verhaltensforschung aus erster Hand – und ein schöner Anschluss an Lorenz: Bugnyar forschte an der von Lorenz gegründeten Forschungsstelle in Grünau im Almtal (aus Wissen).",
   "einzigartig": {
    "was_nur_er_kann": "Zeigt am Beispiel eines einzigen Vogels, wie nah tierische Intelligenz der menschlichen kommt.",
    "gegenueber": "Lorenz erzählt Anekdoten, Bugnyar berichtet aus kontrollierten Experimenten.",

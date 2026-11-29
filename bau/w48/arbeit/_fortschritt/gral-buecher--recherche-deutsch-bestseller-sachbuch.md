@@ -16,3 +16,5 @@ Bausteine: arbeit/gral/daten/_sachbuch-bausteine/ (je Kategorie eine .py/.json, 
 - Nächster Schritt: teil2.py (kommunikation, kinder-erziehung, natur-wald, universum, gehirn, sprache-humor), dann teil3.py (reise-pilgern, zeitgeschichte-ns, gesellschaft, wissenschaft-denken, zahlen-mathe, geld-anlegen, tiere-verhalten), dann bauen.py
 - [x] teil2.py fertig (kommunikation, kinder-erziehung, natur-wald, universum, gehirn-gedaechtnis, sprache-humor)
 - Nächster Schritt: teil3.py (reise-pilgern, zeitgeschichte-ns, gesellschaft, wissenschaft-denken, zahlen-mathe, geld-anlegen, tiere-verhalten), dann bauen.py
+- [x] teil3.py fertig (reise-pilgern, zeitgeschichte-ns, gesellschaft, wissenschaft-denken, zahlen-mathe, geld-anlegen, tiere-verhalten); unsichere Angaben entschärft
+- Nächster Schritt: bauen.py (bereich, stand, hinweise, kategorien) -> ../buecher-sachbuch-bestseller.json, python3-Prüfung
