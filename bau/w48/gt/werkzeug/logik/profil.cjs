@@ -13,6 +13,12 @@ const G = '/tmp/claude-0/-home-user-Deutsch-Mit-Xander/9f6e2ea9-5438-5564-bb39-6
   const dt = profile.timeDeltas; const zaehl = new Map();
   profile.samples.forEach((id, i) => zaehl.set(id, (zaehl.get(id) || 0) + (dt[i] || 0)));
   for (const [id, us] of zaehl) { const n = byId.get(id); const k = `${n.callFrame.functionName || '(anonym)'} ${n.callFrame.url.split('/').pop()}:${n.callFrame.lineNumber + 1}`; self.set(k, (self.get(k) || 0) + us); }
+  // längste zusammenhängende Strecke ohne Leerlauf
+  let best = { d: 0 }, cur = null; const idle = new Set(profile.nodes.filter((n) => n.callFrame.functionName === '(idle)').map((n) => n.id));
+  profile.samples.forEach((id, i) => { const d = dt[i] || 0; if (idle.has(id)) { if (cur && cur.d > best.d) best = cur; cur = null; } else { if (!cur) cur = { d: 0, ids: new Map() }; cur.d += d; cur.ids.set(id, (cur.ids.get(id) || 0) + d); } });
+  if (cur && cur.d > best.d) best = cur;
+  const stapel = (id) => { const eltern = new Map(); for (const n of profile.nodes) for (const c of n.children || []) eltern.set(c, n.id); const out = []; let x = id; while (x != null && out.length < 8) { const n = byId.get(x); out.push(`${n.callFrame.functionName || '(anonym)'}:${n.callFrame.lineNumber + 1}@${n.callFrame.url.split('/').pop()}`); x = eltern.get(x); } return out.join(' < '); };
+  console.log('längste Strecke', (best.d / 1000).toFixed(0), 'ms:'); if (best.ids) for (const [id, us] of [...best.ids.entries()].sort((a, b) => b[1] - a[1]).slice(0, 5)) console.log('   ', (us / 1000).toFixed(1), 'ms', stapel(id));
   console.log([...self.entries()].sort((a, b) => b[1] - a[1]).slice(0, 14).map(([k, us]) => `${(us / 1000).toFixed(1).padStart(7)} ms  ${k}`).join('\n'));
   await b.close();
 })();

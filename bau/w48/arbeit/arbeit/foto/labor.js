@@ -310,17 +310,19 @@ float toene(float l0, float e){ l0 = max(l0, 0.0);
   float lo = min(l0, max(0.02, 0.2*l0)), b = max(min(l0, lo + 0.10), lo + 1e-4); if (e < b){ float h = b - lo; e = b - h*th((b - e)/h); }
   return e; }
 float grenzeAuf(float e, float d){ return toene(e, e + d); }
-const float KGR = 0.9661;   // Kanal-Grenze linear (≈ 0,985 kodiert = 251/255)
+const float KGR = 0.9733;   // Kanal-Grenze linear (≈ 0,988 kodiert = 252/255; mit Dither nie 254)
 vec3 mitLuma(vec3 c, float e2){ float Y = dot(c, LW), Y2 = lin1(e2); vec3 o = Y > 1e-6 ? c*(Y2/Y) : vec3(Y2);
   float m = max(o.r, max(o.g, o.b)), gr = max(max(c.r, max(c.g, c.b)), KGR);
   if (m > gr && m > Y2) o = vec3(Y2) + (o - vec3(Y2))*clamp((gr - Y2)/(m - Y2), 0.0, 1.0);
   return max(o, 0.0); }
 vec3 schutz(vec3 o, vec3 c){ float Y = dot(o, LW), m = max(o.r, max(o.g, o.b)), gr = max(max(c.r, max(c.g, c.b)), KGR);
   if (m > gr && m > Y) o = vec3(Y) + (o - vec3(Y))*clamp((gr - Y)/(m - Y), 0.0, 1.0); return max(o, 0.0); }
-// Farbe in den Farbraum holen: OKLab-Helligkeit und Farbton fest, nur die Buntheit per Bisektion zurück (Kanäle ≤ g)
-vec3 gamutOk(vec3 q, float g){ vec3 r = ausOk(q); if (max(r.r, max(r.g, r.b)) <= g && min(r.r, min(r.g, r.b)) >= -1e-4) return r; float lo = 0.0, hi = 1.0;
-  for (int i = 0; i < 8; i++){ float t = 0.5*(lo + hi); vec3 s = ausOk(vec3(q.x, q.yz*t)); if (max(s.r, max(s.g, s.b)) <= g && min(s.r, min(s.g, s.b)) >= -1e-4) lo = t; else hi = t; }
-  return clamp(ausOk(vec3(q.x, q.yz*lo)), 0.0, g); }
+// Farbe in den Farbraum holen (Kanäle ≤ g): Farbton fest, per Bisektion zu einem etwas dunkleren Grau-Anker – so bleibt die
+// Buntheit eher erhalten als bei fester Helligkeit (helle, satte Farben kippen nicht nach Weiß)
+vec3 gamutOk(vec3 q, float g){ vec3 r = ausOk(q); if (max(r.r, max(r.g, r.b)) <= g && min(r.r, min(r.g, r.b)) >= -1e-4) return r;
+  vec3 a0 = vec3(mix(q.x, 0.5, 0.6), 0.0, 0.0); float lo = 0.0, hi = 1.0;
+  for (int i = 0; i < 9; i++){ float t = 0.5*(lo + hi); vec3 s = ausOk(mix(a0, q, t)); if (max(s.r, max(s.g, s.b)) <= g && min(s.r, min(s.g, s.b)) >= -1e-4) lo = t; else hi = t; }
+  return clamp(ausOk(mix(a0, q, lo)), 0.0, g); }
 float hautTon(vec3 c){ vec3 o = zuOk(max(c, 0.0)); float C = length(o.yz), h = degrees(atan(o.z, o.y));
   return smoothstep(0.02, 0.045, C)*(1.0 - smoothstep(0.15, 0.21, C))*smoothstep(18.0, 35.0, h)*(1.0 - smoothstep(78.0, 95.0, h))*smoothstep(0.28, 0.42, o.x); }
 // weiches Entkernen: Ausschläge unter der Rauschschwelle t gehen gegen 0, große bleiben (stetig, steiles Knie, keine Stufe)

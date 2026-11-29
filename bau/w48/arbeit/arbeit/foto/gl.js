@@ -106,12 +106,12 @@ void main(){ ivec2 P = ivec2(gl_FragCoord.xy); vec4 p = texelFetch(ein, P, 0); v
   float Y = dot(c, LW), e = k1(Y), e2 = toene(k1(dot(o, LW)), e); vec3 r = c;
   if (abs(e2 - e) > 1e-6){ float Y2 = l1(e2); r = Y > 1e-7 ? c*(Y2/Y) : vec3(Y2); }
   float g = max(max(o.r, max(o.g, o.b)), grK), m = max(r.r, max(r.g, r.b));
-  if (m > g){ vec3 q = oklab(r); float lo = 0.0, hi = 1.0;
-    for (int i = 0; i < 8; i++){ float t = 0.5*(lo + hi); vec3 s = oklabZuRgb(vec3(q.x, q.yz*t)); if (max(s.r, max(s.g, s.b)) <= g && min(s.r, min(s.g, s.b)) >= -1e-4) lo = t; else hi = t; }
-    r = clamp(oklabZuRgb(vec3(q.x, q.yz*lo)), 0.0, g); }
+  if (m > g){ vec3 q = oklab(r), a0 = vec3(mix(q.x, 0.5, 0.6), 0.0, 0.0); float lo = 0.0, hi = 1.0;   // zum Anker (etwas dunkler, grau): Buntheit bleibt eher
+    for (int i = 0; i < 9; i++){ float t = 0.5*(lo + hi); vec3 s = oklabZuRgb(mix(a0, q, t)); if (max(s.r, max(s.g, s.b)) <= g && min(s.r, min(s.g, s.b)) >= -1e-4) lo = t; else hi = t; }
+    r = clamp(oklabZuRgb(mix(a0, q, lo)), 0.0, g); }
   aus = vec4(r, p.a); }`;
 export const WAECHTER_GRENZE = 0.985;
-const WAECHTER_LIN = Math.pow((WAECHTER_GRENZE + 0.055) / 1.055, 2.4);   // Kanal-Grenze linear (≈ 251/255)
+const WAECHTER_LIN = Math.pow((0.988 + 0.055) / 1.055, 2.4);   // Kanal-Grenze linear (≈ 252/255; mit Dither nie 254)
 function autoTonWerte(p = {}) {
   const st = p.staerke ?? 1, gw = p.wbGains || [1, 1, 1];
   return { gain: gw.map((v) => v ** st), g: 2 ** ((p.ev || 0) * st), s: (p.schwarz || [0, 0, 0]).map((v) => v * st), w: (p.weiss || [1, 1, 1]).map((v) => 1 + (v - 1) * st), gam: (p.gamma || [1, 1, 1]).map((v) => 1 + (v - 1) * st) };

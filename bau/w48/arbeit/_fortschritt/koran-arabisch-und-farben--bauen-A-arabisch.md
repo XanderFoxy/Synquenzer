@@ -22,3 +22,9 @@ Arbeitsordner: arbeit/koran/ (Stand 1.1). Daten/Plan: religion/v2/arabisch/ (PLA
 - sw.js: fetch-Bedingung `if (DATEN[rel])` (lazy auch außerhalb daten/)
 - index.json: arn (Tanzil-Name) je Sure, ou:'md' nur Sure 55
 ## Nächster Schritt: Baustein 2 = CSS (stil.css) für Mushaf/RTL/Marken/Reiter/Sprungblatt/Sprachpille
+
+## Baustein 3 (app.js) in Arbeit – Stand: Helfer (T, zl, west, ortBereit, schriftLaden, deuteZiel, fehlerText),
+  kopfSetzen mit Ortszeile, kopfOrt, obersterVers, uiSprache, seite() nur-de-Hinweis, route() Kurzlink #2:255,
+  Startseite mit Reitern (reiterZeigen juz/hizb/seite) + arabische Surenzeile FERTIG. Zwischenstand: arbeit/koran-ar-bausteine/app-wip.js
+- Noch: Sure (zeigeSure/sureAufbauen/basmala/versHTML Mushaf+Randmarken), Einstellungen, Sprungblatt, Suche, Fähnchen, Über,
+  Klick-Verteiler (sprache, reiter, sprungblatt, vers-Kopie Kurzlink), index.html Pille, CSS (Baustein 2 noch offen!)

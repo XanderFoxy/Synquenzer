@@ -17,6 +17,35 @@ function rauschen(ctx) {
   }
   return b;
 }
+/** Ein Holzklick (gefiltertes Rauschen + kurzer Ton) – als Knoten in ctx, ab zeit. */
+function klickKnoten(ctx, ziel, zeit, betont, laut, merk) {
+  const q = ctx.createBufferSource(); q.buffer = rauschen(ctx);
+  const f = ctx.createBiquadFilter(); f.type = 'bandpass'; f.frequency.value = betont ? 3200 : 2400; f.Q.value = 1.6;
+  const g = ctx.createGain(); g.gain.value = (betont ? 0.9 : 0.55) * laut;
+  q.connect(f).connect(g).connect(ziel);
+  q.start(zeit); q.stop(zeit + 0.05); if (merk) merk(q);
+  const o = ctx.createOscillator(); o.type = 'sine'; o.frequency.value = betont ? 1760 : 1320;
+  const og = ctx.createGain(); og.gain.setValueAtTime(0, zeit); og.gain.linearRampToValueAtTime(0.16 * laut * (betont ? 1 : 0.7), zeit + 0.002);
+  og.gain.exponentialRampToValueAtTime(0.0005, zeit + 0.035);
+  o.connect(og).connect(ziel); o.start(zeit); o.stop(zeit + 0.05); if (merk) merk(o);
+}
+// Die vier Klick-Sorten einmal fertig rechnen (im Audio-Faden): danach ist jeder Klick ein einziger Knoten statt sechs –
+// ein Durchgang mit 40 Schlägen plant so ohne Ruckeln beim Start.
+const klickVorrat = new WeakMap();
+const KLICK_ARTEN = [[true, 1], [true, 0.75], [false, 1], [false, 0.75]];
+export function klickVorbereiten(ctx) {
+  if (klickVorrat.has(ctx)) return klickVorrat.get(ctx);
+  klickVorrat.set(ctx, null);
+  try {
+    const O = globalThis.OfflineAudioContext || globalThis.webkitOfflineAudioContext;
+    if (!O) return null;
+    const sr = ctx.sampleRate, n = Math.round(sr * 0.06);
+    Promise.all(KLICK_ARTEN.map(([betont, laut]) => { const off = new O(1, n, sr); klickKnoten(off, off.destination, 0, betont, laut); return off.startRendering(); }))
+      .then((b) => { const m = new Map(); KLICK_ARTEN.forEach(([be, l], i) => { if (b[i] && b[i].length) m.set(`${be}:${l}`, b[i]); }); if (m.size === 4) klickVorrat.set(ctx, m); })
+      .catch(() => {});
+  } catch (e) { /* dann eben Knoten */ }
+  return null;
+}
 
 export function neuerPlan(ctx, ziel = ctx.destination) {
   const knoten = new Set();
@@ -29,15 +58,9 @@ export function neuerPlan(ctx, ziel = ctx.destination) {
     instrument: (i) => { if (i) instrumente.add(i); return i; },
     /** Holzklick (gefiltertes Rauschen + kurzer Ton): kaum Tonhöhe, stört die Stimm-Erkennung nicht. */
     klick(zeit, betont = false, laut = 1) {
-      const q = ctx.createBufferSource(); q.buffer = rauschen(ctx);
-      const f = ctx.createBiquadFilter(); f.type = 'bandpass'; f.frequency.value = betont ? 3200 : 2400; f.Q.value = 1.6;
-      const g = ctx.createGain(); g.gain.value = (betont ? 0.9 : 0.55) * laut;
-      q.connect(f).connect(g).connect(bus);
-      q.start(zeit); q.stop(zeit + 0.05); merk(q);
-      const o = ctx.createOscillator(); o.type = 'sine'; o.frequency.value = betont ? 1760 : 1320;
-      const og = ctx.createGain(); og.gain.setValueAtTime(0, zeit); og.gain.linearRampToValueAtTime(0.16 * laut * (betont ? 1 : 0.7), zeit + 0.002);
-      og.gain.exponentialRampToValueAtTime(0.0005, zeit + 0.035);
-      o.connect(og).connect(bus); o.start(zeit); o.stop(zeit + 0.05); merk(o);
+      const vorrat = klickVorbereiten(ctx), fertig = vorrat && vorrat.get(`${!!betont}:${laut}`);
+      if (fertig) { const q = ctx.createBufferSource(); q.buffer = fertig; q.connect(bus); q.start(zeit); merk(q); return; }
+      klickKnoten(ctx, bus, zeit, betont, laut, merk);
     },
     akkord(klavier, toene, zeit, dauer, staerke = 0.45) {
       if (!klavier || !klavier.spiele) return;

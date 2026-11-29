@@ -9,7 +9,7 @@
 // export function sitzung() (nur aus einem Tipp heraus!), mikrofon() → Promise<bool>, beendeSitzung()
 
 import { einzelTon, klavier, vokalStimme, midiName } from './ton.js';
-import { neuerPlan } from './takt.js';
+import { neuerPlan, klickVorbereiten } from './takt.js';
 import { bewerte, bewerteAtem, gesamt } from './bewertung.js';
 import * as speicher from './speicher.js';
 
@@ -46,6 +46,7 @@ export function sitzung() {
   if (!SZ.ctx || SZ.ctx.state === 'closed') {
     const c = SZ.ctx = new AC({ latencyHint: 'interactive' });
     c.addEventListener('statechange', () => { if (c === SZ.ctx && (c.state === 'interrupted' || c.state === 'suspended')) stoere('ton'); });
+    klickVorbereiten(c);
   }
   try { const p = SZ.ctx.resume(); if (p && p.catch) p.catch(() => {}); } catch (e) { /* egal */ }
   return SZ.ctx;

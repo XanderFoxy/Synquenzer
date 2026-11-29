@@ -69,7 +69,8 @@ rep("if(o.ansicht==='spiel'||o.ansicht==='fx'){if(ED.tab!==o.ansicht)tabTo(o.ans
 rep("window.MKUI={k1:{jump:k1JumpPath},mkVowel,build,",
     "window.MKUI={k1:{jump:k1JumpPath},orig:{set:oSet_,info:oApi,keys:oKeys,press:oPress,OG},mkVowel,build,")
 # 11 Code und CSS
-rep("\nconst css=`\n", "\n" + JS + "\nconst css=`\n")
+rep("if(t.e2.s<20&&t.e2.d<50)t.e2.d=I(50,100);\ns_.p.mk=SQMK.normMk(s_.p.mk);UI.ab=null;applySound(i,s_);\n}\nconst css=`\n",
+    "if(t.e2.s<20&&t.e2.d<50)t.e2.d=I(50,100);\ns_.p.mk=SQMK.normMk(s_.p.mk);UI.ab=null;applySound(i,s_);\n}\n" + JS + "\nconst css=`\n")
 rep("\n`;\nfunction ensureCss(){if(document.getElementById('mk-css'))return;",
     "\n" + CSS + "`;\nfunction ensureCss(){if(document.getElementById('mk-css'))return;")
 # 12 Hilfe-Zeile

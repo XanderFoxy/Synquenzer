@@ -20,3 +20,4 @@ Notizen-Bausteine: arbeit/fanseiten/recherche-garfield/*.md (je Thema)
 - Recherche weitgehend fertig (Notizen 01-09). GoComics-Archiv seit 01.04.2025 nur 14 Tage gratis (Premium für alte Strips) -> in JSON vermerken.
 ## Nächster Schritt
 - JSON bauen: Teil-Dateien arbeit/fanseiten/recherche-garfield/teil-*.json, dann bau-garfield-json.py zusammenführen -> daten/garfield.json, mit python3 prüfen
+- teil-1.json fertig (meta, steckbrief, zeitleiste 31, macher 11, entstehung_strip)

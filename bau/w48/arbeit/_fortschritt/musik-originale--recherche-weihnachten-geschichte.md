@@ -8,3 +8,9 @@ Bausteine (Zwischenstände je Artikel): /…/scratchpad/arbeit/musik/weihnachten
 
 ## Nächster Schritt
 - Recherche Stille Nacht (WebSearch), Baustein schreiben
+- Bausteine fertig (arbeit/musik/weihnachten-bausteine/): 01-stille-nacht.json, 02-jingle-bells.json, 03-o-tannenbaum.json, 04-leise-rieselt.json, 05-o-du-froehliche.json (alle mit Commons-Bildern via en.wikipedia API, Lizenz geprüft)
+- Netz: stillenacht.at, commons.wikimedia.org, bu.edu NICHT erreichbar; Wikipedia per WebFetch geht (auch API für imageinfo); curl zur Wikipedia-API rate-limited
+- Plan Artikel: + White Christmas, Rudolph, Christmas Time Is Here, Last Christmas, All I Want for Christmas Is You (=10)
+- Noten geplant: stille-nacht (D-Dur 6/8), jingle-bells (Refrain G-Dur), o-tannenbaum (G 3/4), leise-rieselt (G 6/8), o-du-froehliche (F 4/4) → Generator-Skript arbeit/musik/weihnachten-bausteine/noten_bau.py
+## Nächster Schritt
+- Recherche White Christmas (1942/1947, Noten-Status), dann Rudolph, Charlie Brown, Last Christmas, Mariah Carey
