@@ -31,7 +31,11 @@
     if (s.normalize) s = s.normalize('NFKD').replace(/[̀-ͯ]/g, '');
     return s.replace(/[^a-z0-9 %€]/g, ' ').replace(/\s+/g, ' ').trim();
   }
-  function stil(km) { return '--c:' + km.f + ';--ct:' + km.ti; }
+  // Buchlook: Kapitel-Töne wie Register-Reiter – Signalgelb, Orange, Schwarz im Wechsel; dazu die Kapitelnummer
+  var TON = [['#FFC400', '#1A1A1A'], ['#FF7A00', '#1A1A1A'], ['#1A1A1A', '#FFC400']];
+  function stil(km) { var t = TON[((km.nr || 1) - 1) % TON.length]; return '--c:' + t[0] + ';--ct:' + t[1]; }
+  function nr2(km) { return (km.nr < 10 ? '0' : '') + (km.nr || ''); }
+  function schrittBild(t, ic, i, n, titel, extra) { return window.SCHRITTBILD ? window.SCHRITTBILD(t, ic, i, n, titel, extra) : ''; }
   function lade(text) { return '<div class="lade" role="status">' + MOTIV('kompass') + '<p>' + esc(text || 'Wird aufgeschlagen …') + '</p></div>'; }
   function holeJSON(url) {
     return fetch(url).then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); });
@@ -133,8 +137,9 @@
   }
   function uhr() { return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>'; }
   function siegel() { return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg>'; }
-  function warn() { return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 22 20H2z"/><path d="M12 10v4M12 17.2v.1"/></svg>'; }
-  function halt() { return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m6 6 12 12"/></svg>'; }
+  function warn() { return '<svg class="schild" viewBox="0 0 48 44" aria-hidden="true"><path d="M24 3 45 40H3z" fill="#FFC400" stroke="#1A1A1A" stroke-width="3.5" stroke-linejoin="round"/><path d="M24 16v11" stroke="#1A1A1A" stroke-width="5" stroke-linecap="round"/><circle cx="24" cy="33.5" r="2.8" fill="#1A1A1A"/></svg>'; }
+  function halt() { return '<svg class="schild" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="19.5" fill="#fff" stroke="#D7261E" stroke-width="6"/><path d="M10.5 10.5l27 27" stroke="#D7261E" stroke-width="6"/></svg>'; }
+  function stern() { return '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.7 6.1 6.6.6-5 4.4 1.5 6.5L12 16.7l-5.8 3.4 1.5-6.5-5-4.4 6.6-.6z" fill="currentColor"/></svg>'; }
   function pfeilL() { return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5 8 12l7 7"/></svg>'; }
   function lesez(voll) { return '<svg viewBox="0 0 24 24" fill="' + (voll ? 'currentColor' : 'none') + '" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg>'; }
   function aussen() { return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>'; }
@@ -164,7 +169,7 @@
 
   function topKarte(km, t) {
     return '<a class="top" style="' + stil(km) + '" href="' + kniffLink(km.id, t.id) + '">' +
-      '<span class="band">' + MOTIV(km.ic) + esc(km.t) + '<em>Kniff des Kapitels</em></span>' +
+      '<span class="band"><i class="nr">' + nr2(km) + '</i>' + esc(km.t) + '<em>' + stern() + 'Kniff des Kapitels</em></span>' +
       '<div class="inhalt">' + MOTIV(t.ic || km.ic) + '<div><h3>' + esc(t.t) + '</h3><p>' + esc(t.z || '') + '</p></div></div>' +
       '<div class="fuss">' + (km.id === 'not' ? '' : sparMarken(t, true)) + belegMarke(t) + gefahrMarke(t) + '</div></a>';
   }
@@ -187,7 +192,7 @@
   function baueReiter() {
     var h = '<a class="start" href="#/" data-k="">' + MOTIV('pfeil') + 'Übersicht</a>';
     S.start.kap.forEach(function (km) {
-      h += '<a href="#/k/' + km.id + '" data-k="' + km.id + '" style="' + stil(km) + '">' + MOTIV(km.ic) + esc(km.t) + '</a>';
+      h += '<a href="#/k/' + km.id + '" data-k="' + km.id + '" style="' + stil(km) + '"><i>' + nr2(km) + '</i>' + esc(km.t) + '</a>';
     });
     reiter.innerHTML = h;
   }
@@ -219,7 +224,7 @@
     S.start.kap.forEach(function (km) { h += topKarte(km, km.top); });
     h += '</div><div class="abschnitt"><h2>Alle Kapitel</h2><span>' + z.kniffe + ' Kniffe</span></div><div class="kapliste">';
     S.start.kap.forEach(function (km) {
-      h += '<a class="kap" style="' + stil(km) + '" href="#/k/' + km.id + '">' + MOTIV(km.ic) + '<span><b>' + esc(km.t) + '</b><small>' + esc(km.kurz) + '</small></span><span class="anz">' + km.n + '</span></a>';
+      h += '<a class="kap" style="' + stil(km) + '" href="#/k/' + km.id + '"><i class="nr">' + nr2(km) + '</i>' + MOTIV(km.ic) + '<span><b>' + esc(km.t) + '</b><small>' + esc(km.kurz) + '</small></span><span class="anz">' + km.n + '</span></a>';
     });
     h += '</div>' + querLink('https://heiliger-gral.pages.dev/', 'kristall', 'Das Beste in jeder Kategorie', 'Wenn es nicht der günstigste, sondern der beste Weg sein soll – dafür gibt es eine eigene Seite.') + fussnote() + '</div>';
     main.innerHTML = h;
@@ -244,7 +249,7 @@
     return '<div class="wzleiste">' +
       '<a class="wzsuche" href="#/finder">' + lupe() + '<span>Ich brauche …</span><small>Finder</small></a>' +
       '<div class="wzkacheln">' +
-      '<a class="wzk" href="#/rechner" style="--c:#2c6e47;--ct:#fff">' + MOTIV('rechner') + '<span><b>Spar-Rechner</b><small>Was ein Kniff im Jahr spart</small></span></a>' +
+      '<a class="wzk" href="#/rechner" style="--c:#1A1A1A;--ct:#FFC400">' + MOTIV('rechner') + '<span><b>Spar-Rechner</b><small>Was ein Kniff im Jahr spart</small></span></a>' +
       (not ? '<a class="wzk" href="#/k/not" style="' + stil(not) + '">' + MOTIV('buch') + '<span><b>' + esc(not.t) + '</b><small>Wahre Geschichten und Bücher</small></span></a>' : '') +
       '</div></div>';
   }
@@ -266,7 +271,7 @@
       if (aktuell() !== 'k/' + id) return;
       var fw = d.kn.filter(function (k) { return k.gf === 'finger_weg'; }), gesch = d.kn.some(function (k) { return k.ex; });
       var h = '<div class="seite" style="' + stil(km) + '">';
-      h += '<header class="kapkopf"><div><h1>' + esc(km.t) + '</h1><p>' + esc(km.kurz) + '</p><p style="font-size:14px">' + d.kn.length + (gesch ? ' wahre Geschichten' : ' Kniffe') + (d.vb && d.vb.length ? ' · ' + d.vb.length + ' Bücher' : '') + (fw.length ? ' · ' + fw.length + '× Finger weg' : '') + '</p></div>' + MOTIV(km.ic) + '</header>';
+      h += '<header class="kapkopf"><div><span class="kapnr">Kapitel ' + nr2(km) + '</span><h1>' + esc(km.t) + '</h1><p>' + esc(km.kurz) + '</p><p style="font-size:14px">' + d.kn.length + (gesch ? ' wahre Geschichten' : ' Kniffe') + (d.vb && d.vb.length ? ' · ' + d.vb.length + ' Bücher' : '') + (fw.length ? ' · ' + fw.length + '× Finger weg' : '') + '</p></div>' + MOTIV(km.ic) + '</header>';
       var uts = d.ut.filter(function (u) { return u.ids.some(function (i) { return d.map[i] && d.map[i].gf !== 'finger_weg'; }); });
       h += '<nav class="uts" aria-label="Unterthemen">';
       uts.forEach(function (u) { h += '<a href="#/k/' + id + '" data-ut="' + esc(u.id) + '">' + esc(u.t) + '</a>'; });
@@ -416,7 +421,7 @@
       '<button type="button" class="teilen" data-teilen="' + esc(k.id) + '" aria-label="Diesen Kniff teilen">' + teilZeichen() + '</button>' +
       '<button type="button" class="merk" data-merk="' + esc(k.id) + '" aria-pressed="' + gemerkt + '">' + lesez(gemerkt) + '<span>' + (gemerkt ? 'Gemerkt' : 'Merken') + '</span></button></div>';
     if (k.my) h += '<div class="stempel" aria-hidden="true">Mythos</div>';
-    h += '<header class="k-kopf"><div><h1>' + esc(k.t) + '</h1>' + (k.z ? '<p class="ziel">' + esc(k.z) + '</p>' : '') + '</div>' + MOTIV(k.ic || km.ic, '', 'Zeichnung') + '</header>';
+    h += '<header class="k-kopf"><div><h1>' + esc(k.t) + '</h1>' + (k.z ? '<p class="ziel">' + esc(k.z) + '</p>' : '') + '</div>' + (fw ? window.WARNSCHILD ? window.WARNSCHILD(k.ic || km.ic, 'kopfbild') : '' : schrittBild(k.k || k.z || k.t, k.ic || km.ic, -1, 0, 'Zeichnung zum Kniff', 'kopfbild')) + '</header>';
     h += '<div class="k-marken">' + belegMarke(k) + gefahrMarke(k) + (k.my ? '<span class="marke-m">Mythos</span>' : '') + (k.me ? '<span class="marke-e">nur mit Erwachsenen</span>' : '') + (k.bw ? '<span class="marke-g" style="background:var(--karte2);color:var(--tinte)">beste Wahl</span>' : '') + '</div>';
     if (k.bi) {
       h += '<figure class="foto"><img src="' + esc(k.bi.th) + '" alt="' + esc(k.t) + '" loading="lazy" decoding="async" referrerpolicy="no-referrer" data-fb="1" width="500" height="375">' +
@@ -448,7 +453,7 @@
         h += '<a class="hoch" href="#/rechner/' + encodeURIComponent(k.id) + '">' + MOTIV('rechner') + '<span>Was spart das im Jahr?<b>Im Spar-Rechner hochrechnen</b></span>' + pfeilR() + '</a>';
       }
       if (k.s && k.s.length) {
-        h += '<section class="teil"><h2>' + (gs ? 'So lief es ab' : 'So geht’s') + '</h2><ol class="schritte">' + k.s.map(function (x) { return '<li><span>' + esc(x) + '</span></li>'; }).join('') + '</ol></section>';
+        h += '<section class="teil"><h2>' + (gs ? 'So lief es ab' : 'So geht’s') + '</h2><ol class="schritte">' + k.s.map(function (x, i) { return '<li>' + schrittBild(x, k.ic || km.ic, i, k.s.length) + '<span>' + esc(x) + '</span></li>'; }).join('') + '</ol></section>';
       }
       if (k.w) h += '<details class="warum"><summary>' + (k.my ? 'Warum der Mythos nicht stimmt' : gs ? 'Das Prinzip dahinter' : 'Warum es dasselbe ist') + '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div><p>' + absatz(k.w) + '</p></div></details>';
     }
@@ -632,7 +637,7 @@
         var l = wz.re.filter(function (y) { return y[8] === t; }); if (!l.length) return;
         opt += '<optgroup label="' + gruppen[t] + '">' + l.map(function (y) { return '<option value="' + esc(y[1]) + '"' + (y[1] === x[1] ? ' selected' : '') + '>' + esc(y[2]) + '</option>'; }).join('') + '</optgroup>';
       });
-      main.innerHTML = '<div class="seite werkzeug"><header class="wzkopf" style="--c:#2c6e47;--ct:#fff">' + MOTIV('rechner') +
+      main.innerHTML = '<div class="seite werkzeug"><header class="wzkopf" style="--c:#1A1A1A;--ct:#FFC400">' + MOTIV('rechner') +
         '<div><h1>Spar-Rechner</h1><p>Kniff wählen, sagen wie oft – und sehen, was im Jahr zusammenkommt.</p></div></header>' +
         '<label class="wahl"><span>Welcher Kniff?</span><select id="reid">' + opt + '</select>' + chev() + '</label><div id="rekarte" class="re-karte"></div></div>';
       rechnerKarte();
@@ -677,6 +682,20 @@
       '. Die Preise sind Momentaufnahmen (Stand Nov 2026) – bei dir können sie anders sein.';
   }
 
+  function seiteKombinator() {
+    var km = S.km.daheim;
+    if (!km) return seiteFehlt();
+    main.innerHTML = '<div class="seite werkzeug">' + lade('Kombinator wird geholt …') + '</div>';
+    kapitel('daheim').then(function (d) {
+      if (aktuell() !== 'kombinator') return;
+      if (!d.kb) return seiteFehlt();
+      main.innerHTML = '<div class="seite werkzeug"><header class="wzkopf" style="' + stil(km) + '">' + MOTIV('kuehl') +
+        '<div><h1>Was ist da?</h1><p>Ein Werkzeug aus dem Kapitel „' + esc(km.t) + '“.</p></div></header>' +
+        kombinatorHTML(d, km) + '<p class="mehr"><a class="pv" href="#/k/daheim">Zum Kapitel' + pfeilR() + '</a></p></div>';
+      kombinatorZeig(d, km);
+      zurueckScroll();
+    }).catch(function () { if (aktuell() === 'kombinator') seiteNetzfehler(); });
+  }
   function seiteMerk() {
     var l = merkListe(), h = '<div class="seite"><div class="abschnitt"><h2>Meine Merkliste</h2><span>' + l.length + ' gemerkt</span></div>';
     if (!l.length) h += '<p class="leer">Noch leer. Auf jeder Kniff-Karte gibt es oben rechts „Merken“.</p>';
@@ -717,6 +736,7 @@
     if (toastEl) toastEl.classList.remove('an');
     if (roh && roh.charAt(0) !== '/') return direktLink(roh); // geteilter Link: …/#k01 oder …/#kniff-k01
     var h = aktuell(), p = h.split('/').map(function (x) { try { return decodeURIComponent(x); } catch (e) { return x; } });
+    if (p[0] === 'heute') { var hd = kniffDesTages(); history.replaceState(null, '', hd ? kniffLink(hd.km.id, hd.k.id) : '#/'); return route(); }
     S.scroll[S.alt] = window.scrollY;
     zurueckZiel = S.scroll[h] || 0;
     S.alt = h;
@@ -726,8 +746,18 @@
     else if (p[0] === 'merk') { reiterAn(null); seiteMerk(); }
     else if (p[0] === 'finder') { reiterAn(null); seiteFinder(); window.scrollTo(0, 0); }
     else if (p[0] === 'rechner') { reiterAn(null); seiteRechner(p[1]); }
+    else if (p[0] === 'kombinator') { reiterAn(null); seiteKombinator(); window.scrollTo(0, 0); }
     else { reiterAn(''); seiteStart(); zurueckScroll(); }
     document.title = titelFuer(p);
+    messerAn(p[0]);
+  }
+  var messer = document.getElementById('messer');
+  function messerAn(wz) {
+    if (!messer) return;
+    Array.prototype.forEach.call(messer.querySelectorAll('a[data-wz]'), function (x) {
+      var ja = x.getAttribute('data-wz') === wz; x.classList.toggle('an', ja);
+      if (ja) x.setAttribute('aria-current', 'page'); else x.removeAttribute('aria-current');
+    });
   }
   function titelFuer(p) {
     var km = S.km[p[1]];
@@ -737,6 +767,7 @@
     if (p[0] === 'merk') return 'Merkliste – Um die Ecke';
     if (p[0] === 'finder') return 'Ich brauche … – Um die Ecke';
     if (p[0] === 'rechner') return 'Spar-Rechner – Um die Ecke';
+    if (p[0] === 'kombinator') return 'Was ist da? – Um die Ecke';
     return 'Um die Ecke – das Handbuch der Abkürzungen';
   }
 
@@ -787,7 +818,7 @@
       S.zeig += 60; trefferZeig();
     } else if (b.hasAttribute('data-z')) {
       var z = b.getAttribute('data-z'); S.kb[z] = !S.kb[z]; b.setAttribute('aria-pressed', !!S.kb[z]);
-      var kp = aktuell().split('/')[1]; if (S.kap[kp]) kombinatorZeig(S.kap[kp], S.km[kp]);
+      var kp = aktuell() === 'kombinator' ? 'daheim' : aktuell().split('/')[1]; if (S.kap[kp]) kombinatorZeig(S.kap[kp], S.km[kp]);
     } else if (b.hasAttribute('data-ut')) {
       e.preventDefault();
       var ziel = document.getElementById('ut-' + b.getAttribute('data-ut'));
@@ -821,7 +852,7 @@
 
   /* ---------- Start ---------- */
   holeJSON('daten/start.json').then(function (d) {
-    S.start = d; d.kap.forEach(function (km) { S.km[km.id] = km; });
+    S.start = d; d.kap.forEach(function (km, i) { km.nr = i + 1; S.km[km.id] = km; });
     baueReiter(); merkZeig(); route();
     // Erst wenn alles steht: das Kapitel des ersten Kniffs leise vorladen (klein, beschleunigt den ersten Tipp)
     setTimeout(function () {

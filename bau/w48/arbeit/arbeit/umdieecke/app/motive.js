@@ -59,6 +59,14 @@
     hand: S('M20 34V16a3 3 0 0 1 6 0v14M26 28V12a3 3 0 0 1 6 0v16M32 28V14a3 3 0 0 1 6 0v16M38 30v-9a3 3 0 0 1 6 0v17c0 10-6 18-16 18-6 0-10-3-13-8l-6-10a3 3 0 0 1 5-3l6 7'),
     pfeil: S('M8 44c10-24 28-30 46-28M44 8l10 8-8 10'),
     buch: F('M14 10h32a3 3 0 0 1 3 3v37H18a4 4 0 0 0-4 4z') + S('M14 54V14a4 4 0 0 1 4-4h31v40H18a4 4 0 0 0 0 8h31') + S('M24 20h17M24 27h12'),
+    // Geräte für die Schrittbilder (eigene Zeichnungen)
+    flasche: F('M25 24h14v28a4 4 0 0 1-4 4h-6a4 4 0 0 1-4-4z') + S('M27 5h10v9l5 7v33a4 4 0 0 1-4 4H26a4 4 0 0 1-4-4V21l5-7zM27 10h10M22 32h20'),
+    schuessel: F('M9 30h46a23 21 0 0 1-46 0z') + S('M6 30h52M9 30a23 22 0 0 0 46 0M25 51l-2 5h18l-2-5') + S('M40 22l10-14'),
+    ofen: F('M14 26h36v22H14z') + S('M9 8h46a2 2 0 0 1 2 2v44a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2V10a2 2 0 0 1 2-2zM7 19h50M14 26h36v22H14zM20 31h24') + K(15, 13.5, 2) + K(23, 13.5, 2) + S('M42 13.5h9'),
+    kuehl: F('M15 7h34v16H15z') + S('M17 4h30a4 4 0 0 1 4 4v48a4 4 0 0 1-4 4H17a4 4 0 0 1-4-4V8a4 4 0 0 1 4-4zM13 24h38M19 11v7M19 30v12M22 60v3M42 60v3'),
+    laptop: F('M16 13h32v23H16z') + S('M15 11h34a2 2 0 0 1 2 2v26H13V13a2 2 0 0 1 2-2zM5 43h54l-4 7H9zM21 20h14M21 26h20M21 32h10'),
+    brief: F('M18 8h20l10 10v38H18z') + S('M17 7h21l11 11v39H17zM38 7v11h11M23 28h20M23 35h20M23 42h13') + S('M23 50l3 3 6-6'),
+    messer: F('M13 46 46 13c4-2 7 2 5 5L19 50z') + S('M12 47 46 13c4-2 7 2 5 5L19 51zM19 51l-9 9-5-5 7-8'),
     rechner: F('M17 8h30v48H17z') + S('M19 7h26a3 3 0 0 1 3 3v44a3 3 0 0 1-3 3H19a3 3 0 0 1-3-3V10a3 3 0 0 1 3-3z') + S('M22 14h20v10H22z') + S('M23 33h3M31 33h3M39 33h2M23 41h3M31 41h3M39 41h2M23 49h3M31 49h3M39 49h2')
   };
   // Startbild: der lange übliche Weg um die Ecke (gestrichelt) und die Abkürzung (kräftig)
@@ -70,6 +78,7 @@
     '<path class="strich" d="M30 132C70 120 98 102 128 48" stroke-width="4"/><path class="strich" d="M114 52l15-6 3 16" stroke-width="4"/>' +
     '<circle class="fuell" cx="30" cy="132" r="7"/><circle class="strich" cx="30" cy="132" r="7"/>' +
     '<path class="strich" d="M66 124v-10M58 114a8 10 0 0 1 16 0zM60 104a6 8 0 0 1 12 0" opacity=".55"/>' +
+    '<g class="geher"><circle cx="93" cy="62" r="6"/><path d="M92 70l-3 15M89 85l-8 11M89 85l6 11M92 73l-8 7M92 73l9 4"/></g>' +
     '</svg>';
   var KLECKSE = ['M12 32c0-13 9-22 22-21s19 9 18 21-10 21-22 21S12 45 12 32z', 'M10 30c2-12 14-20 26-18s18 12 16 23-12 19-24 18S8 42 10 30z', 'M13 34c-2-12 7-22 19-23s21 7 21 19-8 22-20 22-18-6-20-18z'];
   window.MOTIV = function (key, extraKlasse, titel) {
@@ -78,5 +87,6 @@
     return '<svg class="bild ' + (extraKlasse || '') + '" viewBox="0 0 64 64" ' + (titel ? 'role="img" aria-label="' + titel + '"' : 'aria-hidden="true"') + '><path class="klecks" d="' + KLECKSE[h] + '"/>' + m + '</svg>';
   };
   window.MOTIV_ECKE = ECKE;
+  window.MOTIV_ROH = function (key) { return M[key] || M.pfeil; };
   window.MOTIV_HAT = function (key) { return !!M[key]; };
 })();

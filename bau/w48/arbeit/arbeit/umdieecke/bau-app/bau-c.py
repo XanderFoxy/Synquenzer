@@ -47,8 +47,8 @@ a = ers(a, "--c:#2c6e47;--ct:#fff", "--c:#1A1A1A;--ct:#FFC400", 2)
 a = ers(a, "'</div>' + MOTIV(k.ic || km.ic, '', 'Zeichnung') + '</header>'",
            "'</div>' + (fw ? window.WARNSCHILD ? window.WARNSCHILD(k.ic || km.ic, 'kopfbild') : '' : schrittBild(k.k || k.z || k.t, k.ic || km.ic, -1, 0, 'Zeichnung zum Kniff', 'kopfbild')) + '</header>'")
 # Schritte mit nummeriertem Schrittbild
-a = ers(a, "'<ol class=\"schritte\">' + k.s.map(function (x) { return '<li><span>' + esc(x) + '</span></li>'; }).join('')",
-           "'<ol class=\"schritte\">' + k.s.map(function (x, i) { return '<li>' + schrittBild(x, k.ic || km.ic, i, k.s.length) + '<span>' + esc(x) + '</span></li>'; }).join('')")
+a = ers(a, "<ol class=\"schritte\">' + k.s.map(function (x) { return '<li><span>' + esc(x) + '</span></li>'; }).join('')",
+           "<ol class=\"schritte\">' + k.s.map(function (x, i) { return '<li>' + schrittBild(x, k.ic || km.ic, i, k.s.length) + '<span>' + esc(x) + '</span></li>'; }).join('')")
 # Neue Werkzeug-Seite: Was ist da? (Kombinator) als eigene Seite
 a = ers(a, "  function seiteMerk() {",
 """  function seiteKombinator() {
