@@ -1,0 +1,888 @@
+{
+  "bereich": "VR-, Mixed-Reality-, AR- und 3D-Brillen",
+  "stand": "Nov 2026",
+  "erstellt": "2026-11-29",
+  "hinweise_allgemein": [
+    "Sichtfeld (FOV): Hersteller messen unterschiedlich (horizontal, diagonal, mit/ohne Augenabstand). Für VR-Headsets steht hier, wenn möglich, der horizontale Wert. Bei AR-/Video-Brillen ist der Wert fast immer diagonal – 58° diagonal bei einer Brille ist also viel weniger als 110° horizontal bei einem Headset.",
+    "PPD = Pixel pro Grad Sichtfeld, das ehrlichste Maß für Bildschärfe. Grob: 20–25 PPD wirkt leicht pixelig, 35+ PPD sehr scharf, 50–60 PPD nähert sich der Sehschärfe.",
+    "Preise sind Circa-Werte mit MwSt. Wo kein deutscher Preis bekannt ist, steht der US-Preis als Richtwert im Feld preis_hinweis. Wegen der Speicherkrise 2026 sind viele Preise gestiegen (Meta am 19.04.2026, Valve beim Steam-Frame-Start).",
+    "Reddit (r/virtualreality, r/PimaxVR, r/OculusQuest, r/Xreal) war für diese Recherche technisch nicht abrufbar. Die Felder reddit_konsens geben den bekannten Forenkonsens wieder, wie er auch in Tests und Foren-Zusammenfassungen auftaucht – nicht frisch nachgezählt.",
+    "Keine Affiliate-Links. Links führen zum Hersteller oder zu einem normalen Händler."
+  ],
+  "kategorien": [
+    {
+      "id": "gesamtpaket",
+      "name": "Bestes Gesamtpaket",
+      "warum_wichtig": "Für die meisten Menschen zählt nicht ein Rekordwert, sondern dass alles zusammenpasst: scharf genug, bequem, ohne Kabel, mit vielen Spielen und der Möglichkeit, PC-Spiele zu streamen.",
+      "gral": {
+        "produkt": "Steam Frame",
+        "hersteller": "Valve",
+        "preis_ca_eur": 1049,
+        "preis_hinweis": "1.049 € (256 GB) bzw. 1.279 € (1 TB), Preise von Valve seit 14.09.2026; Netzteil extra; Verkauf nur direkt über Steam mit Reservierung/Warteliste.",
+        "messwerte": {
+          "fov_h_grad": 110,
+          "fov_v_grad": null,
+          "fov_hinweis": "Valve nennt „bis zu 110°“; vertikal nicht offiziell.",
+          "aufloesung_pro_auge": "2160 × 2160 (LCD)",
+          "ppd": null,
+          "ppd_hinweis": "nicht offiziell; Bildschärfe laut Tests knapp unter Quest 3",
+          "gewicht_g": 435,
+          "gewicht_hinweis": "ca. 435–440 g mit Kopfband, Kernmodul allein ca. 185–190 g",
+          "optik": "eigene Pancake-Linsen",
+          "besonderheit": "Eye-Tracking für „foveated streaming“ (nur der Blickpunkt wird in voller Qualität vom PC gestreamt), eigenständig spielbar, offenes SteamVR-System"
+        },
+        "warum": "Das rundeste Paket für jemanden mit Steam-Bibliothek: kabellos, deutlich leichter auf dem Kopf als eine Quest 3, Eye-Tracking, und PC-Spiele laufen ohne Bastelei. Reine Bildqualität ist nicht besser als bei der Quest 3 – der Vorteil liegt im System, im Gewicht und in der Offenheit.",
+        "links": [
+          { "shop": "Steam (Valve, einziger offizieller Weg in Deutschland)", "url": "https://store.steampowered.com/" },
+          { "shop": "Valve-Entwicklerwiki zum Gerät", "url": "https://developer.valvesoftware.com/wiki/Steam_Frame" }
+        ]
+      },
+      "preis_leistung": {
+        "produkt": "Meta Quest 3 (512 GB)",
+        "hersteller": "Meta",
+        "preis_ca_eur": 620,
+        "preis_hinweis": "UVP seit 19.04.2026 ca. 620 € (vorher ca. 550 €); im Handel häufig darunter, besonders um Black Friday.",
+        "messwerte": {
+          "fov_h_grad": 110,
+          "fov_v_grad": 96,
+          "aufloesung_pro_auge": "2064 × 2208 (LCD)",
+          "ppd": 25,
+          "gewicht_g": 515,
+          "optik": "Pancake-Linsen"
+        },
+        "warum": "Bestes Verhältnis aus Preis, Bildqualität, Spieleauswahl und Mixed Reality. Die Linsen sind bis zum Rand scharf, und per Kabel/WLAN läuft auch PC-VR.",
+        "links": [
+          { "shop": "Meta (direkt)", "url": "https://www.meta.com/de/quest/compare/" }
+        ]
+      },
+      "geheimtipp": {
+        "produkt": "Samsung Galaxy XR",
+        "hersteller": "Samsung (mit Google, Android XR)",
+        "preis_ca_eur": null,
+        "preis_hinweis": "US 1.799 $; seit Juli 2026 offiziell in Großbritannien, für Deutschland noch kein Termin und kein Preis bekannt.",
+        "messwerte": {
+          "fov_h_grad": 109,
+          "fov_v_grad": 100,
+          "aufloesung_pro_auge": "3552 × 3840 (Micro-OLED)",
+          "ppd": null,
+          "gewicht_g": 545,
+          "gewicht_hinweis": "ohne Lichtschutz; Akku separat ca. 302 g"
+        },
+        "warum": "Micro-OLED-Schärfe in Vision-Pro-Nähe zum halben Preis, mit allen Android-Apps. Für Deutschland aber (noch) nur über Import – deshalb Geheimtipp und nicht Gral.",
+        "worauf_die_leute_schwoeren": "Die Bildschärfe für Filme und Arbeit mit Fenstern; das große Sichtfeld nach oben/unten (100° vertikal) im Vergleich zur Vision Pro.",
+        "links": [
+          { "shop": "Samsung UK (offizieller Start)", "url": "https://news.samsung.com/uk/galaxy-xr-is-available-to-buy-now" }
+        ]
+      },
+      "alternativen": [
+        "Apple Vision Pro (M5) – schärfer, aber 3.699 € und eher für Filme/Arbeit",
+        "Meta Quest 3S – wenn das Budget klein ist",
+        "Pimax Crystal Super – wenn ein starker PC da ist und Immersion wichtiger ist als Bequemlichkeit"
+      ],
+      "worauf_achten": [
+        "Eigene Spiele-Bibliothek: Steam-Käufer profitieren vom Steam Frame, Quest-Käufer von Metas Store.",
+        "Gewicht vorne am Kopf entscheidet über lange Sitzungen mehr als jede Zahl im Datenblatt.",
+        "Brillenträger: Korrekturlinsen-Einsätze gibt es für alle großen Modelle, kosten aber extra."
+      ],
+      "vermeiden": [
+        "Steam Frame über Wiederverkäufer zu Mondpreisen (es wurden Reservierungen für über 2.000 $ angeboten).",
+        "Alte Modelle (Quest 2, Pico 4 Ultra) nur dann, wenn sie wirklich sehr billig sind – Fresnel-Linsen wirken deutlich unschärfer."
+      ],
+      "reddit_konsens": "Unter Enthusiasten gilt die Quest 3 weiterhin als vernünftigster Kauf; der Steam Frame wird als „bessere Quest für PC-Spieler“ gesehen – Bild gleichauf, dafür leichter, offener und mit Eye-Tracking. Kritik: hoher Preis und schwierige Verfügbarkeit.",
+      "quellen": [
+        { "titel": "Road to VR: Steam Frame Review – Power-user’s Playground", "url": "https://roadtovr.com/valve-steam-frame-review/", "art": "Test" },
+        { "titel": "PC Gamer: Valve Steam Frame review", "url": "https://www.pcgamer.com/hardware/vr-hardware/valve-steam-frame-review/", "art": "Test" },
+        { "titel": "Road to VR: Valve Unveils Steam Frame (Specs)", "url": "https://roadtovr.com/valve-steam-frame-release-date-price-specs/", "art": "Nachricht" },
+        { "titel": "borncity: Steam Frame startet ab 1.049 Euro", "url": "https://borncity.com/news/steam-frame-valves-vr-headset-startet-ab-1-049-euro/", "art": "Nachricht" },
+        { "titel": "heise: Meta erhöht Preise für Meta Quest", "url": "https://heise.de/-11261319", "art": "Nachricht" },
+        { "titel": "heise: Samsung Galaxy XR", "url": "https://heise.de/-10793691", "art": "Nachricht" },
+        { "titel": "Samsung UK: Galaxy XR is available to buy now", "url": "https://news.samsung.com/uk/galaxy-xr-is-available-to-buy-now", "art": "Hersteller" }
+      ],
+      "sicherheit": "hoch für Messwerte und Preise von Valve/Meta; mittel für die Bewertung „bestes Gesamtpaket“ (Geschmackssache, Steam Frame erst seit Herbst 2026 in Kundenhand).",
+      "neu_pruefen": "Feb 2027: Lieferlage Steam Frame in Deutschland; Galaxy-XR-Start in Deutschland; ob Meta die Quest-Preise wieder senkt."
+    },
+    {
+      "id": "sichtfeld",
+      "name": "Größtes Sichtfeld (kein „Taucherbrillen“-Rand)",
+      "warum_wichtig": "Das Sichtfeld entscheidet, ob man den schwarzen Rand der Brille spürt. Menschen sehen horizontal rund 200–210°, die meisten Headsets zeigen nur ca. 100–110°. Mehr Sichtfeld = mehr Gefühl, wirklich „drin“ zu sein, besonders bei Renn- und Flugsimulationen.",
+      "gral": {
+        "produkt": "Pimax Crystal Super mit Ultrawide-Optik",
+        "hersteller": "Pimax",
+        "preis_ca_eur": 1800,
+        "preis_hinweis": "US 1.599–1.799 $ je nach Optik/Angebot; EU-Preis im Pimax-EU-Shop prüfen. Micro-OLED-Variante ca. 2.199 $.",
+        "messwerte": {
+          "fov_h_grad": 140,
+          "fov_v_grad": null,
+          "fov_hinweis": "Pimax-Angabe für die Ultrawide-Optik; Pimax nennt je nach Seite/Datum leicht andere Werte.",
+          "aufloesung_pro_auge": "3840 × 3840 (QLED mit Mini-LED-Dimming)",
+          "ppd": 50,
+          "ppd_hinweis": "Pimax-Angabe",
+          "gewicht_g": 815,
+          "gewicht_hinweis": "ca. 815 g mit Kopfband (Pimax Japan)",
+          "optik": "asphärische Glaslinsen, austauschbare Optik-Module"
+        },
+        "warum": "Das breiteste Sichtfeld, das man heute normal kaufen kann, und dabei trotzdem sehr scharf. Tester nennen es eines der immersivsten Headsets überhaupt.",
+        "links": [
+          { "shop": "Pimax (direkt)", "url": "https://www.pimax.com/product/crystal-super" },
+          { "shop": "Pimax EU-Shop", "url": "https://eu.pimax.com/" }
+        ]
+      },
+      "preis_leistung": {
+        "produkt": "Meta Quest 3 mit dünnem/offenem Gesichtspolster",
+        "hersteller": "Meta (Polster von Drittanbietern oder 3D-Druck)",
+        "preis_ca_eur": 650,
+        "preis_hinweis": "ca. 620 € Headset + ca. 20–40 € Polster",
+        "messwerte": {
+          "fov_h_grad": 110,
+          "fov_v_grad": 96,
+          "aufloesung_pro_auge": "2064 × 2208 (LCD)",
+          "ppd": 25,
+          "gewicht_g": 515
+        },
+        "warum": "Echtes Sichtfeld wächst nur wenig, aber ein dünneres Polster bringt die Augen näher an die Linse, und eine offene Seite lässt Licht aus der echten Welt in den Augenwinkel – der Rand fühlt sich weniger wie ein Tunnel an.",
+        "links": [
+          { "shop": "Meta (direkt)", "url": "https://www.meta.com/de/quest/compare/" },
+          { "shop": "Printables: offenes Gesichtspolster (3D-Druck)", "url": "https://www.printables.com/model/618749-quest-3-quest-pro-style-gasket-for-increased-fov-o" }
+        ]
+      },
+      "geheimtipp": {
+        "produkt": "Pimax Vision 8KX (gebraucht)",
+        "hersteller": "Pimax",
+        "preis_ca_eur": null,
+        "preis_hinweis": "nur noch gebraucht, Preise schwanken stark",
+        "messwerte": {
+          "fov_h_grad": null,
+          "fov_v_grad": null,
+          "fov_hinweis": "Pimax: 200° diagonal; horizontal je nach Modus grob 150–170° (Nutzermessungen, nicht offiziell)",
+          "aufloesung_pro_auge": "3840 × 2160 (LCD)",
+          "ppd": null,
+          "gewicht_g": null
+        },
+        "warum": "Älteres Modell, aber immer noch eines der breitesten Headsets, die es je zu kaufen gab. Wer den „Rand weg“-Effekt sucht, bekommt hier mehr Breite als bei jedem aktuellen Gerät – mit sichtbaren Verzerrungen am Rand und Basisstationen-Pflicht.",
+        "worauf_die_leute_schwoeren": "Im „Large FOV“-Modus in Rennsimulationen die Seitenspiegel und A-Säulen ohne Kopfdrehen zu sehen.",
+        "links": []
+      },
+      "alternativen": [
+        "Pimax Crystal Super mit 50-PPD-Optik (ca. 127–135°) – etwas schmaler, etwas schärfer",
+        "Meta Boba 3 und Hypervision Ultraslim 220 – zeigen 180° bzw. 220°, sind aber reine Prototypen (siehe Zukunft)",
+        "StarVR One (210°) – war nur für Firmen, heute praktisch nicht mehr erhältlich"
+      ],
+      "worauf_achten": [
+        "Immer fragen: horizontal oder diagonal? Diagonale Zahlen wirken 10–30° größer.",
+        "Breites Sichtfeld braucht viel mehr Grafikleistung (für die Crystal Super laut Pimax RTX 4090/5090 für volle Qualität).",
+        "Am Rand kann es Verzerrungen geben („pupil swim“) – wer empfindlich ist, vorher ausprobieren."
+      ],
+      "vermeiden": [
+        "Pimax 12K vorbestellen: seit 2022 angekündigt, Stand Nov 2026 weiterhin „in Arbeit“.",
+        "Werbezahlen wie „240° diagonal“ ohne unabhängige Messung glauben."
+      ],
+      "reddit_konsens": "In r/PimaxVR gilt die Crystal Super als bestes Breitbild-Headset, aber nur mit Top-Grafikkarte und Geduld bei Software/Support. Viele raten: erst ausprobieren, ob einem 140° den Mehraufwand wert sind.",
+      "quellen": [
+        { "titel": "PC Gamer: Pimax Crystal Super review", "url": "https://www.pcgamer.com/hardware/vr-hardware/pimax-crystal-super-review", "art": "Test" },
+        { "titel": "MIXED: Crystal Super Ultrawide-Optik mit 140°", "url": "https://mixed-news.com/en/pimax-crystal-super-new-ultrawide-optics-push-vr-field-of-view-to-140-degrees/", "art": "Nachricht" },
+        { "titel": "Pimax: Crystal Super Produktseite", "url": "https://www.pimax.com/product/crystal-super", "art": "Hersteller" },
+        { "titel": "MIXED: Quest 3 mit offener Peripherie", "url": "https://mixed-news.com/en/quest-3-hacks-open-periphery/", "art": "Nachricht" },
+        { "titel": "VRAR Wiki: Wide FOV VR", "url": "https://vrarwiki.com/wiki/Wide_FOV_VR", "art": "Übersicht" },
+        { "titel": "Pimax: 12K Statusseite", "url": "https://pimax.com/pimax-12k/", "art": "Hersteller" }
+      ],
+      "sicherheit": "mittel – Pimax-Zahlen sind Herstellerangaben und schwanken zwischen Pimax-Seiten; unabhängige FOV-Messungen fehlen teilweise.",
+      "neu_pruefen": "2027: ob ein Hersteller die Hypervision-Breitbild-Optik in ein kaufbares Headset bringt; ob Pimax 12K wirklich erscheint."
+    },
+    {
+      "id": "aufloesung",
+      "name": "Höchste Auflösung und Bildschärfe",
+      "warum_wichtig": "Je höher die Pixel pro Grad, desto weniger sieht man Pixel, desto lesbarer sind Instrumente im Cockpit und desto realistischer wirkt alles in der Ferne.",
+      "gral": {
+        "produkt": "Pimax Crystal Super mit 57-PPD-Optik",
+        "hersteller": "Pimax",
+        "preis_ca_eur": 1800,
+        "preis_hinweis": "US 1.599–1.799 $ je nach Angebot; EU-Preis prüfen.",
+        "messwerte": {
+          "fov_h_grad": null,
+          "fov_v_grad": null,
+          "fov_hinweis": "Pimax nennt für diese Optik je nach Seite ca. 106° bzw. 120°.",
+          "aufloesung_pro_auge": "3840 × 3840 (QLED mit Mini-LED-Dimming)",
+          "ppd": 57,
+          "gewicht_g": 815,
+          "gewicht_hinweis": "ca. 815 g mit Kopfband"
+        },
+        "warum": "Die schärfste Optik, die Privatleute kaufen können – nahe an der „Netzhaut-Schärfe“ von ca. 60 PPD. Dafür etwas schmaleres Sichtfeld als die Ultrawide-Optik; beide lassen sich am selben Gerät tauschen.",
+        "links": [
+          { "shop": "Pimax (direkt)", "url": "https://www.pimax.com/product/crystal-super" }
+        ]
+      },
+      "preis_leistung": {
+        "produkt": "Pimax Crystal Light",
+        "hersteller": "Pimax",
+        "preis_ca_eur": 900,
+        "preis_hinweis": "US ca. 899 $ mit Controllern (teils Ratenmodell 599 $ + Rest); EU-Preis prüfen.",
+        "messwerte": {
+          "fov_h_grad": null,
+          "fov_v_grad": null,
+          "fov_hinweis": "nicht unabhängig gemessen",
+          "aufloesung_pro_auge": "2880 × 2880 (QLED)",
+          "ppd": 35,
+          "gewicht_g": null
+        },
+        "warum": "Rund 35 PPD für etwa die Hälfte der Crystal Super und mit kleinerer Grafikkarte (laut Pimax ab RTX 3070/3080). Inside-Out-Tracking, keine Basisstationen nötig.",
+        "links": [
+          { "shop": "Pimax (direkt)", "url": "https://pimax.com/products/pimax-crystal-light-headset-only" }
+        ]
+      },
+      "geheimtipp": {
+        "produkt": "Shiftall MeganeX 8K Mark II",
+        "hersteller": "Shiftall (Panasonic-Gruppe)",
+        "preis_ca_eur": 1900,
+        "preis_hinweis": "US ca. 1.900 $, UK 1.599 £ (zeitweise ausverkauft), Japan seit 07/2026 teurer.",
+        "messwerte": {
+          "fov_h_grad": 100,
+          "fov_v_grad": null,
+          "fov_hinweis": "ca. 100° horizontal laut Road to VR, Hersteller nennt bis 110°",
+          "aufloesung_pro_auge": "3552 × 3840 (Micro-OLED, 90 Hz)",
+          "ppd": 35,
+          "ppd_hinweis": "ca. 35,5 PPD geschätzt",
+          "gewicht_g": 179,
+          "optik": "Pancake-Linsen (Panasonic)"
+        },
+        "warum": "8K-Klasse-Micro-OLED mit echtem Schwarz in einem Gerät unter 200 g – fast niemand außerhalb von Japan kennt es.",
+        "worauf_die_leute_schwoeren": "Tiefschwarze Nachtszenen und die leichte Brillenform für VRChat und lange Sitzungen.",
+        "links": [
+          { "shop": "Shiftall (direkt)", "url": "https://en.shiftall.net/products/meganex8kmk2" }
+        ]
+      },
+      "alternativen": [
+        "Varjo XR-4 Focal Edition – 51 PPD, 120 × 105°, aber Firmenpreis (Händler listen über 16.000 €)",
+        "Pimax Dream Air – 3840 × 3552 Micro-OLED, unter 170 g (siehe Leichteste)",
+        "Apple Vision Pro – sehr scharfes Micro-OLED, aber ca. 100° Sichtfeld und kein PC-VR-Fokus"
+      ],
+      "worauf_achten": [
+        "Hohe Auflösung braucht eine sehr starke Grafikkarte, sonst muss man die Bildqualität wieder herunterdrehen.",
+        "Micro-OLED = perfektes Schwarz, aber meist kleineres Sichtfeld; QLED/LCD = hell und breit, Schwarz eher grau.",
+        "PPD zählt mehr als „8K“ in der Werbung."
+      ],
+      "vermeiden": [
+        "Headsets nur nach der Gesamtpixelzahl kaufen – bei großem Sichtfeld verteilen sich die Pixel und es wird nicht schärfer."
+      ],
+      "reddit_konsens": "Für Flug- und Rennsimulation gilt Pimax als Schärfe-Referenz unter Privatgeräten; Micro-OLED-Fans (Bigscreen, Shiftall) betonen dagegen Kontrast und Gewicht.",
+      "quellen": [
+        { "titel": "PCGamesN: Pimax Crystal Super 57 PPD review", "url": "https://www.pcgamesn.com/pimax/crystal-super-57ppd-review", "art": "Test" },
+        { "titel": "FSElite: Review Pimax Crystal Super MicroOLED", "url": "https://fselite.net/content/review-pimax-crystal-super-microoled/", "art": "Test" },
+        { "titel": "Pimax: Crystal-Serie im Vergleich", "url": "https://pimax.com/de/pages/pimax-crystal-series-comparison-crystal-og-light-super", "art": "Hersteller" },
+        { "titel": "Road to VR: Shiftall MeganeX 8K Mark II", "url": "https://www.roadtovr.com/shiftall-meganex-8k-mark-2-release-date-price/", "art": "Nachricht" },
+        { "titel": "UploadVR: MeganeX Mark II und GripVR", "url": "https://uploadvr.com/shiftall-meganex-mark-ii-and-gripvr-controllers", "art": "Nachricht" },
+        { "titel": "Road to VR: Varjo XR-4 Specs", "url": "https://roadtovr.com/varjo-xr-4-announcement-specs-price-release-date/", "art": "Nachricht" }
+      ],
+      "sicherheit": "mittel – PPD-Werte sind teils Herstellerangaben; die Crystal-Light-Einschätzung stützt sich vor allem auf Pimax selbst.",
+      "neu_pruefen": "Mitte 2027: neue Micro-OLED-Panels (Sony/BOE) in PC-Headsets; Preisentwicklung Pimax in der EU."
+    },
+    {
+      "id": "leicht",
+      "name": "Leichteste und kompakteste VR-Brille",
+      "warum_wichtig": "Ein normales Headset wiegt 500–800 g. Unter 200 g vergisst man fast, dass man etwas trägt – das macht lange Sitzungen, Liegen und schnelle Kopfbewegungen viel angenehmer.",
+      "gral": {
+        "produkt": "Bigscreen Beyond 2e",
+        "hersteller": "Bigscreen",
+        "preis_ca_eur": 1450,
+        "preis_hinweis": "US seit 09/2026 1.159 $ (vorher 1.219 $); deutscher Startpreis 2025 war 1.549 €. Basisstationen und Controller (SteamVR) kommen extra dazu!",
+        "messwerte": {
+          "fov_h_grad": 108,
+          "fov_v_grad": 96,
+          "fov_hinweis": "Bigscreen-Angabe bei minimalem Augenabstand; 116° diagonal",
+          "aufloesung_pro_auge": "2560 × 2560 (Micro-OLED)",
+          "ppd": null,
+          "gewicht_g": 107,
+          "gewicht_hinweis": "ohne Kopfband und Polster; Eye-Tracking-Version ca. 1 g schwerer",
+          "optik": "Pancake-Linsen, individuell an das Gesicht angepasstes Polster (Gesichtsscan per iPhone)"
+        },
+        "warum": "Das leichteste Seriengerät mit Micro-OLED und Eye-Tracking (für foveated rendering). Sitzt wie eine Skibrille, Schwarz ist echtes Schwarz.",
+        "links": [
+          { "shop": "Bigscreen (direkt)", "url": "https://store.bigscreenvr.com/" }
+        ]
+      },
+      "preis_leistung": {
+        "produkt": "Pimax Dream Air SE",
+        "hersteller": "Pimax",
+        "preis_ca_eur": 950,
+        "preis_hinweis": "US 899 $ (Lighthouse-Version), SLAM-Version mit Controllern 1.199 $; EU-Preis prüfen.",
+        "messwerte": {
+          "fov_h_grad": 105,
+          "fov_v_grad": null,
+          "aufloesung_pro_auge": "2560 × 2560 (Micro-OLED)",
+          "ppd": null,
+          "gewicht_g": 150,
+          "gewicht_hinweis": "unter 150 g laut Pimax"
+        },
+        "warum": "Ähnliche Bildschirme wie die Beyond 2 und ähnlich leicht, aber deutlich günstiger und als SLAM-Version ohne Basisstationen nutzbar.",
+        "links": [
+          { "shop": "Pimax (direkt)", "url": "https://pimax.com/products/pimax-dream-air-se" }
+        ]
+      },
+      "geheimtipp": {
+        "produkt": "Pimax Dream Air",
+        "hersteller": "Pimax",
+        "preis_ca_eur": 2100,
+        "preis_hinweis": "US 1.999 $ (Lighthouse) bzw. 2.299 $ (SLAM)",
+        "messwerte": {
+          "fov_h_grad": null,
+          "fov_v_grad": null,
+          "aufloesung_pro_auge": "3840 × 3552 (Micro-OLED)",
+          "ppd": null,
+          "gewicht_g": 170,
+          "gewicht_hinweis": "unter 170 g nur Headset; komplett mit Band laut Tom’s Guide ca. 300 g"
+        },
+        "warum": "Fast doppelt so viele Pixel wie Beyond 2, trotzdem leichter als ein Smartphone. Teuer und mit schwächerem Tracking laut PC Gamer, aber ein echter Ausblick, wohin es geht.",
+        "worauf_die_leute_schwoeren": "Die Kombination aus 8K-Klasse-Schärfe und Federgewicht – „man vergisst, dass man eine Brille trägt“.",
+        "links": [
+          { "shop": "Pimax (direkt)", "url": "https://www.pimax.com/product/dream-air" }
+        ]
+      },
+      "alternativen": [
+        "Bigscreen Beyond 2 (ohne Eye-Tracking) – ca. 200 $ günstiger",
+        "Shiftall MeganeX 8K Mark II – 179 g, höhere Auflösung",
+        "Steam Frame – kabellos, aber ca. 435 g"
+      ],
+      "worauf_achten": [
+        "Bigscreen braucht SteamVR-Basisstationen und Controller (z. B. Valve Index) – diese Kosten einplanen.",
+        "Leichte PC-Brillen hängen am Kabel und brauchen einen starken PC.",
+        "Passform: Bigscreen wird auf das eigene Gesicht zugeschnitten – Weitergeben an andere klappt schlecht."
+      ],
+      "vermeiden": [
+        "Bei Pimax fest mit Liefertermin rechnen – Pimax hat Termine in der Vergangenheit oft verschoben."
+      ],
+      "reddit_konsens": "In r/virtualreality gilt die Beyond 2e als Komfort-König für PC-VR, Kritik betrifft Preis und die Basisstationen-Pflicht. Dream Air wird für Bild und Gewicht gelobt, beim Tracking und bei Pimax-Lieferzeiten sind viele vorsichtig.",
+      "quellen": [
+        { "titel": "UploadVR: Bigscreen Beyond 2 und 2e angekündigt", "url": "https://www.uploadvr.com/bigscreen-beyond-2-and-beyond-2e-announced/", "art": "Nachricht" },
+        { "titel": "Road to VR: Beyond 2 Preissenkung auf 959 $", "url": "https://www.roadtovr.com/bigscreen-beyond-2-price-drop-halo-mount/", "art": "Nachricht" },
+        { "titel": "mydealz: Bigscreen Beyond 2 ab 1.369 €", "url": "https://www.mydealz.de/magazin/bigscreen-beyond-2-ab-1-369-e-high-end-vr-headset-mit-107-g-gewicht-26927", "art": "Preis" },
+        { "titel": "PC Gamer: Pimax Dream Air review", "url": "https://www.pcgamer.com/hardware/vr-hardware/pimax-dream-air-review", "art": "Test" },
+        { "titel": "Tom’s Guide: Pimax Dream Air review", "url": "https://www.tomsguide.com/computing/virtual-reality/pimax-dream-air-review", "art": "Test" },
+        { "titel": "Pimax: Dream Air SE", "url": "https://pimax.com/pages/dream-air-se", "art": "Hersteller" }
+      ],
+      "sicherheit": "hoch für Bigscreen-Daten; mittel für Pimax (Gewicht je nach Messart 150–300 g, EU-Preise nicht bestätigt).",
+      "neu_pruefen": "Frühjahr 2027: Meta VR Glasses (ca. 100 g) als neue Konkurrenz; Lieferlage Dream Air SLAM."
+    },
+    {
+      "id": "kabellos",
+      "name": "Preis-Leistung kabellos",
+      "warum_wichtig": "Ohne PC und ohne Kabel ist VR am einfachsten: aufsetzen, spielen, Fitness, Filme. Hier zählt, was man fürs Geld bekommt.",
+      "gral": {
+        "produkt": "Meta Quest 3 (512 GB)",
+        "hersteller": "Meta",
+        "preis_ca_eur": 620,
+        "preis_hinweis": "UVP seit 19.04.2026 ca. 620 €; Angebote oft darunter.",
+        "messwerte": {
+          "fov_h_grad": 110,
+          "fov_v_grad": 96,
+          "aufloesung_pro_auge": "2064 × 2208 (LCD)",
+          "ppd": 25,
+          "gewicht_g": 515,
+          "optik": "Pancake-Linsen"
+        },
+        "warum": "Klare Pancake-Linsen, gute Farb-Passthrough-Kamera für Mixed Reality, größte Spieleauswahl, PC-VR per WLAN möglich.",
+        "links": [
+          { "shop": "Meta (direkt)", "url": "https://www.meta.com/de/quest/compare/" }
+        ]
+      },
+      "preis_leistung": {
+        "produkt": "Meta Quest 3S (128 GB)",
+        "hersteller": "Meta",
+        "preis_ca_eur": 360,
+        "preis_hinweis": "UVP seit 19.04.2026 ca. 360 €; zur Black Week wurden bei Händlern bis ca. 229 € gemeldet.",
+        "messwerte": {
+          "fov_h_grad": 96,
+          "fov_v_grad": 90,
+          "aufloesung_pro_auge": "1832 × 1920 (LCD)",
+          "ppd": 20,
+          "gewicht_g": 514,
+          "optik": "Fresnel-Linsen"
+        },
+        "warum": "Gleiche Spiele, gleicher Prozessor wie die Quest 3 – nur unschärfere Fresnel-Linsen und etwas weniger Sichtfeld. Für Einsteiger der günstigste gute Weg in VR.",
+        "links": [
+          { "shop": "Meta (direkt)", "url": "https://www.meta.com/de/quest/quest-3s/" }
+        ]
+      },
+      "geheimtipp": {
+        "produkt": "Quest 3 + bequemes Kopfband mit Akku + Virtual Desktop",
+        "hersteller": "Meta + Zubehör/Software von Drittanbietern",
+        "preis_ca_eur": 720,
+        "preis_hinweis": "Headset ca. 620 € + Kopfband ca. 60–100 € + Virtual Desktop ca. 20 €",
+        "messwerte": {
+          "fov_h_grad": 110,
+          "fov_v_grad": 96,
+          "aufloesung_pro_auge": "2064 × 2208 (LCD)",
+          "ppd": 25,
+          "gewicht_g": null,
+          "gewicht_hinweis": "mehr Gesamtgewicht, aber besser verteilt"
+        },
+        "warum": "Das Standard-Stoffband ist der größte Schwachpunkt der Quest. Mit einem Halo- oder Elite-Kopfband mit Akku hinten wird sie viel bequemer und hält länger; Virtual Desktop macht PC-VR per WLAN sehr gut.",
+        "worauf_die_leute_schwoeren": "Virtual Desktop für kabelloses PC-VR und ein Kopfband mit Gegengewicht – fast jeder Langzeitnutzer rüstet das nach.",
+        "links": [
+          { "shop": "Meta (Zubehör, direkt)", "url": "https://www.meta.com/de/quest/shop-all/accessories/" }
+        ]
+      },
+      "alternativen": [
+        "Steam Frame – leichter und offener, aber ca. 1.049 €",
+        "PlayStation VR2 – nur mit PS5 oder PC-Adapter, nicht eigenständig"
+      ],
+      "worauf_achten": [
+        "Meta-Konto ist Pflicht.",
+        "128 GB füllen sich schnell mit großen Spielen.",
+        "Kinder: Meta empfiehlt Quest ab 10 Jahren, mit Eltern-Konto."
+      ],
+      "vermeiden": [
+        "Quest 2 neu zu kaufen – Fresnel-Linsen, schwächerer Chip, Software-Unterstützung läuft aus.",
+        "Billig-Kopfbänder ohne Gegengewicht – drücken oft schlimmer als das Original."
+      ],
+      "reddit_konsens": "In r/OculusQuest und r/virtualreality ist die Standardempfehlung: Quest 3, wenn das Budget reicht, sonst 3S – und als erstes ein besseres Kopfband kaufen.",
+      "quellen": [
+        { "titel": "Meta: An Update on Meta Quest Pricing", "url": "https://www.meta.com/blog/update-meta-quest-pricing/", "art": "Hersteller" },
+        { "titel": "heise: Meta erhöht Preise für Meta Quest", "url": "https://heise.de/-11261319", "art": "Nachricht" },
+        { "titel": "UploadVR: Quest 3 Review", "url": "https://uploadvr.com/quest-3-review/", "art": "Test" },
+        { "titel": "PCGH: Quest 3S zur Black Week", "url": "https://www.pcgameshardware.de/Media-Markt-Firma-24022/News/meta-quest-3s-virtual-reality-brille-black-week-deal-1486736/", "art": "Preis" },
+        { "titel": "Engadget: The best VR headsets for 2026", "url": "https://www.engadget.com/best-vr-headsets-140012529.html", "art": "Übersicht" }
+      ],
+      "sicherheit": "hoch – Werte seit Jahren bekannt; deutsche Preise nach der Erhöhung laut heise.",
+      "neu_pruefen": "Frühestens 2. Hälfte 2027: Quest 4 laut Berichten; bis dahin Black-Friday-/Prime-Preise beobachten."
+    },
+    {
+      "id": "apple",
+      "name": "Apple-Welt",
+      "warum_wichtig": "Wer iPhone, Mac und Apple-TV-Inhalte nutzt, bekommt mit Apple die beste Verzahnung: Raumvideos vom iPhone, Mac-Bildschirm als Riesenleinwand, Apple-Immersive-Filme.",
+      "gral": {
+        "produkt": "Apple Vision Pro (M5)",
+        "hersteller": "Apple",
+        "preis_ca_eur": 3699,
+        "preis_hinweis": "ab 3.699 € (256 GB), 512 GB/1 TB gegen Aufpreis; seit 22.10.2025.",
+        "messwerte": {
+          "fov_h_grad": 100,
+          "fov_v_grad": null,
+          "fov_hinweis": "Apple nennt kein Sichtfeld; ca. 100° ist eine Schätzung der Fachpresse",
+          "aufloesung_pro_auge": "ca. 3660 × 3200 (Micro-OLED, 23 Mio. Pixel gesamt)",
+          "ppd": null,
+          "ppd_hinweis": "nicht offiziell",
+          "gewicht_g": 775,
+          "gewicht_hinweis": "750–800 g laut Apple je nach Lichtdichtung/Band"
+        },
+        "warum": "Bestes Bild für Filme und 3D-Kino, beste Augen- und Handsteuerung, perfekt mit iPhone und Mac. Die M5-Version ist schneller, rendert ca. 10 % mehr Pixel und ist mit dem neuen Dual-Knit-Band bequemer.",
+        "links": [
+          { "shop": "Apple (direkt)", "url": "https://www.apple.com/de/apple-vision-pro/" }
+        ]
+      },
+      "preis_leistung": {
+        "produkt": "iPhone-Raumvideos auf einer Meta Quest 3 ansehen",
+        "hersteller": "Apple (iPhone) + Meta",
+        "preis_ca_eur": 620,
+        "preis_hinweis": "nur die Quest 3; ein iPhone mit Raumvideo-Funktion wird vorausgesetzt",
+        "messwerte": {
+          "fov_h_grad": 110,
+          "fov_v_grad": 96,
+          "aufloesung_pro_auge": "2064 × 2208 (LCD)",
+          "ppd": 25,
+          "gewicht_g": 515
+        },
+        "warum": "Wer vor allem seine eigenen 3D-Videos vom iPhone erleben will, kann sie über die Meta-App auf die Quest laden – für ein Sechstel des Vision-Pro-Preises. Bild weniger brillant, aber der 3D-Effekt ist da.",
+        "links": [
+          { "shop": "Meta (direkt)", "url": "https://www.meta.com/de/quest/compare/" }
+        ]
+      },
+      "geheimtipp": {
+        "produkt": "Apple Vision Pro (M2, 1. Generation) gebraucht",
+        "hersteller": "Apple",
+        "preis_ca_eur": null,
+        "preis_hinweis": "nur gebraucht; deutlich unter Neupreis, Preise schwanken. Apple nimmt das M2-Modell laut GIGA nicht im Trade-In.",
+        "messwerte": {
+          "fov_h_grad": 100,
+          "fov_v_grad": null,
+          "aufloesung_pro_auge": "ca. 3660 × 3200 (Micro-OLED, gleiche Panels wie M5)",
+          "ppd": null,
+          "gewicht_g": null
+        },
+        "warum": "Die Bildschirme sind laut AppleInsider dieselben wie beim M5-Modell – für Filme und 3D-Videos ist der Unterschied klein, der Preisunterschied groß.",
+        "worauf_die_leute_schwoeren": "Apple-Immersive-Filme und den Mac als riesigen virtuellen Bildschirm.",
+        "links": []
+      },
+      "alternativen": [
+        "Samsung Galaxy XR – ähnliches Konzept, halber Preis, in Deutschland noch nicht offiziell",
+        "XREAL One Pro / VITURE Beast am iPhone (USB-C) – als leichte Filmbrille, aber kein echtes VR"
+      ],
+      "worauf_achten": [
+        "Vor dem Kauf im Apple Store kostenlos ausprobieren (Passform der Lichtdichtung ist wichtig).",
+        "Brillenträger brauchen ZEISS-Einsätze (Aufpreis).",
+        "Für Spiele ist die Vision Pro schwach – sie ist ein Film- und Arbeitsgerät."
+      ],
+      "vermeiden": [
+        "Gebrauchte Geräte ohne passende Lichtdichtung kaufen – die muss zum eigenen Gesicht passen."
+      ],
+      "reddit_konsens": "Bestes Bild und beste Bedienung, aber zu teuer und zu wenig Inhalte für die meisten; viele sehen sie als „bestes Heimkino für eine Person“.",
+      "quellen": [
+        { "titel": "ifun.de: Vision Pro mit M5 – zweite Generation günstiger", "url": "https://www.ifun.de/apple-vision-pro-mit-m5-chip-die-zweite-generation-ist-guenstiger-267157/", "art": "Nachricht" },
+        { "titel": "Apple Newsroom: Vision Pro mit M5", "url": "https://www.apple.com/uk/newsroom/2025/10/apple-vision-pro-upgraded-with-the-powerful-m5-chip/", "art": "Hersteller" },
+        { "titel": "TechRadar: Apple Vision Pro M5 review", "url": "https://www.techradar.com/computing/virtual-reality-augmented-reality/apple-vision-pro-m5-review-faster-clearer-and-finally-comfortable", "art": "Test" },
+        { "titel": "AppleInsider: M5 vs. M2 Vision Pro", "url": "https://appleinsider.com/articles/25/10/16/m5-apple-vision-pro-vs-m2-apple-vision-pro-improved-spatial-computing", "art": "Vergleich" },
+        { "titel": "Engadget: Vision Pro M5 review", "url": "https://www.engadget.com/ar-vr/apple-vision-pro-m5-review-a-better-beta-is-still-a-beta-130000284.html", "art": "Test" }
+      ],
+      "sicherheit": "hoch für Preis und Pixelzahl; Sichtfeld nur geschätzt.",
+      "neu_pruefen": "2027: Gerüchte um eine leichtere/günstigere Apple-Brille; Preis der M5-Version in Deutschland."
+    },
+    {
+      "id": "pc_simulation",
+      "name": "PC-VR für Simulation (Rennen, Flug, Weltraum)",
+      "warum_wichtig": "Im Cockpit sitzt man still, schaut aber nach links und rechts und muss kleine Instrumente lesen. Deshalb zählen hier Schärfe und breites Sichtfeld mehr als Kabellosigkeit.",
+      "gral": {
+        "produkt": "Pimax Crystal Super (50-PPD- oder Ultrawide-Optik)",
+        "hersteller": "Pimax",
+        "preis_ca_eur": 1800,
+        "preis_hinweis": "US 1.599–1.799 $; EU-Preis prüfen.",
+        "messwerte": {
+          "fov_h_grad": 140,
+          "fov_v_grad": null,
+          "fov_hinweis": "Ultrawide ca. 140°, 50-PPD-Optik ca. 127–135° (Pimax-Angaben)",
+          "aufloesung_pro_auge": "3840 × 3840 (QLED mit Mini-LED-Dimming)",
+          "ppd": 50,
+          "gewicht_g": 815
+        },
+        "warum": "Für Sim-Fans das Maximum aus Schärfe und Breite, mit Eye-Tracking für foveated rendering. PC Gamer: „wunderschön und zuverlässig – für Sim-Enthusiasten, die Tausende ausgeben wollen“.",
+        "links": [
+          { "shop": "Pimax (direkt)", "url": "https://www.pimax.com/product/crystal-super" }
+        ]
+      },
+      "preis_leistung": {
+        "produkt": "Pimax Crystal Light",
+        "hersteller": "Pimax",
+        "preis_ca_eur": 900,
+        "preis_hinweis": "US ca. 899 $ mit Controllern",
+        "messwerte": {
+          "fov_h_grad": null,
+          "fov_v_grad": null,
+          "aufloesung_pro_auge": "2880 × 2880 (QLED)",
+          "ppd": 35,
+          "gewicht_g": null
+        },
+        "warum": "Gilt in der Sim-Racing-Szene als vernünftigster Einstieg in „scharfes“ PC-VR; läuft laut Pimax schon mit einer RTX 3070/3080.",
+        "links": [
+          { "shop": "Pimax (direkt)", "url": "https://pimax.com/products/pimax-crystal-light-headset-only" }
+        ]
+      },
+      "geheimtipp": {
+        "produkt": "PlayStation VR2 mit PC-Adapter",
+        "hersteller": "Sony",
+        "preis_ca_eur": 455,
+        "preis_hinweis": "Headset ca. 395 € + offizieller PC-Adapter 59,99 € + DisplayPort-Kabel",
+        "messwerte": {
+          "fov_h_grad": 110,
+          "fov_v_grad": null,
+          "fov_hinweis": "Sony nennt ca. 110°",
+          "aufloesung_pro_auge": "2000 × 2040 (OLED, HDR)",
+          "ppd": null,
+          "gewicht_g": 560
+        },
+        "warum": "Echtes OLED-Schwarz für Nachtflüge und Nachtrennen zum kleinen Preis. Am PC fehlen offiziell Eye-Tracking, HDR und Haptik, und die Fresnel-Linsen sind weniger scharf als Pancake – aber für den Preis ein starker Kontrast-Tipp.",
+        "worauf_die_leute_schwoeren": "Den tiefen Kontrast bei Nacht; Bastler schalten mit inoffiziellen Community-Werkzeugen Zusatzfunktionen am PC frei (auf eigenes Risiko).",
+        "links": [
+          { "shop": "PlayStation (direkt)", "url": "https://www.playstation.com/de-de/ps-vr2/" }
+        ]
+      },
+      "alternativen": [
+        "Varjo XR-4 – Profi-Simulatoren, Firmenpreise",
+        "Shiftall MeganeX 8K Mark II – sehr scharf und leicht, aber ca. 100° Sichtfeld",
+        "Steam Frame – kabellos mit Eye-Tracking-Streaming, aber weniger scharf als Pimax"
+      ],
+      "worauf_achten": [
+        "Grafikkarte zuerst: Crystal Super für volle Qualität laut Pimax RTX 4090/5090.",
+        "Unterstützung von foveated rendering im jeweiligen Simulator prüfen (spart viel Leistung).",
+        "Platz für Kabel im Cockpit einplanen."
+      ],
+      "vermeiden": [
+        "Ein Top-Headset an einer Mittelklasse-Grafikkarte – man zahlt für Schärfe, die man nicht nutzen kann."
+      ],
+      "reddit_konsens": "In Sim-Foren (r/simracing, r/flightsim, r/PimaxVR) gelten Pimax-Crystal-Geräte als erste Wahl für Schärfe; die Quest 3 wird als günstige Alternative mit Kompressionsartefakten gesehen.",
+      "quellen": [
+        { "titel": "PC Gamer: Pimax Crystal Super review", "url": "https://www.pcgamer.com/hardware/vr-hardware/pimax-crystal-super-review", "art": "Test" },
+        { "titel": "SimRacingSetup: Pimax Crystal Super Review", "url": "https://simracingsetup.com/review/pimax-crystal-super/", "art": "Test" },
+        { "titel": "Pimax: Crystal Light vs Quest 3 (2026) für Sim-Racing", "url": "https://pimax.com/blogs/highlights/pimax-crystal-light-vs-quest-3-2026-which-vr-headset-is-best-for-sim-racing", "art": "Hersteller" },
+        { "titel": "ComputerBase: PS VR2 offiziell am PC mit Adapter", "url": "https://www.computerbase.de/2024-06/playstation-vr2-sonys-vr-brille-funktioniert-mit-adapter-offiziell-am-pc/", "art": "Nachricht" }
+      ],
+      "sicherheit": "mittel – Crystal-Light-Einschätzung stark von Pimax-Material geprägt; PS-VR2-Preis aus einer Kaufberatung, Datum unsicher.",
+      "neu_pruefen": "Mitte 2027: neue Pimax-Modelle, PS-VR2-Preise und ob Valve den Steam Frame breiter liefert."
+    },
+    {
+      "id": "ar_video_3d",
+      "name": "AR-/Video-Brillen für Filme in 3D",
+      "warum_wichtig": "Diese Brillen sehen fast aus wie Sonnenbrillen und zeigen eine riesige virtuelle Leinwand – ideal für Filme im Zug, Flugzeug oder Bett, auch in 3D (Side-by-Side). Sie ersetzen kein VR, sind aber viel leichter.",
+      "gral": {
+        "produkt": "VITURE Beast",
+        "hersteller": "VITURE",
+        "preis_ca_eur": 519,
+        "preis_hinweis": "UVP in Deutschland laut Coolblue 519 €; US 549 $",
+        "messwerte": {
+          "fov_h_grad": null,
+          "fov_v_grad": null,
+          "fov_hinweis": "58° diagonal (≈ 174-Zoll-Leinwand in 4 m)",
+          "aufloesung_pro_auge": "1920 × 1200 (Sony Micro-OLED, bis 120 Hz, bis ca. 1.250 Nits)",
+          "ppd": null,
+          "gewicht_g": null,
+          "besonderheit": "eingebautes 3DoF-Anheften, Abdunkeln in 9 Stufen, Umwandlung von 2D in 3D in Echtzeit, SBS-3D für 3D-Filme"
+        },
+        "warum": "Breitestes Bild der Video-Brillen, sehr hell, und sie macht aus normalen Filmen auf Wunsch 3D. Tom’s Guide nennt sie die Brille, die andere AR-Brillen für ihn „ruiniert“ hat.",
+        "links": [
+          { "shop": "VITURE (direkt)", "url": "https://www.viture.com/" },
+          { "shop": "Coolblue (Händler)", "url": "https://www.coolblue.de/en/product/970631/viture-beast-xr-glasses.html" }
+        ]
+      },
+      "preis_leistung": {
+        "produkt": "XREAL 1S",
+        "hersteller": "XREAL",
+        "preis_ca_eur": 450,
+        "preis_hinweis": "US ca. 450 $; EU-Preis prüfen",
+        "messwerte": {
+          "fov_h_grad": null,
+          "fov_v_grad": null,
+          "fov_hinweis": "52° diagonal",
+          "aufloesung_pro_auge": null,
+          "ppd": null,
+          "gewicht_g": null
+        },
+        "warum": "Günstigster Einstieg mit eingebautem Anheften des Bildes, solide für Filme und Spiele am Handy, Konsole oder Laptop.",
+        "links": [
+          { "shop": "XREAL (direkt)", "url": "https://www.xreal.com/" }
+        ]
+      },
+      "geheimtipp": {
+        "produkt": "XREAL One Pro",
+        "hersteller": "XREAL",
+        "preis_ca_eur": 600,
+        "preis_hinweis": "US 599 $; EU-Preis ähnlich, prüfen",
+        "messwerte": {
+          "fov_h_grad": null,
+          "fov_v_grad": null,
+          "fov_hinweis": "57° diagonal",
+          "aufloesung_pro_auge": "1920 × 1080 (Micro-OLED)",
+          "ppd": null,
+          "gewicht_g": null,
+          "besonderheit": "flache „X-Prism“-Optik statt dicker Birdbath-Optik, eigener X1-Chip für stabiles Anheften, Bose-Ton"
+        },
+        "warum": "Fast gleich breit wie die Beast, aber mit flacherer Optik und sehr stabilem Bild-Anheften ohne Zusatzgerät. Wer viel unterwegs schaut, mag sie oft lieber.",
+        "worauf_die_leute_schwoeren": "Das ruhig im Raum stehende Bild („Anchor“-Modus) und Full-SBS-3D-Filme vom Handy oder Laptop.",
+        "links": [
+          { "shop": "XREAL (direkt)", "url": "https://www.xreal.com/" }
+        ]
+      },
+      "alternativen": [
+        "VITURE Luma / Luma Ultra – günstiger bzw. mit Kameras für räumliche AR",
+        "RayNeo-Modelle – teils 59° diagonal angegeben, nicht unabhängig geprüft",
+        "Für echtes Kino-Gefühl in 3D: Vision Pro (siehe Apple-Welt)"
+      ],
+      "worauf_achten": [
+        "Sichtfeld ist diagonal angegeben – 58° fühlt sich an wie ein großer Fernseher, nicht wie „mittendrin“.",
+        "Handy/Laptop muss Bild über USB-C ausgeben (DisplayPort Alt Mode), sonst Adapter nötig.",
+        "Brillenträger: Sehstärke-Einstellung oder Korrekturgläser prüfen."
+      ],
+      "vermeiden": [
+        "No-Name-Videobrillen mit LCD und ohne Anheften – Bild klebt am Kopf, wird schnell anstrengend."
+      ],
+      "reddit_konsens": "In r/Xreal und r/VITURE ist der Streit „One Pro vs. Beast“ offen: Beast für Breite/Helligkeit und 2D-zu-3D, One Pro für Optik und Anheften. Einig sind sich fast alle: für Filme super, für VR-Spiele kein Ersatz.",
+      "quellen": [
+        { "titel": "Tom’s Guide: VITURE Beast review", "url": "https://www.tomsguide.com/computing/smart-glasses/viture-beast-review", "art": "Test" },
+        { "titel": "Android Authority: VITURE Beast review", "url": "https://androidauthority.com/viture-beast-review-3686604", "art": "Test" },
+        { "titel": "Road to VR: VITURE’s widest FOV glasses", "url": "https://roadtovr.com/vitures-widest-field-of-view-ar-glasses-are-now-available-at-amazon-best-buy/", "art": "Nachricht" },
+        { "titel": "inkl: XREAL One Pro vs VITURE Beast", "url": "https://www.inkl.com/news/xreal-one-pro-vs-viture-beast-the-battle-for-ar-glasses-supremacy", "art": "Vergleich" },
+        { "titel": "Tom’s Guide: beste AR- und KI-Brillen 2026", "url": "https://www.tomsguide.com/reference/ar-glasses", "art": "Übersicht" }
+      ],
+      "sicherheit": "mittel – viele Übersichten sind von Herstellern oder Affiliate-Seiten; die Tests von Tom’s Guide und Android Authority sind unabhängiger. Daten zur XREAL 1S nur teilweise bestätigt.",
+      "neu_pruefen": "Anfang 2027: XREAL AURA (70°) im Handel; neue VITURE-Modelle zur CES 2027."
+    },
+    {
+      "id": "ohne_brille_3d",
+      "name": "3D ohne Brille (Monitore, Laptops, Displays)",
+      "warum_wichtig": "Für alle, die nichts auf dem Kopf wollen: Kameras verfolgen die Augen, und Linsen auf dem Bildschirm schicken jedem Auge ein eigenes Bild. Das wirkt erstaunlich plastisch – aber nur für eine Person direkt davor.",
+      "gral": {
+        "produkt": "Acer Predator SpatialLabs View 27 (PSV27-2)",
+        "hersteller": "Acer",
+        "preis_ca_eur": null,
+        "preis_hinweis": "Tests nennen rund 2.000 $; aktuellen EU-Preis prüfen",
+        "messwerte": {
+          "fov_h_grad": null,
+          "fov_v_grad": null,
+          "aufloesung_pro_auge": "27 Zoll 4K, 160 Hz (im 3D-Modus effektiv geringere Auflösung)",
+          "ppd": null,
+          "gewicht_g": null,
+          "besonderheit": "Kopf- und Augenverfolgung im Rahmen, Umwandlung von 2D-Spielen in 3D"
+        },
+        "warum": "Tom’s Hardware lobt 3D-Bild, 2D-Qualität und die 2D-zu-3D-Umwandlung – im Prinzip einzigartig. PC Gamer ist skeptischer bei Spielen.",
+        "links": [
+          { "shop": "Acer (direkt)", "url": "https://www.acer.com/" }
+        ]
+      },
+      "preis_leistung": {
+        "produkt": "Samsung Odyssey 3D (G90XF, 27 Zoll)",
+        "hersteller": "Samsung",
+        "preis_ca_eur": 800,
+        "preis_hinweis": "in Deutschland zwischen ca. 690 € (Caseking, Datum unklar) und ca. 900 € (GameStar-Liste) gesehen; Startpreis lag viel höher",
+        "messwerte": {
+          "fov_h_grad": null,
+          "fov_v_grad": null,
+          "aufloesung_pro_auge": "27 Zoll 4K, 165 Hz (im 3D-Modus effektiv geringere Auflösung)",
+          "ppd": null,
+          "gewicht_g": null,
+          "besonderheit": "Augenverfolgung + Linsenraster, Spiele mit offiziellem 3D-Support"
+        },
+        "warum": "Inzwischen stark im Preis gefallen; Sound & Vision nennt das 3D „richtig gemacht“, das Eye-Tracking hält den Effekt stabil.",
+        "links": [
+          { "shop": "Samsung (direkt)", "url": "https://www.samsung.com/de/monitors/gaming/odyssey-3d-g90xf-27-inch-165hz-uhd-ls27fg904xuxen" }
+        ]
+      },
+      "geheimtipp": {
+        "produkt": "Looking Glass Go (Lichtfeld-Display)",
+        "hersteller": "Looking Glass",
+        "preis_ca_eur": 300,
+        "preis_hinweis": "ca. 300 €, Preis schwankt, oft Aktionen",
+        "messwerte": {
+          "fov_h_grad": null,
+          "fov_v_grad": null,
+          "aufloesung_pro_auge": null,
+          "ppd": null,
+          "gewicht_g": null,
+          "besonderheit": "Lichtfeld statt Augenverfolgung – mehrere Leute sehen gleichzeitig 3D"
+        },
+        "warum": "Kein Spiele-Monitor, sondern ein „Hologramm-Bilderrahmen“: Fotos (auch iPhone-Raumfotos oder KI-Tiefenbilder) schweben im Rahmen, und alle im Raum sehen es gleichzeitig.",
+        "worauf_die_leute_schwoeren": "Eigene Fotos als 3D-Hologramm auf dem Schreibtisch.",
+        "links": [
+          { "shop": "Looking Glass (direkt)", "url": "https://lookingglassfactory.com/" }
+        ]
+      },
+      "alternativen": [
+        "Samsung Odyssey 3D 32 Zoll 6K – auf der CES 2026 gezeigt, sehr weites Eye-Tracking",
+        "Acer Aspire G 3D 16 – 3D-Laptop, in Europa ab Q4 2026 erwartet, Preis offen",
+        "Lenovo Legion 9i 18 mit 3D-Display – mindestens ca. 5.500 €"
+      ],
+      "worauf_achten": [
+        "Nur eine Person sieht den 3D-Effekt (außer Lichtfeld-Displays).",
+        "Im 3D-Modus sinkt die effektive Auflösung.",
+        "Liste der unterstützten Spiele vorher ansehen."
+      ],
+      "vermeiden": [
+        "Einen 3D-Monitor nur für normales 2D-Spielen kaufen – für 2D sind OLED-Monitore besser."
+      ],
+      "reddit_konsens": "Faszinierend für Demos und einzelne Spiele, aber eher Nische; viele sagen „VR ist immersiver, 3D-Monitor bequemer“.",
+      "quellen": [
+        { "titel": "Sound & Vision: Samsung G90XF review", "url": "https://www.soundandvision.com/content/samsung-g90xf-3d-gaming-monitor-review-glasses-free-3d-done-right", "art": "Test" },
+        { "titel": "Tom’s Guide: Samsung Odyssey 3D review", "url": "https://www.tomsguide.com/computing/monitors/samsung-odyssey-3d-review", "art": "Test" },
+        { "titel": "Tom’s Hardware: Acer Predator SpatialLabs View 27 review", "url": "https://www.tomshardware.com/monitors/gaming-monitors/acer-predator-spatiallabs-view-27-psv27-2-3d-gaming-monitor-review", "art": "Test" },
+        { "titel": "GameStar: 3D ohne Brille – so funktioniert es", "url": "https://www.gamestar.de/artikel/3d-ohne-brille,3451388.html", "art": "Übersicht" },
+        { "titel": "Tom’s Hardware: Odyssey 3D 6K auf der CES 2026", "url": "https://www.tomshardware.com/monitors/gaming-monitors/samsungs-new-odyssey-3d-6k-monitor-takes-center-stage-at-ces-2026-features-solid-eye-tracking-1-000-hz-dual-mode-panel-also-on-display-alongside-new-g6-and-g8-oled-monitors", "art": "Nachricht" }
+      ],
+      "sicherheit": "niedrig bis mittel – Preise in Deutschland schwanken stark und sind teils undatiert; Looking-Glass-Preis nicht frisch geprüft.",
+      "neu_pruefen": "Frühjahr 2027: Marktstart Odyssey 3D 6K und Acer Aspire G 3D 16 in Deutschland."
+    },
+    {
+      "id": "zukunft",
+      "name": "Zukunft (angekündigt, noch nicht im Handel)",
+      "warum_wichtig": "Wer jetzt nicht dringend kaufen muss, sollte wissen, was 2027 kommt – manches ändert die Spielregeln (viel leichter oder viel breiter).",
+      "gral": {
+        "produkt": "Meta VR Glasses",
+        "hersteller": "Meta",
+        "preis_ca_eur": null,
+        "preis_hinweis": "US 1.299,99 $; Start laut Meta im Frühjahr 2027, EU-Preis offen",
+        "messwerte": {
+          "fov_h_grad": 70,
+          "fov_v_grad": 66,
+          "aufloesung_pro_auge": "2412 × 2288 (Micro-OLED, bis 120 Hz)",
+          "ppd": 37,
+          "gewicht_g": 100,
+          "gewicht_hinweis": "Brille ca. 100 g, Rechen-Puck per Kabel separat (ca. 300 g laut Bericht)"
+        },
+        "warum": "VR in Brillenform mit Quest-Spielen – ein großer Schritt bei Gewicht und Schärfe. Der Preis dafür: nur ca. 70° Sichtfeld, also das Gegenteil von „kein Rand“.",
+        "links": [
+          { "shop": "Meta: Connect 2026 Ankündigungen", "url": "https://www.meta.com/blog/meta-connect-2026-everything-we-announced/" }
+        ]
+      },
+      "preis_leistung": {
+        "produkt": "XREAL AURA (Android XR)",
+        "hersteller": "XREAL (mit Google)",
+        "preis_ca_eur": null,
+        "preis_hinweis": "XREAL: höchstens 1.500 $ (ohne Steuern); Reservierung seit Juni 2026, Start für Herbst 2026 in USA/UK/Japan u. a. angekündigt",
+        "messwerte": {
+          "fov_h_grad": null,
+          "fov_v_grad": null,
+          "fov_hinweis": "70° diagonal",
+          "aufloesung_pro_auge": "1920 × 1200 (Micro-OLED, bis 120 Hz)",
+          "ppd": null,
+          "gewicht_g": 95,
+          "gewicht_hinweis": "unter 95 g, plus Rechen-Puck"
+        },
+        "warum": "Durchsichtige AR-Brille mit dem breitesten Bild ihrer Klasse und vollem Android XR – eine echte Alternative zum Headset für Filme und Arbeit.",
+        "links": [
+          { "shop": "XREAL (direkt)", "url": "https://www.xreal.com/" }
+        ]
+      },
+      "geheimtipp": {
+        "produkt": "Hypervision-Breitbild-Optik (Ultraslim 220 / VR240)",
+        "hersteller": "Hypervision (liefert Optik an Headset-Hersteller)",
+        "preis_ca_eur": null,
+        "preis_hinweis": "kein Endkundenprodukt; Hypervision will die Technik ab 2026 an Hersteller geben",
+        "messwerte": {
+          "fov_h_grad": 220,
+          "fov_v_grad": 94,
+          "fov_hinweis": "Ultraslim 220 laut Hersteller; die ältere VR240-Variante 240 × 95°",
+          "aufloesung_pro_auge": "zwei 4K-Micro-OLED pro Auge (Mitte + Rand)",
+          "ppd": 48,
+          "ppd_hinweis": "Herstellerangabe",
+          "gewicht_g": null
+        },
+        "warum": "Das, was dem „kein Rand mehr“-Gefühl am nächsten kommt: Ein Tester konnte das ganze horizontale Blickfeld abdecken. Steckt schon in Headsets anderer Firmen (z. B. die eingestellte Lynx R2 sollte Hypervision-Linsen nutzen).",
+        "worauf_die_leute_schwoeren": "Die Hands-on-Berichte: „Zum ersten Mal kein Tunnelblick“.",
+        "links": [
+          { "shop": "Hypervision (Technik-Erklärung)", "url": "https://hypervision.ai/tech-research/vrdom-architecture" }
+        ]
+      },
+      "alternativen": [
+        "Meta Quest 4 – laut Berichten frühestens 2. Hälfte 2027",
+        "Meta Boba 3 – 180 × 120°, reiner Forschungsprototyp, nicht zum Verkauf",
+        "Samsung Galaxy XR für Deutschland – Termin offen",
+        "Pimax 12K – seit 2022 angekündigt, weiterhin „in Arbeit“"
+      ],
+      "worauf_achten": [
+        "Angekündigte Daten sind Herstellerangaben, bis unabhängige Tests da sind.",
+        "Brillenform heißt fast immer kleineres Sichtfeld – leichter und breiter gleichzeitig gibt es noch nicht."
+      ],
+      "vermeiden": [
+        "Geld bei kleinen Firmen ohne Liefergeschichte vorab anzahlen – Lynx ging im März 2026 in die Liquidation, die R2 kommt nicht.",
+        "Wegen „bald kommt was“ ewig warten, wenn man jetzt Spaß haben will – eine Quest 3S ist günstig genug zum Überbrücken."
+      ],
+      "reddit_konsens": "Die Meta VR Glasses werden für Gewicht und Schärfe gefeiert und fürs 70°-Sichtfeld kritisiert; Enthusiasten warten eher auf einen Boba-3-Nachfolger als Quest 4 mit großem Sichtfeld.",
+      "quellen": [
+        { "titel": "Meta: Everything We Announced at Connect 2026", "url": "https://www.meta.com/blog/meta-connect-2026-everything-we-announced/", "art": "Hersteller" },
+        { "titel": "UploadVR: Meta VR Glasses offiziell angekündigt", "url": "https://uploadvr.com/meta-vr-glasses-officially-announced-connect-2026", "art": "Nachricht" },
+        { "titel": "MIXED: Meta VR Glasses sehen 70°, Quest 3 110°", "url": "https://mixed-news.com/en/?p=34474", "art": "Nachricht" },
+        { "titel": "Road to VR: XREAL AURA – Herbst, max. 1.500 $", "url": "https://roadtovr.com/xreal-aura-release-date-price-1500/", "art": "Nachricht" },
+        { "titel": "Skarred Ghost: Hands-on 220° FOV von Hypervision", "url": "https://skarredghost.com/2026/02/05/hands-on-220-fov-vr-hypervision/", "art": "Test" },
+        { "titel": "heise: Vier 4K-Displays, 220 Grad – Hypervision-Prototyp", "url": "https://heise.de/-11113131", "art": "Nachricht" },
+        { "titel": "UploadVR: Lynx in Liquidation, R2 kommt nicht", "url": "https://www.uploadvr.com/lynx-has-entered-liquidation-r2-headset-wont-launch/", "art": "Nachricht" }
+      ],
+      "sicherheit": "mittel – alles Ankündigungen; Termine und Preise können sich ändern.",
+      "neu_pruefen": "Frühjahr 2027: Meta VR Glasses Start und EU-Preis; XREAL AURA in Deutschland; Hypervision-Partner."
+    }
+  ],
+  "antwort_auf_xanders_frage": {
+    "frage": "Welche VR-Brille habe ich auf YouTube gesehen, die mit Spiegeln/Optik das Sichtfeld um die Augen so erweitert, dass man keinen Rand mehr sieht – und was ist die beste Brille für jeden Aspekt?",
+    "vermutetes_geraet": "Vermutlich Metas Forschungsprototyp „Boba 3“ (gezeigt auf der SIGGRAPH 2025): 180° horizontal × 120° vertikal, laut Meta rund 90 % des menschlichen Sichtfelds, 4K × 4K pro Auge. Ebenfalls möglich: die Breitbild-Optik von Hypervision (Ultraslim 220 mit 220° bzw. VR240 mit 240° horizontal). Beide sind NICHT käuflich.",
+    "sicherheit_der_vermutung": "vermutlich – ein konkretes YouTube-Video ließ sich nicht eindeutig zuordnen; Boba 3 ist das bekannteste Beispiel genau dieses Effekts.",
+    "konzept_erklaert": "Normale VR-Linsen zeigen nur ca. 100–110°, der Rest ist schwarzer Rand („Taucherbrille“). Die neuen Prototypen nutzen sogenannte Pancake-Optiken: Das Licht wird zwischen einer halbdurchlässigen Spiegelschicht und einem spiegelnden Polarisationsfilter mehrmals hin und her geworfen, bevor es ins Auge kommt. So wird der Weg „gefaltet“ – die Optik bleibt flach und kann trotzdem sehr weit nach außen reichen. Boba 3 krümmt diese spiegelnde Schicht stark, damit das Bild bis tief in den Augenwinkel geht. Hypervision setzt pro Auge zwei Displays mit zwei solchen Linsen zusammen – eins für die Mitte, eins für den Rand. Ältere Ideen arbeiteten mit echten Spiegeln oder LED-Ringen am Rand (z. B. Microsoft SparseLightVR, 190°).",
+    "heute_kaufbar_am_naechsten_dran": "Pimax Crystal Super mit Ultrawide-Optik (ca. 140° horizontal, 50 PPD, ca. 1.600–1.800 $) – das breiteste aktuelle Seriengerät.",
+    "das_eine_ding": "Ein Gerät, das alles am besten kann, gibt es noch nicht: Sichtfeld, Schärfe, Gewicht und Preis ziehen gegeneinander. Am nächsten am „Heiligen Gral der Immersion“ ist am PC die Pimax Crystal Super (breit + scharf). Für Kino/3D-Filme ist es die Vision Pro, für leicht die Bigscreen Beyond 2e, für ohne Kabel der Steam Frame.",
+    "kurzantwort": [
+      "Gemeint ist vermutlich Metas Prototyp Boba 3 (180° × 120°, gefaltete Spiegel-/Pancake-Optik) – nicht zu kaufen.",
+      "Heute am breitesten: Pimax Crystal Super Ultrawide (ca. 140°, sehr scharf, braucht Top-PC).",
+      "Sonst: Steam Frame (Gesamtpaket), Vision Pro (Filme/3D), Bigscreen Beyond 2e (leicht), Quest 3 (Preis-Leistung)."
+    ],
+    "quellen": [
+      { "titel": "Meta: Reality Labs Research – Tiramisu und Boba 3 (SIGGRAPH 2025)", "url": "https://www.meta.com/blog/reality-labs-research-tiramisu-boba-3-siggraph-2025-ultrawide-fov-hyperrealistic-vr/", "art": "Hersteller" },
+      { "titel": "UploadVR: Meta Boba 3 Prototype Hands-On", "url": "https://uploadvr.com/meta-boba-3-prototype-hands-on-ultra-wide-field-of-view-without-compromise/", "art": "Test" },
+      { "titel": "heise: Metas neue VR-Prototypen setzen Maßstäbe bei Auflösung und Sichtfeld", "url": "https://heise.de/-10513639", "art": "Nachricht" },
+      { "titel": "Projektseite Boba 3 (Reality Labs, Optik-Details)", "url": "https://yujenlin5210.github.io/projects/2025-08-10-boba-3", "art": "Forschung" },
+      { "titel": "Skarred Ghost: Hands-on 220° FOV von Hypervision", "url": "https://skarredghost.com/2026/02/05/hands-on-220-fov-vr-hypervision/", "art": "Test" },
+      { "titel": "MIXED: Hypervision zeigt Pancake-Prototyp mit 240°", "url": "https://mixed-news.com/en/hypervision-vr-240-gen-2-displayweek/", "art": "Nachricht" },
+      { "titel": "Microsoft Research: Sparse Peripheral Displays (SparseLightVR)", "url": "https://microsoft.com/en-us/research/uploads/prod/2016/12/Augmenting-the-Field-of-View-of-Head-Mounted-Displays-with-Sparse-Peripheral-Displays.pdf", "art": "Forschung" }
+    ]
+  }
+}
