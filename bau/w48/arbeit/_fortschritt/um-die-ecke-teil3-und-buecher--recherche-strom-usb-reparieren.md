@@ -6,3 +6,4 @@ Bausteine: arbeit/umdieecke/bau-strom/ (quellen-notizen.md, teilN.py -> teilN.js
 ## Nächster Schritt
 - Recherche läuft: Reparaturbonus, RaR, Balkon, PD, Flug erledigt (Notizen in bau-strom/quellen-notizen.md). Offen: Solar, Kurbel/BBK, Dynamo, Auto, Powerstation, Repair-Café, iFixit, Ökodesign Handy, Batterie-VO, Balkon Mietrecht/Notstrom, Li-Akku Entsorgung, USB-C 5,1k, Mythen
 - 29.11. Recherche zu ~80 % (siehe quellen-notizen.md). Noch offen: Freie-Energie-Mythos, Auto-12V, Hohlstecker-Polarität, Effektgeräte 9V, iFixit, USB-Tester, GaN, Ersatzteil Haushaltsgeräte. Dann Bau: bau-strom/teil1.py (USB/Powerbank), teil2.py (ohne Steckdose/Balkon), teil3.py (Reparieren/Recht/Finger weg), zusammen.py
+- Baustein bau-strom/h.py + teil1.py -> teil1.json (11 Kniffe usb_strom) FERTIG. Nächster: teil2.py (powerbank, ohne_steckdose, balkon), teil3.py (reparieren, rechte, finger_weg), zusammen.py

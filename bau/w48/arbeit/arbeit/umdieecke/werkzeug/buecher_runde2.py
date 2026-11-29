@@ -84,7 +84,7 @@ k1={
 
 k2_pass={"vektormenschen":45,"viele_themen":55,"best_of_band":20,"notfall_survival_tricks":85,"farbige_cover":50,"weich_nicht_hardcover":80,"format_laenglich_oder_quadratisch":50,"kiosk_bahnhof":30,"zeitraum_1995_2010":5}
 k2={
- "rang":2,
+ "rang":4,
  "reihe":"„Life Hacks“-Reihe (Keith Bradford), deutsch bei rororo",
  "warum":"Genau der MacGyver-Gedanke: kurze Kniffe, wie man mit Alltagsdingen Probleme löst. Der deutsche Titel nennt „1000 Tricks“, das passt zu einer früheren Erinnerung. Weich gebunden, mit Folgebänden.",
  "was_nicht_passt":"Erst ab 2015, also nach der Jugendzeit. Kein Notfall- oder Überlebensbuch im engeren Sinn. Zeichenstil und Coverfarbe nicht belegt. Kein Sammelband belegt.",
@@ -113,7 +113,7 @@ k2={
 
 k3_pass={"vektormenschen":20,"viele_themen":70,"best_of_band":30,"notfall_survival_tricks":75,"farbige_cover":40,"weich_nicht_hardcover":30,"format_laenglich_oder_quadratisch":30,"kiosk_bahnhof":95,"zeitraum_1995_2010":90}
 k3={
- "rang":3,
+ "rang":2,
  "reihe":"Micky-Maus-Sammelreihe „Das schlaue Buch“ (u. a. Serie „Survival“) – aus der Vorrunde",
  "warum":"Lag sicher am Kiosk, lief in mehreren Serien zu verschiedenen Themen, eine davon nur zum Überleben.",
  "was_nicht_passt":"Karten bzw. Seiten für einen Sammelordner, keine dicken weichen Bücher. Zeichenstil nicht belegt. Disney-Umfeld, das Xander ausdrücklich nicht meint.",
@@ -142,7 +142,7 @@ k3={
 
 k4_pass={"vektormenschen":30,"viele_themen":20,"best_of_band":10,"notfall_survival_tricks":90,"farbige_cover":50,"weich_nicht_hardcover":80,"format_laenglich_oder_quadratisch":60,"kiosk_bahnhof":40,"zeitraum_1995_2010":70}
 k4={
- "rang":4,
+ "rang":3,
  "reihe":"SAS Survival Guide (John „Lofty“ Wiseman), Kleinformat-Reihe „Collins Gem“",
  "warum":"Klassisches kleines, weiches Überlebensbuch, oft in Bahnhofs- und Flughafenbuchhandlungen; die Gem-Reihe hat viele Themen.",
  "was_nicht_passt":"Englisch, eine deutsche Ausgabe des Kleinformats ist nicht belegt. Nur ein Thema (Wildnis), keine glatten Piktogramm-Figuren belegt, kein Sammelband.",
@@ -173,11 +173,12 @@ out={
  "neue_merkmale":["glatte, symbolische Vektormenschen (keine Comicfiguren)","viele Bände zu verschiedenen Themen","vermutlich ein Best-of-Sammelband","Notfälle, Überleben, Tricks (MacGyver-artig)","sehr farbige Cover, z. B. Orange","weich wie ein Magazin, aber dicker","länglich oder quadratisch","Kiosk oder Bahnhofsbuchhandel"],
  "ergebnis_kurz":"Neuer klarer Favorit ist die Worst-Case-Reihe. Auf Deutsch erschien sie als „Survival-Buch“-Reihe bei Ullstein (Grundband 2000, Reisen 2001, Weihnachten 2008 bei List), auf Englisch mit vielen Themenbänden und dem Sammelband „The Complete …“ (2007). Ihre glatten Strichfiguren passen am besten. Nicht belegt sind die Farben der deutschen Cover und der Verkauf am Kiosk. Der englische Sammelband ist gebunden.",
  "frage_an_xander":"Stand vorne „Survival-Buch“ oder „Worst-Case“, und war ein Warnschild mit einer kleinen Figur darauf? Wenn ja, ist es fast sicher diese Reihe. Waren die Bücher auf Englisch, war es die Originalreihe aus den USA mit dem Sammelband „The Complete Worst-Case Scenario Survival Handbook“.",
- "kandidaten":[k1,k2,k3,k4],
+ "kandidaten":[k1,k3,k4,k2],
  "ausgeschlossen":[
   {"reihe":"Schlaue Tips und Tricks mit Tick, Trick & Track (Schneider-Buch)","grund":"Xander: „nichts mit Tick, Trick und Track“ – Disney-Enten statt glatter Figuren."}
  ],
  "ohne_treffer_gesucht":["Kiosk-Bookazines zu Survival/Tricks 1995–2010","deutsche MacGyver-Trickbuch-Reihe","deutsche Ausgabe des „Boys' Book of Survival“","Kiosk-Sonderheft-Reihe mit Haushalts-Tricks und Best-of"],
+ "rang_hinweis":"Reihenfolge nach Gesamtpassung (Mittel der Merkmale).",
  "grenzen":"Seitenabruf war im Netz der Sitzung gesperrt (Deutsche Digitale Bibliothek, LovelyBooks, bookbot), deshalb stützt sich alles auf Suchergebnisse. Keine Cover selbst gesehen. ISBN-Prüfziffern per Rechnung geprüft."
 }
 p=sys.argv[1]

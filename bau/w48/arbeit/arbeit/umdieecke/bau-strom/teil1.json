@@ -1,0 +1,525 @@
+[
+ {
+  "id": "su-ein-netzteil",
+  "unterthema": "usb_strom",
+  "titel": "Ein USB-C-Netzteil statt Kabelsalat",
+  "ziel": "Handy, Tablet, Kopfhörer, Kamera und oft auch den Laptop mit einem einzigen Ladegerät versorgen.",
+  "ueblicher_weg": "Für jedes Gerät das eigene Netzteil aufheben, mitschleppen oder neu kaufen.",
+  "kniff": "Ein USB-C-Netzteil mit Power Delivery (PD) und mehreren Anschlüssen ersetzt die meisten Einzelnetzteile. Die Wattzahl richtet sich nach dem größten Verbraucher: 20–30 W für Handy und Tablet, 65 W für die meisten Laptops, 100 W für große Laptops.",
+  "schritte": [
+   "Auf den alten Netzteilen nachsehen, wie viel Watt jedes Gerät braucht (steht als „Output“ oder „Ausgang“ auf dem Etikett: Volt × Ampere = Watt).",
+   "Das größte Gerät bestimmt die Leistung des neuen Netzteils (Laptop meist 45–65 W).",
+   "Beim Kauf auf „USB PD“ achten und im Datenblatt nachsehen, wie sich die Leistung aufteilt, wenn mehrere Anschlüsse belegt sind.",
+   "Alte Netzteile, die übrig bleiben, im Elektro-Sammelcontainer oder beim Händler abgeben."
+  ],
+  "warum": "USB-C mit Power Delivery ist ein Aushandlungsverfahren: Gerät und Netzteil einigen sich, bevor Strom fließt, auf Spannung und Stromstärke. Deshalb bekommt ein Kopfhörer nur 5 V und wenig Strom, ein Laptop am selben Netzteil 20 V. Seit Ende 2024 müssen Handys, Tablets, Kameras, Kopfhörer und weitere Geräte in der EU über USB-C laden, seit dem 28. April 2026 auch Laptops – das eine Netzteil passt also immer öfter.",
+  "kosten": {
+   "ueblich_eur": null,
+   "kniff_eur": null,
+   "hinweis": "Keine Preisprüfung; Ersparnis entsteht, weil künftige Geräte ohne Netzteil gekauft werden können."
+  },
+  "zeit": {
+   "ueblich_min": null,
+   "kniff_min": null
+  },
+  "kaufen": [
+   {
+    "was": "USB-C-Netzteil mit Power Delivery, 65 W, mehrere Anschlüsse",
+    "wo": "Elektronikhandel oder Preisvergleich",
+    "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=usb+c+netzteil+65w+pd"
+   }
+  ],
+  "grenzen": "Mehrport-Netzteile verteilen ihre Gesamtleistung: Ein 65-W-Netzteil liefert oft nur an einem Anschluss die vollen 65 W; sind zwei Geräte angesteckt, bekommt der Laptop weniger. Geräte mit Hohlstecker-Buchse brauchen einen Adapter (siehe Etikett-Kniff).",
+  "gefahr": "keine",
+  "sicherheitshinweis": null,
+  "mythos": false,
+  "bild": null,
+  "quellen": [
+   {
+    "titel": "PC-Welt: Warum Laptops seit April 2026 ohne Netzteil verkauft werden",
+    "url": "https://www.pcwelt.de/article/3112708/neue-regel-ab-april-warum-laptops-ploetzlich-ohne-netzteil-verkauft-werden.html"
+   },
+   {
+    "titel": "mobiFlip: USB-C-Pflicht gilt jetzt auch für Laptops (28.04.2026)",
+    "url": "https://www.mobiflip.de/ab-heute-gilt-es-neue-usb-c-pflicht-betrifft-jetzt-auch-laptops/"
+   },
+   {
+    "titel": "PC-Welt: Laptop per Powerbank laden – Voraussetzungen",
+    "url": "https://www.pcwelt.de/?p=2815125"
+   }
+  ],
+  "beleg": "geprüft",
+  "beleg_hinweis": "EU-Pflicht und Laptop-Wattzahlen geprüft; die Aufteilung der Leistung bei Mehrport-Netzteilen ist allgemeines Fachwissen.",
+  "beste_wahl": true
+ },
+ {
+  "id": "su-laptop-powerbank",
+  "unterthema": "usb_strom",
+  "titel": "Laptop an der Powerbank",
+  "ziel": "Den Laptop unterwegs oder bei Stromausfall ohne Steckdose weiter betreiben und laden.",
+  "ueblicher_weg": "Steckdose im Café oder Zug suchen oder einen zweiten Laptop-Akku kaufen.",
+  "kniff": "Lädt der Laptop über USB-C, reicht eine Powerbank mit USB-C-PD-Ausgang, die mindestens so viel Watt liefert wie das Original-Netzteil – dazu ein passendes USB-C-auf-USB-C-Kabel.",
+  "schritte": [
+   "Prüfen, ob der Laptop über USB-C lädt (Blitz- oder Stecker-Symbol an der Buchse, Datenblatt oder Original-Netzteil mit USB-C-Stecker).",
+   "Wattzahl des Original-Netzteils ablesen (typisch 45, 65, 100 oder 140 W).",
+   "Powerbank wählen, deren USB-C-Ausgang diese Wattzahl erreicht; mindestens 30 W, besser gleich viel wie das Netzteil.",
+   "Kabel passend wählen: bis 60 W genügt jedes ordentliche USB-C-Kabel, für 100 W braucht es ein 5-A-Kabel, über 100 W ein 240-W-Kabel.",
+   "Weniger Watt geht auch: Der Laptop lädt dann langsamer oder hält nur seinen Ladestand – im Energiesparmodus reicht das oft."
+  ],
+  "warum": "Power Delivery handelt die Leistung zwischen Laptop und Powerbank aus. Ein normaler USB-A-Anschluss kann das nicht und liefert für einen Laptop viel zu wenig. Liefert die Powerbank weniger als das Original-Netzteil, nimmt der Laptop einfach, was er bekommt.",
+  "kosten": {
+   "ueblich_eur": null,
+   "kniff_eur": null,
+   "hinweis": null
+  },
+  "zeit": {
+   "ueblich_min": null,
+   "kniff_min": null
+  },
+  "kaufen": [
+   {
+    "was": "Powerbank mit USB-C-PD-Ausgang 65–100 W",
+    "wo": "Elektronikhandel oder Preisvergleich",
+    "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=powerbank+100w+usb+c+pd"
+   },
+   {
+    "was": "USB-C-auf-USB-C-Kabel, 100 W (5 A, mit E-Marker)",
+    "wo": "Elektronikhandel",
+    "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=usb+c+kabel+100w+5a"
+   }
+  ],
+  "grenzen": "Laptops mit runder Hohlstecker-Buchse oder Magnet-Ladestecker laden in der Regel nicht über USB-C (Ausnahme: passende PD-Adapterkabel für genau dieses Modell). Gaming-Laptops brauchen oft mehr Leistung, als eine Powerbank liefern kann.",
+  "gefahr": "keine",
+  "sicherheitshinweis": null,
+  "mythos": false,
+  "bild": null,
+  "quellen": [
+   {
+    "titel": "PC-Welt: Laptop per Powerbank laden – Voraussetzungen",
+    "url": "https://www.pcwelt.de/?p=2815125"
+   },
+   {
+    "titel": "GameStar: Was ist eigentlich Power Delivery? (3 A, 5 A, E-Marker)",
+    "url": "https://www.gamestar.de/artikel/was-ist-eigentlich-power-delivery,3434479.html"
+   }
+  ],
+  "beleg": "geprüft",
+  "beste_wahl": false
+ },
+ {
+  "id": "su-etikett-lesen",
+  "unterthema": "usb_strom",
+  "titel": "Das Netzteil-Etikett lesen: Volt, Ampere, Polung, Stecker",
+  "ziel": "Herausfinden, mit welchem Ersatz-Strom ein Gerät läuft – bevor man einen Adapter kauft.",
+  "ueblicher_weg": "Das verlorene Original-Netzteil teuer beim Hersteller nachkaufen.",
+  "kniff": "Vier Angaben entscheiden alles: Spannung (V) muss genau passen, Stromstärke (A) darf beim Ersatz gleich oder höher sein, die Polung des Hohlsteckers muss stimmen, und der Stecker muss exakt passen (z. B. 5,5 × 2,1 mm). Mit diesen vier Werten findet man das passende USB-C-Adapterkabel.",
+  "schritte": [
+   "Auf dem Original-Netzteil oder am Gerät (Buchse, Boden, Anleitung) „Output“ suchen, z. B. „12 V ⎓ 1,5 A“.",
+   "Polungs-Symbol suchen: Kreis mit Punkt in der Mitte – zeigt der Plus-Pfeil zum Punkt, ist innen Plus (bei den meisten Geräten so), bei Gitarren-Effektgeräten ist innen meist Minus.",
+   "Stecker messen oder vom Etikett ablesen: Außendurchmesser × Innendurchmesser, häufig 5,5 × 2,1 mm oder 5,5 × 2,5 mm. Sitzt der Stecker locker, ist es das falsche Maß.",
+   "Watt ausrechnen: Volt × Ampere. 12 V × 1,5 A = 18 W – das muss das USB-C-Netzteil oder die Powerbank mindestens liefern.",
+   "Alle vier Werte notieren und ein Adapterkabel genau mit dieser Spannung, Polung und Steckergröße suchen."
+  ],
+  "warum": "Ein Gerät nimmt sich nur so viel Strom, wie es braucht – deshalb darf ein Netzteil mehr Ampere können. Die Spannung dagegen drückt das Netzteil hinein: Zu viel Spannung kann das Gerät zerstören, zu wenig lässt es nicht starten. Eine falsche Polung kann Geräte ohne Schutzschaltung sofort beschädigen.",
+  "kosten": {
+   "ueblich_eur": null,
+   "kniff_eur": null,
+   "hinweis": null
+  },
+  "zeit": {
+   "ueblich_min": null,
+   "kniff_min": 5
+  },
+  "kaufen": [],
+  "grenzen": "Etiketten können sich irren: Selbst bei gekauften Adapterkabeln gibt es Berichte über vertauschte Polung. Bei wertvollen Geräten vorher mit einem Multimeter nachmessen (oder im Fachgeschäft messen lassen).",
+  "gefahr": "vorsicht",
+  "sicherheitshinweis": "Spannung nie höher wählen als auf dem Etikett steht, und Polung vor dem ersten Einstecken prüfen.",
+  "mythos": false,
+  "bild": null,
+  "quellen": [
+   {
+    "titel": "Musikhändler: 9-V-Netzteil für Effektpedale (Polarität außen +, innen −)",
+    "url": "https://www.kirstein.de/MyVolts-Netzteil-9-Volt-fuer-Effektpedale.html"
+   },
+   {
+    "titel": "Router-Hersteller: USB-C-auf-Hohlstecker-Kabel (12 V, Mindestleistung des Netzteils)",
+    "url": "https://www.gl-inet.com/de/products/power-adapter-cable"
+   },
+   {
+    "titel": "Händler-Datenblatt: USB-C-PD-auf-Hohlstecker 5,5 × 2,1 mm, 9 V, 3 A",
+    "url": "https://www.berrybase.de/adafruit-usb-type-c-zu-pd-adapter-dc-hohlstecker-5.5mm-2.1mm-3a-9v-dc"
+   }
+  ],
+  "beleg": "geprüft",
+  "beleg_hinweis": "Polungs-Konvention bei Effektgeräten und Steckermaße aus Händlerangaben; die Regel „Spannung exakt, Ampere gleich oder höher“ ist allgemeines Elektronik-Grundwissen.",
+  "beste_wahl": false
+ },
+ {
+  "id": "su-router-12v",
+  "unterthema": "usb_strom",
+  "titel": "Router und Kleingeräte mit 12 V aus USB-C",
+  "ziel": "Router, Modem, Lautsprecher, LED-Leiste oder Kamera mit Hohlstecker an einer Powerbank oder am USB-C-Netzteil betreiben.",
+  "ueblicher_weg": "Ohne Steckdose ist der Router aus; zusätzlich Netzteile für jedes Gerät mitnehmen.",
+  "kniff": "Ein „PD-Trigger-“ oder „Decoy“-Kabel fragt beim USB-C-Netzteil oder bei der Powerbank eine feste Spannung an (z. B. 12 V) und gibt sie über einen Hohlstecker an das Gerät weiter. So läuft der Router auch an der Powerbank.",
+  "schritte": [
+   "Etikett lesen: Spannung (z. B. 12 V), Stromstärke (z. B. 2 A), Polung und Steckermaß notieren (siehe Etikett-Kniff).",
+   "Ein Trigger-Kabel mit genau dieser festen Spannung, Polung und Steckergröße kaufen; die Stromangabe des Kabels (oft max. 3 A) muss reichen.",
+   "Prüfen, ob die Powerbank oder das Netzteil die Spannung wirklich anbietet: In den technischen Daten muss „12 V“ beim USB-C-Ausgang stehen.",
+   "Erst das Kabel an die Powerbank, dann an das Gerät. Startet das Gerät nicht oder startet es immer wieder neu, reicht die Leistung nicht oder die Spannung wird nicht angeboten.",
+   "Für Stromausfälle: Powerbank voll geladen bereitlegen und die Laufzeit vorher ausrechnen (siehe Laufzeit-Kniff)."
+  ],
+  "warum": "Bei USB-C PD liegt anfangs nur 5 V an. Erst wenn ein Gerät mehr verlangt, schaltet das Netzteil um. Das Trigger-Kabel enthält einen kleinen Chip, der diese Anfrage stellt – das Gerät am Hohlstecker merkt davon nichts und bekommt einfach seine 12 V.",
+  "kosten": {
+   "ueblich_eur": null,
+   "kniff_eur": null,
+   "hinweis": "Keine Preisprüfung."
+  },
+  "zeit": {
+   "ueblich_min": null,
+   "kniff_min": 5
+  },
+  "kaufen": [
+   {
+    "was": "USB-C-PD-Trigger-Kabel auf Hohlstecker 5,5 × 2,1 mm, 12 V",
+    "wo": "Elektronikhandel oder Preisvergleich",
+    "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=usb+c+pd+trigger+kabel+12v+5,5x2,1"
+   }
+  ],
+  "grenzen": "Nicht jedes Netzteil und jede Powerbank kann 12 V (siehe nächster Kniff). Manche Router haben keinen Hohlstecker oder werden über das Netzwerkkabel (PoE) versorgt. Bei einem echten Stromausfall kann auch das Internet draußen ausfallen, wenn Verteiler in der Straße keinen Strom haben – der Router hilft dann nur im Heimnetz.",
+  "gefahr": "vorsicht",
+  "sicherheitshinweis": "Nur Kabel mit fest eingestellter, zum Gerät passender Spannung verwenden; einstellbare Trigger-Platinen vor dem Anschließen mit einem Messgerät prüfen.",
+  "mythos": false,
+  "bild": null,
+  "quellen": [
+   {
+    "titel": "camper.help: Router per USB-C mit 12 V betreiben (Anleitung)",
+    "url": "https://camper.help/fritzbox-auf-usb-c/"
+   },
+   {
+    "titel": "Router-Hersteller: USB-C-auf-Hohlstecker-Kabel (12 V, Mindestleistung des Netzteils)",
+    "url": "https://www.gl-inet.com/de/products/power-adapter-cable"
+   },
+   {
+    "titel": "Händler-Datenblatt: USB-C-PD-auf-Hohlstecker 5,5 × 2,1 mm, 9 V, 3 A",
+    "url": "https://www.berrybase.de/adafruit-usb-type-c-zu-pd-adapter-dc-hohlstecker-5.5mm-2.1mm-3a-9v-dc"
+   }
+  ],
+  "beleg": "geprüft",
+  "beste_wahl": true
+ },
+ {
+  "id": "su-12v-optional",
+  "unterthema": "usb_strom",
+  "titel": "12 V ist bei USB-C nur „Kür“",
+  "ziel": "Vor dem Kauf erkennen, ob ein Netzteil oder eine Powerbank ein 12-V-Gerät wirklich versorgen kann.",
+  "ueblicher_weg": "Trigger-Kabel kaufen und wundern, warum das Gerät nicht startet.",
+  "kniff": "Pflicht sind bei USB-C PD nur die Stufen 5, 9, 15 und 20 V. 12 V ist freiwillig und fehlt bei vielen Netzteilen und Powerbanks. Darum vor dem Kauf in den technischen Daten nach „12 V“ suchen.",
+  "schritte": [
+   "In Datenblatt oder Etikett die Liste der USB-C-Ausgänge suchen, z. B. „5 V ⎓ 3 A, 9 V ⎓ 3 A, 12 V ⎓ 3 A, 15 V ⎓ 3 A, 20 V ⎓ 3,25 A“.",
+   "Steht 12 V nicht dabei, ist ein 12-V-Trigger-Kabel an diesem Gerät ein Glücksspiel.",
+   "Am sichersten: Netzteil oder Powerbank kaufen, die 12 V ausdrücklich nennt – oder ein Gerät wählen, das mit 9 V oder 5 V auskommt.",
+   "Mit einem USB-C-Messstecker kann man sehen, welche Stufen ein Netzteil anbietet (siehe Messstecker-Kniff)."
+  ],
+  "warum": "Die USB-Spezifikation schreibt 5, 9, 15 und 20 V als feste Stufen vor; 12 V gilt als alte, freiwillige Stufe. Fehlt sie, bekommt das Trigger-Kabel je nach Chip nur 9 V oder bleibt bei 5 V – ein 12-V-Gerät startet dann nicht. Mehr Spannung als angefragt liefert ein PD-Netzteil nicht.",
+  "kosten": {
+   "ueblich_eur": null,
+   "kniff_eur": null,
+   "hinweis": null
+  },
+  "zeit": {
+   "ueblich_min": null,
+   "kniff_min": null
+  },
+  "kaufen": [],
+  "grenzen": "Wie ein Trigger-Kabel reagiert, wenn 12 V fehlt, hängt vom Chip ab; die Beobachtungen dazu stammen aus Entwickler-Foren, nicht aus der Spezifikation selbst.",
+  "gefahr": "keine",
+  "sicherheitshinweis": null,
+  "mythos": false,
+  "bild": null,
+  "quellen": [
+   {
+    "titel": "Hackaday: All About USB-C – Power Delivery (12 V optional)",
+    "url": "https://hackaday.com/2023/01/09/all-about-usb-c-power-delivery"
+   },
+   {
+    "titel": "Framework-Community: 60-W-Netzteil und 12-V-Ausgang (Erfahrungen mit Trigger-Platinen)",
+    "url": "https://community.frame.work/t/60w-charger-12v-output/81007"
+   },
+   {
+    "titel": "Tom's Hardware: The USB Power Delivery Specification (PPS, EPR)",
+    "url": "https://www.tomshardware.com/peripherals/usb/the-usb-power-delivery-pd-specification-everything-you-need-to-know-about-usb-pd"
+   }
+  ],
+  "beleg": "geprüft",
+  "beleg_hinweis": "Dass 12 V optional ist, belegen Fachartikel; das Verhalten beim Fehlen von 12 V stammt aus Foren-Erfahrungen.",
+  "beste_wahl": false
+ },
+ {
+  "id": "su-pps",
+  "unterthema": "usb_strom",
+  "titel": "PPS: die feine Stufe fürs Schnellladen",
+  "ziel": "Verstehen, wofür „PPS“ auf Netzteil und Powerbank steht – und ob man es braucht.",
+  "ueblicher_weg": "Teure Original-Schnellladegeräte kaufen, weil das Handy mit fremden Netzteilen langsamer lädt.",
+  "kniff": "PPS (Programmable Power Supply) ist ein Teil von USB-C PD: Das Netzteil liefert jede Spannung zwischen 3,3 und 21 V in 20-Millivolt-Schritten. Manche Handys erreichen ihre höchste Ladegeschwindigkeit nur mit PPS. Wer so ein Handy hat, kauft ein Netzteil mit „PPS“ im Datenblatt – das muss nicht das Original sein.",
+  "schritte": [
+   "Im Datenblatt des Handys nachsehen, ob „PPS“ fürs Schnellladen genannt wird.",
+   "Beim Netzteil oder bei der Powerbank „PD 3.0 PPS“ oder „PPS 3,3–21 V“ suchen.",
+   "Für Router, Laptops und Hohlstecker-Geräte ist PPS egal – dort zählen die festen Stufen."
+  ],
+  "warum": "Beim Schnellladen wird viel Energie im Handy in Wärme umgewandelt, wenn das Netzteil eine feste Spannung liefert und das Handy sie herunterregeln muss. Mit PPS stellt das Netzteil die Spannung passend zum Akku ein; das Handy muss weniger regeln und bleibt kühler.",
+  "kosten": {
+   "ueblich_eur": null,
+   "kniff_eur": null,
+   "hinweis": null
+  },
+  "zeit": {
+   "ueblich_min": null,
+   "kniff_min": null
+  },
+  "kaufen": [],
+  "grenzen": "Ohne PPS lädt das Handy trotzdem, nur langsamer. Die Spannweite ist bei PPS-Netzteilen unterschiedlich (nicht jedes deckt 3,3–21 V ganz ab). Für mehr als 100 W gibt es eine eigene Stufe (EPR, bis 48 V und 240 W), die ein passendes 240-W-Kabel braucht.",
+  "gefahr": "keine",
+  "sicherheitshinweis": null,
+  "mythos": false,
+  "bild": null,
+  "quellen": [
+   {
+    "titel": "Tom's Hardware: The USB Power Delivery Specification (PPS, EPR)",
+    "url": "https://www.tomshardware.com/peripherals/usb/the-usb-power-delivery-pd-specification-everything-you-need-to-know-about-usb-pd"
+   },
+   {
+    "titel": "Renesas Engineer School: USB Power Delivery – Programmable Power Supply",
+    "url": "https://www.renesas.com/en/support/engineer-school/usb-power-delivery-02"
+   }
+  ],
+  "beleg": "geprüft",
+  "beleg_hinweis": "PPS-Bereich und Schrittweite geprüft; die Begründung mit der Wärme ist allgemeines Fachwissen.",
+  "beste_wahl": false
+ },
+ {
+  "id": "su-e-marker",
+  "unterthema": "usb_strom",
+  "titel": "Welches USB-C-Kabel für wie viel Watt",
+  "ziel": "Mit dem richtigen Kabel die volle Ladeleistung bekommen – ohne unnötig teure Kabel.",
+  "ueblicher_weg": "Wahllos irgendein USB-C-Kabel nehmen und sich wundern, warum der Laptop langsam lädt.",
+  "kniff": "Bis 3 A (60 W) reicht jedes ordentliche USB-C-auf-USB-C-Kabel. Für 100 W braucht man ein 5-A-Kabel mit eingebautem Erkennungs-Chip („E-Marker“), über 100 W ein 240-W-Kabel. Steht auf der Verpackung „60 W“, ist es für Handy, Tablet und kleine Laptops genug.",
+  "schritte": [
+   "Wattbedarf des größten Geräts nachsehen.",
+   "Bis 60 W: normales USB-C-Kabel. 61–100 W: Kabel mit „100 W“ oder „5 A“. Über 100 W: Kabel mit „240 W“.",
+   "Lange Kabel (über 2 m) sind fürs Laden unpraktischer; für den Schreibtisch reichen 1–2 m.",
+   "Kabel beschriften (z. B. farbiges Klebeband für „100 W“), damit man sie später auseinanderhält."
+  ],
+  "warum": "Ohne Chip im Kabel erlaubt die Norm höchstens 3 A. Erst wenn das Kabel per E-Marker meldet, dass es 5 A aushält, gibt ein 100-W-Netzteil die volle Leistung frei. Fehlt der Chip, fällt es auf 60 W zurück – sicher, aber langsamer.",
+  "kosten": {
+   "ueblich_eur": null,
+   "kniff_eur": null,
+   "hinweis": null
+  },
+  "zeit": {
+   "ueblich_min": null,
+   "kniff_min": null
+  },
+  "kaufen": [
+   {
+    "was": "USB-C-Kabel 100 W (5 A, E-Marker)",
+    "wo": "Elektronikhandel",
+    "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=usb+c+kabel+100w+e-marker"
+   }
+  ],
+  "grenzen": "Die Watt-Angabe sagt nichts über die Datengeschwindigkeit: Viele Ladekabel übertragen Daten nur langsam (USB 2.0) – für externe Festplatten oder Monitore braucht man andere Kabel.",
+  "gefahr": "keine",
+  "sicherheitshinweis": null,
+  "mythos": false,
+  "bild": null,
+  "quellen": [
+   {
+    "titel": "GameStar: Was ist eigentlich Power Delivery? (3 A, 5 A, E-Marker)",
+    "url": "https://www.gamestar.de/artikel/was-ist-eigentlich-power-delivery,3434479.html"
+   },
+   {
+    "titel": "Tom's Hardware: The USB Power Delivery Specification (PPS, EPR)",
+    "url": "https://www.tomshardware.com/peripherals/usb/the-usb-power-delivery-pd-specification-everything-you-need-to-know-about-usb-pd"
+   },
+   {
+    "titel": "PC-Welt: Laptop per Powerbank laden – Voraussetzungen",
+    "url": "https://www.pcwelt.de/?p=2815125"
+   }
+  ],
+  "beleg": "geprüft",
+  "beleg_hinweis": "Grenzen 60/100/240 W geprüft; die Beschriftungs-Idee ist ein eigener Praxistipp.",
+  "beste_wahl": false
+ },
+ {
+  "id": "su-a-auf-c",
+  "unterthema": "usb_strom",
+  "titel": "Billig-Gerät lädt nicht am USB-C-Netzteil",
+  "ziel": "Ein günstiges Gerät mit USB-C-Buchse (Taschenlampe, Ventilator, Kopfhörer) laden, das am modernen Netzteil keinen Mucks macht.",
+  "ueblicher_weg": "Gerät für kaputt halten und neu kaufen.",
+  "kniff": "Ein Kabel von USB-A auf USB-C nehmen und an einen USB-A-Anschluss (alter Stecker, Powerbank, Laptop) stecken. Dann lädt das Gerät meist sofort.",
+  "schritte": [
+   "Erst Kabel umdrehen und ein anderes USB-C-auf-USB-C-Kabel probieren.",
+   "Lädt es immer noch nicht: USB-A-auf-USB-C-Kabel an einen USB-A-Anschluss stecken.",
+   "Lädt es jetzt, ist das Gerät in Ordnung – es fehlt ihm nur eine Kleinigkeit in der Buchse. Das USB-A-Kabel einfach beim Gerät aufbewahren."
+  ],
+  "warum": "Ein USB-C-Netzteil schaltet erst Strom ein, wenn es am Gerät zwei kleine Widerstände (je 5,1 Kiloohm) erkennt. Manche Billig-Hersteller sparen sie ein. Ein USB-A-auf-C-Kabel hat dagegen schon im Stecker einen Widerstand, und USB-A liefert ohnehin immer 5 V – deshalb funktioniert es dort.",
+  "kosten": {
+   "ueblich_eur": null,
+   "kniff_eur": null,
+   "hinweis": null
+  },
+  "zeit": {
+   "ueblich_min": null,
+   "kniff_min": 1
+  },
+  "kaufen": [],
+  "grenzen": "Lädt das Gerät auch am USB-A-Kabel nicht, ist wirklich etwas defekt (Akku, Buchse). Fussel in der Buchse können ebenfalls stören.",
+  "gefahr": "keine",
+  "sicherheitshinweis": null,
+  "mythos": false,
+  "bild": null,
+  "quellen": [
+   {
+    "titel": "Plugable: Why some devices won’t charge with USB-C to USB-C cables",
+    "url": "https://plugable.com/blogs/news/understanding-usb-c-charging-issues"
+   },
+   {
+    "titel": "Hackaday: All About USB-C – Manufacturer Sins (fehlende 5,1-kΩ-Widerstände)",
+    "url": "https://hackaday.com/2023/02/07/all-about-usb-c-manufacturer-sins"
+   },
+   {
+    "titel": "PC-Welt: USB-C lädt nicht? Probieren Sie diese Tricks",
+    "url": "https://www.pcwelt.de/article/2370892/usb-c-laedt-nicht-probieren-sie-diese-tricks.html"
+   }
+  ],
+  "beleg": "geprüft",
+  "beleg_hinweis": "Ursache (fehlende CC-Widerstände) in Fachartikeln beschrieben; dass ein A-auf-C-Kabel dann hilft, ist bekanntes Praxiswissen.",
+  "beste_wahl": false
+ },
+ {
+  "id": "su-messstecker",
+  "unterthema": "usb_strom",
+  "titel": "USB-Messstecker: sehen, was wirklich fließt",
+  "ziel": "Schlechte Kabel, schwache Netzteile und leere Powerbanks auf einen Blick erkennen.",
+  "ueblicher_weg": "Raten, ob Kabel, Netzteil oder Gerät schuld ist, und auf Verdacht neu kaufen.",
+  "kniff": "Ein kleiner USB-C-Messstecker kommt zwischen Netzteil und Kabel und zeigt Spannung, Stromstärke und Watt an. Viele zeigen auch, welche PD-Stufen (5/9/12/15/20 V) ein Netzteil anbietet.",
+  "schritte": [
+   "Messstecker an das Netzteil oder die Powerbank stecken, Kabel und Gerät dahinter.",
+   "Watt ablesen: Weit unter dem erwarteten Wert? Anderes Kabel probieren – liegt es am Kabel, steigt der Wert.",
+   "Bei Geräten mit Stufen-Anzeige nachsehen, ob 12 V angeboten wird, bevor man ein 12-V-Trigger-Kabel kauft.",
+   "Bei Powerbanks über mehrere Ladungen messen, wie viel Energie wirklich herauskommt."
+  ],
+  "warum": "Ladeprobleme haben drei mögliche Ursachen: Netzteil, Kabel oder Gerät. Mit dem Messwert kann man jeweils ein Teil tauschen und sieht sofort, welches schuld ist.",
+  "kosten": {
+   "ueblich_eur": null,
+   "kniff_eur": null,
+   "hinweis": null
+  },
+  "zeit": {
+   "ueblich_min": null,
+   "kniff_min": null
+  },
+  "kaufen": [
+   {
+    "was": "USB-C-Messstecker (USB-Tester) mit Anzeige",
+    "wo": "Elektronikhandel oder Preisvergleich",
+    "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=usb+c+tester+messgeraet+pd"
+   }
+  ],
+  "grenzen": "Billige Messstecker messen nicht laborgenau, für den Vergleich „gut oder schlecht“ reichen sie aber.",
+  "gefahr": "keine",
+  "sicherheitshinweis": null,
+  "mythos": false,
+  "bild": null,
+  "quellen": [],
+  "beleg": "aus_wissen",
+  "beleg_hinweis": "Allgemeines Elektronik-Praxiswissen ohne eigene Quellenprüfung.",
+  "beste_wahl": false
+ },
+ {
+  "id": "su-instrumente",
+  "unterthema": "usb_strom",
+  "titel": "Effektgeräte und Keyboards an USB-Strom",
+  "ziel": "Effektpedale, kleine Keyboards oder Synthesizer ohne Steckdose betreiben – zum Üben im Park oder auf Reisen.",
+  "ueblicher_weg": "Batterien kaufen oder nur dort spielen, wo eine Steckdose ist.",
+  "kniff": "Viele kleine Keyboards und Controller laufen direkt über USB. Effektpedale brauchen meist 9 V mit Minus innen: Dafür gibt es USB-C-Trigger-Kabel mit 9 V und umgekehrter Polung. 9 V liefert jedes USB-C-PD-Netzteil und fast jede PD-Powerbank.",
+  "schritte": [
+   "Am Instrument oder Pedal Spannung, Polung und Strombedarf ablesen (z. B. „9 V ⎓ 100 mA, Minus innen“).",
+   "Trigger-Kabel mit 9 V, passender Polung (für Pedale meist „center negative“) und Steckergröße wählen.",
+   "Mehrere Pedale: lieber ein Mehrfach-Netzteil mit getrennten Ausgängen für Pedale als Verteilerkabel an einer Quelle.",
+   "Brummt oder rauscht es, liegt das oft an der gemeinsamen Masse – dann jedes Gerät einzeln versorgen."
+  ],
+  "warum": "Für 9-V-Pedale hat sich bei den meisten Herstellern „Minus innen“ durchgesetzt – umgekehrt wie bei den meisten anderen Geräten. Mit einer festen 9-V-Stufe bekommt das Pedal genau das, was es braucht.",
+  "kosten": {
+   "ueblich_eur": null,
+   "kniff_eur": null,
+   "hinweis": null
+  },
+  "zeit": {
+   "ueblich_min": null,
+   "kniff_min": null
+  },
+  "kaufen": [
+   {
+    "was": "USB-C-PD-Trigger-Kabel 9 V, Hohlstecker 5,5 × 2,1 mm, Minus innen",
+    "wo": "Musik- oder Elektronikhandel",
+    "link": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=usb+c+9v+kabel+effektgeraet+minus+innen"
+   }
+  ],
+  "grenzen": "Ausnahmen gibt es: Manche Pedale brauchen 12 oder 18 V oder Plus innen. Röhren-Geräte und Verstärker sind nichts für USB-Strom.",
+  "gefahr": "vorsicht",
+  "sicherheitshinweis": "Polung vor dem Einstecken prüfen – falsche Polung kann Pedale ohne Schutzdiode beschädigen.",
+  "mythos": false,
+  "bild": null,
+  "quellen": [
+   {
+    "titel": "Musikhändler: 9-V-Netzteil für Effektpedale (Polarität außen +, innen −)",
+    "url": "https://www.kirstein.de/MyVolts-Netzteil-9-Volt-fuer-Effektpedale.html"
+   },
+   {
+    "titel": "Händler-Datenblatt: USB-C-PD-auf-Hohlstecker 5,5 × 2,1 mm, 9 V, 3 A",
+    "url": "https://www.berrybase.de/adafruit-usb-type-c-zu-pd-adapter-dc-hohlstecker-5.5mm-2.1mm-3a-9v-dc"
+   }
+  ],
+  "beleg": "geprüft",
+  "beleg_hinweis": "Polungs-Konvention aus Händlerangaben; Hinweise zu Brummen und getrennten Ausgängen sind allgemeines Musiker-Praxiswissen.",
+  "beste_wahl": false
+ },
+ {
+  "id": "su-usb-statt-230",
+  "unterthema": "usb_strom",
+  "titel": "Kleingeräte gleich in der USB-Version kaufen",
+  "ziel": "Lampe, Ventilator, Lichterkette oder Nachtlicht überall betreiben – an der Powerbank, im Auto, am Laptop.",
+  "ueblicher_weg": "Geräte mit eigenem 230-V-Netzteil kaufen, die ohne Steckdose nutzlos sind.",
+  "kniff": "Viele kleine Alltagsgeräte gibt es in einer Version mit USB-Anschluss. Die laufen an jedem USB-Netzteil, an der Powerbank, im Auto und am Laptop – und bei einem Stromausfall weiter.",
+  "schritte": [
+   "Bei Neuanschaffungen kleiner Geräte (unter ca. 15 W) nach „USB“ oder „USB-C“ als Stromversorgung suchen.",
+   "Watt am Gerät ablesen; eine Powerbank mit 20.000 mAh (ca. 74 Wh) versorgt ein 5-W-Licht theoretisch rund 12 Stunden (siehe Laufzeit-Kniff).",
+   "Ein langes USB-Kabel bereitlegen, damit die Powerbank nicht neben dem Gerät liegen muss."
+  ],
+  "warum": "USB liefert immer mindestens 5 V; kleine Geräte brauchen selten mehr. Wer bei der Anschaffung auf USB achtet, macht sich von der Steckdose unabhängig, ohne etwas umbauen zu müssen.",
+  "kosten": {
+   "ueblich_eur": null,
+   "kniff_eur": null,
+   "hinweis": null
+  },
+  "zeit": {
+   "ueblich_min": null,
+   "kniff_min": null
+  },
+  "kaufen": [],
+  "grenzen": "Geräte, die heizen oder kühlen (Heizlüfter, Wasserkocher, Föhn), brauchen viel mehr Leistung, als USB liefert – das bleibt Steckdosen-Sache.",
+  "gefahr": "keine",
+  "sicherheitshinweis": null,
+  "mythos": false,
+  "bild": null,
+  "quellen": [
+   {
+    "titel": "PC-Welt: Laptop per Powerbank laden – Voraussetzungen",
+    "url": "https://www.pcwelt.de/?p=2815125"
+   }
+  ],
+  "beleg": "aus_wissen",
+  "beleg_hinweis": "Allgemeines Praxiswissen; die Laufzeit ist eine eigene Beispielrechnung (74 Wh × ca. 0,85 ÷ 5 W).",
+  "beste_wahl": false
+ }
+]
