@@ -1,0 +1,45 @@
+{
+"land": "Guyana", "iso2": "GY",
+"referenz": {
+ "name_des_gerichts": "Pepperpot (Fleischeintopf mit Cassareep)",
+ "schon_vorhanden": true,
+ "warum": "Die englische Wikipedia nennt Pepperpot und Hühnercurry als Nationalgerichte Guyanas; der Pepperpot ist indigenen Ursprungs, mit dem Maniok-Sirup Cassareep einzigartig und das Gericht der Weihnachtstage. Ehrlich zum Streit: Im Alltag wird Cook-up Rice häufiger gekocht, ist aber ausdrücklich nicht das Nationalgericht; Hühnercurry mit Roti ist jetzt ergänzt.",
+ "q": ["National dish – Wikipedia (englisch)|https://en.wikipedia.org/wiki/National_dish", "Culture of Guyana – Wikipedia (englisch), Abschnitt Cuisine|https://en.wikipedia.org/wiki/Culture_of_Guyana"]
+},
+"korrekturen": [],
+"weltberuehmt_vorhandene": [],
+"neue_gerichte": [
+{
+ "name": "Cook-up Rice (Reis mit Bohnen, Fleisch und Kokosmilch aus einem Topf)",
+ "original": "Cook-up rice",
+ "kurz": "Reis, Augenbohnen, Huhn oder Pökelfleisch und Gemüse, zusammen in Kokosmilch gegart – Guyanas Eintopfreis, der am Samstag und zu jedem Fest auf den Tisch kommt.",
+ "herkunft": "Cook-up Rice ist laut englischer Wikipedia die guyanische Fassung des karibischen Reis-mit-Bohnen-Gerichts und eines der am häufigsten gekochten Gerichte des Landes, auch wenn es nicht als Nationalgericht gilt. Die Grundidee, Reis und Hülsenfrüchte mit allem, was da ist, in einem Topf zu garen, wird mit der Küche der afrikanischstämmigen Bevölkerung verbunden; traditionell kocht man es gern zu Neujahr. Es gibt so viele Fassungen wie Familien.",
+ "urrezept": "Reis wird mit Augenbohnen oder Straucherbsen, gepökeltem Fleisch, Huhn oder getrockneten Garnelen, Kokosmilch, Zwiebel, Knoblauch, Thymian und Chili in einem Topf gegart, bis die Flüssigkeit aufgesogen ist.",
+ "heute": "Samstags, zu Neujahr und bei Familienfesten, oft mit gebratenem Fisch, Salat und Chilisoße (pepper sauce).",
+ "echt_tipps": ["Augenbohnen vorher halbgar kochen oder aus der Dose nehmen", "Kokosmilch und Wasser im Verhältnis 1:1", "Pökelfleisch vorher wässern", "Frischen Thymian und eine ganze Wiri-wiri- oder Scotch-Bonnet-Chili mitgaren"],
+ "bv": [],
+ "z": ["400|g|Langkornreis, gewaschen", "250|g|gekochte Augenbohnen", "500|g|Hähnchenschenkel, gewürfelt", "150|g|gepökeltes Rind- oder Schweinefleisch, gewässert und gewürfelt", "1|Stk|Zwiebel", "3|Zehen|Knoblauch", "4|Stk|Frühlingszwiebeln", "3|Zweige|Thymian", "1|Stk|Scotch-Bonnet- oder Wiri-wiri-Chili", "400|ml|Kokosmilch", "400|ml|Wasser", "2|EL|Öl", "1|TL|Salz"],
+ "portionen": 6,
+ "schritte": ["Hähnchen mit Salz würzen und im Öl anbraten, Pökelfleisch kurz mitbraten.", "Zwiebel, Knoblauch und Frühlingszwiebeln zugeben und weich dünsten.", "Kokosmilch, Wasser, Thymian und ganze Chili zugeben und aufkochen.", "Reis und Augenbohnen einrühren und zugedeckt bei kleiner Hitze 25 Minuten garen, bis die Flüssigkeit aufgesogen ist.", "Chili und Thymian entfernen, auflockern und abschmecken."],
+ "zeit_min": 60, "schwierigkeit": "leicht",
+ "q": ["Culture of Guyana – Wikipedia (englisch), Abschnitt Cuisine|https://en.wikipedia.org/wiki/Culture_of_Guyana"],
+ "wb": false, "wbg": "Außerhalb Guyanas und seiner Gemeinden kaum bekannt."
+},
+{
+ "name": "Guyanisches Hühnercurry mit Roti",
+ "original": "Guyanese chicken curry and roti",
+ "kurz": "Hähnchen in einer dunklen, kräftigen Currysoße mit Garam Masala und Kreuzkümmel (geera), dazu weiches Fladenbrot zum Eintunken – eines der beiden Nationalgerichte Guyanas.",
+ "herkunft": "Ab 1838 holten die britischen Kolonialherren indische Vertragsarbeiter nach Britisch-Guayana; ihre Nachkommen sind heute die größte Bevölkerungsgruppe des Landes. Mit ihnen kamen Curry, Roti und Dal, die laut englischer Wikipedia fest zur Küche Guyanas gehören. Das Hühnercurry wird mit einer eigenen guyanischen Currymischung und viel gerösteter Kreuzkümmelsaat gekocht und mit Roti, Dal oder Reis gegessen; die Liste der Nationalgerichte nennt es neben dem Pepperpot.",
+ "urrezept": "Huhn wird mit grüner Würzpaste aus Kräutern und Knoblauch mariniert, Currypulver mit etwas Wasser zur Paste gerührt und in Öl geröstet, dann wird das Huhn darin mit Kartoffeln geschmort.",
+ "heute": "Sonntags und bei Festen, mit Paratha-Roti („oil roti“), Dal und Reis oder Dhal puri; im ganzen Land in Roti-Shops.",
+ "echt_tipps": ["Currypaste lange im Öl rösten, bis sie fast trocken ist – das gibt die dunkle Farbe", "Geröstete, gemahlene Kreuzkümmelsaat (geera) zum Schluss", "Hähnchen mit Knochen in kleinen Stücken", "Roti mit Butter oder Ghee geschichtet, damit es blättrig wird"],
+ "bv": [],
+ "z": ["1.2|kg|Hähnchenteile mit Knochen, in Stücken", "1|Bund|Frühlingszwiebeln, Koriander und Thymian (für die Würzpaste)", "6|Zehen|Knoblauch", "1|Stk|Zwiebel", "1|Stk|Scotch-Bonnet- oder Wiri-wiri-Chili", "4|EL|karibisches oder guyanisches Currypulver", "1|TL|Garam Masala", "2|TL|Kreuzkümmelsaat, geröstet und gemahlen", "3|EL|Öl", "2|Stk|Kartoffeln, gewürfelt", "500|ml|Wasser", "1.5|TL|Salz", "400|g|Weizenmehl für Roti", "2|TL|Backpulver", "250|ml|Wasser für Roti", "60|g|Butter oder Ghee"],
+ "portionen": 6,
+ "schritte": ["Kräuter, Knoblauch, Zwiebel und Chili zu einer Würzpaste pürieren, Hähnchen damit und mit Salz 1 Stunde marinieren.", "Currypulver und Garam Masala mit etwas Wasser zur Paste rühren und im heißen Öl unter Rühren 3–4 Minuten rösten, bis sie dunkel wird.", "Hähnchen zugeben und rundum anbraten, Kartoffeln und Wasser zugeben, zugedeckt 35 Minuten schmoren. Mit Kreuzkümmel abschmecken.", "Für das Roti Mehl, Backpulver, eine Prise Salz und Wasser zu einem weichen Teig kneten, 30 Minuten ruhen lassen und in 6 Kugeln teilen.", "Jede Kugel ausrollen, mit Butter bestreichen, zu einer Schnecke aufrollen, erneut dünn ausrollen und in einer heißen Pfanne mit etwas Butter auf beiden Seiten backen. Mit den Händen auflockern.", "Curry mit dem Roti servieren."],
+ "zeit_min": 120, "schwierigkeit": "mittel",
+ "q": ["Culture of Guyana – Wikipedia (englisch), Abschnitt Cuisine|https://en.wikipedia.org/wiki/Culture_of_Guyana", "National dish – Wikipedia (englisch)|https://en.wikipedia.org/wiki/National_dish", "Indo-Guyanese – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Indo-Guyanese"],
+ "wb": false, "wbg": "Curry ist weltbekannt, die guyanische Form aber außerhalb der Karibik kaum."
+}
+]
+}

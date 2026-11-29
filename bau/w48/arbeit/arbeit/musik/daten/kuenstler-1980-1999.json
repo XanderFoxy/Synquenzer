@@ -12,10 +12,10 @@
  ],
  "zahlen": {
   "interpreten": 387,
-  "geprueft": 370,
-  "aus_wissen": 17,
-  "mit_datum": 45,
-  "ohne_hit": 9,
+  "geprueft": 375,
+  "aus_wissen": 12,
+  "mit_datum": 47,
+  "ohne_hit": 4,
   "vor80": 90
  },
  "interpreten": [
@@ -258,10 +258,11 @@
     "notiz": "Jonas Berggren gründete 1987 eine Techno-Band, die mehrfach den Namen wechselte; 1990 formierte sich daraus mit seinen Schwestern und Ulf Ekberg Ace of Base."
    },
    "erster_hit_de": {
-    "titel": "Wheel of Fortune",
+    "titel": "All That She Wants",
     "jahr": 1993,
     "datum_einstieg": null,
-    "hoechster_platz": 4,
+    "hoechster_platz": 1,
+    "erstmals_platz_1": "1993-03-08",
     "beleg": "Wikipedia (de), Diskografie"
    },
    "durchbruch": "Mit „All That She Wants“ (1993) und dem Album „Happy Nation“ wurde die schwedische Gruppe zu einem der erfolgreichsten Pop-Acts der 1990er.",
@@ -270,8 +271,8 @@
     "Reggae Fusion"
    ],
    "video": {
-    "offiziell_url": "https://www.youtube.com/watch?v=qoybSNHMtMY",
-    "suchlink": "https://www.youtube.com/results?search_query=Ace+of+Base+Wheel+of+Fortune+official+video",
+    "offiziell_url": "https://www.youtube.com/watch?v=d73tiBBzvFM",
+    "suchlink": "https://www.youtube.com/results?search_query=Ace+of+Base+All+That+She+Wants+official+video",
     "hinweis": "Offizielles Video laut Wikipedia-Liedartikel; ob der Kanal offiziell ist, im Zweifel prüfen."
    },
    "schon_vor_1980_erfolgreich": false,
@@ -1922,17 +1923,22 @@
     "erste_veroeffentlichung": "Single „She’s So High“ (1990)",
     "notiz": "Nannte sich zuerst Seymour (1988–1990)."
    },
-   "erster_hit_de": null,
+   "erster_hit_de": {
+    "titel": "Beetlebum",
+    "jahr": 1997,
+    "datum_einstieg": null,
+    "hoechster_platz": 85,
+    "beleg": "Wikipedia (de), Diskografie"
+   },
    "durchbruch": "Mit „Parklife“ (1994) und dem Britpop-Duell gegen Oasis, das „Country House“ 1995 gewann, wurde die Londoner Band zum Star.",
    "stil": [
-    "Britpop",
     "Alternative Rock",
-    "Indie-Rock",
-    "Art Rock"
+    "Britpop",
+    "Indie-Rock"
    ],
    "video": {
     "offiziell_url": null,
-    "suchlink": "https://www.youtube.com/results?search_query=Blur+Country+House+official+video",
+    "suchlink": "https://www.youtube.com/results?search_query=Blur+Beetlebum+official+video",
     "hinweis": "Suchlink – ein offizielles Video konnte von hier aus nicht geprüft werden (Videoplattform nicht erreichbar); auf den Kanal des Künstlers oder der Plattenfirma achten."
    },
    "schon_vor_1980_erfolgreich": false,
@@ -1945,9 +1951,11 @@
    ],
    "quellen": [
     "https://en.wikipedia.org/wiki/Blur_(band)",
+    "https://de.wikipedia.org/wiki/Blur",
+    "https://de.wikipedia.org/wiki/Blur/Diskografie",
     "https://en.wikipedia.org/wiki/Blur_discography"
    ],
-   "sicherheit": "aus_wissen"
+   "sicherheit": "geprüft"
   },
   {
    "name": "Bobby McFerrin",
@@ -2362,7 +2370,7 @@
   {
    "name": "Bryan Adams",
    "art": "Solo",
-   "herkunft": "Kingston, Kanada",
+   "herkunft": "Kingston, Ontario, Kanada",
    "aktiv_seit": 1975,
    "vorher": {
     "schon_vorher_aktiv": true,
@@ -2375,7 +2383,7 @@
     "jahr": 1985,
     "datum_einstieg": null,
     "hoechster_platz": 28,
-    "beleg": "Wikipedia (en), Diskografie, Spalte GER"
+    "beleg": "Wikipedia (de), Diskografie"
    },
    "durchbruch": "Das Album „Reckless“ (1984) mit „Summer of ’69“ brachte den Durchbruch; „(Everything I Do) I Do It for You“ aus „Robin Hood“ wurde 1991 sein größter Hit.",
    "stil": [
@@ -2409,6 +2417,8 @@
    ],
    "quellen": [
     "https://en.wikipedia.org/wiki/Bryan_Adams",
+    "https://de.wikipedia.org/wiki/Bryan_Adams",
+    "https://de.wikipedia.org/wiki/Bryan_Adams/Diskografie",
     "https://en.wikipedia.org/wiki/Bryan_Adams_discography"
    ],
    "sicherheit": "geprüft"
@@ -2715,7 +2725,7 @@
   {
    "name": "Cher",
    "art": "Solo",
-   "herkunft": "El Centro, USA",
+   "herkunft": "El Centro, Kalifornien, USA",
    "aktiv_seit": 1963,
    "vorher": {
     "schon_vorher_aktiv": true,
@@ -2724,11 +2734,11 @@
     "notiz": "Wurde ab 1965 im Duo Sonny & Cher („I Got You Babe“) berühmt und hatte schon in den 1960ern Solohits."
    },
    "erster_hit_de": {
-    "titel": "The Shoop Shoop Song",
-    "jahr": 1991,
+    "titel": "Bang Bang (My Baby Shot Me Down)",
+    "jahr": 1966,
     "datum_einstieg": null,
-    "hoechster_platz": 3,
-    "beleg": "Hit-Archiv-Chartdaten"
+    "hoechster_platz": 17,
+    "beleg": "Wikipedia (de), Diskografie"
    },
    "durchbruch": "Nach vielen Comebacks wurde „Believe“ (1998) mit dem auffälligen Stimmeffekt ihr erfolgreichster Titel.",
    "stil": [
@@ -2738,9 +2748,9 @@
     "Dance"
    ],
    "video": {
-    "offiziell_url": "https://www.youtube.com/watch?v=ZM5qIJdBtX0",
-    "suchlink": "https://www.youtube.com/results?search_query=Cher+The+Shoop+Shoop+Song+official+video",
-    "hinweis": "Offizielles Video laut Wikipedia-Liedartikel; ob der Kanal offiziell ist, im Zweifel prüfen."
+    "offiziell_url": null,
+    "suchlink": "https://www.youtube.com/results?search_query=Cher+Bang+Bang+%28My+Baby+Shot+Me+Down%29+official+video",
+    "hinweis": "Suchlink – ein offizielles Video konnte von hier aus nicht geprüft werden (Videoplattform nicht erreichbar); auf den Kanal des Künstlers oder der Plattenfirma achten."
    },
    "schon_vor_1980_erfolgreich": true,
    "hits_im_archiv": [
@@ -2757,6 +2767,8 @@
    ],
    "quellen": [
     "https://en.wikipedia.org/wiki/Cher",
+    "https://de.wikipedia.org/wiki/Cher",
+    "https://de.wikipedia.org/wiki/Cher/Diskografie",
     "https://en.wikipedia.org/wiki/Cher_albums_discography"
    ],
    "sicherheit": "geprüft"
@@ -2808,8 +2820,8 @@
   {
    "name": "Christian Franke",
    "art": "Solo",
-   "herkunft": null,
-   "aktiv_seit": 1982,
+   "herkunft": "Nürnberg",
+   "aktiv_seit": 1981,
    "aktiv_seit_geschaetzt": true,
    "vorher": {
     "schon_vorher_aktiv": false,
@@ -2817,12 +2829,18 @@
     "erste_veroeffentlichung": null,
     "notiz": null
    },
-   "erster_hit_de": null,
+   "erster_hit_de": {
+    "titel": "Ich wünsch’ dir die Hölle auf Erden",
+    "jahr": 1981,
+    "datum_einstieg": "1981-12-14",
+    "hoechster_platz": 7,
+    "beleg": "Wikipedia (de), Chartangaben"
+   },
    "durchbruch": "Der deutsche Sänger hatte 1982 mit „Ich wünsch’ dir die Hölle auf Erden“ einen Hit.",
    "stil": [],
    "video": {
     "offiziell_url": null,
-    "suchlink": "https://www.youtube.com/results?search_query=Christian+Franke+Ich+w%C3%BCnsch%27+dir+die+H%C3%B6lle+auf+Erden+official+video",
+    "suchlink": "https://www.youtube.com/results?search_query=Christian+Franke+Ich+w%C3%BCnsch%E2%80%99+dir+die+H%C3%B6lle+auf+Erden+official+video",
     "hinweis": "Suchlink – ein offizielles Video konnte von hier aus nicht geprüft werden (Videoplattform nicht erreichbar); auf den Kanal des Künstlers oder der Plattenfirma achten."
    },
    "schon_vor_1980_erfolgreich": false,
@@ -2834,9 +2852,9 @@
     }
    ],
    "quellen": [
-    "https://www.offiziellecharts.de/charts/single-jahr/for-date-1982"
+    "https://de.wikipedia.org/wiki/Christian_Franke_(Schlagers%C3%A4nger)"
    ],
-   "sicherheit": "aus_wissen"
+   "sicherheit": "geprüft"
   },
   {
    "name": "Christina Aguilera",
@@ -3071,12 +3089,11 @@
     "datum_einstieg": null,
     "hoechster_platz": 1,
     "erstmals_platz_1": "1994-07-18",
-    "beleg": "Hit-Archiv-Chartdaten"
+    "beleg": "Wikipedia (de), Chartangaben"
    },
    "durchbruch": "Brad Roberts’ tiefer Bariton machte „Mmm Mmm Mmm Mmm“ 1994 zu einem Welthit, in Deutschland Platz 1.",
    "stil": [
-    "Alternative Rock",
-    "Folk-Rock"
+    "Rock"
    ],
    "video": {
     "offiziell_url": "https://www.youtube.com/watch?v=eTeg1txDv8w",
@@ -3093,6 +3110,7 @@
    ],
    "quellen": [
     "https://en.wikipedia.org/wiki/Crash_Test_Dummies",
+    "https://de.wikipedia.org/wiki/Crash_Test_Dummies",
     "https://en.wikipedia.org/wiki/Crash_Test_Dummies_discography"
    ],
    "sicherheit": "geprüft"
@@ -3342,7 +3360,13 @@
     "erste_veroeffentlichung": null,
     "notiz": null
    },
-   "erster_hit_de": null,
+   "erster_hit_de": {
+    "titel": "Computerliebe",
+    "jahr": 1995,
+    "datum_einstieg": null,
+    "hoechster_platz": 3,
+    "beleg": "Wikipedia (de), Chartangaben"
+   },
    "durchbruch": "Das deutsche Techno-Pop-Projekt brachte 1995 eine Neufassung des Kraftwerk-Titels „Computerliebe“ in die Charts.",
    "stil": [],
    "video": {
@@ -3359,7 +3383,7 @@
     }
    ],
    "quellen": [
-    "https://de.wikipedia.org/wiki/Das_Modul"
+    "https://de.wikipedia.org/wiki/Das_Modul_(Band)"
    ],
    "sicherheit": "aus_wissen"
   },
@@ -3375,11 +3399,10 @@
     "notiz": "Als Schauspieler aus „Knight Rider“ (1982–1986) in Deutschland längst bekannt."
    },
    "erster_hit_de": {
-    "titel": "Looking for Freedom",
+    "titel": "Is Everybody Happy?",
     "jahr": 1989,
     "datum_einstieg": null,
-    "hoechster_platz": 1,
-    "erstmals_platz_1": "1989-04-03",
+    "hoechster_platz": 8,
     "beleg": "Wikipedia (de), Diskografie"
    },
    "durchbruch": "„Looking for Freedom“ (1989) stand acht Wochen auf Platz 1 und wurde mit seinem Silvester-Auftritt an der Berliner Mauer zum Wende-Symbol.",
@@ -3390,7 +3413,7 @@
    ],
    "video": {
     "offiziell_url": null,
-    "suchlink": "https://www.youtube.com/results?search_query=David+Hasselhoff+Looking+for+Freedom+official+video",
+    "suchlink": "https://www.youtube.com/results?search_query=David+Hasselhoff+Is+Everybody+Happy%3F+official+video",
     "hinweis": "Suchlink – ein offizielles Video konnte von hier aus nicht geprüft werden (Videoplattform nicht erreichbar); auf den Kanal des Künstlers oder der Plattenfirma achten."
    },
    "schon_vor_1980_erfolgreich": false,
@@ -3657,11 +3680,11 @@
     "jahr": 1991,
     "datum_einstieg": null,
     "hoechster_platz": 15,
-    "beleg": "Wikipedia (en), Chartspalte GER"
+    "beleg": "Wikipedia (de), Diskografie"
    },
    "durchbruch": "„Die da!?!“ (1992) brachte deutschsprachigen Rap erstmals in die Spitze der Hitparade; „Sie ist weg“ (1995) wurde ihre erste Nummer 1.",
    "stil": [
-    "German hip hop",
+    "Hip-Hop",
     "Pop-Rap"
    ],
    "video": {
@@ -3683,7 +3706,9 @@
     }
    ],
    "quellen": [
-    "https://en.wikipedia.org/wiki/Die_Fantastischen_Vier"
+    "https://en.wikipedia.org/wiki/Die_Fantastischen_Vier",
+    "https://de.wikipedia.org/wiki/Die_Fantastischen_Vier",
+    "https://de.wikipedia.org/wiki/Die_Fantastischen_Vier/Diskografie"
    ],
    "sicherheit": "geprüft"
   },
@@ -4497,17 +4522,18 @@
     "notiz": "Niederländisches Instrumental-Duo aus Bert van Gageldonk und Marinus Heeren."
    },
    "erster_hit_de": {
-    "titel": "Dance Little Cat",
+    "titel": "Dance Little Bird",
     "jahr": 1981,
     "datum_einstieg": null,
-    "hoechster_platz": 63,
+    "hoechster_platz": 1,
+    "erstmals_platz_1": "1981-08-31",
     "beleg": "Wikipedia (de), Chartangaben"
    },
    "durchbruch": "Ihre Fassung des „Ententanzes“ („De Vogeltjesdans“), komponiert vom Schweizer Werner Thomas, wurde als „Dance Little Bird“ 1981 die Jahres-Nummer-1 in Deutschland.",
    "stil": [],
    "video": {
     "offiziell_url": null,
-    "suchlink": "https://www.youtube.com/results?search_query=Electronica%E2%80%99s+Dance+Little+Cat+official+video",
+    "suchlink": "https://www.youtube.com/results?search_query=Electronica%E2%80%99s+Dance+Little+Bird+official+video",
     "hinweis": "Suchlink – ein offizielles Video konnte von hier aus nicht geprüft werden (Videoplattform nicht erreichbar); auf den Kanal des Künstlers oder der Plattenfirma achten."
    },
    "schon_vor_1980_erfolgreich": false,
@@ -5127,7 +5153,7 @@
     "datum_einstieg": null,
     "hoechster_platz": 1,
     "erstmals_platz_1": "1982-04-12",
-    "beleg": "Hit-Archiv-Chartdaten"
+    "beleg": "Wikipedia (de), Diskografie"
    },
    "durchbruch": "„Der Kommissar“ wurde 1982 Nummer 1 in Deutschland; „Rock Me Amadeus“ (1985/86) als bisher einziger deutschsprachiger Titel sogar Nummer 1 in den USA.",
    "stil": [
@@ -5171,6 +5197,8 @@
    ],
    "quellen": [
     "https://en.wikipedia.org/wiki/Falco_(musician)",
+    "https://de.wikipedia.org/wiki/Falco",
+    "https://de.wikipedia.org/wiki/Falco/Diskografie",
     "https://en.wikipedia.org/wiki/Falco_discography"
    ],
    "sicherheit": "geprüft"
@@ -5755,7 +5783,7 @@
   {
    "name": "George Michael",
    "art": "Solo",
-   "herkunft": "East Finchley, England",
+   "herkunft": "Finchley, Middlesex, England, Vereinigtes Königreich",
    "aktiv_seit": 1981,
    "vorher": {
     "schon_vorher_aktiv": true,
@@ -5768,7 +5796,7 @@
     "jahr": 1984,
     "datum_einstieg": null,
     "hoechster_platz": 3,
-    "beleg": "Wikipedia (en), Diskografie, Spalte GER"
+    "beleg": "Wikipedia (de), Diskografie"
    },
    "durchbruch": "„Careless Whisper“ (1984) war sein erster Solohit; das Album „Faith“ (1987) machte ihn zum Weltstar.",
    "stil": [
@@ -5802,6 +5830,8 @@
    ],
    "quellen": [
     "https://en.wikipedia.org/wiki/George_Michael",
+    "https://de.wikipedia.org/wiki/George_Michael",
+    "https://de.wikipedia.org/wiki/George_Michael/Diskografie",
     "https://en.wikipedia.org/wiki/George_Michael_discography"
    ],
    "sicherheit": "geprüft"
@@ -5979,7 +6009,7 @@
    "name": "Gottlieb Wendehals",
    "art": "Solo",
    "herkunft": "Hamburg, Deutschland",
-   "aktiv_seit": 1981,
+   "aktiv_seit": 1980,
    "aktiv_seit_geschaetzt": true,
    "vorher": {
     "schon_vorher_aktiv": true,
@@ -5988,18 +6018,17 @@
     "notiz": "Kunstfigur des Hamburger Musikers Werner Böhm, mit kariertem Sakko und Gummihuhn."
    },
    "erster_hit_de": {
-    "titel": "Polonäse Blankenese",
-    "jahr": 1981,
-    "datum_einstieg": null,
-    "hoechster_platz": 1,
-    "erstmals_platz_1": "1981-12-07",
-    "beleg": "Hit-Archiv-Chartdaten"
+    "titel": "Herbert",
+    "jahr": 1980,
+    "datum_einstieg": "1980-01-28",
+    "hoechster_platz": 4,
+    "beleg": "Wikipedia (de), Chartangaben"
    },
    "durchbruch": "„Polonäse Blankenese“ (1981) wurde ein Partyklassiker und Nummer-1-Hit.",
    "stil": [],
    "video": {
     "offiziell_url": null,
-    "suchlink": "https://www.youtube.com/results?search_query=Gottlieb+Wendehals+Polon%C3%A4se+Blankenese+official+video",
+    "suchlink": "https://www.youtube.com/results?search_query=Gottlieb+Wendehals+Herbert+official+video",
     "hinweis": "Suchlink – ein offizielles Video konnte von hier aus nicht geprüft werden (Videoplattform nicht erreichbar); auf den Kanal des Künstlers oder der Plattenfirma achten."
    },
    "schon_vor_1980_erfolgreich": false,
@@ -6011,10 +6040,9 @@
     }
    ],
    "quellen": [
-    "https://de.wikipedia.org/wiki/Polon%C3%A4se_Blankenese",
-    "https://en.wikipedia.org/wiki/Werner_B%C3%B6hm"
+    "https://de.wikipedia.org/wiki/Werner_B%C3%B6hm"
    ],
-   "sicherheit": "aus_wissen"
+   "sicherheit": "geprüft"
   },
   {
    "name": "Grauzone",
@@ -6103,7 +6131,7 @@
   {
    "name": "Guns N’ Roses",
    "art": "Band",
-   "herkunft": "Los Angeles, USA",
+   "herkunft": "Los Angeles, Vereinigte Staaten",
    "aktiv_seit": 1985,
    "vorher": {
     "schon_vorher_aktiv": true,
@@ -6112,21 +6140,21 @@
     "notiz": "Die Gründer kamen aus den Bands L.A. Guns und Hollywood Rose."
    },
    "erster_hit_de": {
-    "titel": "November Rain",
-    "jahr": 1992,
+    "titel": "Patience",
+    "jahr": 1989,
     "datum_einstieg": null,
-    "hoechster_platz": 9,
-    "beleg": "Hit-Archiv-Chartdaten"
+    "hoechster_platz": 38,
+    "beleg": "Wikipedia (de), Diskografie"
    },
    "durchbruch": "Das Album „Appetite for Destruction“ (1987) mit „Sweet Child o’ Mine“ (US-Nummer 1 1988) machte die Band zum Hardrock-Ereignis.",
    "stil": [
-    "Hardrock",
-    "Heavy Metal"
+    "Hard Rock",
+    "Sleaze Rock"
    ],
    "video": {
-    "offiziell_url": "https://www.youtube.com/watch?v=8SbUC-UaAxE",
-    "suchlink": "https://www.youtube.com/results?search_query=Guns+N%E2%80%99+Roses+November+Rain+official+video",
-    "hinweis": "Offizielles Video laut Wikipedia-Liedartikel; ob der Kanal offiziell ist, im Zweifel prüfen."
+    "offiziell_url": null,
+    "suchlink": "https://www.youtube.com/results?search_query=Guns+N%E2%80%99+Roses+Patience+official+video",
+    "hinweis": "Suchlink – ein offizielles Video konnte von hier aus nicht geprüft werden (Videoplattform nicht erreichbar); auf den Kanal des Künstlers oder der Plattenfirma achten."
    },
    "schon_vor_1980_erfolgreich": false,
    "hits_im_archiv": [
@@ -6148,6 +6176,8 @@
    ],
    "quellen": [
     "https://en.wikipedia.org/wiki/Guns_N%27_Roses",
+    "https://de.wikipedia.org/wiki/Guns_N%E2%80%99_Roses",
+    "https://de.wikipedia.org/wiki/Guns_N%E2%80%99_Roses/Diskografie",
     "https://en.wikipedia.org/wiki/Guns_N%27_Roses_discography"
    ],
    "sicherheit": "geprüft"
@@ -6690,7 +6720,7 @@
   {
    "name": "Jan Hammer",
    "art": "Solo",
-   "herkunft": "Prag, Tschechoslowakei",
+   "herkunft": "Prag",
    "aktiv_seit": 1968,
    "vorher": {
     "schon_vorher_aktiv": true,
@@ -6703,7 +6733,7 @@
     "jahr": 1985,
     "datum_einstieg": null,
     "hoechster_platz": 5,
-    "beleg": "Wikipedia (en), Diskografie, Spalte GER"
+    "beleg": "Wikipedia (de), Chartangaben"
    },
    "durchbruch": "Seine Musik zur Serie „Miami Vice“ machte ihn berühmt: Das Titelthema wurde 1985 US-Nummer-1, „Crockett’s Theme“ 1987 ein Hit in Europa.",
    "stil": [
@@ -6726,6 +6756,7 @@
    ],
    "quellen": [
     "https://en.wikipedia.org/wiki/Jan_Hammer",
+    "https://de.wikipedia.org/wiki/Jan_Hammer",
     "https://en.wikipedia.org/wiki/Jan_Hammer_discography"
    ],
    "sicherheit": "geprüft"
@@ -6826,7 +6857,7 @@
   {
    "name": "Jermaine Jackson",
    "art": "Solo",
-   "herkunft": "Gary, USA",
+   "herkunft": "Gary, Indiana, USA",
    "aktiv_seit": 1964,
    "vorher": {
     "schon_vorher_aktiv": true,
@@ -6835,12 +6866,11 @@
     "notiz": "Bis 1975 zweiter Sänger und Bassist der Jackson 5."
    },
    "erster_hit_de": {
-    "titel": "When the Rain Begins to Fall",
-    "jahr": 1984,
+    "titel": "Somebody’s Watching Me",
+    "jahr": 1983,
     "datum_einstieg": null,
-    "hoechster_platz": 1,
-    "erstmals_platz_1": "1984-11-12",
-    "beleg": "Hit-Archiv-Chartdaten"
+    "hoechster_platz": 2,
+    "beleg": "Wikipedia (de), Chartangaben"
    },
    "durchbruch": "In Deutschland wurde das Duett „When the Rain Begins to Fall“ mit Pia Zadora 1984 Nummer 1.",
    "stil": [
@@ -6851,7 +6881,7 @@
    ],
    "video": {
     "offiziell_url": null,
-    "suchlink": "https://www.youtube.com/results?search_query=Jermaine+Jackson+When+the+Rain+Begins+to+Fall+official+video",
+    "suchlink": "https://www.youtube.com/results?search_query=Jermaine+Jackson+Somebody%E2%80%99s+Watching+Me+official+video",
     "hinweis": "Suchlink – ein offizielles Video konnte von hier aus nicht geprüft werden (Videoplattform nicht erreichbar); auf den Kanal des Künstlers oder der Plattenfirma achten."
    },
    "schon_vor_1980_erfolgreich": true,
@@ -6864,6 +6894,7 @@
    ],
    "quellen": [
     "https://en.wikipedia.org/wiki/Jermaine_Jackson",
+    "https://de.wikipedia.org/wiki/Jermaine_Jackson",
     "https://en.wikipedia.org/wiki/Jermaine_Jackson_discography"
    ],
    "sicherheit": "geprüft"
@@ -7671,7 +7702,7 @@
   {
    "name": "Kylie Minogue",
    "art": "Solo",
-   "herkunft": "Melbourne, Australien",
+   "herkunft": "Melbourne, Victoria, Australien",
    "aktiv_seit": 1979,
    "vorher": {
     "schon_vorher_aktiv": true,
@@ -7680,12 +7711,11 @@
     "notiz": "Wurde als Schauspielerin in der australischen Serie „Nachbarn“ („Neighbours“) bekannt."
    },
    "erster_hit_de": {
-    "titel": "I Should Be So Lucky",
-    "jahr": 1988,
+    "titel": "The Loco-Motion",
+    "jahr": 1987,
     "datum_einstieg": null,
-    "hoechster_platz": 1,
-    "erstmals_platz_1": "1988-04-11",
-    "beleg": "Hit-Archiv-Chartdaten"
+    "hoechster_platz": 3,
+    "beleg": "Wikipedia (de), Diskografie"
    },
    "durchbruch": "„I Should Be So Lucky“ (1988), produziert von Stock Aitken Waterman, machte sie in Europa zum Popstar.",
    "stil": [
@@ -7695,7 +7725,7 @@
    ],
    "video": {
     "offiziell_url": null,
-    "suchlink": "https://www.youtube.com/results?search_query=Kylie+Minogue+I+Should+Be+So+Lucky+official+video",
+    "suchlink": "https://www.youtube.com/results?search_query=Kylie+Minogue+The+Loco-Motion+official+video",
     "hinweis": "Suchlink – ein offizielles Video konnte von hier aus nicht geprüft werden (Videoplattform nicht erreichbar); auf den Kanal des Künstlers oder der Plattenfirma achten."
    },
    "schon_vor_1980_erfolgreich": false,
@@ -7713,6 +7743,8 @@
    ],
    "quellen": [
     "https://en.wikipedia.org/wiki/Kylie_Minogue",
+    "https://de.wikipedia.org/wiki/Kylie_Minogue",
+    "https://de.wikipedia.org/wiki/Kylie_Minogue/Diskografie",
     "https://en.wikipedia.org/wiki/Kylie_Minogue_albums_discography"
    ],
    "sicherheit": "geprüft"
@@ -8357,7 +8389,7 @@
     "jahr": 1995,
     "datum_einstieg": null,
     "hoechster_platz": 62,
-    "beleg": "Wikipedia (en), Diskografie, Spalte GER"
+    "beleg": "Wikipedia (de), Diskografie"
    },
    "durchbruch": "Ihre eigene Fassung von „Bailando“ wurde 1998 Nummer 1 in Deutschland, 1999 folgte „Hijo de la luna“ (ursprünglich von Mecano).",
    "stil": [
@@ -8386,6 +8418,8 @@
    ],
    "quellen": [
     "https://en.wikipedia.org/wiki/Loona_(singer)",
+    "https://de.wikipedia.org/wiki/Loona",
+    "https://de.wikipedia.org/wiki/Loona/Diskografie",
     "https://en.wikipedia.org/wiki/Loona_(singer)_discography"
    ],
    "sicherheit": "geprüft"
@@ -9434,7 +9468,7 @@
   {
    "name": "Michael Jackson",
    "art": "Solo",
-   "herkunft": "Gary, USA",
+   "herkunft": "Gary, Indiana, Vereinigte Staaten",
    "aktiv_seit": 1964,
    "vorher": {
     "schon_vorher_aktiv": true,
@@ -9443,11 +9477,11 @@
     "notiz": "Seit 1969 Leadsänger der Jackson 5 („I Want You Back“), ab 1971 auch Solohits."
    },
    "erster_hit_de": {
-    "titel": "Billie Jean",
-    "jahr": 1983,
+    "titel": "Don’t Stop ’Til You Get Enough",
+    "jahr": 1979,
     "datum_einstieg": null,
-    "hoechster_platz": 2,
-    "beleg": "Hit-Archiv-Chartdaten"
+    "hoechster_platz": 13,
+    "beleg": "Wikipedia (de), Diskografie"
    },
    "durchbruch": "Die Alben „Off the Wall“ (1979) und „Thriller“ (1982), das meistverkaufte Album der Welt, machten ihn zum „King of Pop“.",
    "stil": [
@@ -9458,7 +9492,7 @@
    ],
    "video": {
     "offiziell_url": null,
-    "suchlink": "https://www.youtube.com/results?search_query=Michael+Jackson+Billie+Jean+official+video",
+    "suchlink": "https://www.youtube.com/results?search_query=Michael+Jackson+Don%E2%80%99t+Stop+%E2%80%99Til+You+Get+Enough+official+video",
     "hinweis": "Suchlink – ein offizielles Video konnte von hier aus nicht geprüft werden (Videoplattform nicht erreichbar); auf den Kanal des Künstlers oder der Plattenfirma achten."
    },
    "schon_vor_1980_erfolgreich": true,
@@ -9501,6 +9535,8 @@
    ],
    "quellen": [
     "https://en.wikipedia.org/wiki/Michael_Jackson",
+    "https://de.wikipedia.org/wiki/Michael_Jackson",
+    "https://de.wikipedia.org/wiki/Michael_Jackson/Diskografie",
     "https://en.wikipedia.org/wiki/Michael_Jackson_albums_discography"
    ],
    "sicherheit": "geprüft"
@@ -9877,7 +9913,7 @@
   {
    "name": "Mr. Big",
    "art": "Band",
-   "herkunft": "Los Angeles, USA",
+   "herkunft": "Los Angeles, Kalifornien, USA",
    "aktiv_seit": 1988,
    "vorher": {
     "schon_vorher_aktiv": true,
@@ -9891,13 +9927,11 @@
     "datum_einstieg": null,
     "hoechster_platz": 1,
     "erstmals_platz_1": "1992-04-27",
-    "beleg": "Hit-Archiv-Chartdaten"
+    "beleg": "Wikipedia (de), Diskografie"
    },
    "durchbruch": "Die Akustikballade „To Be with You“ (1991/92) wurde Nummer 1 in den USA und Deutschland.",
    "stil": [
-    "Hardrock",
-    "Glam Metal",
-    "Arena Rock"
+    "Hard Rock"
    ],
    "video": {
     "offiziell_url": "https://www.youtube.com/watch?v=L6-uJLteKek",
@@ -9914,6 +9948,8 @@
    ],
    "quellen": [
     "https://en.wikipedia.org/wiki/Mr._Big_(American_band)",
+    "https://de.wikipedia.org/wiki/Mr._Big",
+    "https://de.wikipedia.org/wiki/Mr._Big/Diskografie",
     "https://en.wikipedia.org/wiki/Mr._Big_discography"
    ],
    "sicherheit": "geprüft"
@@ -10332,14 +10368,14 @@
     "jahr": 1983,
     "datum_einstieg": null,
     "hoechster_platz": 2,
-    "beleg": "Hit-Archiv-Chartdaten"
+    "beleg": "Wikipedia (de), Diskografie"
    },
    "durchbruch": "„Blue Monday“ (1983) wurde zur meistverkauften Maxi-Single aller Zeiten und ein Klassiker der Clubmusik.",
    "stil": [
-    "Alternative Dance",
-    "Synthpop",
+    "New Wave",
     "Post-Punk",
-    "Alternative Rock"
+    "Elektro-Pop",
+    "Synthrock"
    ],
    "video": {
     "offiziell_url": null,
@@ -10356,6 +10392,8 @@
    ],
    "quellen": [
     "https://en.wikipedia.org/wiki/New_Order_(band)",
+    "https://de.wikipedia.org/wiki/New_Order",
+    "https://de.wikipedia.org/wiki/New_Order/Diskografie",
     "https://en.wikipedia.org/wiki/New_Order_discography"
    ],
    "sicherheit": "geprüft"
@@ -10626,7 +10664,7 @@
   {
    "name": "Oasis",
    "art": "Band",
-   "herkunft": "Manchester, England",
+   "herkunft": "Manchester, Vereinigtes Königreich",
    "aktiv_seit": 1991,
    "vorher": {
     "schon_vorher_aktiv": true,
@@ -10639,12 +10677,12 @@
     "jahr": 1994,
     "datum_einstieg": null,
     "hoechster_platz": 73,
-    "beleg": "Wikipedia (en), Diskografie, Spalte GER"
+    "beleg": "Wikipedia (de), Diskografie"
    },
    "durchbruch": "„Definitely Maybe“ (1994) und „(What’s the Story) Morning Glory?“ (1995) mit „Wonderwall“ machten die Band zum Gesicht des Britpop.",
    "stil": [
-    "Rock",
-    "Britpop"
+    "Britpop",
+    "Alternative Rock"
    ],
    "video": {
     "offiziell_url": null,
@@ -10671,6 +10709,8 @@
    ],
    "quellen": [
     "https://en.wikipedia.org/wiki/Oasis_(band)",
+    "https://de.wikipedia.org/wiki/Oasis",
+    "https://de.wikipedia.org/wiki/Oasis/Diskografie",
     "https://en.wikipedia.org/wiki/Oasis_discography"
    ],
    "sicherheit": "geprüft"
@@ -11254,7 +11294,7 @@
   {
    "name": "Paul Young",
    "art": "Solo",
-   "herkunft": "Luton, England",
+   "herkunft": "Luton",
    "aktiv_seit": 1978,
    "vorher": {
     "schon_vorher_aktiv": true,
@@ -11263,12 +11303,11 @@
     "notiz": "Sang vorher in den Bands Streetband und Q-Tips."
    },
    "erster_hit_de": {
-    "titel": "Come Back and Stay",
+    "titel": "Wherever I Lay My Hat (That’s My Home)",
     "jahr": 1983,
     "datum_einstieg": null,
-    "hoechster_platz": 1,
-    "erstmals_platz_1": "1983-11-14",
-    "beleg": "Hit-Archiv-Chartdaten"
+    "hoechster_platz": 19,
+    "beleg": "Wikipedia (de), Diskografie"
    },
    "durchbruch": "Solo wurde er 1983 mit „Wherever I Lay My Hat“ und „Come Back and Stay“ bekannt.",
    "stil": [
@@ -11278,7 +11317,7 @@
    ],
    "video": {
     "offiziell_url": null,
-    "suchlink": "https://www.youtube.com/results?search_query=Paul+Young+Come+Back+and+Stay+official+video",
+    "suchlink": "https://www.youtube.com/results?search_query=Paul+Young+Wherever+I+Lay+My+Hat+%28That%E2%80%99s+My+Home%29+official+video",
     "hinweis": "Suchlink – ein offizielles Video konnte von hier aus nicht geprüft werden (Videoplattform nicht erreichbar); auf den Kanal des Künstlers oder der Plattenfirma achten."
    },
    "schon_vor_1980_erfolgreich": false,
@@ -11296,6 +11335,8 @@
    ],
    "quellen": [
     "https://en.wikipedia.org/wiki/Paul_Young",
+    "https://de.wikipedia.org/wiki/Paul_Young",
+    "https://de.wikipedia.org/wiki/Paul_Young/Diskografie",
     "https://en.wikipedia.org/wiki/Paul_Young_discography"
    ],
    "sicherheit": "geprüft"
@@ -11459,7 +11500,7 @@
   {
    "name": "Peter Gabriel",
    "art": "Solo",
-   "herkunft": "Chobham, England",
+   "herkunft": "Chobham, Surrey Heath, England, Vereinigtes Königreich",
    "aktiv_seit": 1965,
    "vorher": {
     "schon_vorher_aktiv": true,
@@ -11472,7 +11513,7 @@
     "jahr": 1977,
     "datum_einstieg": null,
     "hoechster_platz": 16,
-    "beleg": "Wikipedia (en), Diskografie, Spalte GER"
+    "beleg": "Wikipedia (de), Diskografie"
    },
    "durchbruch": "Nach „Solsbury Hill“ (1977) wurde „Sledgehammer“ (1986) mit seinem Knetfiguren-Video sein größter Hit.",
    "stil": [
@@ -11496,6 +11537,8 @@
    ],
    "quellen": [
     "https://en.wikipedia.org/wiki/Peter_Gabriel",
+    "https://de.wikipedia.org/wiki/Peter_Gabriel",
+    "https://de.wikipedia.org/wiki/Peter_Gabriel/Diskografie",
     "https://en.wikipedia.org/wiki/Peter_Gabriel_discography"
    ],
    "sicherheit": "geprüft"
@@ -11590,7 +11633,7 @@
   {
    "name": "Peter Schilling",
    "art": "Solo",
-   "herkunft": "Stuttgart, Deutschland",
+   "herkunft": "Stuttgart",
    "aktiv_seit": 1982,
    "vorher": {
     "schon_vorher_aktiv": true,
@@ -11604,7 +11647,7 @@
     "datum_einstieg": null,
     "hoechster_platz": 1,
     "erstmals_platz_1": "1983-01-31",
-    "beleg": "Hit-Archiv-Chartdaten"
+    "beleg": "Wikipedia (de), Diskografie"
    },
    "durchbruch": "„Major Tom (völlig losgelöst)“ wurde 1983 Nummer 1; die englische Fassung „Major Tom (Coming Home)“ kam auch in die US-Charts.",
    "stil": [
@@ -11626,14 +11669,16 @@
     }
    ],
    "quellen": [
-    "https://en.wikipedia.org/wiki/Peter_Schilling"
+    "https://en.wikipedia.org/wiki/Peter_Schilling",
+    "https://de.wikipedia.org/wiki/Peter_Schilling",
+    "https://de.wikipedia.org/wiki/Peter_Schilling/Diskografie"
    ],
    "sicherheit": "geprüft"
   },
   {
    "name": "Phil Collins",
    "art": "Solo",
-   "herkunft": "London, England",
+   "herkunft": "Chiswick, London, Vereinigtes Königreich",
    "aktiv_seit": 1963,
    "vorher": {
     "schon_vorher_aktiv": true,
@@ -11647,7 +11692,7 @@
     "datum_einstieg": null,
     "hoechster_platz": 1,
     "erstmals_platz_1": "1981-05-18",
-    "beleg": "Hit-Archiv-Chartdaten"
+    "beleg": "Wikipedia (de), Diskografie"
    },
    "durchbruch": "Sein erstes Soloalbum „Face Value“ (1981) mit „In the Air Tonight“ wurde ein Welterfolg, in Deutschland Platz 1.",
    "stil": [
@@ -11684,6 +11729,8 @@
    ],
    "quellen": [
     "https://en.wikipedia.org/wiki/Phil_Collins",
+    "https://de.wikipedia.org/wiki/Phil_Collins",
+    "https://de.wikipedia.org/wiki/Phil_Collins/Diskografie",
     "https://en.wikipedia.org/wiki/Phil_Collins_discography"
    ],
    "sicherheit": "geprüft"
@@ -11785,14 +11832,13 @@
     "jahr": 1967,
     "datum_einstieg": null,
     "hoechster_platz": 25,
-    "beleg": "Wikipedia (en), Diskografie, Spalte GER"
+    "beleg": "Wikipedia (de), Diskografie"
    },
    "durchbruch": "„Another Brick in the Wall (Part 2)“ mit dem Kinderchor wurde 1979/80 ihre einzige Nummer-1-Single in Deutschland, Großbritannien und den USA.",
    "stil": [
-    "Progressive Rock",
-    "Art Rock",
     "Psychedelic Rock",
-    "Experimental rock"
+    "Artrock",
+    "Progressive Rock"
    ],
    "video": {
     "offiziell_url": null,
@@ -11809,6 +11855,8 @@
    ],
    "quellen": [
     "https://en.wikipedia.org/wiki/Pink_Floyd",
+    "https://de.wikipedia.org/wiki/Pink_Floyd",
+    "https://de.wikipedia.org/wiki/Pink_Floyd/Diskografie",
     "https://en.wikipedia.org/wiki/Pink_Floyd_discography"
    ],
    "sicherheit": "geprüft"
@@ -11861,7 +11909,7 @@
   {
    "name": "Prince",
    "art": "Solo",
-   "herkunft": "Minneapolis, USA",
+   "herkunft": "Minneapolis, Minnesota",
    "aktiv_seit": 1975,
    "vorher": {
     "schon_vorher_aktiv": true,
@@ -11869,7 +11917,13 @@
     "erste_veroeffentlichung": "Album „For You“ (1978)",
     "notiz": null
    },
-   "erster_hit_de": null,
+   "erster_hit_de": {
+    "titel": "1999",
+    "jahr": 1982,
+    "datum_einstieg": null,
+    "hoechster_platz": 75,
+    "beleg": "Wikipedia (de), Diskografie"
+   },
    "durchbruch": "„1999“ und „Little Red Corvette“ (1982/83) brachten ihn nach oben; „Purple Rain“ (1984) mit „When Doves Cry“ machte ihn zum Weltstar.",
    "stil": [
     "Minneapolis Sound",
@@ -11879,7 +11933,7 @@
    ],
    "video": {
     "offiziell_url": null,
-    "suchlink": "https://www.youtube.com/results?search_query=Prince+When+Doves+Cry+official+video",
+    "suchlink": "https://www.youtube.com/results?search_query=Prince+1999+official+video",
     "hinweis": "Suchlink – ein offizielles Video konnte von hier aus nicht geprüft werden (Videoplattform nicht erreichbar); auf den Kanal des Künstlers oder der Plattenfirma achten."
    },
    "schon_vor_1980_erfolgreich": false,
@@ -11892,9 +11946,11 @@
    ],
    "quellen": [
     "https://en.wikipedia.org/wiki/Prince_(musician)",
+    "https://de.wikipedia.org/wiki/Prince",
+    "https://de.wikipedia.org/wiki/Prince/Diskografie",
     "https://en.wikipedia.org/wiki/Prince_albums_discography"
    ],
-   "sicherheit": "aus_wissen"
+   "sicherheit": "geprüft"
   },
   {
    "name": "Prince Ital Joe & Marky Mark",
@@ -12204,21 +12260,20 @@
     "notiz": "Die Mitglieder spielten vorher in Ost-Berliner Punkbands wie Feeling B."
    },
    "erster_hit_de": {
-    "titel": "Engel",
-    "jahr": 1997,
+    "titel": "Du riechst so gut",
+    "jahr": 1995,
     "datum_einstieg": null,
-    "hoechster_platz": 3,
-    "beleg": "Hit-Archiv-Chartdaten"
+    "hoechster_platz": 16,
+    "beleg": "Wikipedia (de), Diskografie"
    },
    "durchbruch": "„Engel“ (1997) und das Album „Sehnsucht“ machten die Band auch international bekannt.",
    "stil": [
-    "Neue Deutsche Härte",
-    "Industrial Metal"
+    "Neue Deutsche Härte"
    ],
    "video": {
-    "offiziell_url": "https://www.youtube.com/watch?v=x2rQzv8OWEY",
-    "suchlink": "https://www.youtube.com/results?search_query=Rammstein+Engel+official+video",
-    "hinweis": "Offizielles Video laut Wikipedia-Liedartikel; ob der Kanal offiziell ist, im Zweifel prüfen."
+    "offiziell_url": null,
+    "suchlink": "https://www.youtube.com/results?search_query=Rammstein+Du+riechst+so+gut+official+video",
+    "hinweis": "Suchlink – ein offizielles Video konnte von hier aus nicht geprüft werden (Videoplattform nicht erreichbar); auf den Kanal des Künstlers oder der Plattenfirma achten."
    },
    "schon_vor_1980_erfolgreich": false,
    "hits_im_archiv": [
@@ -12250,6 +12305,8 @@
    ],
    "quellen": [
     "https://en.wikipedia.org/wiki/Rammstein",
+    "https://de.wikipedia.org/wiki/Rammstein",
+    "https://de.wikipedia.org/wiki/Rammstein/Diskografie",
     "https://en.wikipedia.org/wiki/Rammstein_discography"
    ],
    "sicherheit": "geprüft"
@@ -12786,7 +12843,7 @@
     "jahr": 1978,
     "datum_einstieg": null,
     "hoechster_platz": 36,
-    "beleg": "Wikipedia (en), Diskografie, Spalte GER"
+    "beleg": "Wikipedia (de), Diskografie"
    },
    "durchbruch": "In Deutschland wurde er 1980/81 mit „Johnny and Mary“ und „Looking for Clues“ bekannt, weltweit 1986 mit „Addicted to Love“.",
    "stil": [
@@ -12815,6 +12872,8 @@
    ],
    "quellen": [
     "https://en.wikipedia.org/wiki/Robert_Palmer",
+    "https://de.wikipedia.org/wiki/Robert_Palmer",
+    "https://de.wikipedia.org/wiki/Robert_Palmer/Diskografie",
     "https://en.wikipedia.org/wiki/Robert_Palmer_discography"
    ],
    "sicherheit": "geprüft"
@@ -13276,7 +13335,7 @@
   {
    "name": "Samantha Fox",
    "art": "Solo",
-   "herkunft": "Mile End, England",
+   "herkunft": "London",
    "aktiv_seit": 1983,
    "vorher": {
     "schon_vorher_aktiv": true,
@@ -13289,7 +13348,7 @@
     "jahr": 1986,
     "datum_einstieg": null,
     "hoechster_platz": 4,
-    "beleg": "Hit-Archiv-Chartdaten"
+    "beleg": "Wikipedia (de), Chartangaben"
    },
    "durchbruch": "Ihre erste Single „Touch Me (I Want Your Body)“ wurde 1986 ein Hit in vielen Ländern.",
    "stil": [
@@ -13313,6 +13372,7 @@
    ],
    "quellen": [
     "https://en.wikipedia.org/wiki/Samantha_Fox",
+    "https://de.wikipedia.org/wiki/Samantha_Fox",
     "https://en.wikipedia.org/wiki/Samantha_Fox_discography"
    ],
    "sicherheit": "geprüft"
@@ -13642,7 +13702,7 @@
   {
    "name": "Scorpions",
    "art": "Band",
-   "herkunft": "Hannover, Deutschland",
+   "herkunft": "Hannover, Deutschland; Sarstedt, Deutschland",
    "aktiv_seit": 1965,
    "vorher": {
     "schon_vorher_aktiv": true,
@@ -13651,24 +13711,21 @@
     "notiz": "Seit 1965 aktiv; in den 1980ern Welterfolge mit „Still Loving You“ und „Rock You Like a Hurricane“."
    },
    "erster_hit_de": {
-    "titel": "Wind of Change",
-    "jahr": 1991,
+    "titel": "Still Loving You",
+    "jahr": 1984,
     "datum_einstieg": null,
-    "hoechster_platz": 1,
-    "erstmals_platz_1": "1991-06-03",
-    "beleg": "Hit-Archiv-Chartdaten"
+    "hoechster_platz": 14,
+    "beleg": "Wikipedia (de), Diskografie"
    },
    "durchbruch": "„Wind of Change“ (1990/91) wurde zur Hymne der Wendezeit und Nummer 1 in Deutschland.",
    "stil": [
-    "Hardrock",
-    "Heavy Metal",
-    "Glam Metal",
-    "Krautrock"
+    "Hard Rock",
+    "Heavy Metal"
    ],
    "video": {
-    "offiziell_url": "https://www.youtube.com/watch?v=n4RjJKxsamQ",
-    "suchlink": "https://www.youtube.com/results?search_query=Scorpions+Wind+of+Change+official+video",
-    "hinweis": "Offizielles Video laut Wikipedia-Liedartikel; ob der Kanal offiziell ist, im Zweifel prüfen."
+    "offiziell_url": null,
+    "suchlink": "https://www.youtube.com/results?search_query=Scorpions+Still+Loving+You+official+video",
+    "hinweis": "Suchlink – ein offizielles Video konnte von hier aus nicht geprüft werden (Videoplattform nicht erreichbar); auf den Kanal des Künstlers oder der Plattenfirma achten."
    },
    "schon_vor_1980_erfolgreich": true,
    "hits_im_archiv": [
@@ -13679,14 +13736,16 @@
     }
    ],
    "quellen": [
-    "https://en.wikipedia.org/wiki/Scorpions_(band)"
+    "https://en.wikipedia.org/wiki/Scorpions_(band)",
+    "https://de.wikipedia.org/wiki/Scorpions",
+    "https://de.wikipedia.org/wiki/Scorpions/Diskografie"
    ],
    "sicherheit": "geprüft"
   },
   {
    "name": "Seal",
    "art": "Solo",
-   "herkunft": "Paddington, England",
+   "herkunft": "London, England, Vereinigtes Königreich",
    "aktiv_seit": 1987,
    "vorher": {
     "schon_vorher_aktiv": true,
@@ -13699,7 +13758,7 @@
     "jahr": 1991,
     "datum_einstieg": null,
     "hoechster_platz": 2,
-    "beleg": "Hit-Archiv-Chartdaten"
+    "beleg": "Wikipedia (de), Diskografie"
    },
    "durchbruch": "Nach „Killer“ mit Adamski wurde „Crazy“ (1990/91) sein erster eigener Hit; „Kiss from a Rose“ (1995) wurde US-Nummer-1.",
    "stil": [
@@ -13728,6 +13787,8 @@
    ],
    "quellen": [
     "https://en.wikipedia.org/wiki/Seal_(musician)",
+    "https://de.wikipedia.org/wiki/Seal",
+    "https://de.wikipedia.org/wiki/Seal/Diskografie",
     "https://en.wikipedia.org/wiki/Seal_discography"
    ],
    "sicherheit": "geprüft"
@@ -13776,7 +13837,7 @@
   {
    "name": "Shaggy",
    "art": "Solo",
-   "herkunft": "New York",
+   "herkunft": "Kingston, Jamaika",
    "aktiv_seit": 1992,
    "vorher": {
     "schon_vorher_aktiv": true,
@@ -13789,7 +13850,7 @@
     "jahr": 1993,
     "datum_einstieg": null,
     "hoechster_platz": 3,
-    "beleg": "Wikipedia (en), Diskografie, Spalte GER"
+    "beleg": "Wikipedia (de), Diskografie"
    },
    "durchbruch": "„Oh Carolina“ (1993) wurde britische Nummer 1; „Boombastic“ (1995) folgte als Welthit.",
    "stil": [
@@ -13813,6 +13874,8 @@
    ],
    "quellen": [
     "https://en.wikipedia.org/wiki/Shaggy_(musician)",
+    "https://de.wikipedia.org/wiki/Shaggy",
+    "https://de.wikipedia.org/wiki/Shaggy/Diskografie",
     "https://en.wikipedia.org/wiki/Shaggy_discography"
    ],
    "sicherheit": "geprüft"
@@ -14432,7 +14495,7 @@
     "datum_einstieg": null,
     "hoechster_platz": 1,
     "erstmals_platz_1": "1981-05-25",
-    "beleg": "Hit-Archiv-Chartdaten"
+    "beleg": "Wikipedia (de), Chartangaben"
    },
    "durchbruch": "Jaap Eggermonts Studioprojekt reihte Beatles-Lieder zu einem durchgehenden Medley auf; es wurde 1981 Nummer 1 in den USA und Deutschland.",
    "stil": [
@@ -14454,6 +14517,7 @@
    ],
    "quellen": [
     "https://en.wikipedia.org/wiki/Stars_on_45",
+    "https://de.wikipedia.org/wiki/Stars_on_45",
     "https://en.wikipedia.org/wiki/Stars_on_45_discography"
    ],
    "sicherheit": "geprüft"
@@ -14638,7 +14702,7 @@
   {
    "name": "Sting",
    "art": "Solo",
-   "herkunft": "Wallsend, England",
+   "herkunft": "Wallsend, Tyne and Wear, England, Vereinigtes Königreich",
    "aktiv_seit": 1969,
    "vorher": {
     "schon_vorher_aktiv": true,
@@ -14651,7 +14715,7 @@
     "jahr": 1985,
     "datum_einstieg": null,
     "hoechster_platz": 4,
-    "beleg": "Wikipedia (en), Diskografie, Spalte GER"
+    "beleg": "Wikipedia (de), Diskografie"
    },
    "durchbruch": "Solo kamen „If You Love Somebody Set Them Free“ (1985) und „Englishman in New York“; in Deutschland wurde „All for Love“ (1994) mit Bryan Adams und Rod Stewart Nummer 1.",
    "stil": [
@@ -14675,6 +14739,8 @@
    ],
    "quellen": [
     "https://en.wikipedia.org/wiki/Sting_(musician)",
+    "https://de.wikipedia.org/wiki/Sting",
+    "https://de.wikipedia.org/wiki/Sting/Diskografie",
     "https://en.wikipedia.org/wiki/Sting_discography"
    ],
    "sicherheit": "geprüft"
@@ -16347,7 +16413,7 @@
   {
    "name": "Truck Stop",
    "art": "Band",
-   "herkunft": "Deutschland",
+   "herkunft": "Hamburg, Deutschland",
    "aktiv_seit": 1973,
    "vorher": {
     "schon_vorher_aktiv": true,
@@ -16356,21 +16422,20 @@
     "notiz": "Deutsche Countryband seit 1973, bekannt u. a. durch „Ich möcht’ so gern Dave Dudley hör’n“."
    },
    "erster_hit_de": {
-    "titel": "Maschen-Draht-Zaun",
-    "jahr": 1999,
+    "titel": "Ich möcht’ so gern Dave Dudley hör’n",
+    "jahr": 1978,
     "datum_einstieg": null,
-    "hoechster_platz": 1,
-    "erstmals_platz_1": "1999-11-29",
-    "beleg": "Hit-Archiv-Chartdaten"
+    "hoechster_platz": 20,
+    "beleg": "Wikipedia (de), Chartangaben"
    },
    "durchbruch": "Mit Stefan Raab landete die Band 1999 mit „Maschen-Draht-Zaun“ einen Nummer-1-Hit.",
    "stil": [
     "Country"
    ],
    "video": {
-    "offiziell_url": "https://www.youtube.com/watch?v=yNwgTW_AJ_s",
-    "suchlink": "https://www.youtube.com/results?search_query=Truck+Stop+Maschen-Draht-Zaun+official+video",
-    "hinweis": "Offizielles Video laut Wikipedia-Liedartikel; ob der Kanal offiziell ist, im Zweifel prüfen."
+    "offiziell_url": null,
+    "suchlink": "https://www.youtube.com/results?search_query=Truck+Stop+Ich+m%C3%B6cht%E2%80%99+so+gern+Dave+Dudley+h%C3%B6r%E2%80%99n+official+video",
+    "hinweis": "Suchlink – ein offizielles Video konnte von hier aus nicht geprüft werden (Videoplattform nicht erreichbar); auf den Kanal des Künstlers oder der Plattenfirma achten."
    },
    "schon_vor_1980_erfolgreich": true,
    "hits_im_archiv": [
@@ -16381,7 +16446,8 @@
     }
    ],
    "quellen": [
-    "https://en.wikipedia.org/wiki/Truck_Stop_(band)"
+    "https://en.wikipedia.org/wiki/Truck_Stop_(band)",
+    "https://de.wikipedia.org/wiki/Truck_Stop"
    ],
    "sicherheit": "geprüft"
   },
@@ -16612,7 +16678,7 @@
   {
    "name": "Van Halen",
    "art": "Band",
-   "herkunft": "Pasadena, USA",
+   "herkunft": "Pasadena, Kalifornien, Vereinigte Staaten",
    "aktiv_seit": 1972,
    "vorher": {
     "schon_vorher_aktiv": true,
@@ -16620,13 +16686,16 @@
     "erste_veroeffentlichung": "Album „Van Halen“ (1978)",
     "notiz": "Spielte zuerst als Mammoth."
    },
-   "erster_hit_de": null,
+   "erster_hit_de": {
+    "titel": "Jump",
+    "jahr": 1983,
+    "datum_einstieg": null,
+    "hoechster_platz": 4,
+    "beleg": "Wikipedia (de), Diskografie"
+   },
    "durchbruch": "Eddie Van Halens Gitarrenspiel prägte das Debütalbum (1978); „Jump“ (1984) mit dem Synthesizer-Riff wurde US-Nummer-1.",
    "stil": [
-    "Hardrock",
-    "Heavy Metal",
-    "Pop-Rock",
-    "Glam Metal"
+    "Hard Rock"
    ],
    "video": {
     "offiziell_url": null,
@@ -16643,9 +16712,11 @@
    ],
    "quellen": [
     "https://en.wikipedia.org/wiki/Van_Halen",
+    "https://de.wikipedia.org/wiki/Van_Halen",
+    "https://de.wikipedia.org/wiki/Van_Halen/Diskografie",
     "https://en.wikipedia.org/wiki/Van_Halen_discography"
    ],
-   "sicherheit": "aus_wissen"
+   "sicherheit": "geprüft"
   },
   {
    "name": "Vangelis",
@@ -16659,11 +16730,10 @@
     "notiz": "Keyboarder der griechischen Band Aphrodite’s Child („Rain and Tears“, 1968)."
    },
    "erster_hit_de": {
-    "titel": "Conquest of Paradise",
+    "titel": "Voices",
     "jahr": 1995,
     "datum_einstieg": null,
-    "hoechster_platz": 1,
-    "erstmals_platz_1": "1995-02-13",
+    "hoechster_platz": 25,
     "beleg": "Wikipedia (de), Diskografie"
    },
    "durchbruch": "Für „Chariots of Fire“ (1981) bekam er einen Oscar; „Conquest of Paradise“ wurde 1995 als Einlaufmusik von Boxer Henry Maske Nummer 1 in Deutschland.",
@@ -16675,7 +16745,7 @@
    ],
    "video": {
     "offiziell_url": null,
-    "suchlink": "https://www.youtube.com/results?search_query=Vangelis+Conquest+of+Paradise+official+video",
+    "suchlink": "https://www.youtube.com/results?search_query=Vangelis+Voices+official+video",
     "hinweis": "Suchlink – ein offizielles Video konnte von hier aus nicht geprüft werden (Videoplattform nicht erreichbar); auf den Kanal des Künstlers oder der Plattenfirma achten."
    },
    "schon_vor_1980_erfolgreich": true,
@@ -17195,7 +17265,7 @@
   {
    "name": "Will Smith",
    "art": "Solo",
-   "herkunft": "Philadelphia, USA",
+   "herkunft": "Philadelphia, Pennsylvania, Vereinigte Staaten",
    "aktiv_seit": 1985,
    "vorher": {
     "schon_vorher_aktiv": true,
@@ -17209,7 +17279,7 @@
     "datum_einstieg": null,
     "hoechster_platz": 1,
     "erstmals_platz_1": "1997-09-15",
-    "beleg": "Hit-Archiv-Chartdaten"
+    "beleg": "Wikipedia (de), Diskografie"
    },
    "durchbruch": "Als Solokünstler und Filmstar landete er 1997 mit „Men in Black“ einen Nummer-1-Hit.",
    "stil": [
@@ -17235,6 +17305,8 @@
    ],
    "quellen": [
     "https://en.wikipedia.org/wiki/Will_Smith",
+    "https://de.wikipedia.org/wiki/Will_Smith",
+    "https://de.wikipedia.org/wiki/Will_Smith/Diskografie",
     "https://en.wikipedia.org/wiki/Will_Smith_discography"
    ],
    "sicherheit": "geprüft"
@@ -17392,14 +17464,11 @@
     "jahr": 1983,
     "datum_einstieg": null,
     "hoechster_platz": 26,
-    "beleg": "Wikipedia (en), Diskografie, Spalte GER"
+    "beleg": "Wikipedia (de), Diskografie"
    },
    "durchbruch": "„Oh Yeah“ (1985) wurde durch Filme bekannt; „The Race“ (1988) war ihr größter Single-Hit.",
    "stil": [
-    "Synthpop",
-    "New Wave",
-    "Electro-pop",
-    "Techno"
+    "Elektropop"
    ],
    "video": {
     "offiziell_url": null,
@@ -17416,6 +17485,8 @@
    ],
    "quellen": [
     "https://en.wikipedia.org/wiki/Yello",
+    "https://de.wikipedia.org/wiki/Yello",
+    "https://de.wikipedia.org/wiki/Yello/Diskografie",
     "https://en.wikipedia.org/wiki/Yello_discography"
    ],
    "sicherheit": "geprüft"

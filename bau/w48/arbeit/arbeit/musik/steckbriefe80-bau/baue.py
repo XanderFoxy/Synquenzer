@@ -78,7 +78,7 @@ def de_von(act):
     kand+=de_rate.get(act,[])
     for k in kand:
         v=de_art.get(k)
-        if v and v.get('wikitext') and not re.search(r'ist der Name folgender|steht für:|bezeichnet:|Begriffsklärung',v['wikitext'][:3000]): return v
+        if v and v.get('wikitext') and not re.search(r'ist der Name folgender|\{\{\s*Begriffsklärung\s*\}\}',v['wikitext'][:4000]): return v
     return None
 out=[]; stat={'geprueft':0,'aus_wissen':0,'mit_datum':0,'ohne_hit':0,'vor80':0}
 for a in acts:
@@ -99,7 +99,7 @@ for a in acts:
         for w,q in [(enw,'en'),((edisk or {}).get('wikitext',''),'en_disko')]+[(x['wikitext'],'en_disko') for x in extra]:
             for i,(j,ti,p) in enumerate(ger.singles(w)): K.append({'titel':titel_sauber(ti),'jahr':j,'platz':p,'einstieg':None,'quelle':q,'pos':i})
     for h in hs:
-        if h['land']=='DE' and h['platz']:
+        if h['land']=='DE' and h['platz'] and h['platz']<=100:
             K.append({'titel':h['titel'],'jahr':h['jahr'],'platz':h['platz'],'einstieg':None,'quelle':'daten','nr1_ab':h.get('nr1_ab')})
     K=[k for k in K if k.get('jahr') and k.get('titel') and norm(k['titel'])]
     # Charttabelle/GER-Jahr = oft Erscheinungsjahr: bei gleichem Titel das Chartjahr aus den Archivdaten nehmen
@@ -112,7 +112,8 @@ for a in acts:
     eh=None
     if K:
         prio={'de':0,'de_disko':0,'daten':1,'en':2,'en_disko':2}
-        K.sort(key=lambda k:(k['jahr'],k.get('einstieg') or '9999',prio[k['quelle']],k.get('pos',0)))
+        dtit=set(norm(h['titel']) for h in hs)
+        K.sort(key=lambda k:(k['jahr'],k.get('einstieg') or de_charts.ev_datum(k.get('erstveroeff')) or '9999',0 if norm(k['titel']) in dtit else 1,prio[k['quelle']],k.get('pos',0)))
         best=K[0]; nt=norm(best['titel'])
         gleich=[k for k in K if norm(k['titel'])==nt or (len(nt)>5 and (nt in norm(k['titel']) or norm(k['titel']) in nt))]
         de_k=[k for k in gleich if k['quelle'] in ('de','de_disko')]

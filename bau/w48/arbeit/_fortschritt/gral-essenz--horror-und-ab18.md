@@ -33,3 +33,5 @@ Nächster Schritt: (3) Preise Halterungen per WebSearch (Fleshlight Shower Mount
 - (3) Recherche Halterungen ERLEDIGT: Shower Mount ca. 29,49 € (aio.lv) bis 34,95 € (eBay.de); Flight-Adapter 16,95 € (eBay.de, Datum unklar);
   Liberator Fleshlight Mount "On a Mission" ca. 198 € (varle.lt), Galaxus.de 6322409 gelistet; Quickshot-Adapter: Shop Apotheke nicht lieferbar, kein Preis;
   Zero Mount: kein Preis -> raus; Lovense Pro Grip Kit Galaxus.fr 67459594 ohne Preis -> nur Hinweis; Aarhus DokkX listet Shower Mount (dokkx.aarhus.dk/.../fleshlight-shower-mount)
+- ERLEDIGT (1): _horror/ab18_patch_presse.py (66 Ersetzungen, idempotent; Originale in _horror/ab18_vorher/). Hinweis "laut Presse" an "hinweis" angehängt, quellen.art gesetzt.
+Nächster Schritt: _horror/ab18_patch_links.py (Hersteller-Knöpfe) + Puppen-Suchlinks entfernen; dann _horror/ab18_patch_freihand.py

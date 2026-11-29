@@ -4,7 +4,7 @@ from uebersicht import meta, kats, frei
 I = json.load(open('bildinfo.json')); ex = json.load(open('extra.json'))
 G = {g['gericht_id']: g for g in json.load(open('gerichte.json'))}
 ids = sys.argv_save[1:]
-mx = 7
+mx = int(__import__("os").environ.get("MX","7"))
 for gid in ids:
     g = G[gid]
     print(f'## {gid} | {g["gericht"]} | {g["kurz"][:100]}')

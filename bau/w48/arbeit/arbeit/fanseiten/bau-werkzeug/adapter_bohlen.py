@@ -25,6 +25,12 @@ _AUS_PRAEFIX = [
 def auslassen(pfad, text):
     if pfad in _AUS or any(pfad.startswith(p) for p in _AUS_PRAEFIX):
         return True
+    if re.match(r'^\d{4}-\d\d$', text):
+        return True          # Monatsangabe -> als „Mai 1980“ gezeigt
+    if pfad.endswith('/format') and ('"' in text or '\t' in text):
+        return True          # Zoll-Zeichen/Tabulator werden im JSON maskiert; der Text steht unter „Formate & Versionen“
+    if re.match(r'^/produktionen/meta/quellen\[\d\]/stand$', pfad) or pfad == '/auftritte/titel':
+        return True          # Fassungsdatum steht als Datum im Quellentitel; Titel der Recherche-Datei
     if pfad.endswith('/songtext_link/dienst'):
         return True          # Songtext-Link wird einheitlich als Suche beim lizenzierten Anbieter gebaut (ohne Markennamen in der Oberfläche)
     if re.search(r'/(sicherheit|art|typ|albumtyp|umfang|beleg|kuenstler_kurz)$', pfad) and len(text) < 40:
@@ -134,7 +140,7 @@ def baue(r, info):
                    ('Verkäufe (laut Wikipedia)', x.get('verkaeufe_laut_wikipedia')), ('Mit', x.get('mitwirkende')), ('B-Seite', x.get('b_seite')),
                    ('Formate & Versionen', ['%s: %s' % (f['format'], ' · '.join(f['titel'])) + (' (%s)' % namen(f['katalognummer']) if f.get('katalognummer') else '')
                                             for f in x.get('formate_und_versionen') or []]),
-                   ('Video', yt.get('beleg') and 'Offizieller Link laut ' + yt['beleg']),
+                   ('Video', '; '.join(t for t in [yt.get('beleg') and 'Offizieller Link laut ' + yt['beleg'], yt.get('hinweis')] if t)),
                    ('Hinweis', '; '.join(t for t in [x.get('hinweis'), x.get('abweichung_bohlen_diskografie')] if t)),
                    ('Zu den Angaben', '; '.join(t for t in [x.get('autoren_hinweis'), x.get('produzenten_hinweis'), x.get('label_hinweis')] if t)))
         if yt.get('beleg'):

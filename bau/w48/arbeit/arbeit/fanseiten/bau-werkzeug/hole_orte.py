@@ -4,12 +4,13 @@ import json, os, sys, time, urllib.parse, urllib.request
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from musik_orte import ORTE
 UA = {'User-Agent': 'Fanseiten-Baukasten/1.0 (nichtkommerzielle Fanseite)'}
-titel = sorted({w for _, w in ORTE.values()})
-out = {}
-for i in range(0, len(titel), 40):
-    teil = titel[i:i + 40]
+ZIEL = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'orte-koordinaten.json')
+out = json.load(open(ZIEL)) if os.path.isfile(ZIEL) else {}
+titel = sorted({w for _, w in ORTE.values()} - set(out))  # nur fehlende holen
+for i in range(0, len(titel), 20):
+    teil = titel[i:i + 20]
     url = 'https://de.wikipedia.org/w/api.php?' + urllib.parse.urlencode({'action': 'query', 'prop': 'coordinates', 'titles': '|'.join(teil),
-                                                                          'redirects': 1, 'format': 'json', 'formatversion': 2})
+                                                                          'redirects': 1, 'colimit': 'max', 'format': 'json', 'formatversion': 2})
     for versuch in range(10):
         try:
             d = json.load(urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30))
@@ -30,4 +31,5 @@ for i in range(0, len(titel), 40):
             print('ohne Koordinaten:', p['title'])
     time.sleep(2)
 json.dump(out, open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'orte-koordinaten.json'), 'w'), ensure_ascii=False, indent=0, sort_keys=True)
+titel = sorted({w for _, w in ORTE.values()})
 print(len(out), 'von', len(titel), 'Orten mit Koordinaten; fehlt:', [t for t in titel if t not in out])

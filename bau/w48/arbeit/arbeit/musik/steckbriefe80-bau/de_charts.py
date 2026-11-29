@@ -78,7 +78,7 @@ def charttabelle_singles(w):
                 m=re.match(r'\s*([^=\n]+?)\s*=(.*)$',x,re.S)
                 if m: f[m.group(1).strip()]=m.group(2).strip()
             jahr=re.search(r'\d{4}',f.get('Jahr','')); jahr=int(jahr.group(0)) if jahr else None
-            for suf in ['','2','3','4','5','6','7','8']:
+            for suf in ['','1','2','3','4','5','6','7','8']:
                 t=f.get('Titel'+suf)
                 if not t: continue
                 pos=re.match(r'(\d+)',f.get('POS_DE'+suf,''))
@@ -88,6 +88,14 @@ def charttabelle_singles(w):
                 res.append({'titel':sauber(t),'platz':int(pos.group(1)),'einstieg':None,'wochen':int(f['WO_DE'+suf]) if f.get('WO_DE'+suf,'').isdigit() else None,
                             'jahr':jahr,'erstveroeff':sauber(ev.group(1)) if ev else None,'q':'charttabelle'})
     return res
+MON={'januar':1,'februar':2,'märz':3,'april':4,'mai':5,'juni':6,'juli':7,'august':8,'september':9,'oktober':10,'november':11,'dezember':12}
+def ev_datum(s):
+    if not s: return None
+    m=re.search(r'(\d{1,2})\.\s*([A-Za-zä]+)\s+(\d{4})',s)
+    if m and m.group(2).lower() in MON: return f"{m.group(3)}-{MON[m.group(2).lower()]:02d}-{int(m.group(1)):02d}"
+    m=re.search(r'([A-Za-zä]+)\s+(\d{4})',s)
+    if m and m.group(1).lower() in MON: return f"{m.group(2)}-{MON[m.group(1).lower()]:02d}-15"
+    return None
 def alle(w):
     r=infobox_singles(w)+charttabelle_singles(w)
     return r

@@ -34,7 +34,7 @@ def ersetze(obj, pfad, alt, neu, log):
     """Ersetzt alt durch neu im String unter pfad (letztes Element = Schlüssel/Index). Idempotent."""
     eltern = hole(obj, pfad[:-1])
     s = eltern[pfad[-1]]
-    if neu in s and alt not in s:
+    if neu in s:
         return
     if alt not in s:
         log.append('NICHT GEFUNDEN: ' + '/'.join(map(str, pfad)) + ' :: ' + alt[:60])
