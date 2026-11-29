@@ -125,9 +125,9 @@ def baue(r, info):
         if 'Markenzeichen' in b.get('hinweis', ''):
             _AUS_PFAD.update('/bilder[%d]/%s' % (i, k) for k in b)
             continue
-        src, alt, w, h = commons_bild(b['url'], info.get(b['datei'], {}))
+        src, alt, w, h, alt2 = commons_bild(b['url'], info.get(b['datei'], {}))
         bid = re.sub(r'[^a-z0-9]+', '-', b['datei'].rsplit('.', 1)[0].lower())[:40].strip('-')
-        S.bild(bid, src=src, alt_src=alt, w=w, h=h, titel=b['was'], urheber=b['urheber'], lizenz=b['lizenz'], lizenz_url=b.get('lizenz_url'), seite=b['seite'])
+        S.bild(bid, src=src, alt_src=alt, alt2=alt2, w=w, h=h, titel=b['was'], urheber=b['urheber'], lizenz=b['lizenz'], lizenz_url=b.get('lizenz_url'), seite=b['seite'])
         bild_von[b['was'].split(' (')[0]] = bid
 
     # ---------- Steckbrief ----------

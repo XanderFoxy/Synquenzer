@@ -1,0 +1,402 @@
+{
+ "land": "Schweden",
+ "iso2": "SE",
+ "referenz": {
+  "name_des_gerichts": "Schwedische Fleischbällchen",
+  "schon_vorhanden": true,
+  "warum": "Ein amtliches Nationalgericht gibt es nicht. Köttbullar mit Rahmsoße, Kartoffeln und Preiselbeeren sind aber im In- und Ausland das bekannteste schwedische Gericht und stehen in jeder Liste schwedischer Nationalgerichte an erster Stelle. Ehrlich: Für Schweden selbst gehören auch das Smörgåsbord, eingelegter Hering und Feste wie das Krebsessen (kräftskiva) zum Kern ihrer Esskultur.",
+  "quelle": "https://en.wikipedia.org/wiki/National_dish ; https://en.wikipedia.org/wiki/Swedish_cuisine"
+ },
+ "korrekturen": [],
+ "weltberuehmt_vorhandene": [
+  {
+   "gericht": "Schwedische Fleischbällchen",
+   "grund": "Als ‚Swedish meatballs‘ weltweit in Restaurants, Kantinen und Tiefkühlregalen bekannt."
+  }
+ ],
+ "neue_gerichte": [
+  {
+   "name": "Graved Lachs mit Senf-Dill-Soße",
+   "original": "Gravad lax (gravlax) med hovmästarsås",
+   "kurz": "Roher Lachs, zwei, drei Tage mit Salz, Zucker und Dill gebeizt, hauchdünn geschnitten und mit süßer Senf-Dill-Soße serviert. International ‚Gravlax‘, im Deutschen ‚Graved Lachs‘ oder ‚Gravlachs‘.",
+   "herkunft": "‚Grav‘ bedeutet Grube: Im Mittelalter salzten Fischer in Skandinavien den Lachs und vergruben ihn oberhalb der Flutlinie im Sand, wo er leicht säuerlich fermentierte. Daraus wurde mit der Zeit die heutige, frische Beize mit Salz, Zucker und Dill, die den Fisch ohne Gärung gar zieht. Gravad lax gehört in Schweden zum Weihnachts- und Osterbuffet; ähnlich zubereitet wird er in Norwegen (gravlaks) und Dänemark.",
+   "urrezept": "Ein Lachsfilet mit Haut wird mit einer Mischung aus grobem Salz, Zucker, weißem Pfeffer und reichlich Dill bedeckt, beschwert und zwei bis drei Tage im Kühlen gebeizt. Dazu gehört hovmästarsås, eine Soße aus Senf, Zucker, Essig, Öl und Dill.",
+   "heute": "Man isst ihn als Vorspeise mit Brot oder mit Dillkartoffeln, auf dem Julbord und dem Smörgåsbord. Fertig gebeizt gibt es ihn in Supermärkten in ganz Europa.",
+   "echt_tipps": [
+    "Für Rohfisch-Gerichte gilt: Den Lachs vorher mindestens 24 Stunden bei −20 °C tiefgefrieren (gegen Parasiten) oder fertig ‚für Rohverzehr‘ kaufen",
+    "Salz und Zucker etwa zu gleichen Teilen",
+    "Viel frischen Dill, auch die Stiele",
+    "Schräg und hauchdünn von der Haut weg schneiden"
+   ],
+   "beruehmte_versionen": [],
+   "zutaten": [
+    {
+     "menge": 800,
+     "einheit": "g",
+     "zutat": "Lachsfilet mit Haut, sehr frisch (vorher tiefgefroren)"
+    },
+    {
+     "menge": 50,
+     "einheit": "g",
+     "zutat": "grobes Meersalz"
+    },
+    {
+     "menge": 50,
+     "einheit": "g",
+     "zutat": "Zucker"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "weißer Pfeffer, grob zerstoßen"
+    },
+    {
+     "menge": 2,
+     "einheit": "Bund",
+     "zutat": "Dill"
+    },
+    {
+     "menge": 3,
+     "einheit": "EL",
+     "zutat": "mittelscharfer Senf"
+    },
+    {
+     "menge": 1,
+     "einheit": "EL",
+     "zutat": "süßer Senf"
+    },
+    {
+     "menge": 1,
+     "einheit": "EL",
+     "zutat": "Zucker (für die Soße)"
+    },
+    {
+     "menge": 1,
+     "einheit": "EL",
+     "zutat": "Weißweinessig"
+    },
+    {
+     "menge": 100,
+     "einheit": "ml",
+     "zutat": "neutrales Öl"
+    }
+   ],
+   "portionen": 8,
+   "schritte": [
+    "Den aufgetauten Lachs trocken tupfen und eventuelle Gräten mit einer Pinzette ziehen.",
+    "Salz, Zucker und Pfeffer mischen. Einen Bund Dill grob hacken.",
+    "Die Hälfte der Mischung und des Dills in eine Form streuen, den Lachs mit der Haut nach unten darauflegen und mit dem Rest bedecken.",
+    "Mit Folie abdecken, mit einem Brett und Gewichten beschweren und 48–72 Stunden im Kühlschrank beizen; alle 12 Stunden wenden und mit der Lake begießen.",
+    "Für die Soße Senf, Zucker und Essig verrühren, das Öl langsam einschlagen und den zweiten Bund Dill fein gehackt unterrühren.",
+    "Die Beize abstreifen, den Lachs schräg in hauchdünne Scheiben schneiden und mit der Soße servieren."
+   ],
+   "zeit_min": 30,
+   "schwierigkeit": "leicht",
+   "quellen": [
+    {
+     "titel": "Wikipedia (en): Gravlax",
+     "url": "https://en.wikipedia.org/wiki/Gravlax"
+    },
+    {
+     "titel": "Wikipedia (de): Graved Lachs",
+     "url": "https://de.wikipedia.org/wiki/Graved_Lachs"
+    }
+   ],
+   "weltberuehmt": true,
+   "weltberuehmt_grund": "Als ‚Gravlax‘ bzw. ‚Graved Lachs‘ weltweit in Feinkost, Supermärkten und auf Hotelbuffets verbreitet."
+  },
+  {
+   "name": "Janssons Versuchung",
+   "original": "Janssons frestelse",
+   "kurz": "Cremiger Kartoffelauflauf mit Zwiebeln, Sahne und würzig eingelegten Sprotten – auf keinem schwedischen Weihnachtsbuffet darf er fehlen.",
+   "herkunft": "Der Name bedeutet ‚Janssons Versuchung‘. Woher er stammt, ist nicht sicher: Oft wird er auf den Opernsänger und Feinschmecker Pelle Janzon (1844–1889) zurückgeführt, eine andere Erklärung verweist auf den schwedischen Film ‚Janssons frestelse‘ von 1928. Wichtig für die Echtheit: Die schwedische ‚ansjovis‘ ist keine Sardelle, sondern in süß-würziger Lake eingelegte Sprotte. Heute gehört der Auflauf zum Julbord, zum Osterbuffet und zu Mittsommer.",
+   "urrezept": "Kartoffeln in feinen Stiften werden mit in Butter gedünsteten Zwiebeln und eingelegten Sprottenfilets geschichtet, mit Sahne und etwas Sprottenlake übergossen, mit Semmelbröseln und Butterflöckchen bestreut und im Ofen gebacken.",
+   "heute": "Fast jede Familie macht ihn zu Weihnachten; im Supermarkt gibt es eigens dafür Dosen mit ‚ansjovis‘. Außerhalb Schwedens kennt man ihn kaum.",
+   "echt_tipps": [
+    "Schwedische Würzsprotten verwenden – echte Sardellen (Anchovis) sind zu salzig und schmecken anders",
+    "Kartoffeln in dünne Stifte schneiden, nicht in Scheiben",
+    "Etwas von der Sprottenlake über den Auflauf geben",
+    "Lange genug backen, bis die Kartoffeln weich und die Oberfläche goldbraun ist"
+   ],
+   "beruehmte_versionen": [
+    {
+     "wer": "Pelle Janzon",
+     "was": "Opernsänger (1844–1889), auf den der Name oft zurückgeführt wird – belegt ist das nicht."
+    }
+   ],
+   "zutaten": [
+    {
+     "menge": 1,
+     "einheit": "kg",
+     "zutat": "festkochende Kartoffeln"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stück",
+     "zutat": "Zwiebeln"
+    },
+    {
+     "menge": 125,
+     "einheit": "g",
+     "zutat": "Würzsprotten in Lake (schwedische ‚ansjovis‘), mit etwas Lake"
+    },
+    {
+     "menge": 400,
+     "einheit": "ml",
+     "zutat": "Sahne"
+    },
+    {
+     "menge": 100,
+     "einheit": "ml",
+     "zutat": "Milch"
+    },
+    {
+     "menge": 30,
+     "einheit": "g",
+     "zutat": "Butter"
+    },
+    {
+     "menge": 2,
+     "einheit": "EL",
+     "zutat": "Semmelbrösel"
+    },
+    {
+     "menge": 1,
+     "einheit": "Prise",
+     "zutat": "weißer Pfeffer"
+    }
+   ],
+   "portionen": 6,
+   "schritte": [
+    "Ofen auf 200 °C vorheizen und eine Auflaufform mit Butter ausstreichen.",
+    "Zwiebeln in dünne Ringe schneiden und in der Hälfte der Butter weich, aber nicht braun dünsten.",
+    "Kartoffeln schälen und in dünne Stifte schneiden (nicht waschen).",
+    "Die Hälfte der Kartoffeln in die Form geben, Zwiebeln und Sprottenfilets darauf verteilen, mit den restlichen Kartoffeln bedecken.",
+    "Sahne, Milch, 2 EL Sprottenlake und Pfeffer verrühren und darübergießen.",
+    "Mit Semmelbröseln und der restlichen Butter in Flöckchen bestreuen.",
+    "Etwa 50–60 Minuten backen, bis die Kartoffeln weich sind und die Oberfläche goldbraun ist."
+   ],
+   "zeit_min": 80,
+   "schwierigkeit": "leicht",
+   "quellen": [
+    {
+     "titel": "Wikipedia (en): Jansson's temptation",
+     "url": "https://en.wikipedia.org/wiki/Jansson%27s_temptation"
+    },
+    {
+     "titel": "Wikipedia (en): Swedish cuisine",
+     "url": "https://en.wikipedia.org/wiki/Swedish_cuisine"
+    }
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "Ein typisch schwedisches Festtagsgericht, im Ausland wenig bekannt."
+  },
+  {
+   "name": "Schwedische Zimtschnecken",
+   "original": "Kanelbullar",
+   "kurz": "Weiche Hefeschnecken mit Zimt-Butter-Füllung, Kardamom im Teig und Hagelzucker obendrauf – das Herz der schwedischen Kaffeepause (fika).",
+   "herkunft": "Zimtgebäck gab es in Nordeuropa schon lange; nach verbreiteter Darstellung wurden die Kanelbullar in Schweden in den 1920er-Jahren populär und gehörten bald zum Kaffeetrinken, der ‚fika‘. Typisch schwedisch sind der Kardamom im Teig und der Hagelzucker. Seit 1999 feiert Schweden am 4. Oktober den ‚Tag der Zimtschnecke‘ (kanelbullens dag), den ein Verband für Hausbäckerei ins Leben rief.",
+   "urrezept": "Ein Hefeteig mit Milch, Butter, Zucker und gemahlenem Kardamom wird ausgerollt, mit einer Creme aus weicher Butter, Zucker und Zimt bestrichen, aufgerollt, in Scheiben geschnitten, mit Ei bestrichen, mit Hagelzucker bestreut und gebacken.",
+   "heute": "In jedem Café und jeder Bäckerei Schwedens, oft auch als geknotete Variante. In Finnland heißt die nahe Verwandte korvapuusti.",
+   "echt_tipps": [
+    "Frisch gemahlenen Kardamom in den Teig",
+    "Die Füllung aus sehr weicher Butter, Zucker und Zimt dünn bis an den Rand streichen",
+    "Hagelzucker (Perlzucker) ist Pflicht",
+    "Nicht zu lange backen – sie sollen weich bleiben"
+   ],
+   "beruehmte_versionen": [],
+   "zutaten": [
+    {
+     "menge": 500,
+     "einheit": "g",
+     "zutat": "Weizenmehl"
+    },
+    {
+     "menge": 25,
+     "einheit": "g",
+     "zutat": "frische Hefe"
+    },
+    {
+     "menge": 250,
+     "einheit": "ml",
+     "zutat": "lauwarme Milch"
+    },
+    {
+     "menge": 75,
+     "einheit": "g",
+     "zutat": "weiche Butter (Teig)"
+    },
+    {
+     "menge": 75,
+     "einheit": "g",
+     "zutat": "Zucker (Teig)"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "gemahlener Kardamom"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "TL",
+     "zutat": "Salz"
+    },
+    {
+     "menge": 100,
+     "einheit": "g",
+     "zutat": "sehr weiche Butter (Füllung)"
+    },
+    {
+     "menge": 75,
+     "einheit": "g",
+     "zutat": "Zucker (Füllung)"
+    },
+    {
+     "menge": 1,
+     "einheit": "EL",
+     "zutat": "Zimt"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stück",
+     "zutat": "Ei (zum Bestreichen)"
+    },
+    {
+     "menge": 3,
+     "einheit": "EL",
+     "zutat": "Hagelzucker"
+    }
+   ],
+   "portionen": 20,
+   "schritte": [
+    "Hefe in der lauwarmen Milch auflösen und mit Mehl, Butter, Zucker, Kardamom und Salz 8–10 Minuten zu einem glatten Teig kneten.",
+    "Zugedeckt an einem warmen Ort etwa 45 Minuten gehen lassen, bis er sich verdoppelt hat.",
+    "Butter, Zucker und Zimt zu einer streichfähigen Füllung verrühren.",
+    "Den Teig zu einem Rechteck von etwa 30 × 50 cm ausrollen und die Füllung gleichmäßig darauf streichen.",
+    "Von der langen Seite her aufrollen, in 20 Scheiben schneiden und in Papierförmchen oder auf ein Blech setzen.",
+    "Weitere 30 Minuten gehen lassen, mit verquirltem Ei bestreichen und mit Hagelzucker bestreuen.",
+    "Bei 225 °C etwa 8–10 Minuten goldbraun backen und unter einem Tuch abkühlen lassen."
+   ],
+   "zeit_min": 120,
+   "schwierigkeit": "mittel",
+   "quellen": [
+    {
+     "titel": "Wikipedia (en): Cinnamon roll",
+     "url": "https://en.wikipedia.org/wiki/Cinnamon_roll"
+    },
+    {
+     "titel": "Wikipedia (sv): Kanelbulle",
+     "url": "https://sv.wikipedia.org/wiki/Kanelbulle"
+    }
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "Zimtschnecken gibt es weltweit, meist aber in der amerikanischen Form; die schwedische Kanelbulle mit Kardamom und Hagelzucker ist vor allem in Nordeuropa bekannt."
+  },
+  {
+   "name": "Erbsensuppe mit Pfannkuchen",
+   "original": "Ärtsoppa och pannkakor",
+   "kurz": "Gelbe Erbsensuppe mit Schweinefleisch und Senf, danach dünne Pfannkuchen mit Marmelade – das schwedische Donnerstagsessen.",
+   "herkunft": "Erbsensuppe ist eines der ältesten schwedischen Alltagsessen. Dass man sie donnerstags isst, wird meist auf die vorreformatorische Zeit zurückgeführt: Vor dem Fasttag Freitag aß man sich mit der nahrhaften Suppe satt. Die Tradition hat sich in Schulen, Kantinen und beim Militär bis heute gehalten, oft mit einem Glas warmem ‚Punsch‘. In Finnland gibt es dieselbe Donnerstagstradition (hernekeitto).",
+   "urrezept": "Getrocknete gelbe Erbsen werden über Nacht eingeweicht und mit einem Stück gepökeltem Schweinefleisch, Zwiebel, Majoran und Thymian weich gekocht. Man isst sie mit scharfem Senf; als Nachspeise folgen dünne Pfannkuchen mit Marmelade und Sahne.",
+   "heute": "Donnerstags steht ärtsoppa in vielen Kantinen auf dem Plan. Als Nachtisch gibt es Pfannkuchen mit Erdbeer- oder Preiselbeermarmelade.",
+   "echt_tipps": [
+    "Gelbe, ungeschälte Erbsen nehmen und über Nacht einweichen",
+    "Majoran gehört unbedingt hinein",
+    "Jeder rührt sich am Tisch selbst einen Klecks scharfen Senf in die Suppe",
+    "Die Pfannkuchen hauchdünn backen"
+   ],
+   "beruehmte_versionen": [],
+   "zutaten": [
+    {
+     "menge": 500,
+     "einheit": "g",
+     "zutat": "getrocknete gelbe Erbsen"
+    },
+    {
+     "menge": 500,
+     "einheit": "g",
+     "zutat": "gepökelter Schweinebauch oder Schweineschulter"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stück",
+     "zutat": "Zwiebel"
+    },
+    {
+     "menge": 1.5,
+     "einheit": "l",
+     "zutat": "Wasser"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "getrockneter Majoran"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "TL",
+     "zutat": "getrockneter Thymian"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "Salz"
+    },
+    {
+     "menge": 2,
+     "einheit": "EL",
+     "zutat": "scharfer Senf"
+    },
+    {
+     "menge": 150,
+     "einheit": "g",
+     "zutat": "Mehl"
+    },
+    {
+     "menge": 3,
+     "einheit": "Stück",
+     "zutat": "Eier"
+    },
+    {
+     "menge": 500,
+     "einheit": "ml",
+     "zutat": "Milch"
+    },
+    {
+     "menge": 30,
+     "einheit": "g",
+     "zutat": "Butter"
+    },
+    {
+     "menge": 150,
+     "einheit": "g",
+     "zutat": "Erdbeer- oder Preiselbeermarmelade"
+    }
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Die Erbsen am Vortag in reichlich kaltem Wasser einweichen.",
+    "Erbsen abgießen und mit frischem Wasser, dem Fleisch und der geviertelten Zwiebel aufkochen; den Schaum abschöpfen.",
+    "Majoran und Thymian zugeben und zugedeckt 1 ½–2 Stunden leise kochen, bis die Erbsen zerfallen.",
+    "Das Fleisch herausnehmen, in Stücke schneiden und zurück in die Suppe geben; mit Salz abschmecken.",
+    "Für die Pfannkuchen Mehl, Eier und Milch zu einem dünnen Teig verrühren und 20 Minuten quellen lassen.",
+    "In etwas Butter dünne Pfannkuchen backen.",
+    "Die Suppe mit Senf servieren, danach die Pfannkuchen mit Marmelade."
+   ],
+   "zeit_min": 150,
+   "schwierigkeit": "leicht",
+   "quellen": [
+    {
+     "titel": "Wikipedia (en): Pea soup",
+     "url": "https://en.wikipedia.org/wiki/Pea_soup"
+    },
+    {
+     "titel": "Wikipedia (sv): Ärtsoppa",
+     "url": "https://sv.wikipedia.org/wiki/Ärtsoppa"
+    }
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "Erbsensuppe ist weit verbreitet, die schwedische Donnerstagsform ist aber vor allem in Skandinavien bekannt."
+  }
+ ]
+}

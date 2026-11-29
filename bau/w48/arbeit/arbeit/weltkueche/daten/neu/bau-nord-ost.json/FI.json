@@ -1,0 +1,299 @@
+{
+ "land": "Finnland",
+ "iso2": "FI",
+ "referenz": {
+  "name_des_gerichts": "Karelische Piroggen",
+  "schon_vorhanden": true,
+  "warum": "Ein amtliches Nationalgericht gibt es nicht. Bei der großen Publikumsabstimmung zum 100. Jahrestag der Unabhängigkeit (2016) gewann das Roggenbrot, der Karelische Fleischtopf (karjalanpaisti) wurde Zweiter; 2007 hatten Leser der Zeitung Iltalehti den Fleischtopf zum Nationalgericht gewählt. Als Gericht, das Finnland im In- und Ausland am deutlichsten verkörpert und das die EU als garantiert traditionelle Spezialität schützt, nehmen wir die Karelischen Piroggen – aus Roggenteig, also nah am Abstimmungssieger. Ehrlich: Mit gleichem Recht könnte hier der Fleischtopf stehen.",
+  "quelle": "https://finland.fi/life-society/rye-bread-reigns-as-the-finnish-food ; https://en.wikipedia.org/wiki/Karelian_hot_pot ; https://en.wikipedia.org/wiki/Karelian_pasty"
+ },
+ "korrekturen": [],
+ "weltberuehmt_vorhandene": [],
+ "neue_gerichte": [
+  {
+   "name": "Karelischer Fleischtopf",
+   "original": "Karjalanpaisti",
+   "kurz": "Rind- und Schweinefleisch mit Zwiebeln und Piment, stundenlang im Ofen geschmort, bis es zerfällt – mit Kartoffelpüree und Preiselbeeren.",
+   "herkunft": "Der Schmortopf stammt aus Karelien, der Grenzregion zwischen Finnland und Russland, wo man ihn traditionell im abkühlenden Holzofen nach dem Brotbacken garen ließ. Nach dem Zweiten Weltkrieg verbreitete er sich mit den umgesiedelten Kareliern in ganz Finnland. 2007 wählten Leser der Zeitung Iltalehti ihn zum Nationalgericht, bei der landesweiten Abstimmung 2016 wurde er hinter dem Roggenbrot Zweiter.",
+   "urrezept": "Grob gewürfeltes Rind-, Schweine- und manchmal Lammfleisch wird mit Zwiebeln, Pimentkörnern, Salz und wenig Wasser in einen Tontopf geschichtet und ohne vorheriges Anbraten viele Stunden bei niedriger Hitze im Ofen gegart.",
+   "heute": "Serviert mit Kartoffelpüree oder Salzkartoffeln, Preiselbeeren und eingelegter Roter Bete; beliebt an Feiertagen und im Winter.",
+   "echt_tipps": [
+    "Das Fleisch nicht anbraten – es wird nur geschmort",
+    "Mindestens drei Sorten Fleisch oder zumindest Rind und Schwein mischen",
+    "Ganze Pimentkörner sind das Hauptgewürz",
+    "Niedrige Hitze und viel Zeit: 3–4 Stunden"
+   ],
+   "beruehmte_versionen": [],
+   "zutaten": [
+    {
+     "menge": 500,
+     "einheit": "g",
+     "zutat": "Rindfleisch (Schulter), in 4 cm großen Würfeln"
+    },
+    {
+     "menge": 500,
+     "einheit": "g",
+     "zutat": "Schweineschulter, in 4 cm großen Würfeln"
+    },
+    {
+     "menge": 2,
+     "einheit": "Stück",
+     "zutat": "Zwiebeln"
+    },
+    {
+     "menge": 10,
+     "einheit": "Stück",
+     "zutat": "Pimentkörner"
+    },
+    {
+     "menge": 2,
+     "einheit": "TL",
+     "zutat": "Salz"
+    },
+    {
+     "menge": 400,
+     "einheit": "ml",
+     "zutat": "Wasser"
+    },
+    {
+     "menge": 1,
+     "einheit": "kg",
+     "zutat": "mehligkochende Kartoffeln"
+    },
+    {
+     "menge": 150,
+     "einheit": "ml",
+     "zutat": "Milch"
+    },
+    {
+     "menge": 40,
+     "einheit": "g",
+     "zutat": "Butter"
+    },
+    {
+     "menge": 150,
+     "einheit": "g",
+     "zutat": "Preiselbeeren"
+    }
+   ],
+   "portionen": 5,
+   "schritte": [
+    "Ofen auf 150 °C vorheizen.",
+    "Zwiebeln in Spalten schneiden und mit dem Fleisch abwechselnd in einen ofenfesten Topf schichten.",
+    "Pimentkörner und Salz dazwischen streuen und das Wasser angießen.",
+    "Zugedeckt 3–4 Stunden im Ofen schmoren, nach 2 Stunden kontrollieren und bei Bedarf etwas Wasser zugeben.",
+    "Kartoffeln kochen und mit warmer Milch und Butter zu Püree stampfen.",
+    "Den Fleischtopf mit Püree, Preiselbeeren und Bratensaft servieren."
+   ],
+   "zeit_min": 240,
+   "schwierigkeit": "leicht",
+   "quellen": [
+    {
+     "titel": "Wikipedia (en): Karelian hot pot",
+     "url": "https://en.wikipedia.org/wiki/Karelian_hot_pot"
+    },
+    {
+     "titel": "finland.fi: Rye bread reigns as the Finnish food",
+     "url": "https://finland.fi/life-society/rye-bread-reigns-as-the-finnish-food"
+    }
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "Im Ausland kaum bekannt."
+  },
+  {
+   "name": "Finnische Lachssuppe",
+   "original": "Lohikeitto",
+   "kurz": "Lachs, Kartoffeln und Lauch in einer milden Sahnebrühe mit viel frischem Dill – schlicht, cremig und typisch finnisch.",
+   "herkunft": "Fischsuppen sind in Finnland mit seinen vielen Seen und der langen Küste seit jeher Alltagsessen. Die Lachssuppe mit Sahne (kermainen lohikeitto) ist die bekannteste Form und wird zu Hause, in Kantinen und in Restaurants gekocht. Im Westen und Süden nimmt man eher Sahne, anderswo gibt es auch eine klare Variante ohne Sahne.",
+   "urrezept": "Kartoffeln und Zwiebeln werden mit Piment in Wasser oder Fischfond gegart, dann kommen Lachswürfel und Sahne hinzu; zum Schluss reichlich gehackter Dill.",
+   "heute": "Gegessen mit dunklem Roggenbrot und Butter. Viele kochen sie mit Lauch statt Zwiebel, manche geben einen Schuss Milch statt Sahne hinein.",
+   "echt_tipps": [
+    "Den Lachs erst zum Schluss zugeben und nur ziehen lassen",
+    "Ganze Pimentkörner mitkochen",
+    "Viel frischen Dill – erst ganz am Ende",
+    "Mit Roggenbrot servieren"
+   ],
+   "beruehmte_versionen": [],
+   "zutaten": [
+    {
+     "menge": 500,
+     "einheit": "g",
+     "zutat": "Lachsfilet ohne Haut"
+    },
+    {
+     "menge": 600,
+     "einheit": "g",
+     "zutat": "festkochende Kartoffeln"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stange",
+     "zutat": "Lauch"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stück",
+     "zutat": "Möhre"
+    },
+    {
+     "menge": 1,
+     "einheit": "l",
+     "zutat": "Fischfond oder Wasser"
+    },
+    {
+     "menge": 6,
+     "einheit": "Stück",
+     "zutat": "Pimentkörner"
+    },
+    {
+     "menge": 200,
+     "einheit": "ml",
+     "zutat": "Sahne"
+    },
+    {
+     "menge": 20,
+     "einheit": "g",
+     "zutat": "Butter"
+    },
+    {
+     "menge": 1,
+     "einheit": "Bund",
+     "zutat": "Dill"
+    },
+    {
+     "menge": 1,
+     "einheit": "TL",
+     "zutat": "Salz"
+    }
+   ],
+   "portionen": 4,
+   "schritte": [
+    "Lauch in Ringe, Möhre in Scheiben schneiden und in Butter weich dünsten.",
+    "Kartoffeln schälen, würfeln, mit Fond und Piment zugeben und 15 Minuten köcheln lassen.",
+    "Den Lachs in 3 cm große Würfel schneiden.",
+    "Die Sahne einrühren und die Suppe wieder erhitzen.",
+    "Den Lachs zugeben und bei schwacher Hitze 5 Minuten gar ziehen lassen.",
+    "Mit Salz abschmecken, den gehackten Dill unterheben und mit Roggenbrot servieren."
+   ],
+   "zeit_min": 40,
+   "schwierigkeit": "leicht",
+   "quellen": [
+    {
+     "titel": "Wikipedia (en): Lohikeitto",
+     "url": "https://en.wikipedia.org/wiki/Lohikeitto"
+    },
+    {
+     "titel": "Wikipedia (en): Finnish cuisine",
+     "url": "https://en.wikipedia.org/wiki/Finnish_cuisine"
+    }
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "Vor allem in Finnland und Skandinavien bekannt."
+  },
+  {
+   "name": "Finnische Zimtschnecken",
+   "original": "Korvapuusti",
+   "kurz": "Kardamom-Hefegebäck mit Zimtfüllung, schräg geschnitten und zusammengedrückt, sodass es wie ein Ohr aussieht – der Name heißt ‚Ohrfeige‘.",
+   "herkunft": "Korvapuusti bedeutet wörtlich ‚Ohrfeige‘, wohl wegen der Form, die an ein Ohr erinnert. Das Gebäck gehört zum finnischen Kaffeetrinken (pulla-Gebäck mit Kardamom) und ist mit den schwedischen Kanelbullar verwandt. Typisch ist die Form: Die Rolle wird schräg in Trapeze geschnitten, und jedes Stück wird in der Mitte kräftig heruntergedrückt.",
+   "urrezept": "Ein süßer Hefeteig mit Kardamom (pullataikina) wird ausgerollt, mit Butter, Zucker und Zimt bestrichen, aufgerollt, schräg geschnitten, in der Mitte flach gedrückt, mit Ei bestrichen, mit Hagelzucker bestreut und gebacken.",
+   "heute": "In jedem Café und bei jedem Kaffeebesuch; dazu trinkt man Filterkaffee.",
+   "echt_tipps": [
+    "Reichlich Kardamom in den Teig",
+    "Die Rolle abwechselnd schräg schneiden, sodass Trapeze entstehen",
+    "Jedes Stück mit zwei Fingern in der Mitte fest herunterdrücken",
+    "Hagelzucker obendrauf"
+   ],
+   "beruehmte_versionen": [],
+   "zutaten": [
+    {
+     "menge": 500,
+     "einheit": "g",
+     "zutat": "Weizenmehl"
+    },
+    {
+     "menge": 25,
+     "einheit": "g",
+     "zutat": "frische Hefe"
+    },
+    {
+     "menge": 250,
+     "einheit": "ml",
+     "zutat": "lauwarme Milch"
+    },
+    {
+     "menge": 80,
+     "einheit": "g",
+     "zutat": "Zucker (Teig)"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stück",
+     "zutat": "Ei (Teig)"
+    },
+    {
+     "menge": 2,
+     "einheit": "TL",
+     "zutat": "gemahlener Kardamom"
+    },
+    {
+     "menge": 0.5,
+     "einheit": "TL",
+     "zutat": "Salz"
+    },
+    {
+     "menge": 100,
+     "einheit": "g",
+     "zutat": "weiche Butter (Teig)"
+    },
+    {
+     "menge": 80,
+     "einheit": "g",
+     "zutat": "weiche Butter (Füllung)"
+    },
+    {
+     "menge": 60,
+     "einheit": "g",
+     "zutat": "Zucker (Füllung)"
+    },
+    {
+     "menge": 1,
+     "einheit": "EL",
+     "zutat": "Zimt"
+    },
+    {
+     "menge": 1,
+     "einheit": "Stück",
+     "zutat": "Ei (zum Bestreichen)"
+    },
+    {
+     "menge": 3,
+     "einheit": "EL",
+     "zutat": "Hagelzucker"
+    }
+   ],
+   "portionen": 16,
+   "schritte": [
+    "Hefe in der Milch auflösen, mit Zucker, Ei, Kardamom, Salz und Mehl verkneten, zum Schluss die weiche Butter einarbeiten.",
+    "Zugedeckt 45 Minuten gehen lassen.",
+    "Den Teig zu einem Rechteck von 30 × 50 cm ausrollen, mit weicher Butter bestreichen und mit Zucker und Zimt bestreuen.",
+    "Von der langen Seite her aufrollen und abwechselnd schräg in Trapeze schneiden.",
+    "Die Stücke mit der schmalen Seite nach oben auf ein Blech setzen und mit zwei Fingern in der Mitte fest herunterdrücken.",
+    "30 Minuten gehen lassen, mit Ei bestreichen, mit Hagelzucker bestreuen und bei 225 °C 10–12 Minuten backen."
+   ],
+   "zeit_min": 120,
+   "schwierigkeit": "mittel",
+   "quellen": [
+    {
+     "titel": "Wikipedia (en): Cinnamon roll",
+     "url": "https://en.wikipedia.org/wiki/Cinnamon_roll"
+    },
+    {
+     "titel": "Wikipedia (fi): Korvapuusti",
+     "url": "https://fi.wikipedia.org/wiki/Korvapuusti"
+    }
+   ],
+   "weltberuehmt": false,
+   "weltberuehmt_grund": "Außerhalb Finnlands unter diesem Namen kaum bekannt."
+  }
+ ]
+}

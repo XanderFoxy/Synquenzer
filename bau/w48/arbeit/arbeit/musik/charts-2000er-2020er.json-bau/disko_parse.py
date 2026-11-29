@@ -16,7 +16,7 @@ for k,p in D.items():
         for i in idx:
             t=named.get('titel'+i,'')
             E.append({'seite':p['titel'],'url':p['url'],'abschnitt':sec,'jahr':W.year(jahr),'titel':W.plain(t),'titel_link':W.first_link(t),'album':W.plain(named.get('album'+i,'')),
-                      'pos_de':named.get('pos_de'+i),'wo_de':named.get('wo_de'+i),'anm':W.plain(named.get('anmerkung'+i,''))})
+                      'pos_de':named.get('pos_de'+i),'wo_de':named.get('wo_de'+i),'anm':W.plain(named.get('anmerkung'+i,'')),'erg':W.plain(named.get('titelerg'+i,''))})
 json.dump(E,open('disko_eintraege.json','w'),ensure_ascii=False,indent=0)
 print('Einträge',len(E))
 L={str(l['nr']):l for l in json.load(open('lieder_basis_v1.json'))}

@@ -73,9 +73,9 @@ def baue(a, info):
     zu = {}
     for b in a['bilder']:
         i = info.get(b['datei'], {})
-        src, alt, w, h = commons_bild(b['datei_url'], i)
+        src, alt, w, h, alt2 = commons_bild(b['datei_url'], i)
         bid = b['datei'].rsplit('.', 1)[0].lower().replace('"', '').replace('(', '').replace(')', '')[:40]
-        S.bild(bid, src=src, alt_src=alt, w=w, h=h, titel=b['motiv'], urheber=b['urheber'], lizenz=b['lizenz'],
+        S.bild(bid, src=src, alt_src=alt, alt2=alt2, w=w, h=h, titel=b['motiv'], urheber=b['urheber'], lizenz=b['lizenz'],
                lizenz_url=b.get('lizenz_url'), seite=b['commons_seite'])
         zu.setdefault(BILD_ZU.get(b['datei'], (b['bereich'], '?')), []).append(bid)
     def bilder(bereich, schluessel):

@@ -48,3 +48,5 @@ Arbeitsordner: arbeit/koran/. Prüf-Bausteine: arbeit/koran-pruef-bausteine/ (Sk
 - Neuer Befund aus Foto e1-weg 926x428: Hinweis (toast) fing 2,2 s lang Tipps ab (pointer-events auto ohne Knopf), Toast-Knopf 36 px.
   Fix stil.css: nur Knopf fängt Tipps, Knopf ::after-Tipprand 44 px (Sicherung: koran-pruef-bausteine/stil-vor-toast.css).
 ## Nächster Schritt: bau.py (zuletzt), p7_toast.cjs Kurzprüfung + test-arabisch, Bericht
+- ERLEDIGT: bau.py zuletzt -> SW koran-1.3.1-a8e1f32d. p7_toast.cjs ok (beide Lagen), test.cjs/test-arabisch/test-netz „Alles ok“.
+## Nächster Schritt: nur noch Bericht (SubagentHandback)

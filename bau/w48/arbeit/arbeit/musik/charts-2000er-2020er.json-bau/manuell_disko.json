@@ -31,7 +31,9 @@
   ],
   "original_album": {
    "titel": "Ich bleibe wer ich bin",
-   "jahr": null
+   "jahr": 2000,
+   "typ": "Studioalben",
+   "label": "Endemol"
   },
   "chart": {
    "wochen": 15
@@ -52,7 +54,8 @@
   ],
   "original_album": {
    "titel": "Absolutely Mad",
-   "jahr": null
+   "jahr": 2002,
+   "typ": "Studioalben"
   },
   "chart": {
    "wochen": 16
@@ -73,12 +76,40 @@
   ],
   "original_album": {
    "titel": "Der Kanzler sing(k)t",
-   "jahr": null
+   "jahr": 2002,
+   "typ": "Alben"
   },
   "chart": {
    "wochen": 18
   },
   "beleg": "de.wikipedia Gerd-Show (Singles)"
+ },
+ "49": {
+  "erstveroeffentlichung": {
+   "art": "Album",
+   "titel": "First",
+   "jahr": 2002,
+   "label": null,
+   "datum": "2002-02-18"
+  },
+  "geprueft": true,
+  "quellen": [
+   "https://de.wikipedia.org/wiki/B3_%28Band%29"
+  ],
+  "single_spaeter": {
+   "jahr": 2002,
+   "datum": "2002-03-15"
+  },
+  "original_album": {
+   "titel": "First",
+   "jahr": 2002,
+   "typ": "Studioalben"
+  },
+  "chart": {
+   "platz": 4,
+   "wochen": 23
+  },
+  "beleg": "de.wikipedia B3 (Band) (Singles)"
  },
  "54": {
   "erstveroeffentlichung": {
@@ -94,7 +125,9 @@
   ],
   "original_album": {
    "titel": "Positive Energie",
-   "jahr": null
+   "jahr": 2003,
+   "typ": "Studioalben",
+   "label": "Hansa Musik Produktion"
   },
   "chart": {
    "wochen": 12
@@ -137,7 +170,8 @@
   ],
   "original_album": {
    "titel": "Absolute",
-   "jahr": null
+   "jahr": 2006,
+   "typ": "Studioalben"
   },
   "chart": {
    "wochen": 11
@@ -181,7 +215,9 @@
   ],
   "original_album": {
    "titel": "Plan A!",
-   "jahr": null
+   "jahr": 2008,
+   "typ": "Studioalben",
+   "label": "Columbia Records"
   },
   "chart": {
    "wochen": 13
@@ -190,19 +226,25 @@
  },
  "152": {
   "erstveroeffentlichung": {
-   "art": "Single",
-   "titel": "Feel the Rush",
-   "jahr": 2008,
-   "label": null,
-   "datum": "2008-05-23"
+   "art": "Album",
+   "titel": "Intoxication",
+   "jahr": 2007,
+   "label": "Big Yard Music",
+   "datum": "2007-08-08"
   },
   "geprueft": true,
   "quellen": [
    "https://de.wikipedia.org/wiki/Shaggy/Diskografie"
   ],
+  "single_spaeter": {
+   "jahr": 2008,
+   "datum": "2008-05-23"
+  },
   "original_album": {
    "titel": "Intoxication",
-   "jahr": null
+   "jahr": 2007,
+   "typ": "Studioalben",
+   "label": "Big Yard Music"
   },
   "chart": {
    "wochen": 19
@@ -232,19 +274,25 @@
  },
  "160": {
   "erstveroeffentlichung": {
-   "art": "Single",
-   "titel": "So soll es bleiben",
-   "jahr": 2008,
-   "label": null,
-   "datum": "2008-04-04"
+   "art": "Album",
+   "titel": "Vom selben Stern",
+   "jahr": 2007,
+   "label": "Polydor",
+   "datum": "2007-06-29"
   },
   "geprueft": true,
   "quellen": [
    "https://de.wikipedia.org/wiki/Ich_%2B_Ich/Diskografie"
   ],
+  "single_spaeter": {
+   "jahr": 2008,
+   "datum": "2008-04-04"
+  },
   "original_album": {
    "titel": "Vom selben Stern",
-   "jahr": null
+   "jahr": 2007,
+   "typ": "Studioalben",
+   "label": "Polydor"
   },
   "chart": {
    "platz": 3,
@@ -266,7 +314,9 @@
   ],
   "original_album": {
    "titel": "Nichts passiert",
-   "jahr": null
+   "jahr": 2009,
+   "typ": "Studioalben",
+   "label": "Columbia Records"
   },
   "chart": {
    "wochen": 39
@@ -287,7 +337,9 @@
   ],
   "original_album": {
    "titel": "Gute Reise",
-   "jahr": null
+   "jahr": 2009,
+   "typ": "Studioalben",
+   "label": "Polydor"
   },
   "chart": {
    "wochen": 32
@@ -310,7 +362,8 @@
   "original_album": {
    "titel": "Milow",
    "jahr": 2009,
-   "typ": "Kompilationen"
+   "typ": "Kompilationen",
+   "label": "B1 Recordings"
   },
   "chart": {
    "platz": 2,
@@ -333,7 +386,9 @@
   ],
   "original_album": {
    "titel": "Tanzansage",
-   "jahr": null
+   "jahr": 2016,
+   "typ": "Studioalben",
+   "label": "Kontor"
   },
   "chart": {
    "platz": 2,
@@ -355,7 +410,9 @@
   ],
   "original_album": {
    "titel": "Allein",
-   "jahr": null
+   "jahr": 2018,
+   "typ": "Studioalben",
+   "label": "Team Kuku"
   },
   "chart": {
    "wochen": 12
@@ -397,7 +454,9 @@
   ],
   "original_album": {
    "titel": "Ya Hero Ya Mero",
-   "jahr": null
+   "jahr": 2019,
+   "typ": "Studioalben",
+   "label": "Groove Attack TraX"
   },
   "chart": {
    "wochen": 23
@@ -418,7 +477,9 @@
   ],
   "original_album": {
    "titel": "Drama",
-   "jahr": null
+   "jahr": 2019,
+   "typ": "Studioalben",
+   "label": "Friends With Money"
   },
   "chart": {
    "wochen": 16
@@ -439,7 +500,9 @@
   ],
   "original_album": {
    "titel": "CB6",
-   "jahr": null
+   "jahr": 2019,
+   "typ": "Studioalben",
+   "label": "Bra Musik • Urban Records"
   },
   "chart": {
    "wochen": 23
@@ -481,7 +544,9 @@
   ],
   "original_album": {
    "titel": "Ya Hero Ya Mero",
-   "jahr": null
+   "jahr": 2019,
+   "typ": "Studioalben",
+   "label": "Groove Attack TraX"
   },
   "chart": {
    "wochen": 19
@@ -502,7 +567,9 @@
   ],
   "original_album": {
    "titel": "CB6",
-   "jahr": null
+   "jahr": 2019,
+   "typ": "Studioalben",
+   "label": "Bra Musik • Urban Records"
   },
   "chart": {
    "wochen": 13
@@ -524,7 +591,8 @@
   "original_album": {
    "titel": "Travolta EP",
    "jahr": 2019,
-   "typ": "EPs"
+   "typ": "EPs",
+   "label": "Urban Records"
   },
   "chart": {
    "wochen": 11
@@ -563,7 +631,9 @@
   ],
   "original_album": {
    "titel": "Berlin lebt 2",
-   "jahr": null
+   "jahr": 2019,
+   "typ": "Kollaboalben",
+   "label": "Urban Records"
   },
   "chart": {
    "wochen": 14
@@ -584,7 +654,9 @@
   ],
   "original_album": {
    "titel": "Berlin lebt 2",
-   "jahr": null
+   "jahr": 2019,
+   "typ": "Kollaboalben",
+   "label": "Urban Records"
   },
   "chart": {
    "wochen": 11
@@ -605,7 +677,9 @@
   ],
   "original_album": {
    "titel": "CB7",
-   "jahr": null
+   "jahr": 2020,
+   "typ": "Studioalben",
+   "label": "Bra Musik • Urban Records"
   },
   "chart": {
    "wochen": 11
@@ -626,7 +700,9 @@
   ],
   "original_album": {
    "titel": "Nimoriginal",
-   "jahr": null
+   "jahr": 2019,
+   "typ": "Studioalben",
+   "label": "Urban Records"
   },
   "chart": {
    "wochen": 14
@@ -668,7 +744,9 @@
   ],
   "original_album": {
    "titel": "Hollywood",
-   "jahr": null
+   "jahr": 2020,
+   "typ": "Studioalben",
+   "label": "Vertigo Berlin"
   },
   "chart": {
    "wochen": 20
@@ -689,7 +767,9 @@
   ],
   "original_album": {
    "titel": "A.S.S.N. 2",
-   "jahr": null
+   "jahr": 2020,
+   "typ": "Studioalben",
+   "label": "XY Records"
   },
   "chart": {
    "wochen": 26
@@ -710,7 +790,9 @@
   ],
   "original_album": {
    "titel": "Treppenhaus",
-   "jahr": null
+   "jahr": 2020,
+   "typ": "Studioalben",
+   "label": "TwoSides"
   },
   "chart": {
    "wochen": 17
@@ -731,7 +813,9 @@
   ],
   "original_album": {
    "titel": "Hollywood",
-   "jahr": null
+   "jahr": 2020,
+   "typ": "Studioalben",
+   "label": "Vertigo Berlin"
   },
   "chart": {
    "wochen": 16
@@ -752,7 +836,9 @@
   ],
   "original_album": {
    "titel": "Treppenhaus",
-   "jahr": null
+   "jahr": 2020,
+   "typ": "Studioalben",
+   "label": "TwoSides"
   },
   "chart": {
    "wochen": 33
@@ -773,7 +859,9 @@
   ],
   "original_album": {
    "titel": "Treppenhaus",
-   "jahr": null
+   "jahr": 2020,
+   "typ": "Studioalben",
+   "label": "TwoSides"
   },
   "chart": {
    "wochen": 11
@@ -794,7 +882,9 @@
   ],
   "original_album": {
    "titel": "CB7",
-   "jahr": null
+   "jahr": 2020,
+   "typ": "Studioalben",
+   "label": "Bra Musik • Urban Records"
   },
   "chart": {
    "wochen": 14
@@ -815,7 +905,9 @@
   ],
   "original_album": {
    "titel": "KitschKrieg",
-   "jahr": null
+   "jahr": 2020,
+   "typ": "Studioalben",
+   "label": "SoulForce Records"
   },
   "chart": {
    "wochen": 25
@@ -837,7 +929,9 @@
   ],
   "original_album": {
    "titel": "Hollywood",
-   "jahr": null
+   "jahr": 2020,
+   "typ": "Studioalben",
+   "label": "Vertigo Berlin"
   },
   "chart": {
    "wochen": 11
@@ -858,7 +952,9 @@
   ],
   "original_album": {
    "titel": "Rohdiamant",
-   "jahr": null
+   "jahr": 2021,
+   "typ": "Studioalben",
+   "label": "Urban Records"
   },
   "chart": {
    "wochen": 8
@@ -879,7 +975,9 @@
   ],
   "original_album": {
    "titel": "Hell",
-   "jahr": null
+   "jahr": 2020,
+   "typ": "Studioalben",
+   "label": "Hot Action Records 890 1546"
   },
   "chart": {
    "wochen": 2
@@ -900,7 +998,9 @@
   ],
   "original_album": {
    "titel": "Hollywood Uncut",
-   "jahr": null
+   "jahr": 2020,
+   "typ": "Studioalben",
+   "label": "Vertigo Berlin"
   },
   "chart": {
    "wochen": 16
@@ -921,7 +1021,9 @@
   ],
   "original_album": {
    "titel": "Rohdiamant",
-   "jahr": null
+   "jahr": 2021,
+   "typ": "Studioalben",
+   "label": "Urban Records"
   },
   "chart": {
    "wochen": 3
@@ -990,20 +1092,25 @@
  },
  "405": {
   "erstveroeffentlichung": {
-   "art": "Single",
-   "titel": "Beggin’",
-   "jahr": 2021,
-   "label": null,
-   "datum": "2021-02-28"
+   "art": "EP",
+   "titel": "Chosen",
+   "jahr": 2017,
+   "label": "RCA Records",
+   "datum": "2017-12-15"
   },
   "geprueft": true,
   "quellen": [
    "https://de.wikipedia.org/wiki/M%C3%A5neskin/Diskografie"
   ],
+  "single_spaeter": {
+   "jahr": 2021,
+   "datum": "2021-02-28"
+  },
   "original_album": {
    "titel": "Chosen",
    "jahr": 2017,
-   "typ": "EPs"
+   "typ": "EPs",
+   "label": "RCA Records"
   },
   "chart": {
    "wochen": 45
@@ -1061,7 +1168,9 @@
   ],
   "original_album": {
    "titel": "Pussy Power",
-   "jahr": null
+   "jahr": 2022,
+   "typ": "Studioalben",
+   "label": "Katja Krasavice"
   },
   "chart": {
    "wochen": 1
@@ -1082,7 +1191,9 @@
   ],
   "original_album": {
    "titel": "2sad2disco",
-   "jahr": null
+   "jahr": 2021,
+   "typ": "Studioalben",
+   "label": "TwoSides"
   },
   "chart": {
    "wochen": 7
@@ -1103,7 +1214,9 @@
   ],
   "original_album": {
    "titel": "Pussy Power",
-   "jahr": null
+   "jahr": 2022,
+   "typ": "Studioalben",
+   "label": "Katja Krasavice"
   },
   "chart": {
    "wochen": 3
@@ -1124,7 +1237,9 @@
   ],
   "original_album": {
    "titel": "Percocet Party",
-   "jahr": null
+   "jahr": 2022,
+   "typ": "Studioalben",
+   "label": "Selbstverlag"
   },
   "chart": {
    "wochen": 24
@@ -1163,7 +1278,9 @@
   ],
   "original_album": {
    "titel": "Phoenix",
-   "jahr": null
+   "jahr": 2023,
+   "typ": "Studioalben",
+   "label": "Gefälltmir Music"
   },
   "chart": {
    "wochen": 3
@@ -1184,7 +1301,9 @@
   ],
   "original_album": {
    "titel": "Schwarzes Herz",
-   "jahr": null
+   "jahr": 2023,
+   "typ": "Studioalben",
+   "label": "Whiteheart Records"
   },
   "chart": {
    "wochen": 58
@@ -1205,7 +1324,9 @@
   ],
   "original_album": {
    "titel": "XV",
-   "jahr": null
+   "jahr": 2023,
+   "typ": "Studioalben",
+   "label": "Indipendenza"
   },
   "chart": {
    "wochen": 26
@@ -1226,7 +1347,9 @@
   ],
   "original_album": {
    "titel": "Phoenix",
-   "jahr": null
+   "jahr": 2023,
+   "typ": "Studioalben",
+   "label": "Gefälltmir Music"
   },
   "chart": {
    "wochen": 1
@@ -1247,7 +1370,9 @@
   ],
   "original_album": {
    "titel": "Phoenix",
-   "jahr": null
+   "jahr": 2023,
+   "typ": "Studioalben",
+   "label": "Gefälltmir Music"
   },
   "chart": {
    "wochen": 1
@@ -1286,7 +1411,9 @@
   ],
   "original_album": {
    "titel": "Schwarzes Herz",
-   "jahr": null
+   "jahr": 2023,
+   "typ": "Studioalben",
+   "label": "Whiteheart Records"
   },
   "chart": {
    "wochen": 47
@@ -1328,7 +1455,9 @@
   ],
   "original_album": {
    "titel": "Die Hoffnung klaut mir niemand",
-   "jahr": null
+   "jahr": 2023,
+   "typ": "Studioalben",
+   "label": "Letzte Wölfe"
   },
   "chart": {
    "wochen": 23
@@ -1367,7 +1496,9 @@
   ],
   "original_album": {
    "titel": "Ein Schritt und ich fall",
-   "jahr": null
+   "jahr": 2024,
+   "typ": "Studioalben",
+   "label": "Vertigo Records"
   },
   "chart": {
    "wochen": 43
@@ -1388,7 +1519,9 @@
   ],
   "original_album": {
    "titel": "Aymen",
-   "jahr": null
+   "jahr": 2025,
+   "typ": "Studioalben",
+   "label": "Epic Records"
   },
   "chart": {
    "wochen": 14
@@ -1445,7 +1578,9 @@
   ],
   "original_album": {
    "titel": "Ski Aggu Musik",
-   "jahr": null
+   "jahr": 2026,
+   "typ": "Studioalben",
+   "label": "jungeratze"
   },
   "beleg": "de.wikipedia Ski Aggu/Diskografie (Als Leadmusiker)"
  }

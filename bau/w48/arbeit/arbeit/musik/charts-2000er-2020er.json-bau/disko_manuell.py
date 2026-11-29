@@ -7,19 +7,22 @@ nrs=[z.split('\t')[0] for z in open('ohne_box.txt')]
 MON={'januar':1,'februar':2,'märz':3,'april':4,'mai':5,'juni':6,'juli':7,'august':8,'september':9,'oktober':10,'november':11,'dezember':12}
 def tn(s): return W.norm(re.sub(r'\s*\((?:[^)]*(?:Remix|Mix|Edit|Version)[^)]*)\)','',s))
 def art_ok(e,interp):
-    toks=[x for x in W.norm(interp).split() if len(x)>2 and x not in ('feat','the','und','and')]
+    toks=[x for x in W.norm(interp).split() if len(x)>=2 and x not in ('feat','the','und','and')]
     hay=W.norm(e['seite']+' '+e['anm'])
     return any(t in hay for t in toks)
 def sec_rank(s):
     s=s.lower()
-    if any(x in s for x in ('kompil','sampler','album','ep','mixtape','soundtrack')) and 'single' not in s: return 3
+    if any(x in s for x in ('kompil','sampler','album','alben','ep','mixtape','soundtrack')) and 'single' not in s: return 3
     if 'single' in s or 'leadmusik' in s or 'gastmusik' in s: return 0
     return 1
 def alb_typ(page, album):
     for e in E:
         if e['seite']==page and W.norm(e['titel'])==W.norm(album) and sec_rank(e['abschnitt'])==3:
-            return e['abschnitt'], e['jahr']
-    return None, None
+            m=re.search(r'Erstveröffentlichung:\s*(?:(\d{1,2})\.\s*([A-Za-zä]+)\s+)?(\d{4})',e['anm'])
+            d=f"{int(m.group(3))}-{MON[m.group(2).lower()]:02d}-{int(m.group(1)):02d}" if m and m.group(1) and MON.get(m.group(2).lower()) else None
+            lab=re.sub(r'\s*\(.*?\)\s*$','',e.get('erg') or '').strip() or None
+            return e['abschnitt'], e['jahr'], d, lab
+    return None, None, None, None
 OUT={}; rep=[]
 for n in nrs:
     l=L[n]; t=tn(l['titel']); y=int(l['nr1_ab'][:4]) if l['nr1_ab'] else l['jahrescharts'][0]['jahr']
@@ -36,9 +39,14 @@ for n in nrs:
     alb=e['album'] if e['album'] not in ('','–','-','—') else None
     M={'erstveroeffentlichung':{'art':'Single','titel':e['titel'],'jahr':jahr,'label':None,'datum':datum},'geprueft':True,'quellen':[e['url']]}
     if alb:
-        sec,aj=alb_typ(e['seite'],alb)
+        sec,aj,ad,al=alb_typ(e['seite'],alb)
         oa={'titel':alb,'jahr':aj}
         if sec: oa['typ']=sec
+        if al: oa['label']=al
+        if (ad and datum and ad<datum) or (aj and not ad and aj<jahr):
+            if not (sec and any(x in sec.lower() for x in ('kompil','sampler'))):
+                M['erstveroeffentlichung']={'art':'EP' if sec and 'EP' in sec else 'Album','titel':alb,'jahr':aj,'label':al,'datum':ad}
+                M['single_spaeter']={'jahr':jahr,'datum':datum}
         if sec and any(x in sec.lower() for x in ('kompil','sampler')): M['album_ist_compilation']=True
         M['original_album']=oa
     else: M['original_album']=None
