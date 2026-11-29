@@ -57,3 +57,9 @@
 - vergleich.org Nähgarn: Polyester robust/dehnbar; Baumwolle für Naturstoffe; Jeansgarn eher Stärke 30 (kleinere Zahl = dicker)
 - Hand-Nadelnummern: höhere Zahl = feiner (Sharps 1–12) -> aus_wissen + Hersteller Sharps 1-5 Link
 Plan Kniffe: unsichtbar(Leiter, Blind, Rückstich, Faden sichern) hose(Seitennaht, Schritt, Knie, Saum kürzen, Saumband) knopf_rv(Knopf Stiel, RV klemmt, RV Schieber Zange) stopfen(Stopfen, Fadenzieher) material(Nadel, Garn, Einfädeln/Faden-Länge) notfall(Sicherheitsnadel, Textilkleber, Klebeband Saum, finger_weg Sekundenkleber)
+## Runde 4
+- Sekundenkleber auf Baumwolle exotherm: chemie.de https://www.chemie.de/lexikon/Cyanoacrylat.html ; Hersteller-Erste-Hilfe-Merkblatt (ohne Marke): https://www.tesa.com/de-ch/files/download/352807,5,erste-hilfe-sekundenkleber-cyanacrylate.pdf ; Fallbericht PMC8043214 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8043214/
+- RV Schieber Zange: bike-magazin https://www.bike-magazin.de/ausruestung/fahrradbekleidung/fahrradjacken/diy-reissverschluss-reparieren-fixen-reparatur-shops-im-uberblick/ ; hausjournal https://www.hausjournal.net/reissverschluss-reparieren ; iFixit Kunststoff-Profil-RV https://de.ifixit.com/Anleitung/Fehlerdiagnose++bei+Kunststoff-Profilrei%C3%9Fverschl%C3%BCssen/19453
+- Fadenzieher: iFixit How to Fix a Sweater Snag https://de.ifixit.com/Anleitung/How+to+Fix+a+Sweater+Snag/170941?lang=en ; Modehändler-Ratgeber Strick pflegen https://www.c-and-a.com/de/de/shop/strickkleidung-pflegen
+- Einfädeln: payback Ratgeber https://www.payback.de/ratgeber/besser-leben/garn-einfaedeln (Kontrast) ; iFixit Nadeleinfädler https://www.ifixit.com/Guide/Wie+man+einen+Nadeleinf%C3%A4dler+benutzt/21024?lang=de ; schräg abschneiden = aus_wissen
+- vergleich.org Nähmaschinennadel https://www.vergleich.org/naehmaschinennadel/

@@ -106,7 +106,10 @@ def achtziger():
             sonne(256, 232, 128, 'si', '#0E0322') + '<rect y="300" width="512" height="212" fill="#0E0322"/>' + gitter(512, 300, 212, '#19E3FF', 8) + '</svg>')
     return hero, icon
 
-for name, fn in [('garfield', garfield), ('alf', alf), ('achtziger', achtziger)]:
+# ALF: seit 29.11. eigene, größere Welt in zeichne_alf.py (Bühne, Icon, Motive) – alte alf() bleibt nur als Notfall
+import subprocess, sys
+subprocess.run([sys.executable, '-I', os.path.join(D, 'zeichne_alf.py')], check=True)
+for name, fn in [('garfield', garfield), ('achtziger', achtziger)]:
     h, i = fn()
     open(os.path.join(D, name + '-buehne.svg'), 'w').write(h)
     open(os.path.join(D, name + '-icon.svg'), 'w').write(i)

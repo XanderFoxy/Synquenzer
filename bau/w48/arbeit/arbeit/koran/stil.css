@@ -532,8 +532,11 @@ table.tab td:first-child { font-weight: 650; color: var(--ink); }
   background: var(--ink); color: var(--bg); padding: 11px 16px; border-radius: 12px; font-size: 14.5px; font-weight: 600; max-width: calc(100% - 32px);
   pointer-events: none; transition: opacity .2s, transform .2s; box-shadow: 0 6px 20px rgba(0,0,0,.25); display: flex; align-items: center; gap: 12px;
 }
-.toast.an { opacity: 1; transform: translate(-50%, 0); pointer-events: auto; }
-.toast button { border: 0; background: var(--akz); color: #fff; border-radius: 8px; min-height: 36px; padding: 0 12px; font-weight: 700; }
+.toast.an { opacity: 1; transform: translate(-50%, 0); }
+/* 1.3.1: nur der Knopf im Hinweis fängt Tipps ab – ein reiner Hinweis verdeckt 2 s lang nichts (z. B. die Rückweg-Leiste) */
+.toast button { position: relative; border: 0; background: var(--akz); color: #fff; border-radius: 8px; min-height: 36px; padding: 0 12px; font-weight: 700; }
+.toast.an button { pointer-events: auto; }
+.toast button::after { content: ''; position: absolute; inset: -4px -2px; }   /* Tippfläche 44 px, Aussehen bleibt */
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
 
 /* ---------- Arabische Leser (1.2): Mushaf-Schrift, Bedienung von rechts nach links, Juzʾ/Ḥizb/Seite ---------- */

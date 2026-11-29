@@ -327,7 +327,7 @@ daten = {
 ziel = os.path.join(app, 'daten-roh', 'noten-gemeinfrei.json')
 os.makedirs(os.path.dirname(ziel), exist_ok=True)
 with open(ziel, 'w', encoding='utf-8') as f:
-    json.dump(daten, f, ensure_ascii=False, indent=1)
+    json.dump(E, f, ensure_ascii=False, indent=1)
     f.write('\n')
 json.load(open(ziel, encoding='utf-8'))
 print(ziel, len(E), 'Lieder,', mit, 'mit eigener Datei,', os.path.getsize(ziel), 'Bytes')
