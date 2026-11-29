@@ -32,3 +32,6 @@ Nächster Schritt: app.js Quiz/Zeitreise/Karteikarten lesen
 - READMEs ergänzt (Rom: knoepfe.js, roma-laufend, Fassung 2; Weltküche: pruefung_logik.js, knoepfe.js, Fassung 6).
 - Schlussläufe Weltküche: pruefung 114 ok, offline 88 ok, logik 21 ok, knoepfe: keine toten Knöpfe (Fußzeile „Über diese Sammlung“ = Messartefakt durch content-visibility, von Hand geprüft: öffnet), 199 Links ok.
 - Läuft: Rom knoepfe Schlusslauf (Hintergrund). Danach Rückgabe.
+- ERLEDIGT Sprunglink „Zum Inhalt“ (Tastatur) führte in BEIDEN Apps per #ansicht zur Startseite bzw. schloss das Gericht -> jetzt nur Fokus. Gegenprobe alte Fassung: Fehler bestätigt.
+- Rom knoepfe Schlusslauf (10:45 min): keine toten Knöpfe, keine Konsolenfehler; Longtasks Reiterwechsel Geschichte/Orte 53–187 ms bei 4× Drossel (nicht behoben, s. o.).
+- SCHLUSS: Rom rom-2-c7fdce0e (pruefung 185 ok), Weltküche weltkueche-6-10074cda (pruefung 114, offline 88, logik 21 ok). AUFGABE FERTIG, Rückgabe geschrieben.
