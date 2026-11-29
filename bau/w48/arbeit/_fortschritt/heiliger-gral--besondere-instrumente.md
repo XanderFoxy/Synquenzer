@@ -8,3 +8,6 @@ Notizen: .../arbeit/gral/daten/besondere-instrumente-notizen.md
 
 ## Stand
 - 29.11. Start: keine Vorarbeit vorhanden. Format von musik-hardware.json übernommen.
+- Recherche: ~28 WebSearch, dann Budget (200/Turn, geteilt) leer; WebFetch-Hosts (thomann, SOS, gearnews, rogerlinn) gesperrt. Notizen in besondere-instrumente-notizen.md.
+- Entscheidung: 10 Kategorien (Handpan als eine: Neotone gral / Mood Pan P-L / Sela Harmony Tipp; Gitarre-mit-Effekten gestrichen). Keine Bilder (nicht prüfbar).
+- NÄCHSTER SCHRITT: JSON per Python-Skript _bau_besondere.py schreiben, prüfen.
