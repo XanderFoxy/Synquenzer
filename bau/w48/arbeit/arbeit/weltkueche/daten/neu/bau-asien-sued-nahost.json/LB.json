@@ -1,0 +1,133 @@
+{
+"land": "Libanon", "iso2": "LB",
+"referenz": {
+ "name_des_gerichts": "Kibbeh vom Blech (Kibbeh bil Saniyeh)",
+ "schon_vorhanden": false,
+ "warum": "Kibbeh gilt als Nationalgericht des Libanon (und Syriens); in den Übersichten wird es für den Libanon zusammen mit Taboulé genannt. In der Sammlung stand Kibbeh bisher nur bei Syrien (frittiert), beim Libanon fehlte es. Ergänzt wird die im Libanon typische Kibbeh vom Blech. Ehrlich zum Streit: Viele Libanesen würden Taboulé als Nationalgericht nennen – es hat sogar einen eigenen Nationalen Taboulé-Tag –, und Hummus wird als Symbol am heftigsten verteidigt. Beide sind bereits vorhanden.",
+ "quelle": ["Kibbeh – Wikipedia (englisch): Nationalgericht des Libanon und Syriens|https://en.wikipedia.org/wiki/Kibbeh", "National dish – Wikipedia (englisch), Eintrag Lebanon: kibbeh, tabbouleh|https://en.wikipedia.org/wiki/National_dish"]
+},
+"korrekturen": [
+ {"gericht": "Taboulé (Petersiliensalat)", "feld": "kurz", "alt": "(kein Hinweis auf die Schreibweisen)", "neu": "Satz ergänzen: „Arabisch und international meist „Tabbouleh“; die deutsche Schreibweise „Taboulé“ kommt aus dem Französischen.“", "grund": "Namens-Beinote: Unter „Tabbouleh“ steht der Salat auf Speisekarten weltweit; „Taboulé“ meint im Deutschen oft den Couscous-Salat, der mit dem Original wenig zu tun hat.", "quelle": "https://en.wikipedia.org/wiki/Tabbouleh"}
+],
+"neue_gerichte": [
+ {
+  "name": "Kibbeh bil Saniyeh (Kibbeh vom Blech)",
+  "original": "Kibbeh bil-ṣīniyyeh (كبة بالصينية)",
+  "kurz": "Zwei Schichten aus feinem Bulgur-Fleischteig mit einer Füllung aus Hackfleisch, Zwiebeln und Pinienkernen, in Rauten geschnitten und knusprig gebacken – die Familienform des libanesischen Nationalgerichts.",
+  "herkunft": "Kibbeh, ein Teig aus Bulgur und fein gestoßenem Fleisch, gilt im Libanon und in Syrien als Nationalgericht und wird in unzähligen Formen gegessen: roh (Kibbeh Nayyeh), frittiert, gegrillt oder auf dem Blech gebacken. Die Blechform ist das klassische Familienessen, weil sie viel weniger Arbeit macht als das Formen einzelner Bällchen. Traditionell wurde das Fleisch im Steinmörser (Jurn) gestoßen. Libanesische Christen bereiten in der Fastenzeit auch fleischlose Kibbeh, etwa mit Kürbis oder Kartoffeln.",
+  "urrezept": "Feiner Bulgur wird mit sehr magerem, fein gestoßenem Lamm- oder Rindfleisch, Zwiebel und Gewürzen zu einem glatten Teig verknetet. Eine Schicht kommt in ein gefettetes Blech, darauf eine Füllung aus gebratenem Hackfleisch, Zwiebeln, Pinienkernen und Gewürzen, darüber die zweite Teigschicht. In Rauten geschnitten und mit Olivenöl oder Butterschmalz begossen wird sie im Ofen gebacken.",
+  "heute": "Statt im Mörser wird das Fleisch meist zweimal durch den Fleischwolf gedreht; dazu gibt es Joghurt und Salat.",
+  "echt_tipps": ["Feinen Bulgur (Nr. 1) nehmen und nur kurz einweichen und gut ausdrücken", "Das Fleisch für den Teig sehr mager und sehr fein gewolft", "Mit nassen Händen glatt streichen und vor dem Backen tief in Rauten einschneiden", "Großzügig mit Olivenöl oder Butterschmalz übergießen, dann wird die Oberfläche knusprig"],
+  "beruehmte_versionen": [],
+  "zutaten": ["250|g|feiner Bulgur", "500|g|mageres Lamm- oder Rindfleisch, sehr fein gewolft (Teig)", "1|Stück|Zwiebel, sehr fein gerieben (Teig)", "2|TL|Kibbeh-Gewürz oder Siebengewürz (Baharat)", "2|TL|Salz (Teig)", "300|g|Hackfleisch (Füllung)", "2|Stück|Zwiebeln, fein gehackt (Füllung)", "60|g|Pinienkerne", "1|TL|Zimt", "1|TL|Salz (Füllung)", "100|ml|Olivenöl oder geschmolzenes Butterschmalz"],
+  "portionen": 6,
+  "schritte": [
+   "Bulgur 10 Minuten in kaltem Wasser einweichen und kräftig ausdrücken.",
+   "Bulgur, mageres Fleisch, geriebene Zwiebel, Gewürz und Salz gründlich zu einem glatten Teig verkneten; bei Bedarf einen Esslöffel Eiswasser zugeben.",
+   "Für die Füllung Pinienkerne in 1 EL Öl goldbraun rösten und herausnehmen. Zwiebeln weich braten, Hackfleisch zugeben, krümelig braten, mit Zimt und Salz würzen und die Pinienkerne unterheben.",
+   "Backofen auf 200 °C vorheizen. Die Hälfte des Teigs in eine geölte Form (etwa 25 × 30 cm) drücken, Füllung verteilen, restlichen Teig in flachen Stücken darauflegen und mit nassen Händen glatt streichen.",
+   "Tief in Rauten schneiden, ein Loch in die Mitte drücken und das Öl darübergießen.",
+   "35–40 Minuten goldbraun backen und mit Joghurt und Salat servieren."
+  ],
+  "zeit_min": 80, "schwierigkeit": "mittel",
+  "quellen": ["Kibbeh – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Kibbeh", "Lebanese cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Lebanese_cuisine"],
+  "weltberuehmt": false,
+  "weltberuehmt_grund": "In der arabischen Welt und in Lateinamerika (als „Quibe“ in Brasilien) verbreitet, sonst aber nicht allgemein bekannt."
+ },
+ {
+  "name": "Fattoush (Brotsalat mit Sumach)",
+  "original": "Fattūsh (فتوش)",
+  "kurz": "Knackiger Salat aus Tomaten, Gurken, Radieschen, Kräutern und Portulak mit gerösteten Fladenbrotstücken und einem Dressing aus Zitrone und Sumach.",
+  "herkunft": "Fattoush ist ein Bauernsalat der Levante; der Name kommt vom arabischen „fatt“, zerbröseln, nach dem zerbrochenen Brot, mit dem altes Fladenbrot verwertet wird. Ähnliche Brotgerichte mit Gemüse sind laut der Historikerin Nawal Nasrallah schon in einem arabischen Kochbuch des 10. Jahrhunderts beschrieben. Im Libanon gehört Fattoush neben Taboulé zu fast jeder Meze-Tafel.",
+  "urrezept": "Grob geschnittenes Gemüse und Kräuter, dazu Portulak, werden mit geröstetem oder frittiertem Fladenbrot vermischt und mit Zitronensaft, Olivenöl, Knoblauch und Sumach angemacht; manche nehmen Granatapfelsirup.",
+  "heute": "Statt Portulak oft Romanasalat; das Brot wird meist im Ofen geröstet statt frittiert.",
+  "echt_tipps": ["Das Brot erst kurz vor dem Servieren untermischen, damit es knusprig bleibt", "Sumach großzügig – er gibt die rote Farbe und Säure", "Ein Schuss Granatapfelsirup im Dressing rundet ab", "Frische Minze und Petersilie grob zupfen"],
+  "beruehmte_versionen": [],
+  "zutaten": ["2|Stück|Fladenbrote (Pita)", "4|EL|Olivenöl (Brot)", "3|Stück|Tomaten, gewürfelt", "2|Stück|kleine Gurken, gewürfelt", "1|Bund|Radieschen, in Scheiben", "1|Stück|grüne Paprika, gewürfelt", "4|Stück|Frühlingszwiebeln, in Ringen", "1|Stück|kleiner Romanasalat oder 1 Bund Portulak", "1|Bund|Petersilie, grob gehackt", "0.5|Bund|Minze, gezupft", "2|EL|Sumach", "4|EL|Zitronensaft", "5|EL|Olivenöl (Dressing)", "1|Zehe|Knoblauch, gepresst", "1|EL|Granatapfelsirup (nach Wunsch)", "1|TL|Salz"],
+  "portionen": 4,
+  "schritte": [
+   "Brot in Stücke reißen, mit 4 EL Öl mischen und bei 200 °C 8–10 Minuten knusprig rösten.",
+   "Zitronensaft, Olivenöl, Knoblauch, Granatapfelsirup, die Hälfte des Sumachs und Salz verrühren.",
+   "Gemüse, Salat und Kräuter in einer großen Schüssel mischen.",
+   "Dressing und Brot untermischen, mit dem restlichen Sumach bestreuen und sofort servieren."
+  ],
+  "zeit_min": 25, "schwierigkeit": "leicht",
+  "quellen": ["Fattoush – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Fattoush", "Fattoush – Wikipedia (deutsch)|https://de.wikipedia.org/wiki/Fattoush"],
+  "weltberuehmt": false,
+  "weltberuehmt_grund": "In libanesischen Restaurants weltweit bekannt, aber weniger allgemein als Hummus oder Tabbouleh."
+ },
+ {
+  "name": "Manakish mit Za’atar (Fladenbrot mit Thymian-Sesam-Belag)",
+  "original": "Manāqīsh bi-zaʿtar (مناقيش بالزعتر), Einzahl Man’ousheh",
+  "kurz": "Weiches, mit den Fingern eingedrücktes Fladenbrot, bestrichen mit Za’atar und Olivenöl, frisch aus dem Ofen – das libanesische Frühstück schlechthin. Seit 2023 UNESCO-Kulturerbe.",
+  "herkunft": "Manakish heißt „Eingedrücktes“: Nach dem Ausrollen wird der Teig mit den Fingerspitzen eingedrückt, damit der Belag in den Mulden hält. Früher backten Frauen morgens im Gemeinschaftsofen das Brot für den Tag und machten aus kleinen Teigstücken mit Belägen das Frühstück. Gebacken wird im Ofen, auf dem gewölbten Saj oder im Taboon. Klassisch ist Za’atar, eine Mischung aus wildem Thymian, Sumach und Sesam, mit Olivenöl; es gibt auch Manakish mit Käse oder Hackfleisch. 2023 nahm die UNESCO Manakish als prägende Esskultur des Libanon in die Liste des immateriellen Kulturerbes auf.",
+  "urrezept": "Ein Hefeteig aus Mehl, Wasser, Salz und etwas Öl wird zu runden Fladen ausgerollt, mit den Fingern eingedrückt, mit einer Paste aus Za’atar und Olivenöl bestrichen und sehr heiß gebacken.",
+  "heute": "Bäckereien im Libanon backen Manakish den ganzen Morgen; gefüllt mit Tomaten, Gurken, Oliven und Minze werden sie gerollt gegessen.",
+  "echt_tipps": ["Za’atar mit reichlich Olivenöl zu einer streichfähigen Paste verrühren", "Mit den Fingerspitzen tiefe Mulden in den Teig drücken", "Bei höchster Ofenhitze auf einem vorgeheizten Blech oder Stein backen", "Mit Tomaten, Gurken, Minze und Oliven servieren"],
+  "beruehmte_versionen": [],
+  "zutaten": ["500|g|Weizenmehl", "7|g|Trockenhefe", "1|TL|Zucker", "1.5|TL|Salz", "300|ml|lauwarmes Wasser", "3|EL|Olivenöl (Teig)", "6|EL|Za’atar-Mischung", "120|ml|Olivenöl (Belag)"],
+  "portionen": 6,
+  "schritte": [
+   "Mehl, Hefe, Zucker und Salz mischen, Wasser und Olivenöl zugeben und 8 Minuten zu einem weichen Teig kneten. Abgedeckt 1 Stunde gehen lassen.",
+   "Backofen mit Blech oder Pizzastein auf 250 °C vorheizen.",
+   "Teig in 6 Kugeln teilen, 10 Minuten ruhen lassen und zu Fladen von 20 cm ausrollen.",
+   "Za’atar mit Olivenöl verrühren. Teig mit den Fingerspitzen eindrücken und dünn mit der Paste bestreichen, dabei einen schmalen Rand lassen.",
+   "Auf dem heißen Blech 6–8 Minuten backen, bis der Rand goldbraun ist.",
+   "Warm mit Tomaten, Gurken, Minze und Oliven servieren."
+  ],
+  "zeit_min": 90, "schwierigkeit": "leicht",
+  "quellen": ["Manakish – Wikipedia (englisch), UNESCO 2023|https://en.wikipedia.org/wiki/Manakish", "Lebanese cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Lebanese_cuisine"],
+  "weltberuehmt": false,
+  "weltberuehmt_grund": "In der Levante und in Großstädten mit libanesischer Diaspora verbreitet, sonst kein Allgemeingut."
+ },
+ {
+  "name": "Schawarma (Fleisch vom Drehspieß im Fladenbrot)",
+  "original": "Shāwarma (شاورما)",
+  "kurz": "Dünne Scheiben mariniertes Hähnchen- oder Lammfleisch, am senkrechten Spieß gegrillt, abgeschabt und mit Knoblauchcreme, Gemüse und eingelegten Gurken ins Fladenbrot gerollt. Hier mit einer Fassung für Ofen oder Pfanne.",
+  "herkunft": "Die Technik, gestapeltes Fleisch an einem senkrechten Spieß zu grillen und abzuschneiden, entstand im 19. Jahrhundert im Osmanischen Reich als Döner Kebab; daraus gingen sowohl das griechische Gyros als auch das levantinische Schawarma hervor. Der Name kommt vom türkischen „çevirme“, drehen. In der Levante, besonders im Libanon und in Syrien, wurde Schawarma mit eigenen Marinaden und Toum, einer kräftigen Knoblauchcreme, zum Straßenessen schlechthin; libanesische und syrische Auswanderer machten es auf der ganzen Welt bekannt.",
+  "urrezept": "Dünne Scheiben Lamm-, Rind- oder Hähnchenfleisch werden mit Zitrone oder Essig, Knoblauch und Gewürzen wie Piment, Zimt, Kardamom und Pfeffer mariniert, auf einen senkrechten Spieß gesteckt und vor einer Hitzequelle langsam gedreht; die gegarte Außenschicht wird abgeschabt.",
+  "heute": "Zu Hause wird das marinierte Fleisch im Ofen oder in der Pfanne scharf gebraten. Hähnchen-Schawarma mit Toum ist im Libanon die beliebteste Form.",
+  "echt_tipps": ["Hähnchenschenkel statt Brust – sie bleiben saftig", "Mindestens 4 Stunden marinieren", "Sehr heiß braten und das Fleisch danach in dünne Streifen schneiden", "Mit Toum (Knoblauchcreme), eingelegten Gurken und Pommes im Brot servieren, wie in der Levante üblich"],
+  "beruehmte_versionen": [],
+  "zutaten": ["1|kg|Hähnchenschenkel ohne Haut und Knochen", "4|EL|Zitronensaft", "2|EL|Weißweinessig", "5|EL|Olivenöl", "5|Zehen|Knoblauch, gepresst", "2|TL|Siebengewürz (Baharat)", "1|TL|Piment, gemahlen", "0.5|TL|Zimt", "0.5|TL|Kardamom, gemahlen", "1|TL|Paprikapulver", "2|TL|Salz", "6|Stück|dünne Fladenbrote", "150|g|Toum (Knoblauchcreme) oder Knoblauchjoghurt", "100|g|eingelegte Gurken, in Scheiben", "2|Stück|Tomaten, in Scheiben"],
+  "portionen": 6,
+  "schritte": [
+   "Zitronensaft, Essig, Öl, Knoblauch, Gewürze und Salz verrühren und das Hähnchen darin mindestens 4 Stunden, besser über Nacht, marinieren.",
+   "Backofen auf 230 °C (Grillfunktion) vorheizen oder eine große Pfanne stark erhitzen.",
+   "Hähnchen auf einem Blech 20–25 Minuten garen, bis die Ränder dunkel karamellisiert sind (in der Pfanne portionsweise 5–6 Minuten pro Seite).",
+   "Fleisch 5 Minuten ruhen lassen und in dünne Streifen schneiden; kurz in der heißen Pfanne nachrösten.",
+   "Fladenbrote mit Toum bestreichen, Fleisch, Gurken und Tomaten darauflegen, fest einrollen und kurz in der Pfanne anrösten."
+  ],
+  "zeit_min": 300, "schwierigkeit": "leicht",
+  "quellen": ["Shawarma – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Shawarma", "Schawarma – Wikipedia (deutsch)|https://de.wikipedia.org/wiki/Schawarma"],
+  "weltberuehmt": true,
+  "weltberuehmt_grund": "Als Straßenessen auf allen Kontinenten verbreitet – von Nord- und Südamerika über Europa und Afrika bis Asien und Australien – und unter seinem Namen allgemein bekannt."
+ },
+ {
+  "name": "Baba Ghanoush (geräucherte Auberginencreme)",
+  "original": "Bābā ghanūj (بابا غنوج); sehr ähnlich: Mutabbal",
+  "kurz": "Über offener Flamme gegrillte Auberginen, fein gehackt mit Tahina, Zitrone und Knoblauch – rauchig, cremig und ein fester Teil jeder Meze-Tafel. Auch Baba Ganoush geschrieben.",
+  "herkunft": "Baba Ghanoush ist eine Vorspeise der Levante aus gerösteten Auberginen. Der Name bedeutet wörtlich etwa „verwöhnter Papa“; wer damit gemeint ist, ist ungeklärt, es gibt mehrere Legenden. Wesentlich ist, dass die Auberginen über offener Flamme oder Glut geröstet werden, bis die Haut schwarz ist – das gibt den rauchigen Geschmack. Sehr ähnlich ist Mutabbal („gewürzt“); beide Namen werden oft für dieselbe Creme verwendet.",
+  "urrezept": "Auberginen werden über offener Flamme rundum geröstet, geschält, fein gehackt oder zerdrückt und mit Tahina, Zitronensaft, Knoblauch und Salz vermengt; obenauf kommen Olivenöl, Petersilie und Granatapfelkerne.",
+  "heute": "Im Ofen gegrillte Auberginen sind ein Notbehelf; über der Gasflamme oder dem Holzkohlegrill schmeckt es echter. Fertige Baba Ghanoush gibt es in vielen Supermärkten.",
+  "echt_tipps": ["Auberginen direkt über der Gasflamme oder auf dem Grill rösten, bis sie zusammenfallen", "In einem Sieb abtropfen lassen, damit die Creme nicht wässrig wird", "Mit der Gabel oder dem Messer zerkleinern, nicht ganz glatt pürieren", "Mit Olivenöl, Granatapfelkernen und Petersilie servieren"],
+  "beruehmte_versionen": [],
+  "zutaten": ["3|Stück|große Auberginen (etwa 1 kg)", "4|EL|Tahina", "3|EL|Zitronensaft", "1|Zehe|Knoblauch, gepresst", "1|TL|Salz", "3|EL|Olivenöl", "2|EL|Petersilie, gehackt", "2|EL|Granatapfelkerne"],
+  "portionen": 4,
+  "schritte": [
+   "Auberginen mehrmals einstechen und direkt über der Gasflamme oder auf dem Holzkohlegrill 15–20 Minuten rundum rösten, bis die Haut schwarz und das Innere weich ist.",
+   "In einer Schüssel abgedeckt 10 Minuten ruhen lassen, dann schälen und das Fruchtfleisch 15 Minuten in einem Sieb abtropfen lassen.",
+   "Fruchtfleisch mit dem Messer fein hacken und mit Tahina, Zitronensaft, Knoblauch und Salz verrühren.",
+   "Auf einen Teller streichen, mit Olivenöl beträufeln und mit Petersilie und Granatapfelkernen bestreuen. Mit Fladenbrot servieren."
+  ],
+  "zeit_min": 45, "schwierigkeit": "leicht",
+  "quellen": ["Baba ghanoush – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Baba_ghanoush", "Baba Ghanoush – Wikipedia (deutsch)|https://de.wikipedia.org/wiki/Baba_Ghanoush"],
+  "weltberuehmt": true,
+  "weltberuehmt_grund": "In Europa, Nordamerika und Australien in Restaurants und als Fertigprodukt im Supermarkt verbreitet und unter seinem Namen bekannt."
+ }
+],
+"weltberuehmt_vorhandene": [
+ {"gericht": "Hummus", "grund": "In Supermärkten und Restaurants auf allen Kontinenten verbreitet und unter seinem Namen allgemein bekannt."},
+ {"gericht": "Taboulé (Petersiliensalat)", "grund": "Als Tabbouleh in libanesischen und mediterranen Restaurants weltweit und als Fertigsalat in Supermärkten vieler Länder bekannt."}
+]
+}

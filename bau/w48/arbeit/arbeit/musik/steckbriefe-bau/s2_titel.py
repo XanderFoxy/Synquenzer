@@ -40,6 +40,9 @@ def prueft(lang, t, x, locker=False):
     if not r or not r.get('wikitext') or ist_bkl(r['wikitext']): return None
     w = r['wikitext']; wn = n(w[:200000])
     if re.search(r'(?i)\{\{\s*infobox (song|single|album|film|television)', w[:3000]): return None
+    kopf = n(w[:4000])
+    namen = [x['name']] + x.get('auch_als', [])
+    if not any(n(nm) and (n(nm) in kopf or n(nm) in n(r['titel'])) for nm in namen): return None
     treffer = any(len(n(l['titel'])) > 3 and n(l['titel'])[:18] in wn for l in x['lieder'])
     if treffer: return r['titel']
     if locker and MUSIK.search(w[:6000]): return r['titel']
