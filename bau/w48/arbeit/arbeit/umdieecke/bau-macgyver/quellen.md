@@ -48,3 +48,5 @@
 - weißer Zucker bräunt ~160–170 °C, >180 °C heiß/spritzt, Sahne beim Ablöschen spritzt -> vom Herd, portionsweise, Arme bedecken https://www.lecker.de/karamellisieren-zauberei-mit-zucker-49634.html ; https://www.oekotest.de/essen-trinken/Karamell-selber-machen-So-gelingt-Karamell-ohne-Klumpen_12150_1.html ; https://www.zwilling.com/de/magazin/cook-and-create/how-to-caramelize.html
 ## No-churn
 - Kondensmilch: wenig freies Wasser + viel Zucker -> Gefrierpunkt sinkt, kleine Kristalle; Schlagsahne liefert Luft; Kondensmilch ungezuckert (evaporiert) geht NICHT https://www.biggerbolderbaking.com/no-churn-ice-cream-why-it-works/ ; https://www.americastestkitchen.com/recipes/11749-vanilla-no-churn-ice-cream
+## TK-Beeren
+- BfR: TK-Beeren vor Verzehr gut durcherhitzen (Noroviren/Hep A), Presse: >90 °C 2 min; roh nicht für Smoothie/Eis https://www.bfr.bund.de/presseinformation/tiefkuehlbeeren-vor-dem-verzehr-besser-gut-durchkochen/ ; BfR Verbrauchertipps virale Infektionen https://www.bfr.bund.de/cm/350/verbrauchertipps-schutz-vor-viralen-lebensmittelinfektionen.pdf

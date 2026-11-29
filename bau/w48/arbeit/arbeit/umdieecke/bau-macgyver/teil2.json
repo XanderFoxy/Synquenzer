@@ -1,0 +1,246 @@
+[
+{
+ "id": "mg-milchshake",
+ "rubrik": "lieblinge",
+ "titel": "Dicker Milchshake wie vom Burgerladen",
+ "ziel": "Ein richtig dicker, kalter Shake in 3 Minuten – mit Pürierstab oder sogar nur mit einem Schraubglas.",
+ "ueblicher_weg": "Shake im Schnellrestaurant kaufen.",
+ "kniff": "Das Verhältnis entscheidet: viel Eis, wenig Milch. Etwa 3 Kugeln Vanilleeis auf 100 ml sehr kalte Milch. Ohne Pürierstab: das Eis 5 Minuten antauen lassen, mit der Milch in ein großes Schraubglas geben und eine Minute kräftig schütteln. Ohne Eis: eine gefrorene Banane als Eis-Ersatz.",
+ "schritte": [
+  "Vanilleeis 5 Minuten bei Raumtemperatur antauen lassen.",
+  "3 Kugeln Eis und 100 ml kalte Milch in ein hohes Gefäß geben (für Schoko: 1 EL Kakao-Mix, für Erdbeere: einige Früchte).",
+  "Mit dem Pürierstab kurz mixen – nur bis es glatt ist, sonst wird es dünn.",
+  "Oder: alles in ein Schraubglas (höchstens halb voll), fest zudrehen, 60 Sekunden schütteln.",
+  "Sofort mit dickem Strohhalm trinken."
+ ],
+ "warum": "Die Dicke kommt von winzigen Eiskristallen und Luftbläschen im Speiseeis. Jede Extra-Milch und jede Extra-Sekunde Mixen schmilzt Kristalle weg. Wenig Flüssigkeit und kurzes Mixen halten den Shake löffeldick.",
+ "kosten": {"ueblich_eur": null, "kniff_eur": 0.7, "hinweis": "3 Kugeln Eis aus einer Haushaltspackung plus Milch, Discounter-Richtwerte Nov 2026. Shake-Preise der Ketten schwanken je nach Größe; keine verlässliche Zahl gefunden."},
+ "zeit": {"ueblich_min": 20, "kniff_min": 3},
+ "kaufen": [],
+ "grenzen": "Ohne Speiseeis oder gefrorene Früchte wird es nur ein kalter Milch-Mix, kein dicker Shake.",
+ "gefahr": "keine",
+ "sicherheitshinweis": "Schraubglas nur halb füllen und gut verschließen – sonst spritzt es.",
+ "mythos": null,
+ "bild": "shake",
+ "quellen": [],
+ "beleg": "aus_wissen",
+ "beste_wahl": false
+},
+{
+ "id": "mg-frozen-yogurt",
+ "rubrik": "lieblinge",
+ "titel": "Frozen Yogurt in 2 Minuten",
+ "ziel": "Cremiges Softeis aus gefrorenem Obst und Joghurt – sofort löffelbar, ohne Eismaschine.",
+ "ueblicher_weg": "Frozen Yogurt oder Softeis im Laden kaufen.",
+ "kniff": "Das gefrorene Obst ist schon das Eis – es kühlt den Joghurt beim Pürieren sofort durch. Am besten eignen sich selbst eingefrorene Bananen- oder Mangostücke, denn Tiefkühlbeeren aus dem Handel sollen laut BfR vor dem Essen erhitzt werden.",
+ "schritte": [
+  "Reife Bananen oder Mango in Stücke schneiden und mindestens 4 Stunden flach einfrieren (vorher erledigen, hält Wochen).",
+  "Etwa 250 g gefrorene Stücke 5 Minuten antauen lassen.",
+  "Mit 150 g kaltem Joghurt und nach Wunsch 1 EL Honig oder Zucker in ein hohes Gefäß geben.",
+  "Mit dem Pürierstab in kurzen Stößen pürieren, zwischendurch mit dem Löffel nach unten drücken.",
+  "Sofort essen – das ist die Softeis-Konsistenz. Im Gefrierfach wird es nach einer Stunde fest."
+ ],
+ "warum": "Die gefrorenen Obststücke geben ihre Kälte an den Joghurt ab, beim schnellen Pürieren entstehen viele kleine Kristalle statt großer Eisbrocken. Bananen enthalten Pektin und wenig Wasser, deshalb werden sie besonders cremig.",
+ "kosten": {"ueblich_eur": null, "kniff_eur": 0.8, "hinweis": "2 Bananen und 150 g Joghurt, Discounter-Richtwerte Nov 2026."},
+ "zeit": {"ueblich_min": 20, "kniff_min": 5},
+ "kaufen": [
+  {"was": "Pürierstab mit Mixbecher", "wo": "Elektromarkt oder Haushaltswaren", "suche": "Stabmixer mit Mixbecher"}
+ ],
+ "grenzen": "Schwache Pürierstäbe kämpfen mit steinhart gefrorenem Obst – Antauen lassen hilft. Ein Standmixer schafft es leichter.",
+ "gefahr": "gering",
+ "sicherheitshinweis": "Gekaufte Tiefkühlbeeren können Noroviren oder Hepatitis-A-Viren tragen; das BfR rät, sie vor dem Verzehr gut durchzuerhitzen – für rohe Eis-Rezepte darum lieber selbst eingefrorenes Obst nehmen. Pürierstab nie in die laufenden Messer fassen.",
+ "mythos": null,
+ "bild": "becher",
+ "quellen": [
+  {"titel": "BfR: Tiefkühlbeeren vor dem Verzehr besser gut durchkochen", "url": "https://www.bfr.bund.de/presseinformation/tiefkuehlbeeren-vor-dem-verzehr-besser-gut-durchkochen/"},
+  {"titel": "The Kitchn: Warum gefrorene Bananen cremig werden", "url": "https://www.thekitchn.com/how-to-make-creamy-ice-cream-w-93414"}
+ ],
+ "beleg": "fachquelle",
+ "beste_wahl": false
+},
+{
+ "id": "mg-fior-di-latte",
+ "rubrik": "lieblinge",
+ "titel": "Fior-di-Latte-Eis aus zwei Zutaten",
+ "ziel": "Cremiges Milcheis wie aus der Eisdiele – ohne Eismaschine und ohne Rühren im Gefrierfach.",
+ "ueblicher_weg": "Eis in der Eisdiele oder eine Packung Premium-Eis im Supermarkt kaufen.",
+ "kniff": "Gezuckerte Kondensmilch und steif geschlagene Sahne ersetzen die Eismaschine: Die Sahne bringt die Luft, die sonst durch Rühren hineinkommt, und die Kondensmilch hat so wenig freies Wasser und so viel Zucker, dass keine groben Eiskristalle entstehen.",
+ "schritte": [
+  "200 g kalte Sahne steif schlagen (ohne Mixer: im Schraubglas schütteln, siehe Kniff Butter schütteln – nach 2 bis 4 Minuten aufhören).",
+  "Etwa 200 g gezuckerte Kondensmilch (eine halbe Dose) mit einer Prise Salz und nach Wunsch etwas Zitronenabrieb oder Vanille glatt rühren.",
+  "Die Sahne in zwei Portionen vorsichtig unterheben, nicht rühren.",
+  "In eine Dose füllen, glatt streichen, abdecken und mindestens 6 Stunden einfrieren.",
+  "Vor dem Portionieren 5 Minuten antauen lassen."
+ ],
+ "warum": "Zucker senkt den Gefrierpunkt, dadurch bleibt ein Teil des Wassers ungefroren und das Eis weich und löffelbar. Weil Kondensmilch eingedickt ist, gibt es wenig Wasser, das zu harten Kristallen werden kann. Die Fettkügelchen der Schlagsahne halten die Luftbläschen fest.",
+ "kosten": {"ueblich_eur": null, "kniff_eur": 2.5, "hinweis": "Für rund 500 ml Eis: 200 g Sahne plus halbe Dose gezuckerte Kondensmilch (Markendose um 2,75 Euro laut Händlerpreisen 2026, Eigenmarken günstiger). Eisdielen- und Markeneis-Preise schwanken stark."},
+ "zeit": {"ueblich_min": 20, "kniff_min": 10},
+ "kaufen": [
+  {"was": "Gezuckerte Kondensmilch (Dose oder Tube)", "wo": "Supermarkt, Backregal oder Kaffeeregal", "suche": "gezuckerte Kondensmilch 400 g"}
+ ],
+ "grenzen": "Ungezuckerte Kondensmilch (Kaffeesahne-Art) funktioniert nicht – ihr fehlt der Zucker. Das Eis ist süßer und etwas dichter als Maschineneis. Wartezeit im Gefrierfach: mindestens 6 Stunden.",
+ "gefahr": "keine",
+ "sicherheitshinweis": null,
+ "mythos": "„Ohne Eismaschine muss man alle 30 Minuten umrühren“ – bei dieser Art Eis nicht, das übernimmt die Zusammensetzung.",
+ "bild": "eis",
+ "quellen": [
+  {"titel": "Bigger Bolder Baking: Why no-churn ice cream works", "url": "https://www.biggerbolderbaking.com/no-churn-ice-cream-why-it-works/"},
+  {"titel": "America's Test Kitchen: Vanilla No-Churn Ice Cream", "url": "https://www.americastestkitchen.com/recipes/11749-vanilla-no-churn-ice-cream"},
+  {"titel": "Wikipedia: Kondensmilch", "url": "https://de.wikipedia.org/wiki/Kondensmilch"}
+ ],
+ "beleg": "ratgeber",
+ "beste_wahl": true
+},
+{
+ "id": "mg-tassenkuchen",
+ "rubrik": "lieblinge",
+ "titel": "Schoko-Tassenkuchen in 3 Minuten",
+ "ziel": "Ein warmer, saftiger Schokokuchen für eine Person – ohne Ofen, ohne Kuchenform.",
+ "ueblicher_weg": "Kuchen beim Bäcker holen oder ein ganzes Blech backen, obwohl man nur ein Stück will.",
+ "kniff": "Eine große Tasse ist Schüssel und Backform zugleich, die Mikrowelle backt in rund 90 Sekunden. Rühren mit der Gabel direkt in der Tasse – kein Abwasch außer Tasse und Gabel.",
+ "schritte": [
+  "In eine große Tasse (mindestens 300 ml, ohne Metallrand) 4 EL Mehl, 3 EL Zucker, 2 EL Kakao, eine Messerspitze Backpulver und eine Prise Salz geben, mit der Gabel mischen.",
+  "1 Ei, 3 EL Milch und 2 EL Öl dazu und gründlich verrühren, auch am Tassenboden.",
+  "Nach Wunsch ein Stück Schokolade in die Mitte drücken.",
+  "Bei 600 bis 800 Watt etwa 70 bis 100 Sekunden garen – die Oberfläche soll gerade fest, die Mitte noch leicht feucht sein.",
+  "1 Minute stehen lassen (gart nach), dann essen."
+ ],
+ "warum": "Die Mikrowelle erhitzt das Wasser im Teig von innen, der Dampf und das Backpulver blähen ihn in Sekunden auf, und das Ei stockt zu einem Gerüst. Zu lange gegart verdampft zu viel Wasser – dann wird er gummiartig.",
+ "kosten": {"ueblich_eur": null, "kniff_eur": 0.55, "hinweis": "Zutaten für eine Tasse, Discounter-Richtwerte Nov 2026."},
+ "zeit": {"ueblich_min": 20, "kniff_min": 4},
+ "kaufen": [],
+ "grenzen": "Schmeckt warm am besten, kalt wird er schnell fest. Ohne Ei: 2 EL mehr Milch und 1 EL Apfelmus, wird dann eher puddingartig.",
+ "gefahr": "gering",
+ "sicherheitshinweis": "Keine Tassen mit Gold- oder Silberrand in die Mikrowelle (Funken). Die Tasse wird heiß – mit Topflappen anfassen. Den rohen Teig nicht naschen (Mehl, rohes Ei).",
+ "mythos": null,
+ "bild": "tasse",
+ "quellen": [
+  {"titel": "BfR: E. coli in Mehl und Teig", "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/escherichia-coli-in-mehl-und-teig-was-ist-wichtig-fuer-einen-genuss-ohne-reue"}
+ ],
+ "beleg": "aus_wissen",
+ "beste_wahl": false
+},
+{
+ "id": "mg-popcorn",
+ "rubrik": "lieblinge",
+ "titel": "Kino-Popcorn im Topf",
+ "ziel": "Eine große Schüssel Popcorn in 5 Minuten für wenige Cent.",
+ "ueblicher_weg": "Popcorn im Kino oder fertig in der Tüte kaufen, oder Mikrowellen-Popcorn mit Aromazusatz.",
+ "kniff": "Drei Testkörner zeigen, wann das Öl heiß genug ist. Dann alle Körner in einer Lage hinein, Deckel einen Spalt offen lassen, damit der Dampf rauskommt – so wird das Popcorn knusprig statt zäh.",
+ "schritte": [
+  "2 EL Öl (Raps- oder Kokosöl) und 3 Maiskörner in einen großen Topf geben, Deckel drauf, auf hohe Hitze.",
+  "Sobald die 3 Körner aufgeplatzt sind, etwa 50 bis 60 g Popcornmais einstreuen, so dass der Boden einlagig bedeckt ist.",
+  "Deckel auflegen und leicht schräg stellen (kleiner Spalt), den Topf immer wieder kurz rütteln.",
+  "Wenn zwischen zwei Knallgeräuschen 2 bis 3 Sekunden Pause sind: sofort vom Herd nehmen.",
+  "Erst jetzt salzen oder mit Puderzucker bestäuben (Salz haftet besser, wenn man es fein mahlt)."
+ ],
+ "warum": "Im Maiskorn steckt Wasser, umschlossen von einer festen Hülle – wie ein winziger Schnellkochtopf. Bei rund 180 °C wird der Druck so groß, dass die Hülle schlagartig aufreißt und die Stärke zu Schaum aufbläht. Bei 170 °C platzt nur etwa ein Drittel; zu kaltes Öl macht also viele Blindgänger.",
+ "kosten": {"ueblich_eur": null, "kniff_eur": 0.2, "hinweis": "50 bis 60 g Popcornmais plus Öl, Discounter-Richtwerte Nov 2026. Kinopreise schwanken stark."},
+ "zeit": {"ueblich_min": null, "kniff_min": 5},
+ "kaufen": [
+  {"was": "Popcornmais", "wo": "Supermarkt, Regal mit Reis und Hülsenfrüchten", "suche": "Popcornmais 500 g"}
+ ],
+ "grenzen": "Normaler Futter- oder Zuckermais poppt nicht. Alte, ausgetrocknete Körner platzen schlechter.",
+ "gefahr": "mittel",
+ "sicherheitshinweis": "Heißes Öl: Topf nicht unbeaufsichtigt lassen, beim Öffnen den Deckel vom Gesicht weg kippen. Für Kinder unter etwa 4 Jahren kann Popcorn ein Erstickungsrisiko sein.",
+ "mythos": null,
+ "bild": "popcorn",
+ "quellen": [
+  {"titel": "wissenschaft.de: Die Physik des Popcorns", "url": "https://wissenschaft.de/artikel/die-physik-des-popcorns"},
+  {"titel": "phys.org: Physics of food – secrets of popcorn (Virot & Ponomarenko)", "url": "https://phys.org/news/2015-02-physics-food-secrets-popcorn.html"}
+ ],
+ "beleg": "studie",
+ "beste_wahl": false
+},
+{
+ "id": "mg-tortilla",
+ "rubrik": "lieblinge",
+ "titel": "Weiche Wraps aus Mehl, Wasser, Öl und Salz",
+ "ziel": "Frische Tortilla-Fladen für Wraps, Quesadillas oder Pfannenpizza – ohne Hefe, in 20 Minuten.",
+ "ueblicher_weg": "Eine Packung Wraps kaufen oder einen Wrap im Schnellrestaurant holen.",
+ "kniff": "Vier Zutaten, die immer da sind. Ausrollen mit einer Weinflasche statt Nudelholz, Backen in der trockenen Pfanne. Der Trick für weiche Fladen: direkt nach dem Backen unter einem Küchentuch stapeln – der eigene Dampf hält sie biegsam.",
+ "schritte": [
+  "250 g Mehl, eine halbe TL Salz und 3 EL Öl mischen, nach und nach etwa 130 ml warmes Wasser dazu.",
+  "2 bis 3 Minuten zu einem glatten, weichen Teig kneten, abgedeckt 10 Minuten ruhen lassen.",
+  "In 6 bis 8 Kugeln teilen und auf wenig Mehl mit einer Flasche sehr dünn ausrollen.",
+  "In einer heißen Pfanne ohne Fett je Seite 30 bis 45 Sekunden backen, bis Blasen und hellbraune Flecken kommen.",
+  "Sofort unter ein Küchentuch legen und stapeln."
+ ],
+ "warum": "Die Ruhezeit entspannt das Klebergerüst im Mehl, darum lässt sich der Teig danach dünn ausrollen, ohne zurückzuschnurren. Das Öl macht die Fladen zart. Im Tuch gestapelt halten sie die Feuchtigkeit – bei Waffeln will man genau das Gegenteil.",
+ "kosten": {"ueblich_eur": null, "kniff_eur": 0.3, "hinweis": "Zutaten für 6 bis 8 Fladen, Discounter-Richtwerte Nov 2026."},
+ "zeit": {"ueblich_min": 15, "kniff_min": 20},
+ "kaufen": [],
+ "grenzen": "Selbst gemachte Fladen halten nur 1 bis 2 Tage weich, Fertig-Wraps enthalten dafür oft Konservierungsstoffe. Mais-Tortillas brauchen spezielles Maismehl.",
+ "gefahr": "gering",
+ "sicherheitshinweis": "Trockene, sehr heiße Pfanne nicht leer auf höchster Stufe stehen lassen (beschichtete Pfannen vertragen das schlecht).",
+ "mythos": null,
+ "bild": "fladen",
+ "quellen": [],
+ "beleg": "aus_wissen",
+ "beste_wahl": false
+},
+{
+ "id": "mg-soda-brot",
+ "rubrik": "lieblinge",
+ "titel": "Brot ohne Hefe: Sodabrot",
+ "ziel": "Frisches Brot in einer knappen Stunde, wenn keine Hefe im Haus ist.",
+ "ueblicher_weg": "Zum Bäcker gehen oder Hefeteig ansetzen und Stunden warten.",
+ "kniff": "Natron statt Hefe, und die Säure der Buttermilch löst den Trieb aus. Keine Gehzeit, kaum Kneten: Teig zusammenfügen, Kreuz einschneiden, ab in den Ofen. Keine Buttermilch? Milch mit Zitronensaft (siehe Kniff Buttermilch).",
+ "schritte": [
+  "Ofen auf 200 °C Ober-/Unterhitze vorheizen.",
+  "Etwa 500 g Mehl, 1 gestrichenen TL Natron und 1 TL Salz mischen.",
+  "Rund 400 ml Buttermilch dazugeben und nur so lange mit einer Gabel oder der Hand verbinden, bis keine trockenen Stellen mehr da sind.",
+  "Zu einem runden Laib formen, auf ein Blech mit Backpapier legen, ein tiefes Kreuz einschneiden.",
+  "Etwa 35 bis 40 Minuten backen. Fertig ist es, wenn es beim Klopfen auf die Unterseite hohl klingt."
+ ],
+ "warum": "Natron ist eine Base. Trifft es auf die Milchsäure der Buttermilch, entsteht sofort Kohlendioxid, das den Teig lockert. Weil die Gasbildung gleich beginnt, muss der Teig schnell in den Ofen – und wird kompakter als Hefebrot.",
+ "kosten": {"ueblich_eur": null, "kniff_eur": 1.2, "hinweis": "500 g Mehl, 400 ml Buttermilch, Natron – Discounter-Richtwerte Nov 2026. Bäckerbrot je nach Sorte und Region sehr unterschiedlich."},
+ "zeit": {"ueblich_min": 20, "kniff_min": 50},
+ "kaufen": [
+  {"was": "Natron (Kaiser-Natron-Art, Päckchen)", "wo": "Supermarkt, Backregal", "suche": "Natron Backpulver Päckchen"}
+ ],
+ "grenzen": "Krume dichter und kuchenartiger als Hefebrot, am besten am selben Tag essen. Zu viel Natron ohne genug Säure schmeckt seifig.",
+ "gefahr": "gering",
+ "sicherheitshinweis": null,
+ "mythos": "„Natron und Backpulver sind dasselbe“ – Backpulver ist Natron plus Säure; Natron allein braucht eine saure Zutat im Teig.",
+ "bild": "brot",
+ "quellen": [
+  {"titel": "Wikipedia: Soda bread", "url": "https://en.wikipedia.org/wiki/Soda_bread"},
+  {"titel": "Utopia: Sodabrot – irisches Rezept ohne Hefe", "url": "https://utopia.de/ratgeber/sodabrot-irisches-rezept-ohne-hefe"}
+ ],
+ "beleg": "ratgeber",
+ "beste_wahl": false
+},
+{
+ "id": "mg-mayo",
+ "rubrik": "selbst_statt_kaufen",
+ "titel": "Mayonnaise in 2 Minuten – mit Ei oder ohne",
+ "ziel": "Frische Mayo als Basis für Burgersoße, Dips und Salate – ohne dass sie gerinnt.",
+ "ueblicher_weg": "Ein Glas Mayonnaise kaufen.",
+ "kniff": "Pürierstab statt Schneebesen und ein ganzes Ei statt nur Eigelb: alles in ein hohes, schmales Gefäß, Stab auf den Boden, einschalten und langsam hochziehen. Das Öl wird von unten nach oben eingezogen – in einer Minute ist die Emulsion da. Ohne Ei: ungesüßter Sojadrink oder Kichererbsenwasser statt Ei.",
+ "schritte": [
+  "In ein hohes Gefäß, das kaum breiter als der Pürierstab ist: 1 zimmerwarmes Ei, 1 TL Senf, 1 EL Zitronensaft oder Essig, eine Prise Salz.",
+  "Etwa 200 ml neutrales Öl darübergießen und 1 Minute ruhen lassen, bis sich alles gesetzt hat.",
+  "Stab ganz auf den Boden drücken, einschalten und 10 bis 15 Sekunden unten lassen, bis es weiß wird.",
+  "Dann langsam nach oben ziehen, bis alles Öl eingezogen ist – nicht länger mixen.",
+  "Ohne Ei: statt Ei etwa 100 ml ungesüßten Sojadrink oder 3 EL Kichererbsenwasser aus der Dose nehmen."
+ ],
+ "warum": "Mayonnaise ist eine Emulsion: winzige Öltröpfchen schweben in wenig Wasser. Das Lecithin aus dem Eigelb (oder Eiweiße aus Soja und Kichererbsen) legt sich um die Tröpfchen und hält sie getrennt. Der Pürierstab macht die Tröpfchen so klein, dass es sofort klappt; kalte Zutaten verbinden sich schlechter.",
+ "kosten": {"ueblich_eur": null, "kniff_eur": 0.8, "hinweis": "1 Ei, 200 ml Rapsöl, Senf, Zitrone – Discounter-Richtwerte Nov 2026. Ergibt etwa ein kleines Glas."},
+ "zeit": {"ueblich_min": 10, "kniff_min": 2},
+ "kaufen": [],
+ "grenzen": "Mit kräftigem Olivenöl wird sie bitter – neutrales Öl nehmen. Selbst gemachte Mayo mit rohem Ei hält nur sehr kurz.",
+ "gefahr": "mittel",
+ "sicherheitshinweis": "Rohes Ei kann Salmonellen enthalten: nur frische Eier nehmen, sofort kühlen, innerhalb eines Tages aufbrauchen. Kleinkinder, Schwangere, Ältere und Menschen mit geschwächter Abwehr sollten keine Mayo mit rohem Ei essen – für sie die Variante ohne Ei.",
+ "mythos": null,
+ "bild": "glas",
+ "quellen": [
+  {"titel": "Öko-Test: Mayonnaise selber machen", "url": "https://www.oekotest.de/essen-trinken/mayonnaise-selber-machen-so-geht-s-viel-einfacher-als-gedacht_13968_1.html"},
+  {"titel": "REWE Lexikon: Mayonnaise (ganzes Ei, Pürierstab)", "url": "https://www.rewe.de/lexikon/mayonnaise/"},
+  {"titel": "BfR: Schutz vor Salmonellen", "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/fragen-und-antworten-zum-schutz-vor-infektionen-mit-salmonellen/"},
+  {"titel": "LGL Bayern: Verbrauchertipps Eier", "url": "https://www.lgl.bayern.de/lebensmittel/hygiene/hygienischer_umgang/verbrauchertipps/et_eier_milch_fleisch.htm"}
+ ],
+ "beleg": "fachquelle",
+ "beste_wahl": false
+}
+]

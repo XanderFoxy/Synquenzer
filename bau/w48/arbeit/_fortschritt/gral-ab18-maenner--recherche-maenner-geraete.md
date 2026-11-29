@@ -7,5 +7,6 @@ Notizen-Datei: arbeit/gral/_notizen_maenner_geraete.md
 Erledigt:
 - [x] Recherche (Notizen: arbeit/gral/_notizen_maenner_geraete.md)
 Nächster Schritt: JSON direkt schreiben nach Kategorie-Plan in Notizen
-- [ ] JSON
-- [ ] Prüfung
+- [x] JSON geschrieben: arbeit/gral/daten/ab18-maenner-geraete.json (10 Kategorien + orktan_raetsel + warentest_kurz, 56 KB)
+- [x] Prüfung python3: Struktur, Pflichtfelder, 88 URLs https, keine Affiliate-Parameter, keine Emoji
+Status: FERTIG 29.11.2026. Offen: Euro-Preise live (Shops/idealo per Netz blockiert), Orctan/Handy 2 DE-Verfügbarkeit, Le Wand Stroke Preis. E-Stim/Puppen nicht Teil dieser Datei.
