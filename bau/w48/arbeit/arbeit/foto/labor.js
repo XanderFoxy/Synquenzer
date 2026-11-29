@@ -912,7 +912,7 @@ function randKunst(s, ks, probe) { const px = probe?.pxProQuelle ?? 1; return Ma
  */
 export const LF_STILE = Object.freeze({
   natuerlich: { titel: 'Natürlich', ev: [0.25, 0.45, 0.30], gD: [0.45, 0.55, 0.45], satt: 0.10, kurve: 0.06, fuell: 0.45, spreiz: 1.15, ziel: 1.35 },
-  plastisch: { titel: 'Plastisch', ev: [0.50, 0.85, 0.50], gD: [0.70, 0.90, 0.75], satt: 0.17, kurve: 0.12, fuell: 0.55, spreiz: 1.32, ziel: 1.6 },
+  plastisch: { titel: 'Plastisch', ev: [0.50, 0.85, 0.50], gD: [0.70, 0.90, 0.75], satt: 0.17, kurve: 0.12, fuell: 0.55, spreiz: 1.4, ziel: 1.65 },
   dramatisch: { titel: 'Dramatisch', ev: [0.60, 1.20, 0.70], gD: [0.95, 1.25, 1.05], satt: 0.28, kurve: 0.22, fuell: 0.6, spreiz: 1.5, ziel: 1.9 },
 });
 const LF = (s) => ({ ...STANDARD.lichtform, ...(s.params || {}) });

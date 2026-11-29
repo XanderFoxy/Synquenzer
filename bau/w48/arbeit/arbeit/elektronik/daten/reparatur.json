@@ -216,7 +216,7 @@
     "g4": {
      "art": "pruefung",
      "titel": "Betriebsspannungen",
-     "pruefen": "Dieser Schritt gilt nur für Geräte, die ihren Strom als Kleinspannung von außen bekommen (Steckernetzteil oder Batterien). Gerät ausgesteckt öffnen, Messleitungen anklemmen, dann Strom anschließen und messen: hinter der Versorgungsbuchse, an den Ausgängen der Spannungsregler bzw. am Versorgungsstecker der Hauptplatine, Minusleitung an Masse. Sollwerte stehen im Schaltplan des Service-Handbuchs. Ein Gerät mit eingebautem Netzteil wird nicht offen betrieben.",
+     "pruefen": "Nur bei Geräten mit Steckernetzteil oder Batterien: Gerät ausgesteckt öffnen, Messleitungen anklemmen, dann Strom anschließen und messen: hinter der Versorgungsbuchse, an den Ausgängen der Spannungsregler bzw. am Versorgungsstecker der Hauptplatine, Minusleitung an Masse. Sollwerte stehen im Schaltplan des Service-Handbuchs.",
      "messen": {
       "geraet": "Multimeter, DC",
       "wo": "Versorgungsbuchse, Ausgänge der Spannungsregler, Versorgungsstecker der Hauptplatine",
@@ -582,7 +582,7 @@
     "d4": {
      "art": "pruefung",
      "titel": "Kontrast",
-     "pruefen": "Kontrastregler (falls vorhanden) über den ganzen Weg drehen. Hilft das nicht und bekommt das Gerät seinen Strom von außen (Steckernetzteil oder Batterien): die Kontrastspannung am Displaystecker messen. Welcher Pin das ist, steht im Datenblatt des Moduls (Typnummer auf der Rückseite) oder im Schaltplan. Ein Gerät mit eingebautem Netzteil wird nicht offen betrieben.",
+     "pruefen": "Kontrastregler (falls vorhanden) über den ganzen Weg drehen. Hilft das nicht und bekommt das Gerät seinen Strom von außen (Steckernetzteil oder Batterien): die Kontrastspannung am Displaystecker messen. Welcher Pin das ist, steht im Datenblatt des Moduls (Typnummer auf der Rückseite) oder im Schaltplan.",
      "messen": {
       "geraet": "Multimeter, DC",
       "wo": "Kontrast-Pin (oft V0 oder VEE genannt) gegen Masse",
@@ -1182,7 +1182,7 @@
     "s5": {
      "art": "pruefung",
      "titel": "Analoge Versorgung",
-     "pruefen": "Nur bei Geräten mit Steckernetzteil oder Batterien: Gerät ausgesteckt öffnen, Messleitungen anklemmen, dann einschalten und die Versorgung des Audioteils messen (oft ±12 V oder ±15 V, im Schaltplan nachsehen) und auf Brummanteil prüfen. Ein Gerät mit eingebautem Netzteil wird nicht offen betrieben.",
+     "pruefen": "Nur bei Geräten mit Steckernetzteil oder Batterien: Gerät ausgesteckt öffnen, Messleitungen anklemmen, dann einschalten und die Versorgung des Audioteils messen (oft ±12 V oder ±15 V, im Schaltplan nachsehen) und auf Brummanteil prüfen.",
      "messen": {
       "geraet": "Multimeter DC und AC",
       "wo": "Versorgungspins der Operationsverstärker bzw. Ausgänge der Spannungsregler",
@@ -1798,7 +1798,7 @@
     "w2": {
      "art": "pruefung",
      "titel": "Eingrenzen",
-     "pruefen": "Nur bei Geräten mit Steckernetzteil oder Batterien: Gerät ausgesteckt öffnen, wieder anschließen und im Betrieb mit einem Kunststoffstab einzelne Bereiche der Platine antippen, bis die Stelle gefunden ist. Ein Gerät mit eingebautem Netzteil wird nicht offen betrieben.",
+     "pruefen": "Nur bei Geräten mit Steckernetzteil oder Batterien: Gerät ausgesteckt öffnen, wieder anschließen und im Betrieb mit einem Kunststoffstab einzelne Bereiche der Platine antippen, bis die Stelle gefunden ist.",
      "frage": "Wo reagiert das Gerät?",
      "antworten": [
       {

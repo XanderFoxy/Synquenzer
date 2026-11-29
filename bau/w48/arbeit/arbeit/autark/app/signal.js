@@ -77,7 +77,7 @@ function tonSvg(plan) {
   const hoeheRack = n * ZH;
   const boxY = OBEN + hoeheRack + 46;
   const H = boxY + NH + 30;
-  let s = `<svg class="signal-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="Signalweg Ton: ${esc(plan.reihen.map((r) => (r.q.modell || r.q.name)).join(', '))} zum ${esc(plan.haupt ? plan.haupt.modell : 'Mischpult')}, dann zur Box">`;
+  let s = `<svg class="signal-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="Signalweg Ton: ${esc(plan.reihen.map((r) => (r.q.modell || r.q.name) + (r.m ? ' über ' + r.m.modell : '')).join(', '))} zum ${esc(plan.haupt ? plan.haupt.modell : 'Mischpult')}, dann zur Box">`;
   s += `<text x="${SX}" y="20" class="kt" style="fill:var(--leise)">QUELLEN</text><text x="${MX}" y="20" class="kt" style="fill:var(--leise)">EFFEKT</text><text x="${PX}" y="20" class="kt" style="fill:var(--leise)">MISCHPULT</text>`;
   // Mischpult als Schiene über alle Reihen
   const pY = OBEN; const pH = hoeheRack - (ZH - NH);

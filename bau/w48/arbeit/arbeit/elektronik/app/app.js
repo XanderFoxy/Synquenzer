@@ -297,9 +297,10 @@ async function assistentKnoten(bid, kid) {
   let html = kopfzeile;
   if (kid === b.start) html += `<div class="hinweis-box achtung">${icon('warn')}<div><b>Vorab</b>${esc(b.vorab)}</div></div>`;
   if (n.art === 'pruefung') {
-    html += `<div class="karte baum-k"><h2>${esc(n.titel)}</h2><p>${esc(n.pruefen)}</p>
+    const klein = n.gefahr === 'klein'; // Einschränkung zuerst zeigen, nicht erst unter der Messbox
+    html += `<div class="karte baum-k"><h2>${esc(n.titel)}</h2>${klein ? gefahrBox('klein') : ''}<p>${esc(n.pruefen)}</p>
       ${n.messen ? `<dl class="messbox"><dt>Messgerät</dt><dd>${esc(n.messen.geraet)}</dd>${n.messen.wo ? `<dt>Wo</dt><dd>${esc(n.messen.wo)}</dd>` : ''}<dt>Soll${n.messen.richtwert ? ' (Richtwert)' : ''}</dt><dd>${esc(n.messen.soll)}</dd></dl>` : ''}
-      ${gefahrBox(n.gefahr)}
+      ${klein ? '' : gefahrBox(n.gefahr)}
       <h3 style="margin-top:14px">${esc(n.frage)}</h3><div class="wahl">${n.antworten.map((a) => `<button data-w="${esc(a.weiter)}">${icon('weiter')}${esc(a.text)}</button>`).join('')}</div>
       ${quellenRep(n.quellen, r.quellen)}</div>`;
   } else {

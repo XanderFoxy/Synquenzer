@@ -30,3 +30,5 @@ Tests: scratchpad/bw-test/a10/ (neu)
   Offen: modi.js lichtformAuto + Schärfe-Lupe, regler.js h.grenze, labor.js Bildmaßstab-Bänder, CSS, sw.js, README, Tests.
 - 15:15 modi.js (lformFeld/lichtformAuto, Schärfe: Bildmaßstab-Stufen oben + Lupe automatisch), labor.js Mehrband Struktur/Kontur (BILD_BAENDER, Shader cI1/cI2, schaerfeEinTipp 70/60), regler.js (Grenzmarke/Anschlag), index.html CSS (lform, lupe, grenze), sw.js v14 + grenze.js, gl.js leerePipeline. Alle node --check ok.
   nächster Schritt: Messung Schärfe (mess-a.js schaerfe,eins) + Grenztest (neu: bw-test/a10/grenze-a.js) + Playwright UI
+- 15:50 Schärfe (mess-a-sch.json): Struktur/Kontur aktiv (Fix aktiv-Prüfung), Begrenzung auf 60 % bis örtl. Min/Max → Umkehr ≤ 0,7 ‰; Vorschau akut 1,21/1,23/0,96/1,31, Haare 1,30/1,13/1,04, 1:1 lok8 1,21–1,31. grenze.js: Art 'detail' (Schärfe nur Clipping).
+  Grenztest grenze-a.js (echte Reglerzeile): Porträt +10× → stoppt +0,75 EV, −10× → −1,66 EV, Clip 0, Umkehr 0 (grenze-a-v1-portraet.json). Danach: Meldungen verbessert, Grenzwerte Probe enger (Lichter-Zeichnung 0,8, neu hell 0,8 %), Test mit echter Maus.

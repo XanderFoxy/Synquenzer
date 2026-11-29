@@ -7,9 +7,9 @@
 /** Grenzwerte. Flächen in % des Bildes, Umkehr in ‰ der Nachbarpaare, Zeichnung = Streuung nachher/vorher in 8×8-Blöcken. */
 export const GRENZE = Object.freeze({
   clipNeuProzent: 0.02,     // neu geclippte Pixel (ein Kanal ≥ 254 bzw. Luma ≤ 1)
-  neuHellProzent: 1.0,      // neue Fläche mit Luma ≥ 245 („gleißend“)
+  neuHellProzent: 0.8,      // neue Fläche mit Luma ≥ 245 („gleißend“) – Probebild 256 px unterschätzt kleine Lichter etwas
   neuDunkelProzent: 1.0,    // neue Fläche mit Luma ≤ 10 („abgesoffen“)
-  lichterZeichnung: 0.75,   // Zeichnung in Blöcken, die nachher ≥ 220 liegen
+  lichterZeichnung: 0.8,    // Zeichnung in Blöcken, die nachher ≥ 220 liegen (Ziel 0,75 in der Vorschau, Probebild mit Luft)
   tiefenZeichnung: 0.6,     // Zeichnung in Blöcken, die nachher ≤ 35 liegen
   umkehrPromille: 3,        // Nachbarpaare (≥ 8 Stufen Abstand), deren Hell-Dunkel-Reihenfolge kippt
 });
@@ -151,5 +151,6 @@ export const pruefOptionen = (art) => ({ nurClip: art === 'clip', nurDetail: art
 /** Text für die Meldung. */
 export function grenzText(grund, anteil) {
   const wo = grund === 'dunkel' ? 'Tiefen würden absaufen' : grund === 'umkehr' ? 'Tonwerte würden kippen' : 'Lichter würden ausbrennen';
+  if (anteil != null && anteil < 0.02) return `Grenze erreicht – ${wo}. Weiter geht es nicht.`;
   return anteil != null && anteil < 0.995 ? `Grenze erreicht – ${wo}. Auf ${Math.round(anteil * 100)} % begrenzt.` : `Grenze erreicht – ${wo}.`;
 }

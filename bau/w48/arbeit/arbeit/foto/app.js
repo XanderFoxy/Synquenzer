@@ -616,7 +616,7 @@ export async function starte(wurzel, opts = {}) {
       let s = globalerRegler(d); if (!s) { s = neuerSchritt(ART.REGLER); d.schritte.push(s); }
       setzePfad(s.params, id, wert); return d;
     }, { zusammenfassen: 'regler:' + id, name: id });
-    if (anschlag) { emit('grenze', { ok: false, regler: id, anschlag: true }); if (!GZ.anschlagGemeldet) { GZ.anschlagGemeldet = true; grenzeMelden('Grenze erreicht – weiter geht es nicht, ohne dass Tonwerte kippen.'); } }
+    if (anschlag) { emit('grenze', { ok: false, regler: id, anschlag: true }); if (!GZ.anschlagGemeldet) { GZ.anschlagGemeldet = true; grenzeMelden(wert >= (b.hi - 1e-6) ? 'Grenze erreicht – heller brennen die Lichter aus.' : 'Grenze erreicht – dunkler saufen die Tiefen ab.'); } }
     if (phase === 'ende') { z.qualitaet = 'voll'; zugEnde(); plane(); GZ.bereich = null; GZ.anschlagGemeldet = false; }
   }
   function setzePfad(o, pfad, wert) { const t = pfad.split('.'); let x = o; for (let i = 0; i < t.length - 1; i++) { x[t[i]] ??= {}; x = x[t[i]]; } x[t[t.length - 1]] = wert; }

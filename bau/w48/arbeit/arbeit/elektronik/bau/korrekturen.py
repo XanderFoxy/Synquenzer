@@ -85,7 +85,7 @@ BAEUME = {
             'g2': {'pruefen': 'Netzstecker ziehen. Gerätesicherung suchen. Sitzt sie in einem Halter, der von außen zugänglich ist (zum Beispiel an der Rückseite): herausnehmen und durchmessen. Sitzt sie innen auf der Netzteil-Platine: nicht selbst ausbauen.',
                    'messen.wo': 'Beide Kappen der ausgebauten Sicherung (nur Halter von außen)'},
             'g3': {'pruefen': 'Nur im ausgesteckten Gerät und nur im Halter von außen: einmal durch eine Sicherung mit genau gleichen Werten ersetzen – Nennstrom, Auslösecharakteristik (flink/träge), Spannung und Bauform. Nie überbrücken, nie einen höheren Wert einsetzen. Dann das geschlossene Gerät einstecken und einschalten.'},
-            'g4': {'pruefen': 'Dieser Schritt gilt nur für Geräte, die ihren Strom als Kleinspannung von außen bekommen (Steckernetzteil oder Batterien). Gerät ausgesteckt öffnen, Messleitungen anklemmen, dann Strom anschließen und messen: hinter der Versorgungsbuchse, an den Ausgängen der Spannungsregler bzw. am Versorgungsstecker der Hauptplatine, Minusleitung an Masse. Sollwerte stehen im Schaltplan des Service-Handbuchs. ' + NICHT_OFFEN,
+            'g4': {'pruefen': KLEIN + 'Gerät ausgesteckt öffnen, Messleitungen anklemmen, dann Strom anschließen und messen: hinter der Versorgungsbuchse, an den Ausgängen der Spannungsregler bzw. am Versorgungsstecker der Hauptplatine, Minusleitung an Masse. Sollwerte stehen im Schaltplan des Service-Handbuchs.',
                    'messen.wo': 'Versorgungsbuchse, Ausgänge der Spannungsregler, Versorgungsstecker der Hauptplatine', 'gefahr': 'klein'},
             'g5': {'pruefen': KLEIN + 'Gerät aus. Den Versorgungsstecker zur Hauptplatine bzw. zur betroffenen Platine abziehen, wieder einschalten und die fehlende Spannung erneut messen.',
                    'messen.wo': 'Reglerausgang ohne angeschlossene Platine', 'gefahr': 'klein'},
@@ -116,7 +116,7 @@ BAEUME = {
         'vorab': 'Wandler für alte Hintergrundbeleuchtungen (Röhre oder Leuchtfolie) erzeugen Hochspannung: nicht öffnen, nicht anfassen, nicht daran messen. Im laufenden Gerät gemessen wird hier nur bei Geräten mit Steckernetzteil oder Batterien.',
         'knoten': {
             'd2': {'pruefen': 'Gerät bei geschlossenem Gehäuse einschalten und im abgedunkelten Raum auf das Display schauen.'},
-            'd4': {'pruefen': 'Kontrastregler (falls vorhanden) über den ganzen Weg drehen. Hilft das nicht und bekommt das Gerät seinen Strom von außen (Steckernetzteil oder Batterien): die Kontrastspannung am Displaystecker messen. Welcher Pin das ist, steht im Datenblatt des Moduls (Typnummer auf der Rückseite) oder im Schaltplan. ' + NICHT_OFFEN,
+            'd4': {'pruefen': 'Kontrastregler (falls vorhanden) über den ganzen Weg drehen. Hilft das nicht und bekommt das Gerät seinen Strom von außen (Steckernetzteil oder Batterien): die Kontrastspannung am Displaystecker messen. Welcher Pin das ist, steht im Datenblatt des Moduls (Typnummer auf der Rückseite) oder im Schaltplan.',
                    'gefahr': 'klein'},
             'd5': {'pruefen': 'Display bei geschlossenem Gehäuse genau ansehen und mit dem Finger leicht auf den Rand der Blende drücken.'},
             'e-d-licht': {'tun': ['LED-Licht (zwei dünne Drähte mit wenigen Volt) in Geräten mit Steckernetzteil oder Batterien: Versorgung am LED-Stecker messen, Vorwiderstand und Lötstellen im ausgesteckten Gerät prüfen.',
@@ -138,7 +138,7 @@ BAEUME = {
     },
     'ton': {
         'knoten': {
-            's5': {'pruefen': KLEIN + 'Gerät ausgesteckt öffnen, Messleitungen anklemmen, dann einschalten und die Versorgung des Audioteils messen (oft ±12 V oder ±15 V, im Schaltplan nachsehen) und auf Brummanteil prüfen. ' + NICHT_OFFEN,
+            's5': {'pruefen': KLEIN + 'Gerät ausgesteckt öffnen, Messleitungen anklemmen, dann einschalten und die Versorgung des Audioteils messen (oft ±12 V oder ±15 V, im Schaltplan nachsehen) und auf Brummanteil prüfen.',
                    'messen.wo': 'Versorgungspins der Operationsverstärker bzw. Ausgänge der Spannungsregler', 'gefahr': 'klein'},
             'e-s-versorgung': {'gefahr': 'klein'},
             'e-s-elkos': {'tun': ['Elkos an der Audio-Versorgung und hinter den Reglern tauschen.', 'Elkos in einem eingebauten Netzteil tauscht die Fachwerkstatt.'], 'gefahr': 'klein'},
@@ -164,7 +164,7 @@ BAEUME = {
     'wackelkontakt': {
         'vorab': 'Von außen darfst du jedes Gerät bewegen und abklopfen. Geöffnet und eingeschaltet getestet werden nur Geräte mit Steckernetzteil oder Batterien, und nur mit einem Kunststoffstab. ' + NICHT_OFFEN,
         'knoten': {
-            'w2': {'pruefen': KLEIN + 'Gerät ausgesteckt öffnen, wieder anschließen und im Betrieb mit einem Kunststoffstab einzelne Bereiche der Platine antippen, bis die Stelle gefunden ist. ' + NICHT_OFFEN,
+            'w2': {'pruefen': KLEIN + 'Gerät ausgesteckt öffnen, wieder anschließen und im Betrieb mit einem Kunststoffstab einzelne Bereiche der Platine antippen, bis die Stelle gefunden ist.',
                    'gefahr': 'klein'},
             'w4': {'pruefen': KLEIN + 'Fehlerbereich im Betrieb gezielt erwärmen (Föhn, mit Abstand) oder mit Kältespray abkühlen, jeweils nur ein Bauteil, und beobachten.',
                    'gefahr': 'klein'},

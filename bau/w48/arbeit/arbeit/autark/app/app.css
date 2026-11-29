@@ -187,8 +187,9 @@ select.feld { appearance: none; background-image: linear-gradient(45deg, transpa
 .wert span { font-size: .74rem; color: var(--leise); }
 .stufen { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
 
-.geraet { padding: 0; overflow: hidden; animation: auf .25s ease-out both; }
-@keyframes auf { from { opacity: 0; transform: scale(.98); } to { opacity: 1; transform: none; } }
+.geraet { padding: 0; overflow: hidden; }
+.geraet.neu { animation: auf .28s ease-out both; }
+@keyframes auf { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
 .geraet .schiene { height: 4px; background: currentColor; opacity: .9; }
 .geraet .kopf { display: flex; align-items: center; gap: 12px; padding: 12px 14px 6px; }
 .geraet .kopf .n { flex: 1; min-width: 0; }

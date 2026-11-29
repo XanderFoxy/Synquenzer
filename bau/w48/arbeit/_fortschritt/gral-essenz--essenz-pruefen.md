@@ -24,3 +24,4 @@ Start: 2026-11-29
 - technik Quelle -> t3n; AirPods Tiefstpreis 177,64; iPhone Spar-Umweg neu (1.099/919/999); 1001 Nacht 22 €; Sapiens-Foto entfernt
 - _essenz.json neu erzeugt (essenz-zusammen.py)
 ## Nächster Schritt: Horror 10 Stichproben, dann Ab-18, Affiliate, Name, UI-Test
+- Horror 10 Stichproben (de.wikipedia API, pruef-essenz/horror_stichproben.txt): 10/10 Regie+FSK stimmen

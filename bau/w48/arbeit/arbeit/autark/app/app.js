@@ -108,7 +108,7 @@ export async function zeigeBereich(b, { scroll = true } = {}) {
 }
 
 // ---------- Bereich: Mein Setup ----------
-let suchText = ''; let artFilter = null;
+let suchText = ''; let artFilter = null; let neuId = null; // nur die neu dazugekommene Karte gleitet herein
 function normal(t) { return String(t).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/ø/g, 'o').replace(/[^a-z0-9]+/g, ' ').trim(); }
 let suchIndex = [];
 function suche(q) {
@@ -155,7 +155,7 @@ function geraetKarte(g) {
   const p = pol(g); const k = L.kabel(g, p, PROD.typen); const ws = L.warnungen(g, p);
   const w = L.watt(g); const a = L.ampere(g);
   const pr = L.produkteFuer(g.id, PROD.produkte);
-  return `<article class="karte geraet art-${esc(g.art)}" data-id="${esc(g.id)}">
+  return `<article class="karte geraet art-${esc(g.art)}${g.id === neuId ? ' neu' : ''}" data-id="${esc(g.id)}">
     <div class="schiene"></div>
     <div class="kopf"><span>${geraetSym(g.art)}</span>
       <div class="n"><h3>${esc(g.modell)}</h3><div class="her">${esc(g.hersteller)} · ${esc(L.ART[g.art] || g.art)}</div></div>
@@ -346,7 +346,7 @@ async function klick(e) {
   switch (a) {
     case 'dazu':
       if (!Z.ids.includes(id)) Z.ids.push(id);
-      geaendert(); zeigeSetup(); toast(`${BYID[id].modell} im Setup`);
+      neuId = id; geaendert(); zeigeSetup(); neuId = null; toast(`${BYID[id].modell} im Setup`);
       requestAnimationFrame(() => { const k = document.querySelector(`.geraet[data-id="${CSS.escape(id)}"]`); if (k) k.scrollIntoView({ block: 'nearest', behavior: Z.ruhig ? 'auto' : 'smooth' }); });
       break;
     case 'weg':

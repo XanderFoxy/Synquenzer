@@ -369,7 +369,7 @@ function zeile(eltern, d, wert, onAendern) {
     z.classList.remove('grenze', 'anschlag'); for (const t of Object.values(marken)) t.hidden = true;
     const jetzt = e.timeStamp; if (jetzt - letzterTipp < 300) { setze(d.standard); onAendern(d.id, d.standard, 'start'); onAendern(d.id, d.standard, 'ende'); letzterTipp = 0; return; }
     letzterTipp = jetzt; start = { x: e.clientX, y: e.clientY, t: zuT(v ?? neutral), id: e.pointerId, bewegt: false, b: z.getBoundingClientRect().width };
-    z.setPointerCapture?.(e.pointerId);
+    try { z.setPointerCapture?.(e.pointerId); } catch { /* künstlicher Zeiger */ }
   });
   z.addEventListener('pointermove', (e) => {
     if (!start || e.pointerId !== start.id) return;

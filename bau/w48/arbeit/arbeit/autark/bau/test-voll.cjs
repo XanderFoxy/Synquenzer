@@ -82,7 +82,7 @@ async function geraetWaehlen(p, text, id) {
     await p2.click('[data-aktion="gemessen"][data-w="p"]');
     pruef((await p2.evaluate(() => location.hash)).includes('korg-microarranger:p'), 'Messung landet im Link (:p)');
     await p2.click('[data-aktion="dlg-zu"]');
-    pruef((await tippflaechen(p2)).length === 0, 'Tippflächen ≥ 44 px (Setup): ' + (await tippflaechen(p2)).join('; '));
+    { const tk = await tippflaechen(p2); pruef(tk.length === 0, 'Tippflächen ≥ 44 px (Setup): ' + tk.join('; ')); }
     // Foto mit Fallback (Bild extern; hier oft gesperrt)
     await p2.click('.geraet[data-id="korg-microkorg-2002"] details.mehr > summary');
     await p2.waitForTimeout(800);
@@ -106,7 +106,7 @@ async function geraetWaehlen(p, text, id) {
     const links = await p2.$$eval('#einkauf-erg a[href*="amazon"]', (as) => as.map((a) => a.href));
     pruef(links.length > 0 && links.every((u) => /^https:\/\/www\.amazon\.de\/dp\/[A-Z0-9]{10}$/.test(u)), `nur saubere /dp/-Links (${links.length})`);
     await p2.screenshot({ path: `bau/bilder/${tag}-3-einkauf.png` });
-    pruef((await tippflaechen(p2)).length === 0, 'Tippflächen ≥ 44 px (Einkauf): ' + (await tippflaechen(p2)).join('; '));
+    { const tk = await tippflaechen(p2); pruef(tk.length === 0, 'Tippflächen ≥ 44 px (Einkauf): ' + tk.join('; ')); }
 
     // 4 · Powerbank-Rechner
     await p2.click('#nav button[data-b="rechner"]');
@@ -126,7 +126,7 @@ async function geraetWaehlen(p, text, id) {
     pruef(/Anker 737[^]*Kann nicht versorgen: Perform-VK/.test(empf), 'Falle Anker 737: kein 12 V an USB-C erkannt');
     await p2.screenshot({ path: `bau/bilder/${tag}-4-rechner.png` });
     for (const id of ACHT) if (!['rodecaster-pro-2', 'tc-helicon-perform-vk'].includes(id)) await p2.click(`[data-an="${id}"]`);
-    pruef((await tippflaechen(p2)).length === 0, 'Tippflächen ≥ 44 px (Rechner): ' + (await tippflaechen(p2)).join('; '));
+    { const tk = await tippflaechen(p2); pruef(tk.length === 0, 'Tippflächen ≥ 44 px (Rechner): ' + tk.join('; ')); }
 
     // 5 · Boxen-Filter
     await p2.click('#nav button[data-b="boxen"]');
@@ -143,7 +143,7 @@ async function geraetWaehlen(p, text, id) {
     await p2.click('[data-filter="akku"]'); await p2.click('[data-filter="usbc"]'); await p2.click('[data-filter="xlr"]');
     await p2.click('[data-meinebox="mackie_thump_go"]');
     pruef((await p2.evaluate(() => location.hash)).includes('&box=mackie_thump_go'), 'Meine Box im Link');
-    pruef((await tippflaechen(p2)).length === 0, 'Tippflächen ≥ 44 px (Boxen): ' + (await tippflaechen(p2)).join('; '));
+    { const tk = await tippflaechen(p2); pruef(tk.length === 0, 'Tippflächen ≥ 44 px (Boxen): ' + tk.join('; ')); }
 
     // 6 · Signalweg
     await p2.click('#nav button[data-b="signal"]');
@@ -160,7 +160,7 @@ async function geraetWaehlen(p, text, id) {
     await p2.click('#nav button[data-b="wissen"]');
     await p2.waitForSelector('#ruhig');
     await p2.screenshot({ path: `bau/bilder/${tag}-7-wissen.png` });
-    pruef((await tippflaechen(p2)).length === 0, 'Tippflächen ≥ 44 px (Wissen): ' + (await tippflaechen(p2)).join('; '));
+    { const tk = await tippflaechen(p2); pruef(tk.length === 0, 'Tippflächen ≥ 44 px (Wissen): ' + tk.join('; ')); }
 
     // 8 · Offline (einmal genügt)
     if (w === 428) {

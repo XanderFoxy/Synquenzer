@@ -14,5 +14,6 @@ Plan/Entscheidungen:
 - [x] Schnelltest Setup ok (bau/test-kurz.cjs, Server: python3 -m http.server 8791 im app-Ordner), keine Konsolenfehler
 - [x] einkauf.js, rechner.js geschrieben (node --check ok)
 - [x] boxen.js, signal.js, wissen.js, sw.js (am-1.0.0, bau/sw-liste.mjs), manifest, icon.svg + PNGs (bau/icons.cjs) – alles node --check ok
-Nächster Schritt: Volltest bau/test-voll.cjs (3 Viewports, Beispiel-Setup 8 Geräte, #setup-Link, Einkauf 7 ASINs, Rechner, Boxen-Filter, offline, 44 px), Prüfbilder ansehen, Fehler beheben
+- [x] Volltest bau/test-voll.cjs: ALLES OK in 428x926, 926x428, 760x1000 (Kabel, Warnungen, #setup-Link, Messung im Link, Einkauf 7/7, unbekannte ASIN, Rechner, Anker-737-Falle, Boxen-Filter, Signal, offline, 44 px, keine Konsolenfehler)
+Nächster Schritt: Prüfbilder in bau/bilder/ ansehen, Optik verbessern, dann Bericht
 Entscheidung: Amazon-Suchlinks NICHT anzeigen (Regel: nur /dp/ASIN) – stattdessen Suchbegriff zum Kopieren.

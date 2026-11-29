@@ -4,7 +4,7 @@
 'use strict';
 // >>> automatisch (bau/sw-liste.mjs)
 const V = 'am-1.0.0';
-const PRUEF = '4c70572f2bcafc23';
+const PRUEF = 'd98e23a081da4b0d';
 const KERN = ["./","index.html","app.css","app.js","logik.js","symbole.js","speicher.js","manifest.webmanifest","icon.svg","icon-180.png","daten/geraete.json","daten/produkte.json"];
 const REST = ["boxen.js","daten/boxen.json","daten/powerbanks.json","daten/wissen.json","einkauf.js","icon-192.png","icon-512.png","icon-maskable-512.png","rechner.js","signal.js","wissen.js"];
 // <<< automatisch
