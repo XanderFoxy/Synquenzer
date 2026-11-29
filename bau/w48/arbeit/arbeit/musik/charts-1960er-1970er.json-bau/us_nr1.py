@@ -4,6 +4,8 @@ A = json.load(open('art/us_nr1.json'))
 def klar(s):
     s = re.sub(r'<ref[^>]*/>', '', s); s = re.sub(r'<ref.*?</ref>', '', s, flags=re.S); s = re.sub(r'<ref.*$', '', s)
     s = re.sub(r'\{\{\s*sortname\s*\|([^|}]*)\|([^|}]*)(?:\|[^}]*)?\}\}', r'\1 \2', s, flags=re.I)
+    s = re.sub(r'\[\[(?:[^|\]]*\|)?([^\]]*)\]\]', r'\1', s)
+    s = re.sub(r'\{\{\s*sort\s*\|[^|}]*\|([^}]*)\}\}', r'\1', s, flags=re.I)
     s = re.sub(r'\{\{[^{}]*\}\}', '', s)
     s = re.sub(r'\[\[(?:[^|\]]*\|)?([^\]]*)\]\]', r'\1', s); s = re.sub(r"''+", '', s)
     return s.strip().strip('"').strip()

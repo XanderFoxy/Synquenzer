@@ -44,6 +44,8 @@
     disc: '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.5"/><path d="M16.8 7.2a6.5 6.5 0 0 1 1.6 2.6"/>',
     puzzle: '<path d="M5 8h3.2a2 2 0 1 1 3.6 0H15v3.2a2 2 0 1 1 0 3.6V18h-3.2a2 2 0 1 0-3.6 0H5v-3.2a2 2 0 1 0 0-3.6z"/>',
     x: '<path d="M6 6l12 12M18 6L6 18"/>',
+    zeitung: '<path d="M4 5h13v14H6a2 2 0 0 1-2-2z"/><path d="M17 9h3v8a2 2 0 0 1-2 2h-1"/><path d="M7 8.5h7M7 12h7M7 15.5h4"/>',
+    kalender: '<rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/><path d="M8 14h2M14 14h2M8 17h2"/>',
     warnung: '<path d="M12 3.5L2.5 20h19z"/><path d="M12 10v4.5M12 17.3v.1"/>'
   };
   if (START.symbole) Object.keys(START.symbole).forEach(function (k) { SYM[k] = START.symbole[k]; }); // eigene Symbole des Themas
@@ -732,6 +734,10 @@
     var t = e.target;
     if (t.dataset.act === 'sfilter') { sf.s = t.value; serienFiltern(false); }
     else if (t.dataset.act === 'lsuche') listeFiltern(t.closest('[data-liste]'));
+    else if (t.dataset.act === 'wunschtag') {
+      var wk2 = t.closest('[data-strip]'), wc = JSON.parse(wk2.dataset.strip), wd = new Date(t.value + 'T12:00:00');
+      if (!isNaN(wd) && t.value >= wc.start) $('[data-wunsch]', wk2).href = stripUrl(wc, wd);
+    }
     else if (t.dataset.act === 'qfilter') {
       var w = norm(t.value).split(/\s+/).filter(Boolean);
       $$('.quellen-liste li').forEach(function (li) { li.hidden = !w.every(function (x) { return li.dataset.s.indexOf(x) >= 0; }); });

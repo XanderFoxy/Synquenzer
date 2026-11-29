@@ -22,3 +22,6 @@ Bereich: je Jahr 2000–2026 Nr.-1-Singles DE + Jahres-Top-10 DE
 ## Stand 05:12 (nach Neustart geprüft)
 - de_art.json vollständig (355 Einträge), notizen hg_a..hg_d fertig (510 Zeilen = alle Lieder)
 - Nächster Schritt: langlinks/en-Artikel holen, dann resolve (Album/Single/Label aus Infoboxen), baue_json
+- 05:20 langlinks in de_art.json gesetzt (278 mit en). listen_en/en_nr1_2000..2026.txt geholt (en-Listen). titel_je_lied.py -> de_titel_je_lied.json (346), en_titel_je_lied.json (340), kand_de/kand_en (.json/.txt)
+- läuft: raw_hole.py en kand_en.txt en_art.json (Log en_art.log), raw_hole.py de kand_de.txt de_kand.json (Log de_kand.log) – bei Abbruch einfach neu starten (setzt fort)
+- danach: Treffer prüfen (Infobox-Interpret), Album-Artikel holen (alben_en), resolve.py/baue_json.py nach Muster charts-1990er.json-bau

@@ -43,3 +43,6 @@
 - Viktor_Frankl2.jpg – Prof. Dr. Franz Vesely, Foto 1965, CC BY-SA 3.0 DE
 - Hans_Magnus_Enzensberger_Tübingen_November_2013.JPG – Felix König, CC BY 3.0 / GFDL
 - ESA_astronaut_announcement_Class_of_2022_(52519935465)_(cropped).jpg (Hasinger) – Sebastiaan ter Burg, CC BY 2.0
+- 2024-05-28_Event,_Konferenz,_re-publica_STP_5440_by_Stepro.jpg (Nguyen-Kim) – Steffen Prößdorf (Stepro), CC BY-SA 4.0
+- Richard_David_Precht_2015-02-20.jpg – Amanda Berens (Quelle Verlagsgruppe Random House), CC BY-SA 3.0 DE, Persönlichkeitsrechte-Hinweis
+- Giulia Enders, Buchmesse 2025, Frankfurt (20251018-P1073383).jpg – Matti Blume, CC BY-SA 4.0 (wahlweise ältere CC BY-SA / GFDL)

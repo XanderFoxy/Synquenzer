@@ -752,6 +752,7 @@ async function seiteStueck(id) {
     Z.pause = null;
     try { sessionStorage.removeItem(PAUSE_KEY); } catch { /* egal */ }
     const k = $('#spiel'); if (k && !sp.laeuft) k.setAttribute('aria-label', 'Abspielen');
+    if (zeiger && !sp.laeuft) zeiger.setAttribute('visibility', 'hidden'); // alter Zeiger der Pause-Stelle weg
   }
   function pauseZeigen() {
     if (!Z.pause) return;

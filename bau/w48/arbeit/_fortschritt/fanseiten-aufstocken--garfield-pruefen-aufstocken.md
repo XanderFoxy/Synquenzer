@@ -10,3 +10,6 @@ Start 29.11. Arbeitsordner: scratchpad/arbeit/fanseiten (nur dort arbeiten).
 - Wikipedia-API liefert Vorschaubilder jetzt unter thumb.wikimedia.org (…?utm_source…) – unsere src nutzte upload.wikimedia.org/…/thumb/… → src künftig = API-thumburl, alt = upload-Pfad.
 - GoComics: seit 01.04.2025 Paywall (ohne Konto 14 Tage, Gratis-Konto 30 Tage, Rest Premium) – in der App ehrlich sagen.
 - Graffito-Foto Commons (Evelyn Simak, CC BY-SA 2.0): File:Sovereign House - graffiti - geograph.org.uk - 5854795.jpg
+- 29.11. kern/kern.js + kern/kern.css erweitert (Sicherung alt: recherche-garfield/pruefung-2911/vorher/): Blocktyp 'strip' (Strip von heute / Zufall / Wunschtag / erster), START.strip-Karte auf Startseite, Bild-Formen 'streifen'/'panel', 'gross'-Link, 'wort' (Zeichnung/Foto), Ersatz mit Commons-Link. node --check OK.
+- ALF geprüft: Besetzung/Lebensdaten stimmen (Schedeen † 14.06.2026, LaMotta † 29.01.2014, Dooley lebt), 97/100 Folgen ok. 80er Stichprobe ok (Ein Fall für zwei Ende 2027 belegt).
+- Nächster: adapter_garfield.py (neuer Bereich 'strips', Figuren gruppiert+Links, Spiele nach Jahrzehnt), daten/garfield.json ergänzen (Skript recherche-garfield/pruefung-2911/aufstocken.py), baue.py: START.strip durchreichen, preconnect thumb.wikimedia.org

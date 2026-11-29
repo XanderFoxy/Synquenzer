@@ -190,7 +190,8 @@ details.klapp > summary .anz { color: var(--text-3); font-weight: 400; margin-le
 .klapp-inhalt strong { color: var(--text); }
 
 /* Karte */
-.karten { display: grid; gap: 18px; }
+.karten { display: grid; grid-template-columns: minmax(0, 1fr); gap: 18px; }
+.karten > *, .plaketten > *, .kacheln > *, .karte-kopf > * { min-width: 0; }
 .karte {
   border: 1px solid var(--linie); border-radius: 18px; padding: 16px;
   background: linear-gradient(180deg, rgba(18, 32, 66, .92), rgba(9, 15, 31, .96));
