@@ -29,3 +29,6 @@ Nächster Schritt: app.js Quiz/Zeitreise/Karteikarten lesen
 - Weltküche: Kochmodus-Sperre 300 ms; pruefung_offline.js Wartezeit 260→360 ms angepasst; offline 88 ok, pruefung 114 ok. Version weltkueche-6-3939d09a.
 - Rom: gleicher Filter (Orte/Karte) zeichnet nicht neu; rom-2-db9361a4; pruefung 185 ok.
 - Nächster Schritt: READMEs ergänzen, Schlussläufe (knoepfe beide, pruefung_logik), Rückgabe.
+- READMEs ergänzt (Rom: knoepfe.js, roma-laufend, Fassung 2; Weltküche: pruefung_logik.js, knoepfe.js, Fassung 6).
+- Schlussläufe Weltküche: pruefung 114 ok, offline 88 ok, logik 21 ok, knoepfe: keine toten Knöpfe (Fußzeile „Über diese Sammlung“ = Messartefakt durch content-visibility, von Hand geprüft: öffnet), 199 Links ok.
+- Läuft: Rom knoepfe Schlusslauf (Hintergrund). Danach Rückgabe.

@@ -26,3 +26,4 @@
   Bausteine: bau-sparen-digital.json/teil1.json (d01-d10), teil2.json (d11-d19), teil3.json (d20-d29), zusammenbauen.py
 - 12. RECHERCHE FERTIG. ENDGÜLTIGE IDs (30): app_web d01 TikTok-Web(beste) d02 Abo-Browser d03 Spielwährung | kasse d04 Guthaben(beste) d05 Preiswecker d06 Preis-gefallen/Widerruf d07 Fehlkauf-digital | teilen d08 Familienabo(beste) d09 Familienfreigabe d10 Konsolen-Familie d11 Zusatzmitglied | laufzeit d12 Jahresabo(beste) d13 Hopping d14 Kündigungsbutton | gleichwertig d15 Mediatheken d16 Discounter(beste) d17 Office | bibliothek d18 Onleihe(beste) d19 filmfriend d20 Presse | ermaessigung d21 Rundfunk(beste) d22 D-Ticket d23 Sozialpass d24 Studierende | mythen d25 In-App-Preis(beste) d26 Inkognito d27 Rückbuchung | sicherheit d28 Store-Land/VPN d29 Key-Reseller d30 Generatoren
 - Nächster Schritt: teil1.json (d01–d10) schreiben
+- 13. teil1.py -> teil1.json (d01–d07) fertig. Nächster: teil2.py (d08–d17)

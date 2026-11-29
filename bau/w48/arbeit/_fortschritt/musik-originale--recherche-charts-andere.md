@@ -40,3 +40,6 @@ Bauordner: scratchpad/arbeit/musik/charts-andere-bau/
 - Runde 4 laeuft: art/en4.json + art/de4.json (4 neue US-Lieder, Ratetitel, ALLE Album-Artikel), Log art/hole4.log
 ## Nächster Schritt
 - hand.json mit Cover/Remix/Original-Faellen + baue_json.py schreiben (waehrend Runde 4 laeuft)
+- hand.py fertig: 81 Handkorrekturen je nr (Cover/Remix/Vorlage, Album, Art), alle Titel geprueft
+## Nächster Schritt
+- baue_json.py schreiben (60er/70er aus teil6070.json + 2000-2026 aus tabelle.json + texte/hg_*.txt + hand.py), nach Runde 4 laufen lassen
