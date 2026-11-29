@@ -38,3 +38,6 @@ Nächster Schritt: Kollisionen auflösen (Patch-Skript notizen/zusammen/patch_du
 - Nächster Schritt: Prüfskript (pruef.py) + Index-Bau (index_bau.py -> daten/buecher-index.json)
 - ERLEDIGT: pruef.py (notizen/zusammen/pruef.py) -> 0 Fehler (null-Preise bei Njáls saga + Mahabharata bewusst erlaubt; withouthotair nur http). zeno/soundonsound auf https (in p2).
 - Nächster: index_bau.py. start_auswahl geplant: Odyssee, Politeia, Hamlet, Don Quijote, Faust I, Darwin, 1001 Nacht, Proceß, 1984, Smith, Frankl, Kommer.
+- ERLEDIGT: index_bau.py -> daten/buecher-index.json (33 KB; 6 Bereiche, 12 start_auswahl, 45 gemeinfrei_kostenlos). pruef.py: 0 Fehler. Darwin: Carus-PDF als sicher gemeinfreier Zweitlink.
+- Reihenfolge zum Neubau: python3 notizen/zusammen/lauf.py && python3 notizen/zusammen/index_bau.py && python3 notizen/zusammen/pruef.py
+- Rest: Endkontrolle der geänderten Kategorien, Bericht.
