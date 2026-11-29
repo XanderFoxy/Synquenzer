@@ -34,3 +34,11 @@
 - NABU Stopfanleitung PDF: https://bremen2014.nabu.de/imperia/md/nabu/images/regional/bremen/projekte/stopfanleitung.pdf (wie Weben mit einem Faden)
 - Utopia Löcher stopfen: https://utopia.de/ratgeber/loecher-stopfen-eine-einfache-schritt-fuer-schritt-anleitung/ (1 cm über Rand, Stopfei optional, weiter weg vom dünnen Rand einstechen)
 - fuersie Löcher stopfen: https://www.fuersie.de/diy/loecher-stopfen-schritt-fuer-schritt-anleitung-fuer-kleidung-12576.html
+## Textilkleber / Notfall
+- heimwerker.de Textilkleber-Test: https://www.heimwerker.de/textilkleber-test/ (beschweren, farblos, dünn, Herstellerangabe)
+- hausjournal Stoff kleben: https://hausjournal.net/stoff-kleben
+- kita.de Textilkleber: https://www.kita.de/ratgeber/freizeit/diy-bastelbedarf/textil-kleber/
+- desired Nähen ohne Nähmaschine: https://www.desired.de/lifestyle/naehen-ohne-naehmaschine-7-einfache-hacks-die-du-kennen-musst--01KTC2M60VMR4EYJ6ATKM6P1VE (Textilklebeband offener Saum)
+- galaxus nasse Hosensäume: https://www.galaxus.at/de/page/nie-wieder-nasse-hosensaeume-3-einfache-tricks-die-funktionieren-41632 (Sicherheitsnadel hinten, Fashion-Tape temporär)
+- outdoor-magazin Löcher: https://www.outdoor-magazin.com/wandertipps/so-reparieren-sie-reissverschluesse-und-loecher/
+- Utopia Gummizug: https://utopia.de/ratgeber/gummizug-kaputt-so-reparierst-du-ihn-im-handumdrehen_875668/

@@ -866,10 +866,16 @@ export function motivKarte(bild, opts = {}) {
     d[i * 4] = Math.round(m * 255); d[i * 4 + 1] = Math.round(klemme(akW[i]) * 255); d[i * 4 + 2] = Math.round(klemme(hs) * 255); d[i * 4 + 3] = Math.round(klemme(Lb[i] / lbMax) * 255);
     // Anker: mit Gesicht die Gesichtstöne (sonst zieht Kleidung den Mittelwert), sonst das Motiv
     const wa = gs.length ? (FG[i] > 0.6 ? 1 : 0) : m; sM += wa; sU += 1 - m; sEU += (1 - m) * E[i];
-    if (!gs.length) { sEM += wa * E[i]; sWA += wa; if (wa > 0.5) hell.push(E[i]); } else if (FK[i]) { sEM += E[i]; sWA += 1; hell.push(E[i]); }
+    if (!gs.length) { sEM += wa * E[i]; sWA += wa; if (wa > 0.5) hell.push(E[i]); } else if (FK[i]) hell.push(E[i]);
   }
-  // Gesicht zu klein für den Kern (< 12 Pixel der Karte): wie bisher die ganze Gesichts-Ellipse
-  if (gs.length && hell.length < 12) { hell.length = 0; sEM = 0; sWA = 0; for (let i = 0; i < n; i++) if (FG[i] > 0.6) { sEM += E[i]; sWA += 1; hell.push(E[i]); } }
+  if (gs.length) {
+    // 0.9.1: helle Töne aus dem Gesichts-Kern (bei kleinem Gesicht im Gegenlicht lag sonst der Himmel darin); die Motiv-Mitte (eMo,
+    // Drehpunkt für „Volumen“) bleibt das Mittel der Gesichts-Ellipse, aber Töne heller als jede Gesichtsfarbe (Himmel, Wand) zählen
+    // nur bis knapp über den hellsten Gesichtston.
+    if (hell.length < 12) { hell.length = 0; for (let i = 0; i < n; i++) if (FG[i] > 0.6) hell.push(E[i]); }
+    const hs = Float32Array.from(hell).sort(), o = hs.length ? hs[Math.floor(hs.length * 0.95)] + 0.05 : 1;
+    for (let i = 0; i < n; i++) if (FG[i] > 0.6) { sEM += Math.min(E[i], o); sWA += 1; }
+  }
   if (hell.length < 12) { hell.length = 0; for (let i = 0; i < n; i++) hell.push(E[i]); }
   hell.sort((a, c) => a - c);
   const mess = { eMo: +(sEM / Math.max(sWA, 1e-6)).toFixed(4), eBg: +(sEU / Math.max(sU, 1e-6)).toFixed(4), eHell: +hell[Math.floor(hell.length * 0.8)].toFixed(4), anteil: +(sM / n).toFixed(3), person: !!P, gesichter: gs.length };

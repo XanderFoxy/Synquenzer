@@ -49,3 +49,5 @@ Bauordner: scratchpad/arbeit/musik/charts-andere-bau/
 - en4 fertig; tabelle.py mit besserem US-Hoechstplatz-Parser; baue_json: Album-vor-Single-Erkennung (Datum Album < Single -> Erstveroeffentlichung Album), hand.py 96 Eintraege (u. a. Neuauflagen Hips Don't Lie, Beautiful Liar, Remixe Save Your Tears, Calm Down, I'm Real)
 ## Nächster Schritt
 - de4 (de-Alben) abwarten -> tabelle.py + baue_json.py -> python3-Pruefung -> Bericht
+- ERGEBNIS: arbeit/musik/daten/charts-andere.json (679 Lieder, 572 geprueft = 84.2 %, 107 aus_wissen; 1.6 MB), gebaut mit charts-andere-bau/baue_json.py, geprueft mit pruefe.py (0 Fehler: Felder, Enums, Links, je Jahr DE<=10 und genau 5 International)
+- Nur noch: Abschlussbericht
