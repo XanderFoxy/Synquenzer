@@ -47,8 +47,12 @@ def pseudonyme(zeilen_datei, liste_raw=''):
                 if teil.startswith(name):
                     m = re.search(r'\((Autor|Produzent)\)', teil)
                     rollen_im_credit[m.group(1) if m else 'Autor/Produzent'] += 1
-        beispiele = []
-        for r in sorted(treffer, key=lambda r: r[0]):
+        beispiele = []; gesehen = set()
+        sortiert = sorted(treffer, key=lambda r: r[0])
+        for r in sortiert:  # zuerst je Interpret ein Beispiel, damit die Bandbreite sichtbar wird
+            if r[2] in gesehen: continue
+            gesehen.add(r[2]); beispiele.append(f"{r[0]}: „{r[1]}“ – {r[2]}")
+        for r in sortiert:
             eintrag = f"{r[0]}: „{r[1]}“ – {r[2]}"
             if eintrag not in beispiele: beispiele.append(eintrag)
         e = {

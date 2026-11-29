@@ -153,7 +153,7 @@ def single(e, kuenstler, art, en_map, bs=False):
     titel = e['titel']
     rec = {'titel': titel, 'art': art, 'jahr': int(e['jahr']) if e.get('jahr') else None, 'datum': datum_de(e.get('anm')),
            'album': e.get('album'), 'label': None, 'katalognummer': None, 'chart_de': pos(e.get('pos_de')),
-           'chart_de_wochen': pos(e.get('wo_de')), 'verkaeufe_laut_wikipedia': verkauf(e.get('anm')), 'mitwirkende': feat(e.get('anm')),
+           'chart_de_wochen': pos(e.get('wo_de')), 'chart_de_jahr': pos(e.get('jahr_de')), 'verkaeufe_laut_wikipedia': verkauf(e.get('anm')), 'mitwirkende': feat(e.get('anm')),
            'autoren': None, 'produzenten': None, 'b_seite': None, 'formate_und_versionen': [],
            'apple_music_suchlink': am(kuenstler, titel.split(' / ')[0]), 'youtube': None, 'songtext_link': None, 'quelle': [W_MT_DISKO if not bs else W_BS_DISKO]}
     m = en_map.get(titel)
@@ -433,5 +433,8 @@ z['album_titel_gesamt'] = sum(len(a['titelliste']) for a in mt_alben + bs_alben)
 z['singles_mit_offiziellem_video_beleg'] = sum(1 for r in mt_singles + mt_promo + bs_singles if r['youtube'] and r['youtube'].get('offiziell_url'))
 z['singles_mit_katalognummer'] = sum(1 for r in mt_singles + mt_promo + bs_singles if r['katalognummer'])
 z['pseudonyme'] = len(pseud)
+z['maxi_und_andere_formate'] = sum(len(r['formate_und_versionen']) for r in mt_singles + mt_promo + bs_singles)
+for r in mt_singles + mt_promo + bs_singles:
+    if r.get('chart_de_jahr') is None: r.pop('chart_de_jahr', None)
 json.dump(DATA, open('bohlen-leben-diskografie.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print(json.dumps(z, ensure_ascii=False))

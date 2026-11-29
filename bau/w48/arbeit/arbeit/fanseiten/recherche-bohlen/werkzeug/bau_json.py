@@ -45,9 +45,9 @@ doc = {
    {'titel': 'Einzelne Lied-, Album- und Interpretenartikel', 'url': 'siehe Feld quelle je Eintrag'}
   ],
   'grenzen': [
-   'Discogs und MusicBrainz waren aus dieser Umgebung nicht erreichbar (Netzwerksperre); ein Abgleich mit Discogs-Credits steht noch aus. Für den Abgleich: https://www.discogs.com/artist/181523-Dieter-Bohlen',
+   'Discogs und MusicBrainz waren aus dieser Umgebung nicht erreichbar (Netzwerksperre); ein Abgleich mit Discogs-Credits steht noch aus. Für den Abgleich: https://www.discogs.com/artist/181523',
    'Die Wikipedia-Liste führt laut eigener Angabe keine Hitmedleys, Remixe, Liveaufnahmen und nur nennenswerte Coverversionen.',
-   'Mitautoren sind nur für Titel mit eigenem Lied- oder Albumartikel erfasst; für die übrigen bitte GEMA-Repertoiresuche nutzen: https://online.gema.de/werke/search.faces',
+   'Mitautoren sind nur für Titel mit eigenem Lied- oder Albumartikel erfasst; für die übrigen bitte GEMA-Repertoiresuche nutzen: https://portal.gema.de/app/repertoiresuche/werksuche',
    'Albumliste ist handverlesen (mit Beleg) und nicht vollständig: Liedgruppen in der Liste deuten auf weitere komplette Bohlen-Alben hin (z. B. Peter Alexander 1991, Errol Brown 1992, Severino 2015, Dúlamán 2017, Tommy Gold 1988, Daniel Küblböck 2003); deren Albumtitel sind hier nicht geprüft.'
   ],
   'ausgeschlossen_eigene_acts': {'erklaerung': 'Bohlens eigene Gruppen/Pseudonym-Acts gehören in die Bohlen-Diskografie (eigene Datei) und sind hier nicht enthalten.', 'anzahl_titel': L['ausgeschlossen']},
@@ -63,7 +63,7 @@ doc = {
   'ergebnis': 'nicht belegt',
   'aussage': 'Es wurde keine Zusammenarbeit zwischen Dieter Bohlen und Alphaville oder Marian Gold gefunden – weder als Komponist, Texter noch als Produzent, auch keine Bohlen-Produktion eines Alphaville-Liedes.',
   'geprueft': [
-   {'quelle': 'Wikipedia-Liste der Bohlen-Autorenbeteiligungen/Produktionen (1313 Zeilen)', 'url': WP + 'Liste_der_Autorenbeteiligungen_und_Produktionen_von_Dieter_Bohlen', 'treffer': 0, 'auch_alphaville_titel_gesucht': 'Forever Young, Big in Japan, Sounds Like a Melody, Dance with Me, Jet Set, Romeos u. a. – keine Treffer'},
+   {'quelle': 'Wikipedia-Liste der Bohlen-Autorenbeteiligungen/Produktionen (1313 Zeilen)', 'url': WP + 'Liste_der_Autorenbeteiligungen_und_Produktionen_von_Dieter_Bohlen', 'treffer': 0, 'auch_alphaville_titel_gesucht': 'Forever Young, Big in Japan, Sounds Like a Melody, Dance with Me, Jet Set, Romeos u. a. – keine Treffer (nur namensähnlich: „Come on Dance with Me“ von Love Collection, 1979 – kein Alphaville-Lied)'},
    {'quelle': 'Wikipedia: Alphaville (Band)', 'url': WP + 'Alphaville_(Band)', 'treffer_bohlen': 0},
    {'quelle': 'Wikipedia: Alphaville (Band)/Diskografie', 'url': WP + 'Alphaville_(Band)/Diskografie', 'treffer_bohlen': 0},
    {'quelle': 'Wikipedia: Marian Gold', 'url': WP + 'Marian_Gold', 'treffer_bohlen': 0},

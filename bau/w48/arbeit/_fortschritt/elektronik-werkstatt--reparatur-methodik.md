@@ -9,9 +9,9 @@ Teile: (1) Entscheidungsbäume (2) Typische Fehler 80er/90er (3) Ersatzteile/Nac
 - [x] Teil 1: daten/_bau/b1_baeume.py -> daten/_teil1_baeume.json (7 Bäume)
 - [x] Teil 2: daten/_bau/b2_fehler.py -> daten/_teil2_fehler.json (11 Fehlerbilder)
 - [x] Teil 3: daten/_bau/b3_ersatz.py -> daten/_teil3_ersatz.json
-- [ ] Teil 4+5 -> daten/_teil45.json
+- [x] Teil 4+5 + Sicherheit: daten/_bau/b4_werkzeug_recht.py -> daten/_teil45.json
 - [ ] Zusammenführen + python3-Prüfung -> reparatur.json
 
 ## Nächster Schritt
-Teil 4+5: daten/_bau/b4_werkzeug_recht.py (Preise als Schaetzung markieren), dann b9_zusammen.py.
+Zusammenfuehren: daten/_bau/b9_zusammen.py -> reparatur.json + Pruefung.
 Danach b3_ersatz.py, b4_werkzeug_recht.py, b9_zusammen.py (Pruefung Verweise+Quellen-ids).

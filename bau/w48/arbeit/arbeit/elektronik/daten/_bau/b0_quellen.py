@@ -76,6 +76,7 @@ Q = {
  "eu-r2r": ("EU-Kommission: Richtlinie (EU) 2024/1799 über die Reparatur von Waren", "https://commission.europa.eu/law/law-topic/consumer-protection-law/directive-repair-goods_en", "Recht", "en"),
  "ihk-r2r": ("IHK Frankfurt: Recht auf Reparatur – neue Pflichten", "https://www.frankfurt-main.ihk.de/recht/uebersicht-alle-rechtsthemen/vertragsrecht-und-e-commerce-recht/uebersicht/recht-auf-reparatur-7110642", "Recht", "de"),
  "urhg-53": ("§ 53 UrhG: Vervielfältigungen zum privaten und sonstigen eigenen Gebrauch", "https://www.gesetze-im-internet.de/urhg/__53.html", "Gesetz", "de"),
+ "urhg-17": ("§ 17 UrhG: Verbreitungsrecht (Abs. 2: Weiterverkauf rechtmäßig verkaufter Originale)", "https://www.gesetze-im-internet.de/urhg/__17.html", "Gesetz", "de"),
  "urhg-69d": ("§ 69d UrhG: Ausnahmen von zustimmungsbedürftigen Handlungen (Sicherungskopie)", "https://www.gesetze-im-internet.de/urhg/__69d.html", "Gesetz", "de"),
  "rtc-manual": ("Retro Tech Collection Wiki: Umgang mit Handbüchern und Urheberrecht", "https://wiki.retrotechcollection.com/RTC:MANUAL", "Nachschlagewerk", "en"),
  "ym-manuals": ("Beispiel für eine Hersteller-Handbuchbibliothek (Bedienungsanleitungen zum Herunterladen)", "https://usa.yamaha.com/support/manuals/index.html", "Hersteller", "en"),
