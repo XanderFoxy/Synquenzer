@@ -20,3 +20,4 @@ Vorhanden (wiederverwendbar): ../charts-1960er-1970er.json-bau/listen/de_listen.
 - wikitab.py (rowspan-Parser) + parse_us.py -> us_roh.json: 522 Ausgaben 1950-01-07..1959-12-28 (alle Billboard-Spalten roh), einziger Abstand 1957-04-27 -> 04-29 (Billboard stellte Ausgabetag Sa -> Mo um, keine Lücke)
 - läuft: roh/de.json + Deutsche Singlecharts, Automatenmarkt-/Musikmarkt-Chartsongs-Listen (Listengröße); roh/en_de.json = en-Wiki "List of number-one hits of YYYY (Germany)" 1954–1979 zum Gegenprüfen
 - Nächster Schritt: baue_json.py (DE Ausgaben aus Läufen, US Hauptliste + weitere Listen, UK)
+- geschichte.json geschrieben (16 belegte Sätze; Listengröße: Automatenmarkt ~30, 1959 20–70, 1960 ~50, 1965 40, 1971 50, 1977 MC Top 50, 1980 Top 75, Aug. 1989 Top 100; Quelle u. a. de-Wiki Deutsche Singlecharts)

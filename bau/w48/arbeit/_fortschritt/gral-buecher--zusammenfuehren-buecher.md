@@ -36,3 +36,5 @@ Nächster Schritt: Kollisionen auflösen (Patch-Skript notizen/zusammen/patch_du
 - ERLEDIGT: p1_dubletten.py (5 Kollisionen), p2_korrekturen.py (Anna K., Roter Kammer, Carson, Levi, GTD, Erdsee) geschrieben. Nächster: p3_streitpunkte.py, p4_verweise.py, lauf.py, dann index.
 - ERLEDIGT (Lauf ok): python3 notizen/zusammen/lauf.py -> daten/buecher-*.json neu geschrieben. Log: notizen/zusammen/lauf-log.txt. 52 streitpunkte (8x belegt->teilweise), 49 siehe-Verweise, 0 Hauptplatz-Doppelungen.
 - Nächster Schritt: Prüfskript (pruef.py) + Index-Bau (index_bau.py -> daten/buecher-index.json)
+- ERLEDIGT: pruef.py (notizen/zusammen/pruef.py) -> 0 Fehler (null-Preise bei Njáls saga + Mahabharata bewusst erlaubt; withouthotair nur http). zeno/soundonsound auf https (in p2).
+- Nächster: index_bau.py. start_auswahl geplant: Odyssee, Politeia, Hamlet, Don Quijote, Faust I, Darwin, 1001 Nacht, Proceß, 1984, Smith, Frankl, Kommer.

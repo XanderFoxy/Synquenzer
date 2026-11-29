@@ -31,21 +31,22 @@ def stimmen_aus(datei, namen, sprache='nederlands', anhang=None):
 # ───────────────────────── Joy to the World – Original (Mason 1839) ─────────────────────────
 SATB.append(dict(
     id='joy-to-the-world-original',
-    titel='Joy to the World – Originalsatz von Lowell Mason (1839)',
+    titel='Joy to the World – Lowell Masons Satz von 1839',
     untertitel='Melodie „Antioch“, vierstimmig wie in „The Modern Psalmist“, Nr. 144',
     komponist='Lowell Mason (1792–1872)',
     textdichter='Isaac Watts (1719)',
     jahr='1839',
-    fassung='Originalfassung: Lowell Masons eigener vierstimmiger Satz (Sopran, Alt, Tenor, Bass), D-Dur, 2/4',
+    fassung='Älteste hier zugängliche Fassung: Lowell Masons vierstimmiger Satz aus „The Modern Psalmist“ (1839), D-Dur, 2/4 – laut Wikipedia schon sehr nah an der heutigen Form (heute meist nach Masons Ausgabe von 1848)',
     quelle='Lowell Mason, „The Modern Psalmist“ (Boston 1839), Nr. 144 – Notensatz in Wikipedia (en) „Joy to the World“ '
            '(LilyPond, Quelle dort: archive.org/details/modernpsalmistco00maso/page/143); Wikipedia-Notensatz CC BY-SA 4.0',
     bearbeitung=BEARB_SATB,
     lizenz='Komposition gemeinfrei (Mason † 1872); Notensatz nach Wikipedia-Vorlage (CC BY-SA 4.0, Autoren: Wikipedia-Bearbeiter) – Weitergabe mit Namensnennung und unter gleicher Lizenz',
-    unsicher='Liedtext bewusst nicht unterlegt: die Silbenverteilung im Schlussteil ist in der Vorlage nicht eindeutig. '
+    unsicher='Masons allererste Veröffentlichung (1836, „Occasional Psalm and Hymn Tunes“, andere Harmonisierung) war hier nicht zugänglich. '
+             'Liedtext bewusst nicht unterlegt: die Silbenverteilung im Schlussteil ist in der Vorlage nicht eindeutig. '
              'Nicht am Faksimile von 1839 nachgeprüft (archive.org hier nicht erreichbar).',
     quinten=2, takt=(2, 4), auftakt=0, tempo=100, metronom=('quarter', False, 100),
     stimmen=stimmen_aus('en__Joy_to_the_World.wiki', [('S', 'soprano', 1, 1), ('A', 'alto', 1, 2), ('T', 'tenor', 2, 5), ('B', 'bass', 2, 6)]),
-    hinweise=[(9, 'Bass: Orgelpunkt D (Original)'), (13, 'Tenor/Bass setzen ein (Original)')],
+    hinweise=[(9, 'Bass: Orgelpunkt D'), (13, 'Tenor und Bass setzen ein')],
 ))
 
 
@@ -155,7 +156,7 @@ M(id='joy-to-the-world-standard', titel='Joy to the World – heute übliche Fas
   komponist='Lowell Mason (1839)', jahr='1839 (heutige Form)',
   fassung='Heute übliche Melodie, D-Dur, 2/4, 19 Takte (das „King“ wird kürzer gehalten als bei Mason 1839)',
   rechte='gemeinfrei (Mason † 1872, Watts † 1748) – eigener Satz, frei verwendbar',
-  quelle='Melodie: Masons Sopran (Wikipedia en „Joy to the World“, nach The Modern Psalmist 1839) in der heute gesungenen Form; '
+  quelle='Melodie: Masons Sopran (Wikipedia en „Joy to the World“, nach The Modern Psalmist 1839) in der heute gesungenen Form (heute meist nach Masons Ausgabe 1848, „The National Psalmist“); '
          'die kürzere Note auf „King“ wie in der Mutopia-Abschrift „Antioch (hymntune)“ (nach cyberhymnal.org).',
   unsicher='Begleitung ist ein eigener leichter Satz, nicht aus einem Gesangbuch. Liedtext nicht unterlegt (Silbenverteilung im Schluss uneinheitlich überliefert).',
   quinten=2, takt=(2, 4), metronom=('quarter', False, 100), tempo_viertel=100, schwierigkeit='mittel',

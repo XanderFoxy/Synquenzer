@@ -1,0 +1,86 @@
+{
+"land": "Bangladesch", "iso2": "BD",
+"referenz": {
+ "name_des_gerichts": "Shorshe Ilish (Hilsa in Senfsauce)",
+ "schon_vorhanden": true,
+ "warum": "Als Nationalgericht Bangladeschs wird in den gängigen Übersichten „Reis und Fisch, besonders Ilish“ genannt; der Ilish (Hilsa) ist Nationalfisch und seit 2017 geschützte Herkunftsangabe. Shorshe Ilish ist die bekannteste Zubereitung. Ehrlich zum Streit: Westbengalen in Indien beansprucht dasselbe Gericht, und im Alltag ist schlichter Reis mit Fischcurry oder Bhorta häufiger als der teure Ilish.",
+ "quelle": ["National dish – Wikipedia (englisch), Eintrag Bangladesh|https://en.wikipedia.org/wiki/National_dish", "Ilish – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Ilish"]
+},
+"korrekturen": [
+ {"gericht": "Shorshe Ilish (Hilsa in Senfsauce)", "feld": "kurz", "alt": "(kein Hinweis auf den internationalen Namen)", "neu": "Satz ergänzen: „Der Fisch heißt international meist „Hilsa“.“", "grund": "Namens-Beinote: Ilish wird auf Englisch und in Fischläden außerhalb Bengalens fast immer Hilsa genannt.", "quelle": "https://en.wikipedia.org/wiki/Ilish"}
+],
+"neue_gerichte": [
+ {
+  "name": "Kacchi-Biryani aus Alt-Dhaka (Hammel und Reis roh geschichtet)",
+  "original": "Kacchi biriyani (কাচ্চি বিরিয়ানি)",
+  "kurz": "Roh marinierter Hammel oder Ziege, mit halb gegartem Duftreis und Kartoffeln geschichtet und im verschlossenen Topf gegart – das Hochzeitsessen Dhakas.",
+  "herkunft": "„Kacchi“ bedeutet roh: Anders als bei vielen Biryanis kommt das Fleisch ungekocht, nur in Joghurt und Gewürzen mariniert, in den Topf und gart zusammen mit dem Reis. Die Kunst kam mit der Hofküche der Moguln nach Bengalen, und Dhaka war im 17. Jahrhundert Sitz der Mogul-Statthalter. Heute gilt Kacchi in Bangladesch als das Festessen für Hochzeiten und Feiertage; in Alt-Dhaka gibt es Lokale, die seit Generationen nur Biryani kochen. Die gleiche Technik kennt man auch in Hyderabad in Indien.",
+  "urrezept": "Hammel- oder Ziegenfleisch wird über Stunden in Joghurt, Röstzwiebeln, Ingwer, Knoblauch und warmen Gewürzen mariniert, unten in einen schweren Topf gelegt, mit Kartoffeln und halb gegartem Reis bedeckt, mit Ghee, Milch, Safran oder Kewra-Wasser beträufelt und mit Teig luftdicht verschlossen auf kleiner Glut gegart.",
+  "heute": "Viele Haushalte nehmen Rind oder Hähnchen und Basmati; Festküchen kochen in großen Kupfertöpfen für Hunderte Gäste.",
+  "echt_tipps": ["Das Fleisch mindestens 4 Stunden, besser über Nacht marinieren", "Den Reis nur zu etwa 70 Prozent vorgaren, er gart im Dampf fertig", "Den Deckel mit Teig oder Alufolie absolut dicht verschließen", "Kartoffeln vorher in Ghee anbraten, damit sie Farbe bekommen und weich werden"],
+  "beruehmte_versionen": [],
+  "zutaten": ["1|kg|Hammel- oder Ziegenfleisch mit Knochen, in großen Stücken", "250|g|Joghurt", "3|Stück|Zwiebeln, in Ringe geschnitten und tiefbraun frittiert", "2|EL|Ingwerpaste", "1|EL|Knoblauchpaste", "2|TL|Garam Masala", "1|TL|Chilipulver", "6|Stück|Kardamomkapseln", "1|Stück|Zimtstange", "500|g|Basmatireis", "4|Stück|mittelgroße Kartoffeln, halbiert", "100|g|Ghee", "100|ml|warme Milch mit 1 Prise Safran", "1|TL|Kewra- oder Rosenwasser", "2|TL|Salz (plus Salz fürs Reiswasser)"],
+  "portionen": 6,
+  "schritte": [
+   "Fleisch mit Joghurt, der Hälfte der Röstzwiebeln, Ingwer, Knoblauch, Garam Masala, Chili und Salz mischen und mindestens 4 Stunden kühl marinieren.",
+   "Kartoffeln salzen und in 2 EL Ghee rundum goldbraun anbraten.",
+   "Reis waschen, 30 Minuten einweichen und mit Kardamom und Zimt in reichlich Salzwasser 5–6 Minuten vorkochen, dann abgießen.",
+   "Fleisch samt Marinade in einen schweren Topf geben, Kartoffeln darauflegen und den Reis locker darüber schichten.",
+   "Safranmilch, Kewra-Wasser, restliches Ghee und restliche Röstzwiebeln darüber verteilen. Topf mit Alufolie und Deckel dicht verschließen.",
+   "10 Minuten bei mittlerer Hitze, dann 70 Minuten bei kleinster Hitze garen; am besten den Topf auf eine Eisenplatte oder Pfanne stellen.",
+   "10 Minuten geschlossen ruhen lassen und von der Seite her mit einer großen Kelle bis zum Boden ausheben, damit jede Portion Fleisch, Kartoffel und Reis enthält."
+  ],
+  "zeit_min": 150, "schwierigkeit": "schwer",
+  "quellen": ["Bangladeshi cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Bangladeshi_cuisine", "Biryani – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Biryani"],
+  "weltberuehmt": false,
+  "weltberuehmt_grund": "Biryani als Ganzes ist weltberühmt (bei Indien eingetragen), die Kacchi-Art aus Dhaka kennt man aber vor allem in Bangladesch und seiner Diaspora."
+ },
+ {
+  "name": "Kala Bhuna (tiefdunkel geschmortes Rindfleisch aus Chittagong)",
+  "original": "Kala bhuna (কালা ভুনা)",
+  "kurz": "Rindfleisch, so lange mit Gewürzen in Senföl gebraten und geschmort, bis es fast schwarz glänzt – das Festessen aus Chittagong.",
+  "herkunft": "Kala Bhuna stammt aus Chittagong (Chattogram) im Südosten Bangladeschs. „Kala“ heißt schwarz, „Bhuna“ das langsame Braten von Fleisch und Gewürzen, bis die Soße fast verschwindet. Bekannt wurde das Gericht durch die Mezban-Feste der Region, große Gastmähler für Nachbarn und Gäste. Heute ist es in ganz Bangladesch beliebt, zu Eid, Hochzeiten und im Ramadan.",
+  "urrezept": "Rind- oder Hammelfleisch wird mit Zwiebeln, Ingwer, Knoblauch, Chili, Kurkuma, Kreuzkümmel, Koriander und ganzen Gewürzen in Senföl erst weich geschmort und dann so lange unter Rühren gebraten, bis das Fleisch dunkel wird und die Gewürze daran haften.",
+  "heute": "Viele kochen das Fleisch zuerst im Schnellkochtopf vor und braten es dann in der Pfanne dunkel. Dazu gibt es Reis, Pilaw oder Paratha.",
+  "echt_tipps": ["Senföl erst rauchend heiß werden lassen und kurz abkühlen, dann verliert es die Schärfe", "Geduld beim Braten am Schluss: 20–30 Minuten rühren, bis das Fleisch dunkelbraun glänzt", "Zum Schluss geröstet gemahlenen Kreuzkümmel und Garam Masala darüberstreuen", "Mit fettreichem Fleisch (Brust oder Schulter) wird es saftiger"],
+  "beruehmte_versionen": [],
+  "zutaten": ["1|kg|Rindfleisch (Schulter oder Brust), in 3-cm-Würfeln", "120|ml|Senföl", "3|Stück|Zwiebeln, fein geschnitten", "2|EL|Ingwerpaste", "1|EL|Knoblauchpaste", "1|TL|Kurkuma", "2|TL|Chilipulver", "2|TL|Koriander, gemahlen", "1|TL|Kreuzkümmel, gemahlen", "4|Stück|Kardamomkapseln", "1|Stück|Zimtstange", "4|Stück|Nelken", "2|Stück|Lorbeerblätter", "1|TL|Garam Masala", "1|TL|Kreuzkümmel, trocken geröstet und gemahlen", "2|TL|Salz"],
+  "portionen": 6,
+  "schritte": [
+   "Fleisch mit Ingwer, Knoblauch, Kurkuma, Chili, Koriander, Kreuzkümmel, Salz und 2 EL Senföl mischen und 1 Stunde ziehen lassen.",
+   "Restliches Senföl in einem schweren Topf stark erhitzen, kurz abkühlen lassen. Kardamom, Zimt, Nelken und Lorbeer darin 30 Sekunden braten, dann die Zwiebeln goldbraun braten.",
+   "Fleisch zugeben und 10 Minuten anbraten. Mit 300 ml Wasser ablöschen und zugedeckt bei kleiner Hitze etwa 90 Minuten schmoren, bis es weich ist; bei Bedarf Wasser nachgießen.",
+   "Deckel abnehmen und bei mittlerer Hitze 20–30 Minuten unter häufigem Rühren braten, bis die Flüssigkeit verdampft ist und das Fleisch tiefdunkel glänzt.",
+   "Mit Garam Masala und dem gerösteten Kreuzkümmel bestreuen und mit Reis oder Paratha servieren."
+  ],
+  "zeit_min": 160, "schwierigkeit": "mittel",
+  "quellen": ["Kala Bhuna – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Kala_Bhuna", "Bangladeshi cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Bangladeshi_cuisine"],
+  "weltberuehmt": false,
+  "weltberuehmt_grund": "Außerhalb Bangladeschs kaum bekannt."
+ },
+ {
+  "name": "Aloo Bhorta (Kartoffelstampf mit Senföl und Chili)",
+  "original": "Alu bhôrta (আলু ভর্তা)",
+  "kurz": "Kartoffeln, mit rohen Zwiebeln, gerösteter Chili, Koriander und einem Schuss Senföl von Hand zerdrückt – die einfachste und beliebteste Beilage zu Reis in Bangladesch.",
+  "herkunft": "Bhorta heißt „Zerdrücktes“: Gekochte, gegrillte oder gebratene Zutaten werden mit Senföl, Zwiebeln, Chili und Salz von Hand zerdrückt. In Bangladesch gibt es Dutzende Sorten, etwa aus Aubergine, Linsen, Trockenfisch, Tomate oder Kürbis; zu einem Alltagsessen mit Reis und Dal gehört oft mindestens ein Bhorta. Zum bengalischen Neujahr Pohela Boishakh essen viele Panta Bhat, eingeweichten Reis, mit gebratenem Ilish und mehreren Bhortas.",
+  "urrezept": "Gekochte Kartoffeln werden noch warm von Hand mit fein gehackten rohen Zwiebeln, in Öl gerösteten getrockneten Chilis, Koriandergrün, Salz und rohem Senföl verknetet und zu Bällchen geformt.",
+  "heute": "Bhorta ist Hausmannskost geblieben; in Dhaka gibt es inzwischen Lokale, die ein ganzes Dutzend Sorten auf einmal servieren.",
+  "echt_tipps": ["Rohes Senföl ist unverzichtbar – es gibt die typische Schärfe in der Nase", "Die getrockneten Chilis in wenig Öl rösten und mit den Fingern zerkrümeln", "Mit der Hand kneten, nicht pürieren; ein paar Stücke dürfen bleiben", "Als Bällchen zu Reis und Dal servieren"],
+  "beruehmte_versionen": [],
+  "zutaten": ["500|g|mehligkochende Kartoffeln", "1|Stück|kleine rote Zwiebel, sehr fein gehackt", "3|Stück|getrocknete rote Chilis", "1|Stück|frische grüne Chili, fein gehackt", "2|EL|Koriandergrün, gehackt", "2|EL|Senföl", "1|TL|Salz"],
+  "portionen": 4,
+  "schritte": [
+   "Kartoffeln in der Schale weich kochen, pellen und noch warm in eine Schüssel geben.",
+   "Getrocknete Chilis in einer kleinen Pfanne mit einem Tropfen Öl 1 Minute rösten, bis sie dunkler werden und duften.",
+   "Chilis über den Kartoffeln zerkrümeln, Zwiebel, grüne Chili, Koriander, Salz und Senföl zugeben.",
+   "Alles mit der Hand gründlich zerdrücken und verkneten, abschmecken.",
+   "Zu kleinen Bällchen formen und mit Reis und Dal servieren."
+  ],
+  "zeit_min": 30, "schwierigkeit": "leicht",
+  "quellen": ["Bangladeshi cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Bangladeshi_cuisine", "Bengali cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Bengali_cuisine"],
+  "weltberuehmt": false,
+  "weltberuehmt_grund": "Typische Hausmannskost Bengalens, außerhalb kaum bekannt."
+ }
+],
+"weltberuehmt_vorhandene": []
+}
