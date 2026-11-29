@@ -9,3 +9,5 @@
 - Naechster: Ankowitsch, Unipart, Wie-geht-das/Was-ist-das Titel, Dangerous Book for Boys dt., Pixi-Wissen, dann JSON bauen.
 - Recherche weitgehend fertig (19 Rohfunde in funde.md). Geplante Top 3: MM-Sammelreihe Schlaues Buch (72), TTT Schlaue Tips&Tricks Schneider (70), Worst-Case Ullstein 2000 (60); Unipart 58.
 - Naechster Schritt: JSON bauen mit python3 (Skript arbeit/buecher-notizen/bau_json.py), pruefen.
+- ERLEDIGT: buecher-kiosk.json geschrieben (11 Kandidaten), mit python3 geprueft (json.tool ok, ISBN-Pruefziffern ok). Bauskript: arbeit/buecher-notizen/bau_json.py
+- Naechster Schritt: nur noch Antwort (Top 3) an Hauptsitzung.
