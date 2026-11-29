@@ -29,3 +29,8 @@ Ziel: arbeit/gral/daten/musik-software.json (>=8 Kategorien)
 - Melodyne 5 assistant 249 $ (UVP 299), ~241 EUR Händler
 - iOS: Minimoog Model D ~14,99 $ (AUv3), Animoog Z gratis + Freischaltung (~9,99-19,99 $), Drambo 24,99 $ (Octatrack-artig, Wavetable-IAP), Synth One + Synth One J6 gratis (AudioKit), Battalion iOS Juni 2025, Nave 19,99 $
 - Cubasis 3: ~49,99 $ (oft 50% Rabatt), unbegrenzte Spuren, LE gratis; iPhone+iPad
+- Fortsetzung 2 (29.11.): Pro-Q 4 (Dez 2024) 169 EUR, 24 Baender, jedes Band dynamisch, Spectral Dynamics, EQ Sketch, Instance List (alle Instanzen in einem Fenster), Atmos 9.1.6; SoS/TapeOp-Test; Thomann 4,9/5
+- Dorico 6 (2025): Pro 579 EUR, Elements 99, SE gratis (8 Spieler); SoS Aug 2025, Scoring Notes; Proofreading-Panel, Cutaway Scores
+- Stems: MusicRadar-Test 11 Tools (Jan 2026): Logic Stem Splitter Sieger (sekundaer belegt), SpectraLayers Pro 2. (15/20), LALAL.AI 3.; Gearspace: UVR+Roformer "GOAT"; RipX Noten-Edit
+- Klavier-Apps: trusted.de: Yousician 1,3, Simply Piano 1,5, Flowkey 1,5, Skoove 1,6; Skoove ~29,99$/Monat
+- Gehoer: EarMaster am haeufigsten empfohlen; Functional Ear Trainer gratis; Tenuto (musictheory.net) ~3,99 $
