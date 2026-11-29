@@ -19,3 +19,14 @@ Nächster Schritt: Kollisionen auflösen (Patch-Skript notizen/zusammen/patch_du
 - WebSearch-Budget ist AUFGEBRAUCHT (Test 1. Aufruf). Nur direkte Abrufe (Wikipedia-Artikel per curl/WebFetch) möglich.
 ## Schritt 3 (laufend): Stichproben per Wikipedia-API (Skript notizen/zusammen/wikiholen.py, Rohtexte in notizen/zusammen/wiki/)
 - gemeinfrei-Liste: notizen/zusammen/gemeinfrei.txt
+### Stichproben-Befunde (Wikipedia-Rohtexte)
+- KORR Anna Karenina: Moser-Übersetzung Reclam um 1900 (nicht 1920), Moser 1853–1918 -> gemeinfrei ok
+- KORR Largo Babyjahre: Carlsen 1993 (Untertitel 'Die frühkindliche Entwicklung aus biologischer Sicht'), Piper-TB 2017 ISBN 978-3-492-30684-3; Preis 26 vs 15 vereinheitlichen (~17)
+- KORR Kommer: 7. Aufl. 2025 Untertitel 'Ein Investmentbuch für fortgeschrittene Privatanleger' ISBN 978-3-593-52064-3; Dt. Finanzbuchpreis 2016; 'Souverän investieren für Einsteiger' 3. Aufl. 2024; 'vor und im Ruhestand' Campus 2020 ISBN 978-3-593-51245-7
+- KORR Traum der roten Kammer: Schwarz 2007 (Kap. 1–80), Woesler 2. Aufl. 2009 komplett; Qualität Kap. 81–120 kritisiert
+- KORR Carson: dt. 1963 (Bertelsmann-Gruppe), Biederstein 1964, dtv 1968, Beck ab 1976 Vorwort Theo Löbsack (nicht Radkau); Beck 2022 Vorwort Jill Lepore
+- KORR Levi Periodisches System: Plackmeyer Aufbau 1979, Hanser 1987; Royal Institution 2006 bestätigt
+- KORR GTD: dt. 'Wie ich die Dinge geregelt kriege', Piper 2007
+- KORR Erdsee erste Trilogie Nölle: 587 S. (DNB)
+- OK: Gombrich 1935/DuMont 2011, Frankl 1946, Huston Smith 1958/91, Salih 1966/Lenos 1998, Márquez/Ploetz 2017, Rulfo/Frenk 1958/Ploetz 2008, Tolkien/Carroux 1969/70, Kuhn 1962/Suhrkamp 1967, Hawking/Kober 1988, Apelt 1845–1932, Ewiger Brunnen 1955/2023, Lilli Lehmann †1929/Aldrich, Lorenz 1949, Mariama Bâ 1979, Sobel Berlin Verlag 1996
+- Für Ersatz: Juul 'Dit kompetente barn' 1996, dt. Rowohlt 1997, Neuübersetzung 2009 (rororo); Schulze 'Kleine deutsche Geschichte' Beck 1996, ISBN 3-406-40999-7, Bestseller 125.000; Gigerenzer 'Bauchentscheidungen' C. Bertelsmann 2007 ISBN 978-3-570-00937-6, Wissenschaftsbuch d. J. 2007 + Wirtschaftsbuchpreis 2007; Pantheon 2021

@@ -22,3 +22,6 @@ Start: 2026-11-29. Arbeitsordner: scratchpad/arbeit/weihnachten-app/ (Stand wz-3
 - Nächster: Playwright-Lauf (_bau/noten/test-noten.js) 428x926, 926x428, 760x1000; Prüfbilder _bau/noten/bilder/
 - [06:45] Playwright _bau/noten/test-noten.js: alle 3 Größen OK (27 frei, 30 Originale, Abspielen läuft, Antippen springt, keine Tippflächen <44, kein Querscrollen, keine Konsolenfehler außer gesperrten Wikimedia-Bildern). Ergebnis _bau/noten/test-ergebnis.txt, Bilder _bau/noten/bilder/
 - Nächster: Prüfbilder ansehen, Feinschliff
+- [07:00] Feinschliff: Listen-Einzug/Hinweisgröße (noten.css), Leiste deckend, Notenblatt scrollt beim Start ins Bild, „Lizenz: Lizenz“ doppelt behoben, Schwierigkeits-Bezug beschriftet.
+  Endprüfung: node --check app.js/bereiche.js/noten.js/sw.js ok, JSON ok, test-noten.js OK in 428x926/926x428/760x1000. noten.js 59 KB (18 KB gzip), noten.css 10 KB.
+- STAND: FERTIG. Nur noch Bericht. Nicht veröffentlicht (macht die Hauptsitzung).
