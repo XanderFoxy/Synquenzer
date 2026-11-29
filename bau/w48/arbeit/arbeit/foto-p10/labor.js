@@ -521,6 +521,8 @@ void main(){ vec4 p = E(); vec3 c = max(p.rgb, 0.0); float l = F(Lt);
   float e0 = kod1(anker.x*exp2(x));
   float auf = smoothstep(0.22, 0.5, e0)*(1.0 - smoothstep(0.62, 0.88, e0));
   float evx = st*(ev.x*Lb*auf - ev.y*(1.0 - Lb) - ev.z*vr*vr*(1.0 - 0.5*Lb)) + (modus == 2 ? st*lk.y*(1.0 - 0.5*akz) : 0.0);
+  // 0.9.1 Aufhell-Licht (Gegenlicht): Tiefen/Mitten des Motivs auf, Umgebung nur wenig, Lichter/Himmel nie
+  if (modus == 0) evx += st*lk.z*mix(0.3, 1.0, clamp(Mo, 0.0, 1.0))*(1.0 - smoothstep(0.42, 0.72, e0));
   float e = kod1(anker.x*exp2(x + evx));
   // 2) Volumen: Kontrast um die Motiv-Mitte (punktweise, nur im Motiv) – Lichtseite heller, Schattenseite tiefer
   float wMi = 0.3 + 0.7*(1.0 - pow(abs(2.0*clamp(e, 0.0, 1.0) - 1.0), 2.0));
@@ -738,9 +740,9 @@ function randFokus(s, ks) { const p = FO(s); return Math.ceil(foRadius(p, ks) + 
  * modus 1 Low-Key (Umgebung → zielUmgebung, kodiert ≈ Zone I–II), 2 High-Key (Umgebung → Zone VII–VIII, Tiefen im Motiv auf).
  */
 export const KUNST_STILE = Object.freeze({
-  natuerlich: { titel: 'Natürlich', ev: [0.25, 0.30, 0.25], form: 1.2, mitte: 0.8, vol: 0.25, fein: 0.75, farbe: 0.45, kurve: 0.10, ziel: 1.12, modus: 0 },
-  plastisch: { titel: 'Plastisch', ev: [0.35, 0.45, 0.35], form: 1.7, mitte: 1.05, vol: 0.4, fein: 0.9, farbe: 0.6, kurve: 0.16, ziel: 1.2, modus: 0 },
-  dramatisch: { titel: 'Dramatisch', ev: [0.40, 0.75, 0.50], form: 2.2, mitte: 1.35, vol: 0.55, fein: 1.0, farbe: 0.7, kurve: 0.26, ziel: 1.3, modus: 0 },
+  natuerlich: { titel: 'Natürlich', ev: [0.25, 0.30, 0.25], form: 1.2, mitte: 0.8, vol: 0.25, fein: 0.75, farbe: 0.45, kurve: 0.10, ziel: 1.12, modus: 0, fuell: 0.5 },
+  plastisch: { titel: 'Plastisch', ev: [0.35, 0.45, 0.35], form: 1.7, mitte: 1.05, vol: 0.4, fein: 0.9, farbe: 0.6, kurve: 0.16, ziel: 1.2, modus: 0, fuell: 0.65 },
+  dramatisch: { titel: 'Dramatisch', ev: [0.40, 0.75, 0.50], form: 2.2, mitte: 1.35, vol: 0.55, fein: 1.0, farbe: 0.7, kurve: 0.26, ziel: 1.3, modus: 0, fuell: 0.55 },
   lowkey: { titel: 'Low-Key', ev: [0.30, 0.35, 0.40], form: 1.6, mitte: 1.0, vol: 0.35, fein: 0.9, farbe: 0.5, kurve: 0.12, ziel: 1.18, modus: 1, zielUmgebung: 0.16 },
   highkey: { titel: 'High-Key', ev: [0.0, 0.0, 0.0], form: 1.0, mitte: 0.8, vol: 0.15, fein: 1.4, farbe: 0.4, kurve: 0.0, ziel: 1.1, modus: 2, zielUmgebung: 0.82, zielMotiv: 0.76 },
 });
@@ -760,6 +762,10 @@ export function kunstWerte(p) {
   if (stil.modus === 2) {   // High-Key: Motiv-Lichter auf ≈ Zone VII (nie weiß), dann Tiefen so weit anheben, dass die Umgebung auf zielUmgebung kommt
     const evM = klemme(Math.log2(linear(stil.zielMotiv) / Ya), 0, 1.4) * f('licht'), xT = Math.log2(linear(stil.zielUmgebung) / Ya) - evM;
     lk = [klemme((xT - xbg) / Math.max(weichMax(-xbg), 0.2), 0.15, 0.7) * f('umgebung'), evM, 0];
+  }
+  if (stil.modus === 0 && stil.fuell) {   // 0.9.1 Aufhell-Licht bei Gegenlicht: Motiv deutlich dunkler als die Umgebung → Motiv-Tiefen auf (wie ein Aufhell-Blitz, höchstens stil.fuell Blenden)
+    const eh = klemme(zahl(m.eHell, 0.6), 0.03, 0.97), diff = klemme(zahl(m.eBg, 0.45), 0.03, 0.97) - eh, k = klemme((diff - 0.05) / 0.25, 0, 1);
+    lk = [0, 0, klemme(Math.log2(linear(0.62) / linear(eh)), 0, 1) * k * k * (3 - 2 * k) * stil.fuell * f('licht')];
   }
   return { stil, st, modus: stil.modus, lk, anker: [Ya, eMo], ev: [stil.ev[0] * f('licht') * kl, stil.ev[1] * f('umgebung') * kl, stil.ev[2] * f('umgebung') * kl],
     kF: [stil.form * kal * f('form'), stil.mitte * kal * f('form'), stil.fein * f('details'), stil.farbe * f('farbe')], kVol: stil.vol * kal * f('form'), kurve: stil.kurve };

@@ -5,4 +5,5 @@
 - Netz: curl/WebFetch gesperrt -> nur WebSearch; Bilder (Commons) nicht prüfbar -> weglassen
 - 17 Kategorien: epos-antike(Odyssee/Gilgamesch), mittelalter(Dante/Njáls saga), drama(Hamlet/Calderón), lyrik(Baudelaire/Enzensberger Museum), roman-anfaenge(Don Quijote/Tristram Shandy), roman-19jh(Bovary/Middlemarch), russisch(Anna Karenina/Oblomow), moderne(Ulysses/Svevo), lateinamerika(HJE/Pedro Páramo), china(Rote Kammer/Lu Xun), japan(Genji/Kopfkissenbuch), indien(Mahabharata/Shakuntala), afrika(Achebe/Mariama Bâ), arabisch(1001 Nacht/Tayeb Salih), sf-dystopie(1984/Samjatin Wir), fantasy(HdR/Erdsee), kinderbuch(Kleiner Prinz/Mumins)
 - [x] notizen/weltlit/hilfe.py (links(), q(), Kanon-Quellen) + bau_teil1.py (Kat 1-6, lädt OK)
-- Nächster Schritt: Bau-Skript in Teilen schreiben (weiter mit bau_teil2.py): notizen/weltlit/bau_teil1.py (Kat 1-6), bau_teil2.py (7-12), bau_teil3.py (13-17), bau.py fügt zusammen -> daten/buecher-weltliteratur.json
+- [x] bau_teil2.py (Kat 7-12) fertig, lädt OK; Bokklubben-Behauptungen auf geprüfte Titel korrigiert (siehe funde.md)
+- Nächster Schritt: bau_teil3.py (afrika, arabisch, sf-dystopie, fantasy, kinderbuch), dann bau.py -> JSON + python3-Prüfung: notizen/weltlit/bau_teil1.py (Kat 1-6), bau_teil2.py (7-12), bau_teil3.py (13-17), bau.py fügt zusammen -> daten/buecher-weltliteratur.json

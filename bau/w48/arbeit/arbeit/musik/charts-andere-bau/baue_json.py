@@ -45,14 +45,14 @@ def album_jahr(r, lang_links):
         if not a or a.get('fehlt') or not a.get('wikitext'): continue
         i = alb_info(a['wikitext'], lang)
         j, d = alle_daten(i.get('released'))
-        if j: return j, a.get('url'), i.get('name')
+        if j: return j, a.get('url'), d
     return None, None, None
 def de_liste_url(j): return 'https://de.wikipedia.org/wiki/' + urllib.parse.quote(f'Liste der Nummer-eins-Hits in Deutschland ({j})'.replace(' ', '_'))
 def bb_url(j):
     if j == 2026: return 'https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_number_ones_of_2026'
     return 'https://en.wikipedia.org/wiki/' + urllib.parse.quote(f'Billboard Year-End Hot 100 singles of {j}'.replace(' ', '_'))
 def monat(d): return f"{MONATE[int(d[5:7])-1]} {d[:4]}"
-pruef = []; lieder = []
+pruef = []; lieder = []; album_zuerst = []
 for r in tab:
     n = r['nr']; h = H.get(n, {})
     if h: assert h['t'] == r['titel'], (n, h['t'], r['titel'])
@@ -108,10 +108,18 @@ for r in tab:
     album = None
     if alb_txt:
         aj = h.get('album_jahr')
-        aj2, aurl, aname = album_jahr(r, [('en', r.get('en_alb')), ('de', r.get('de_alb'))]) if 'album' not in h else (None, None, None)
+        aj2, aurl, adatum = album_jahr(r, [('en', r.get('en_alb')), ('de', r.get('de_alb'))]) if 'album' not in h else (None, None, None)
         album = dict(titel=alb_txt, jahr=aj or aj2)
-        if aj2 and jahr_e and aj2 < jahr_e - 1 and 'album' not in h:
-            pruef.append((n, r['titel'], 'Albumjahr<Lied', aj2, jahr_e, alb_txt))
+        if adatum and len(adatum) == 10: album['datum'] = adatum
+        # Album vor der Single erschienen -> Erstveroeffentlichung = Album
+        if art == 'S' and 'art' not in h and adatum and datum and len(adatum) == 10 and len(datum) == 10 and adatum < datum:
+            art = 'A'; erst.update(art='Album', titel=alb_txt, jahr=aj2, datum=adatum)
+            erst['hinweis'] = (erst.get('hinweis', '') + f' Das Album erschien vor der Single (Single: {datum}).').strip()
+            album_zuerst.append((n, r['titel'], adatum, datum))
+        elif art == 'S' and 'art' not in h and aj2 and jahr_e and aj2 < jahr_e and not (adatum and len(adatum) == 10):
+            art = 'A'; erst.update(art='Album', titel=alb_txt, jahr=aj2); erst.pop('datum', None)
+            erst['hinweis'] = (erst.get('hinweis', '') + f' Das Album erschien vor der Single (Single: {jahr_e}).').strip()
+            album_zuerst.append((n, r['titel'], aj2, jahr_e))
         if not album['jahr']: album['hinweis'] = 'Erscheinungsjahr des Albums nicht geprüft.'
         if h.get('album_hinweis'): album['hinweis'] = (album.get('hinweis', '') + ' ' + h['album_hinweis'][0].upper() + h['album_hinweis'][1:] + '.').strip()
         if re.search(r'soundtrack|motion picture|original-soundtrack|fifa world cup', alb_txt, re.I):
@@ -201,5 +209,5 @@ daten = dict(
                 je_jahrzehnt={f'{k}er': v for k, v in sorted(collections.Counter(e['jahr'] // 10 * 10 for e in alle).items())}),
     lieder=alle)
 json.dump(daten, open(ZIEL, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-json.dump(pruef, open('pruef.json', 'w'), ensure_ascii=False, indent=0)
+json.dump(pruef + [('ALBUM_ZUERST',) + x for x in album_zuerst], open('pruef.json', 'w'), ensure_ascii=False, indent=0)
 print('geschrieben', len(alle), dict(z), 'zu pruefen', len(pruef))

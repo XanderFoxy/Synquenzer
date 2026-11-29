@@ -345,7 +345,7 @@ a.chip::after { content: ''; position: absolute; inset: -5px -2px; }
   .blatt-inhalt { padding-top: calc(var(--sicher-o) + 6px); padding-right: calc(18px + var(--sicher-r)); }
 }
 .bk { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; gap: 8px; padding: 10px 0 8px; background: var(--bg2); }
-.bk .ref-knopf { min-height: 40px; }
+.bk .ref-knopf { min-height: 44px; }
 .bk .zu { margin-inline-start: auto; }
 .blatt h3 { font: 700 22px/1.25 var(--serif); margin: 4px 0 10px; }
 .blatt .katz { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
@@ -720,6 +720,10 @@ html[data-ui="ar"] .legende-knopf { font: 650 13.5px/1.4 var(--arab); }
 .leit-band { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin: 0 0 2px; }
 .leit-band small { color: var(--ink3); font-size: 12.5px; }
 .leit-band .legende-knopf { min-height: 36px; }
+/* 1.3.1: kleine Text-Knöpfe – unsichtbarer Tipp-Rand bis 44 px, Aussehen unverändert */
+.legende-knopf, .nz-link, .lg-kat a { position: relative; }
+.legende-knopf::after { content: ''; position: absolute; inset: -4px -2px; }
+.nz-link::after, .lg-kat a::after { content: ''; position: absolute; inset: -6px -2px; }
 
 /* Legende-Blatt */
 .legende-blatt section { padding: 6px 0 12px; border-bottom: 1px solid var(--line); }

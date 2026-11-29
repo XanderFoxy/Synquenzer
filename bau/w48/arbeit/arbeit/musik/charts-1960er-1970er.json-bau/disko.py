@@ -10,6 +10,8 @@ def n(s):
     s = (s or '').replace('’', "'"); s = unicodedata.normalize('NFKD', s.lower()).encode('ascii', 'ignore').decode()
     s = re.sub(r'\(.*?\)', '', s); s = re.sub(r"'", '', s); return re.sub(r'[^a-z0-9]+', ' ', s).strip()
 def gleich(a, b):
+    if ' / ' in a and ' / ' in b:
+        if {n(x) for x in a.split(' / ')} == {n(x) for x in b.split(' / ')}: return True
     a, b = n(a), n(b)
     return bool(a) and (a == b or (len(a) > 8 and b.startswith(a)) or (len(b) > 8 and a.startswith(b)))
 eintraege = {}  # seite -> Liste von Zeilen

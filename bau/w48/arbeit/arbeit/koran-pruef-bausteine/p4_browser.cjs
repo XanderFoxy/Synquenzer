@@ -57,6 +57,8 @@ const pruef = (ok, text) => { if (!ok) { fehler++; befunde.push(text); console.l
         await page.waitForSelector(`#v${nachSure[s][0]} .ar.uth`);
         await page.waitForFunction(() => !!document.querySelector('.aend-uth'), null, { timeout: 5000 }).catch(() => {});
         for (const a of nachSure[s]) {
+          await page.waitForSelector(`#v${a} .ar.uth`, { timeout: 5000 }).catch(() => {});
+          await page.waitForFunction((a) => !!document.querySelector(`#v${a} .aend-uth`), a, { timeout: 3000 }).catch(() => {});
           const t = await page.evaluate((a) => {
             const el = document.querySelector(`#v${a} .ar.uth`) || (() => { return null; })();
             if (!el) return null;
@@ -122,6 +124,7 @@ const pruef = (ok, text) => { if (!ok) { fehler++; befunde.push(text); console.l
           for (const e of wurzel.querySelectorAll('button, a, summary, input, select, [role="button"]')) {
             if (e.offsetParent === null || e.closest('[hidden], .sprung')) continue;
             if (e.tagName === 'A' && e.closest('p, li .txt, .txt, .lizenz, .nz-satz, .nz-gegen') && !e.classList.contains('chip')) continue; // Fließtext-Links
+            if (e.tagName === 'A' && !e.classList.contains('chip') && e.parentElement && [...e.parentElement.childNodes].some((n) => n.nodeType === 3 && n.textContent.trim())) continue; // Link mitten im Text
             const ziel = e.closest('.vers-sprung') || e;   // Eingabe im 44-px-Feld samt Beschriftung
             const b = ziel.getBoundingClientRect();
             if (b.width === 0) continue;
