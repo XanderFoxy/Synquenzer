@@ -9,6 +9,10 @@ US6 MX6 BR5 PE5 AR4 CA4 CU2 JM3 CO3 CL3 VE3 EC3 BO2 PY2 UY2 GY2 SR2 | AG1 BS1 BB
 zutaten als "menge|einheit|zutat", quellen als "titel|url", beruehmte_versionen als "wer|was"; bauen.py wandelt um.
 ## Länder fertig (Bausteine)
 - US (7 neu), MX (6), BR (5), PE (5), AR (4), CA (4) – Fakten per en-Wiki geprüft
+- AG BS BB BZ CR DM DO SV GD GT HT fertig (Karibik Teil 1)
+- Offen Karibik: HN JM CU NI(Ref Gallo pinto nica, neu) PA KN(Goat water) LC(Bouyon) VC(Tri-tri cakes, Quelle Reiseseiten) TT(Bake and shark, Roti)
+- Pazifik-Plan: FJ Lovo+Curry, KI te ika, MH Brotfrucht, FM Fisch in Kokosmilch, NR Bananen-Kokos-Kuchen + KORREKTUR Kokosfisch=roh (en-wiki Nauruan cuisine/'Ota 'ika), PW Tama, PG Aigir+Saksak, SB Tapioka-Pudding, WS Sapasui+Koko alaisa, TO ʻOta ʻika (Ref, en-wiki 'national dish of Tonga') + Korrektur FJ/TO-Texte, TV Puleleti, VU Simboro, AU Lamm+Anzac+Damper, NZ Bacon-Egg-Pie+Hokey Pokey+Colonial Goose
+- ifad.org nicht erreichbar (Netz)
 - Hinweis: es./pt.wikipedia per Proxy gesperrt (403), en/de gehen; holen.py mit Pausen (429)
 ## Werkzeuge
 - _recherche-ao/bauen.py baut Ziel-JSON + prüft; _recherche-ao/holen.py holt Wiki-Text (wiki/)
