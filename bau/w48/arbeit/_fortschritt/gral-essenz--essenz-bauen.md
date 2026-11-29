@@ -15,3 +15,5 @@ Start: 2026-11-29
 - Nächster Schritt: _patch_app_2.py (Startseite Bestenliste+Gruppen+Bücher-Essenz, Bereichsseite Essenz zuerst + Chip Kostenlos lesen, Ansicht #/kostenlos-lesen, Router, Titel)
 - [x] app.js Teil 2 (_patch_app_2.py): Bestenliste nach Gruppen, Bücher-Essenz, #/kostenlos-lesen, Essenz oben im Bereich, Chip Kostenlos lesen. index.html/manifest/sw/css umbenannt (Nur das Beste). CSS-Baustein _css_essenz.css eingefügt; Tippflächen auf 44 px.
 - Nächster Schritt: bau_app.py laufen lassen, Test test.cjs erweitern (Essenz, Fotos, Suche Horror/Gratis/Buch, Tippflächen, kostenlos-lesen), testen.
+- [x] Test erweitert (werkzeug-app/test.cjs, alt: test_vor_1.1.cjs). Lauf 1: nur 2 Fehler (Querscrollen spartipps durch lange URL in Spar-Box) -> overflow-wrap behoben. Debug-Helfer werkzeug-app/dbg_breit.cjs.
+- Nächster Schritt: Prüfbilder ansehen (pruefbilder/gral-428x926-*.png), Feinschliff, Testlauf 2.

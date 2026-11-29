@@ -1,0 +1,61 @@
+{
+"land": "Kenia", "iso2": "KE",
+"referenz": {
+ "name_des_gerichts": "Gegrilltes Ziegenfleisch",
+ "schon_vorhanden": true,
+ "warum": "Laut Wikipedia (Culture of Kenya / Küche) gibt es kein einzelnes Gericht, das ganz Kenia vertritt; Nyama choma wird dort aber als inoffizielles Nationalgericht bezeichnet. Die Wikipedia-Liste der Nationalgerichte nennt mehrere: Ugali mit Sukuma wiki, Githeri, Chapati und Nyama choma. Ugali mit Sukuma wiki – das tägliche Grundgericht – kommt deshalb neu dazu.",
+ "q": ["Kenyan cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Kenyan_cuisine", "National dish – Wikipedia (englisch)|https://en.wikipedia.org/wiki/National_dish"]
+},
+"korrekturen": [],
+"weltberuehmt_vorhandene": [],
+"neue_gerichte": [
+{
+ "name": "Maisbrei mit Blattkohl",
+ "original": "Ugali na sukuma wiki",
+ "kurz": "Ein fester Brei aus weißem Maismehl, dazu Blattkohl, mit Zwiebeln und Tomaten kurz geschmort – das Alltagsessen in fast jedem kenianischen Haushalt.",
+ "herkunft": "Ugali ist der Swahili-Name für den festen Maisbrei, der laut Wikipedia in Kenia und vielen Nachbarländern Grundnahrungsmittel ist. Sukuma wiki bedeutet ‚die Woche schieben‘ oder ‚strecken‘: Der Blattkohl ist preiswert, wächst das ganze Jahr und hilft, mit wenig Geld bis zum Monatsende zu kommen. Zusammen bilden beide das Grundgericht Ostafrikas; Mais selbst kam erst in der Kolonialzeit zur heutigen Bedeutung, vorher wurden Hirse und Sorghum zu Brei gekocht.",
+ "urrezept": "Maismehl wird nach und nach in kochendes Wasser eingerührt und mit einem flachen Holzlöffel (mwiko) so lange gerührt und gedrückt, bis ein fester, glatter Block entsteht. Der Blattkohl wird fein geschnitten und mit Zwiebeln, Tomaten und Salz in wenig Öl gedünstet.",
+ "heute": "Täglich, oft mit Fleisch, Fisch oder Bohnen dazu; in Restaurants auch als Beilage zu Nyama choma.",
+ "echt_tipps": ["Weißes, fein gemahlenes Maismehl nehmen", "Beim Rühren den Brei immer wieder gegen die Topfwand drücken", "Sukuma nur kurz dünsten, es soll grün und leicht bissfest bleiben", "Mit der Hand essen: ein Stück Ugali formen, eindrücken und damit das Gemüse aufnehmen"],
+ "bv": [],
+ "z": ["1|l|Wasser", "400|g|weißes Maismehl", "1|Prise|Salz", "500|g|Blattkohl (Collard Greens) oder Grünkohl", "1|Stk|Zwiebel", "2|Stk|Tomaten", "2|EL|Öl", "0.5|TL|Salz (für das Gemüse)", "1|Stk|grüne Chilischote (nach Belieben)"],
+ "portionen": 4,
+ "schritte": ["Wasser mit einer Prise Salz in einem schweren Topf aufkochen.", "Ein Drittel des Maismehls einstreuen und unter Rühren 3 Minuten zu einem dünnen Brei kochen.", "Restliches Mehl nach und nach einarbeiten und mit einem kräftigen Holzlöffel rühren und gegen die Topfwand drücken, bis eine feste, glatte Masse entsteht.", "Zugedeckt bei kleinster Hitze 5 Minuten nachgaren, dann auf einen Teller stürzen und zu einem runden Block formen.", "Für das Sukuma die Blätter in feine Streifen schneiden. Zwiebel im Öl glasig dünsten, Tomaten zugeben und 3 Minuten schmoren.", "Blattkohl, Salz und nach Belieben Chili zugeben und unter Wenden 5–7 Minuten garen. Mit dem Ugali servieren."],
+ "zeit_min": 35, "schwierigkeit": "leicht",
+ "q": ["Ugali – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Ugali", "Sukuma wiki – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Sukuma_wiki", "Kenyan cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Kenyan_cuisine"],
+ "wb": false, "wbg": "Außerhalb Ost- und Südafrikas kaum bekannt."
+},
+{
+ "name": "Kartoffel-Erbsen-Mais-Stampf",
+ "original": "Mukimo (auch mokimo)",
+ "kurz": "Kartoffeln, gestampft mit grünen Blättern, Erbsen und Maiskörnern zu einem hellgrünen Stampf – die Festbeilage der Kikuyu zu Fleisch und Nyama choma.",
+ "herkunft": "Mukimo stammt laut Wikipedia aus den Gemeinschaften rund um den Mount Kenya, vor allem von den Kikuyu, und wird inzwischen im ganzen Land gegessen. Für die grüne Farbe sorgen Kürbisblätter oder Spinat; dazu kommen Mais und oft Bohnen oder Erbsen. Mukimo wird meist als Beilage zu Fleischeintöpfen und Nyama choma serviert, besonders bei Festen.",
+ "urrezept": "Kartoffeln werden mit Kürbisblättern gekocht, mit gekochtem Mais und Bohnen oder Erbsen zusammengegeben und mit einem großen Holzstößel gestampft, bis ein fester, grüner Stampf entsteht.",
+ "heute": "Bei Hochzeiten und Familienfesten, in Grillrestaurants als Beilage; Spinat ersetzt in der Stadt oft die Kürbisblätter.",
+ "echt_tipps": ["Mehligkochende Kartoffeln nehmen", "Blätter mit den Kartoffeln kochen und gemeinsam stampfen – so wird alles gleichmäßig grün", "Mais und Erbsen nur leicht zerdrücken, sie sollen sichtbar bleiben", "Mit einem Stück Butter servieren"],
+ "bv": [],
+ "z": ["1|kg|mehligkochende Kartoffeln", "200|g|Blattspinat oder Kürbisblätter", "200|g|Erbsen (frisch oder tiefgekühlt)", "200|g|Maiskörner", "1|TL|Salz", "30|g|Butter"],
+ "portionen": 4,
+ "schritte": ["Kartoffeln schälen, halbieren und in Salzwasser 15 Minuten kochen.", "Spinat oder Kürbisblätter grob schneiden und 5 Minuten mitkochen; Erbsen und Mais in den letzten 3 Minuten zugeben.", "Alles abgießen und dabei etwas Kochwasser auffangen.", "Mit einem Kartoffelstampfer kräftig stampfen, bis ein grüner, fester Stampf entsteht; bei Bedarf etwas Kochwasser zugeben.", "Butter unterrühren, abschmecken und zu Fleisch oder Eintopf servieren."],
+ "zeit_min": 35, "schwierigkeit": "leicht",
+ "q": ["Mukimo – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Mukimo"],
+ "wb": false, "wbg": "Außerhalb Kenias kaum bekannt."
+},
+{
+ "name": "Swahili-Krapfen mit Kokos und Kardamom",
+ "original": "Mandazi (auch maandazi)",
+ "kurz": "Locker frittierte Teigdreiecke mit Kokosmilch und Kardamom, leicht süß – zum Tee am Morgen, an jeder Straßenecke Kenias.",
+ "herkunft": "Mandazi stammen laut Wikipedia von der Swahili-Küste Ostafrikas und gehören zu den wichtigsten Gerichten der Swahili an der Küste Kenias und Tansanias. Kardamom und Kokos zeigen die Verbindungen der Küste zum Handel im Indischen Ozean. Heute isst man Mandazi im ganzen Land, morgens zum Chai oder nachmittags als Snack.",
+ "urrezept": "Ein weicher Teig aus Weizenmehl, Zucker, Kokosmilch, Kardamom und Triebmittel wird ausgerollt, in Dreiecke geschnitten und in heißem Öl ausgebacken, bis die Stücke aufgehen.",
+ "heute": "Mit Hefe oder Backpulver; an der Küste mit Kokosmilch (dort auch Mahamri genannt), im Hochland oft mit Milch.",
+ "echt_tipps": ["Frisch gemahlener Kardamom macht den Unterschied", "Teig 30 Minuten ruhen lassen", "Nicht zu dick ausrollen – etwa 1 cm", "Öl nicht zu heiß, damit sie innen durchbacken"],
+ "bv": [],
+ "z": ["500|g|Weizenmehl", "7|g|Trockenhefe", "80|g|Zucker", "1|TL|gemahlener Kardamom", "0.5|TL|Salz", "300|ml|Kokosmilch, lauwarm", "1|l|Öl zum Ausbacken"],
+ "portionen": 6,
+ "schritte": ["Mehl, Hefe, Zucker, Kardamom und Salz mischen.", "Kokosmilch zugeben und 8 Minuten zu einem weichen, glatten Teig kneten.", "Zugedeckt 1 Stunde gehen lassen.", "Teig in 4 Stücke teilen, jedes rund 1 cm dick ausrollen und wie eine Torte in Dreiecke schneiden.", "Öl auf 170 °C erhitzen und die Dreiecke portionsweise unter Wenden 3–4 Minuten goldbraun ausbacken, bis sie sich aufblähen.", "Abtropfen lassen und warm mit Tee servieren."],
+ "zeit_min": 100, "schwierigkeit": "leicht",
+ "q": ["Mandazi – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Mandazi"],
+ "wb": false, "wbg": "In Ostafrika und am Indischen Ozean verbreitet, sonst kaum bekannt."
+}
+]
+}
