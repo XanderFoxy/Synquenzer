@@ -15,7 +15,10 @@ const GROESSEN = [[428, 926], [926, 428], [760, 1000]];
     const ctx = await b.newContext({ viewport: { width: w, height: h }, deviceScaleFactor: 1, hasTouch: true, isMobile: w < 900 });
     const p = await ctx.newPage();
     const fehler = [];
-    p.on('console', m => { if (m.type() === 'error') fehler.push(m.text()); });
+    // Bilder von außen (z. B. Wikimedia) sind in der Prüfumgebung gesperrt: das ist kein App-Fehler, wird aber gezählt und gezeigt
+    const aussen = new Set();
+    p.on('requestfailed', r => { if (!r.url().startsWith(BASIS)) aussen.add(new URL(r.url()).hostname); });
+    p.on('console', m => { if (m.type() === 'error' && !/ERR_TUNNEL_CONNECTION_FAILED|ERR_PROXY|ERR_NAME_NOT_RESOLVED/.test(m.text())) fehler.push(m.text()); });
     p.on('pageerror', e => fehler.push('pageerror: ' + e.message));
     const log = (t) => ergebnis.push(name + ': ' + t);
     await p.goto(BASIS + '#lieder');
@@ -84,7 +87,7 @@ const GROESSEN = [[428, 926], [926, 428], [760, 1000]];
     log('Klavier-Knöpfe auf Lied-Seiten: ok');
     // Andere Bereiche weiter heil?
     for (const z of ['#kranz', '#kalender', '#welt', '#lieder/alle', '#rezepte', '#gedichte', '#suche']) { await p.goto(BASIS + z); await p.waitForTimeout(350); }
-    log('Konsolenfehler: ' + (fehler.length ? fehler.join(' | ') : 'keine'));
+    log('Konsolenfehler: ' + (fehler.length ? fehler.join(' | ') : 'keine') + (aussen.size ? ' (gesperrte Fremdseiten: ' + Array.from(aussen).join(', ') + ')' : ''));
     alleFehler += fehler.length;
     await ctx.close();
   }
