@@ -106,7 +106,7 @@ void main(){ ivec2 P = ivec2(gl_FragCoord.xy); vec4 p = texelFetch(ein, P, 0); v
   float Y = dot(c, LW), e = k1(Y), e2 = toene(k1(dot(o, LW)), e); vec3 r = c;
   if (abs(e2 - e) > 1e-6){ float Y2 = l1(e2); r = Y > 1e-7 ? c*(Y2/Y) : vec3(Y2); }
   float g = max(max(o.r, max(o.g, o.b)), grK), m = max(r.r, max(r.g, r.b));
-  if (m > g){ vec3 q = oklab(r), a0 = vec3(mix(q.x, 0.5, 0.6), 0.0, 0.0); float lo = 0.0, hi = 1.0;   // zum Anker (etwas dunkler, grau): Buntheit bleibt eher
+  if (m > g){ vec3 q = oklab(r), a0 = vec3(min(q.x, pow(g, 1.0/3.0)), 0.0, 0.0); float lo = 0.0, hi = 1.0;   // 1.0: zum Grau GLEICHER Helligkeit (vorher dunkler → helle bunte Pixel kippten unter ihre Nachbarn = Tonwert-Umkehr)
     for (int i = 0; i < 9; i++){ float t = 0.5*(lo + hi); vec3 s = oklabZuRgb(mix(a0, q, t)); if (max(s.r, max(s.g, s.b)) <= g && min(s.r, min(s.g, s.b)) >= -1e-4) lo = t; else hi = t; }
     r = clamp(oklabZuRgb(mix(a0, q, lo)), 0.0, g); }
   aus = vec4(r, p.a); }`;

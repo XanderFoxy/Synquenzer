@@ -9,7 +9,7 @@ def _pfad(lang, titel):
     d = os.path.join(HIER, 'roh', lang); os.makedirs(d, exist_ok=True)
     return os.path.join(d, h + '.json')
 
-def _get(url, versuche=8):
+def _get(url, versuche=8, pause=5):
     for v in range(versuche):
         dt = time.time() - _letzt[0]
         if dt < 0.35: time.sleep(0.35 - dt)
@@ -19,7 +19,8 @@ def _get(url, versuche=8):
             return 200, r.read().decode('utf-8', 'ignore')
         except urllib.error.HTTPError as e:
             if e.code == 404: return 404, ''
-            print('warte', e.code, url[:90], file=sys.stderr); time.sleep(5 * (v + 1))
+            print('warte', e.code, url[:90], file=sys.stderr)
+            if v + 1 < versuche: time.sleep(pause * (v + 1))
         except Exception as e:
             print('warte', e, url[:90], file=sys.stderr); time.sleep(5 * (v + 1))
     return 0, ''
@@ -48,7 +49,7 @@ def suche(lang, q, n=5):
     p = _pfad(lang + '_suche', q)
     if os.path.exists(p): return json.load(open(p))
     url = f"https://{lang}.wikipedia.org/w/rest.php/v1/search/page?" + urllib.parse.urlencode({"q": q, "limit": n})
-    code, t = _get(url, versuche=3)
+    code, t = _get(url, versuche=2, pause=2)
     try: r = [x['title'] for x in json.loads(t).get('pages', [])]
     except Exception: r = None
     if r is not None: json.dump(r, open(p, 'w'), ensure_ascii=False)

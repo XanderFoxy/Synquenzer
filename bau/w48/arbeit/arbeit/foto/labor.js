@@ -317,10 +317,10 @@ vec3 mitLuma(vec3 c, float e2){ float Y = dot(c, LW), Y2 = lin1(e2); vec3 o = Y 
   return max(o, 0.0); }
 vec3 schutz(vec3 o, vec3 c){ float Y = dot(o, LW), m = max(o.r, max(o.g, o.b)), gr = max(max(c.r, max(c.g, c.b)), KGR);
   if (m > gr && m > Y) o = vec3(Y) + (o - vec3(Y))*clamp((gr - Y)/(m - Y), 0.0, 1.0); return max(o, 0.0); }
-// Farbe in den Farbraum holen (Kanäle ≤ g): Farbton fest, per Bisektion zu einem etwas dunkleren Grau-Anker – so bleibt die
-// Buntheit eher erhalten als bei fester Helligkeit (helle, satte Farben kippen nicht nach Weiß)
+// Farbe in den Farbraum holen (Kanäle ≤ g): Farbton und Helligkeit fest, per Bisektion zum Grau gleicher Helligkeit (1.0: der
+// dunklere Anker von 0.8 machte helle, bunte Pixel dunkler als ihre Nachbarn – Tonwert-Umkehr, grauer Deckel)
 vec3 gamutOk(vec3 q, float g){ vec3 r = ausOk(q); if (max(r.r, max(r.g, r.b)) <= g && min(r.r, min(r.g, r.b)) >= -1e-4) return r;
-  vec3 a0 = vec3(mix(q.x, 0.5, 0.6), 0.0, 0.0); float lo = 0.0, hi = 1.0;
+  vec3 a0 = vec3(min(q.x, pow(g, 1.0/3.0)), 0.0, 0.0); float lo = 0.0, hi = 1.0;   // 1.0: Grau gleicher Helligkeit (keine Tonwert-Umkehr)
   for (int i = 0; i < 9; i++){ float t = 0.5*(lo + hi); vec3 s = ausOk(mix(a0, q, t)); if (max(s.r, max(s.g, s.b)) <= g && min(s.r, min(s.g, s.b)) >= -1e-4) lo = t; else hi = t; }
   return clamp(ausOk(mix(a0, q, lo)), 0.0, g); }
 float hautTon(vec3 c){ vec3 o = zuOk(max(c, 0.0)); float C = length(o.yz), h = degrees(atan(o.z, o.y));

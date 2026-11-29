@@ -28,3 +28,4 @@ Bau-Ordner: arbeit/musik/steckbriefe80-bau/ (eigener Ordner; steckbriefe-bau/ ge
 - baue.py geschrieben, erster Lauf ok (387, 359 geprüft). Nächster Schritt: Ergebnisse prüfen, nach de_disko-Abruf erneut bauen
 - de_disko.json fertig. Läuft: de_titel3 -> de_art3.json, disko_titel2 -> en_disko_roh.json (Zusatz). baue.py: ERSTER_FIX, HERKUNFT_FIX, en_disko_map.json, Produktions-/Gast-Tabellen ausgeschlossen
 - Genres kanonisiert, jahr1-Fix (1970s), Fallbacks unsicher. Nächster Schritt: Endprüfung (JSON, Felder, Stichproben), Bericht
+- ERGEBNIS: arbeit/musik/daten/kuenstler-1980-1999.json (baue.py), pruefe.py ok (1 Hinweis: Baddiel/Three Lions ohne DE-Beleg). Fußnoten-/Wiederveröffentlichungs-Hinweise ergänzt. FERTIG bis auf Bericht

@@ -144,9 +144,11 @@ for a in acts:
         qs=sorted(set(k['quelle'] for k in gleich))
         eh={'titel':titel,'jahr':jahr,'jahr_art':jart,'datum_einstieg':ein,'hoechster_platz':pl}
         if ersch and ersch!=jahr: eh['erstmals_erschienen']=ersch
+        if any(k.get('fn') for k in de_k): eh['hinweis']='Platz in der Diskografie mit Fußnote – kann sich auf eine spätere Wiederveröffentlichung beziehen.'
         n1=next((k.get('nr1_ab') for k in dat if k.get('nr1_ab')),None)
         if n1: eh['erstmals_platz_1']=n1
-        eh['beleg']={'de':'Wikipedia (de), Chartangaben','de_disko':'Wikipedia (de), Diskografie','en':'Wikipedia (en), Chartspalte GER','en_disko':'Wikipedia (en), Diskografie, Spalte GER','daten':'Hit-Archiv-Chartdaten'}[best['quelle'] if best['quelle']!='daten' or not de_k else de_k[0]['quelle']]
+        LAB={'de':'Wikipedia (de), Chartangaben','de_disko':'Wikipedia (de), Diskografie','en':'Wikipedia (en), Spalte GER','en_disko':'Wikipedia (en), Diskografie, Spalte GER','daten':'Hit-Archiv-Chartdaten'}
+        eh['beleg']='; '.join(dict.fromkeys(LAB[k['quelle']] for k in sorted(gleich,key=lambda k:{'de':0,'de_disko':1,'en':2,'en_disko':3,'daten':4}[k['quelle']])))
         if ein: stat['mit_datum']+=1
     else:
         dde=[h for h in hs if h['land']=='DE']
@@ -212,7 +214,7 @@ for a in acts:
     vorher={'schon_vorher_aktiv':schon,'frueherer_name':nn(t['frueher']),'erste_veroeffentlichung':nn(t['erste']),'notiz':nn(t['vorher'])}
     vor80=(name in VOR80) or bool(eh and eh['jahr']<1980)
     if vor80: stat['vor80']+=1
-    belegt=bool((enw or dew) and eh and eh['beleg']!='Hit-Archiv-Chartdaten') or bool(eh and any(h['sich']=='geprüft' for h in hs if norm(h['titel'])==norm(eh['titel'])) and (enw or dew))
+    belegt=bool((enw or dew) and eh and 'Wikipedia' in eh['beleg']) or bool(eh and any(h['sich']=='geprüft' for h in hs if norm(h['titel'])==norm(eh['titel'])) and (enw or dew))
     sich='geprüft' if belegt and herkunft else 'aus_wissen'
     stat['geprueft' if sich=='geprüft' else 'aus_wissen']+=1
     out.append({'name':name,'art':t['art'],'herkunft':herkunft,'aktiv_seit':aktiv,**({'aktiv_seit_geschaetzt':True} if aktiv_geschaetzt else {}),'vorher':vorher,
