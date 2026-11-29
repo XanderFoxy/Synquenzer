@@ -601,7 +601,7 @@ void main(){ vec4 p = E(); vec3 c = max(p.rgb, 0.0); float l = F(Lt);
   vec2 mn = F4(mm).rg; float span = max(mn.y - mn.x, 0.0);
   // Hautschutz der Details aus der weichen Karte (räumlich glatt → keine Tonwert-Umkehr durch springende Verstärkung); Haare,
   // Stoff, Wimpern (kräftige feine Struktur im 5×5-Fenster) sind keine Haut. Fürs Licht und die Farbe zählt die Hautfarbe je Pixel.
-  float HsG = Hs*(1.0 - 0.8*smoothstep(0.06, 0.16, span));
+  float HsK = Hs, HsG = Hs*(1.0 - 0.8*smoothstep(0.06, 0.16, span));
   { vec3 oh = zuOk(c); float Ch = length(oh.yz), hh = degrees(atan(oh.z, oh.y)); Hs *= smoothstep(0.012, 0.03, Ch)*smoothstep(8.0, 25.0, hh)*(1.0 - smoothstep(90.0, 110.0, hh)); }
   Hs *= 1.0 - smoothstep(0.06, 0.14, span);
   vec4 q4 = mitLf == 1 ? F4(lf) : vec4(l, l, 1.0, Mo); float b2 = q4.r, b3 = q4.g, br = q4.b, mL = smoothstep(0.15, 0.85, mitLf == 1 ? clamp(mix(q4.a, Mo, 0.1), 0.0, 1.0) : Mo);
@@ -613,7 +613,7 @@ void main(){ vec4 p = E(); vec3 c = max(p.rgb, 0.0); float l = F(Lt);
   //    (und Augen/Lippen) aufgehellt und die Umgebung über den breiten Licht-Spot nachbelichtet – so entsteht kein Schein ums Motiv.
   //    Ohne Maske nur das Gesicht (Kern der Motiv-Karte ≥ 0,8 – der Körper ist dort höchstens 0,78): eine hautfarbene Wand neben
   //    dem Körper würde sonst mit aufgehellt.
-  float mB = mix(Lb, mL, praez), wHaut = clamp(1.6*Hs + 0.8*Ak, 0.0, 1.0), mG = smoothstep(0.8, 0.97, Mo)*wHaut;
+  float mB = mix(Lb, mL, praez), wHaut = clamp(1.6*HsK + 0.8*Ak, 0.0, 1.0), mG = smoothstep(0.8, 0.97, Mo)*wHaut;   // glatte Haut-Karte: keine springende Aufhellung (Umkehr)
   float mD = mix(mG, mL, praez), mF = mix(mG, mL, praez);
   float evx = st*(ev.x*mD*auf - ev.y*(1.0 - mB)*hiS - ev.z*vr*vr*(1.0 - 0.6*mB)*hiS + fuell*mF*(1.0 - smoothstep(0.30, 0.62, b3)));
   float eL = kod1(lin1(l)*exp2(evx));
@@ -912,7 +912,7 @@ function randKunst(s, ks, probe) { const px = probe?.pxProQuelle ?? 1; return Ma
  */
 export const LF_STILE = Object.freeze({
   natuerlich: { titel: 'Natürlich', ev: [0.25, 0.45, 0.30], gD: [0.45, 0.55, 0.45], satt: 0.10, kurve: 0.06, fuell: 0.45, spreiz: 1.15, ziel: 1.35 },
-  plastisch: { titel: 'Plastisch', ev: [0.50, 0.85, 0.50], gD: [0.70, 0.90, 0.75], satt: 0.17, kurve: 0.12, fuell: 0.55, spreiz: 1.4, ziel: 1.65 },
+  plastisch: { titel: 'Plastisch', ev: [0.50, 0.85, 0.50], gD: [0.70, 0.90, 0.75], satt: 0.15, kurve: 0.12, fuell: 0.55, spreiz: 1.4, ziel: 1.65 },
   dramatisch: { titel: 'Dramatisch', ev: [0.60, 1.20, 0.70], gD: [0.95, 1.25, 1.05], satt: 0.28, kurve: 0.22, fuell: 0.6, spreiz: 1.5, ziel: 1.9 },
 });
 const LF = (s) => ({ ...STANDARD.lichtform, ...(s.params || {}) });
@@ -1296,7 +1296,9 @@ export async function lichtformVorbereiten(app, opts = {}) {
   for (let r = 0; r < 3 && (pr.clipNeu > 0.0005 || pr.farbton > 1.5 || u > 2.5); r++) { best.kal *= 0.75; best.bild = await probe(best.kal); pr = tonPruefung(vorher, best.bild); u = umk(best.bild); best.q = oertlicherKontrast(best.bild, gew, 16) / Math.max(lc0, 1e-3); }
   // dieselbe Prüfung wie die App danach (Probebild der Grenze): hält sie nicht, Bänder etwas leiser – so bleibt der erste Tipp voll
   const klein = (schritte) => app.pipeline.rendereMini({ doc: { ...d, schritte }, vergleich: 'nachher' }, G.PROBE_KANTE, { roh: true }), v0 = await klein(andere);
-  for (let r = 0; r < 3; r++) { const g = G.tonPruefung(v0, await klein([...andere, lichtformSchritt({ ...basis, staerke: 100, kal: best.kal })])); if (g.ok) break; best.kal *= 0.75; }
+  { let k = best.kal, gut = null;
+    for (let r = 0; r < 3; r++) { const g = G.tonPruefung(v0, await klein([...andere, lichtformSchritt({ ...basis, staerke: 100, kal: k })])); if (g.ok) { gut = k; break; } k *= 0.75; }
+    if (gut != null) best.kal = gut; }   // hilft leiser nicht (Grund liegt im Licht), bleibt die Stärke – die App begrenzt dann die Deckkraft
   return { ...basis, kal: Math.round(best.kal * 1000) / 1000,
     pruefung: { kontrastFaktor: +best.q.toFixed(3), ziel: stil.ziel, clipNeuProzent: +(pr.clipNeu * 100).toFixed(3), farbtonGrad: +pr.farbton.toFixed(2), umkehrPromille: u, ms: Math.round(performance.now() - t0) } };
 }
