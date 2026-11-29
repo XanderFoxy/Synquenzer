@@ -61,7 +61,9 @@ const STIL = `
 .ue-erkl{margin:0;font-size:14px;color:var(--ue-leise);text-align:center}
 .ue-leiste{display:flex;gap:8px;justify-content:center}
 .ue-knopf{min-height:44px;padding:0 18px;border-radius:22px;background:var(--ue-chip);font-weight:600;display:inline-flex;align-items:center;gap:6px}
-.ue-knopf svg{width:20px;height:20px}.ue-knopf.haupt{background:var(--ue-akzent);color:#fff!important}
+.ue-knopf svg{width:20px;height:20px}.ue-knopf.haupt{background:var(--ue-akzent);color:#fff!important;position:relative;overflow:hidden}
+.ue-zeit{position:absolute;left:0;right:0;bottom:0;height:4px;background:rgba(255,255,255,.8);transform:scaleX(0);transform-origin:left center;opacity:0;transition:opacity .15s ease;pointer-events:none}
+.ue-zeit.an{opacity:1}
 .ue-hilfe{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));animation:ue-ein .25s ease both}
 .ue-hilfe[hidden]{display:none}
 .ue-merk{border-radius:14px;padding:10px 12px;background:var(--ue-chip)}
@@ -182,6 +184,8 @@ export function uebungen(el, opt = {}) {
   const leiste = h('div', 'ue-leiste');
   const hoerKnopf = h('button', 'ue-knopf', ICON.hoeren + '<span>Anhören</span>');
   const weiterKnopf = h('button', 'ue-knopf haupt', '<span>Weiter</span>' + ICON.weiter);
+  const zeitBalken = h('i', 'ue-zeit'); zeitBalken.setAttribute('aria-hidden', 'true');
+  weiterKnopf.appendChild(zeitBalken);
   leiste.append(hoerKnopf, weiterKnopf);
   karte.append(kopf, stufen, hilfe, svg, legende, frage, antworten, rueck, erkl, leiste);
   const tEl = h('div', 'ue-tastatur');
@@ -199,6 +203,24 @@ export function uebungen(el, opt = {}) {
     if (!ruhig()) { void rueck.offsetWidth; rueck.classList.add('neu'); }
   };
   const spaeter = (fn, ms) => { clearTimeout(warte); warte = setTimeout(fn, ms); };
+  // Nach „richtig“ automatisch weiter – mit Countdown im Weiter-Knopf. Tippen (oder Seite verdeckt) hält an, Weiter bleibt.
+  let weiterZeit = 0, zaehlt = false;
+  const halteAn = () => {
+    clearTimeout(weiterZeit); weiterZeit = 0;
+    if (!zaehlt) return;
+    zaehlt = false;
+    zeitBalken.classList.remove('an'); zeitBalken.style.transition = ''; zeitBalken.style.transform = '';
+  };
+  const naechste = () => { clearTimeout(warte); halteAn(); akt && akt.neu(); };
+  const autoWeiter = (ms) => {
+    halteAn();
+    zaehlt = true;
+    zeitBalken.style.transition = 'none'; zeitBalken.style.transform = 'scaleX(0)';
+    void zeitBalken.offsetWidth;
+    zeitBalken.classList.add('an');
+    if (!ruhig()) { zeitBalken.style.transition = `transform ${ms}ms linear, opacity .15s ease`; zeitBalken.style.transform = 'scaleX(1)'; }
+    weiterZeit = setTimeout(() => { weiterZeit = 0; naechste(); }, ms);
+  };
   const zeigeLegende = (rollen) => {
     legende.innerHTML = rollen.map((r) => `<span style="--f:${rollenFarbe(r)}">${ROLLEN_NAME[r]}</span>`).join('');
   };
@@ -239,7 +261,7 @@ export function uebungen(el, opt = {}) {
           tast.leuchte(m, 'quinte', 900); tast.zeige([m], { [m]: 'quinte' }, { [m]: '✓' });
           zeichne();
           sage(`Ja! ${oktavName(tonName(s.stamm), s.oktave)} – ${ortImSystem(s)}.`, 'gut');
-          spaeter(neu, 1300);
+          autoWeiter(1300);
           return;
         }
         versuche++;
@@ -344,6 +366,7 @@ export function uebungen(el, opt = {}) {
             spaeter(() => klinge(toene.map((x) => x.midi), { dauer: 1.8 }), 250);
             sage(`Geschafft: ${info.name}, ${LAGEN[umk]}.`, 'gut');
             frage.textContent = 'So klingt er.';
+            autoWeiter(2400);
           } else sage(`${ROLLEN_NAME[t.rolle]} ${notenName(t.s)} – weiter so.`, 'gut');
           return;
         }
@@ -419,8 +442,9 @@ export function uebungen(el, opt = {}) {
         tast.intervalle(new Map([[m2, iv.kurz]]), m1); tast.leuchte(m2, 'quinte', 900);
         zeichne();
         sage(`Richtig! ${langText(iv)}.`, 'gut');
-        erkl.textContent = iv.zusatz ? `${iv.zusatz[0].toUpperCase()}${iv.zusatz.slice(1)}.` : 'Tippe „Weiter“ für das nächste Intervall.';
+        erkl.textContent = iv.zusatz ? `${iv.zusatz[0].toUpperCase()}${iv.zusatz.slice(1)}.` : '';
         spaeter(() => { const c = audioKontext(), t = c.currentTime + 0.05; ton(m1, t, 1.2); ton(m2, t, 1.2); }, 450);
+        autoWeiter(2200);
         return;
       }
       versuche++;
@@ -458,6 +482,7 @@ export function uebungen(el, opt = {}) {
         tast.zeige([m1, m2], { [m1]: 'grundton', [m2]: 'septime' }, { [m1]: '1', [m2]: String(schritt + 1) });
         tast.scrolleZuBereich(m1, m2);
         klinge([m1, m2], { dauer: 1.2 });
+        autoWeiter(2200);
         return;
       }
       versuche++; b.classList.add('ist-falsch');
@@ -496,12 +521,12 @@ export function uebungen(el, opt = {}) {
     for (const st of akt.stufen) {
       const b = h('button', 'ue-chip', st.titel);
       b.setAttribute('aria-pressed', String(akt.stufe() === st.id));
-      b.addEventListener('click', () => { akt.setzeStufe(st.id); baueStufen(); });
+      b.addEventListener('click', () => { clearTimeout(warte); halteAn(); akt.setzeStufe(st.id); baueStufen(); });
       stufen.appendChild(b);
     }
   }
   function zeige(id) {
-    clearTimeout(warte);
+    clearTimeout(warte); halteAn();
     akt = cache[id] || (cache[id] = FABRIK[id]());
     tast.intervalle(null, null);
     [...tabs.children].forEach((b) => b.setAttribute('aria-selected', String(b.dataset.id === id)));
@@ -516,13 +541,17 @@ export function uebungen(el, opt = {}) {
   hilfeKnopf.addEventListener('click', () => { hilfe.hidden = !hilfe.hidden; hilfeKnopf.setAttribute('aria-pressed', String(!hilfe.hidden)); });
   namenKnopf.addEventListener('click', () => { namen = !namen; namenKnopf.setAttribute('aria-pressed', String(namen)); akt && akt.zeichne(); });
   hoerKnopf.addEventListener('click', () => { audioKontext(); akt && akt.hoeren(); });
-  weiterKnopf.addEventListener('click', () => { akt && akt.neu(); });
+  weiterKnopf.addEventListener('click', naechste);
+  // Tippen irgendwo in der Übung (außer Weiter) hält den Countdown an; Seite verdeckt (Mitteilung, App-Wechsel) ebenso
+  wurzel.addEventListener('pointerdown', (ev) => { if (zaehlt && !weiterKnopf.contains(ev.target)) halteAn(); });
+  const beiSicht = () => { if (document.visibilityState === 'hidden') halteAn(); };
+  document.addEventListener('visibilitychange', beiSicht);
 
   zeige(opt.start || 'lesen');
   if (opt.stufe && akt.stufen.some((x) => x.id === opt.stufe)) { akt.setzeStufe(opt.stufe); baueStufen(); }
   return {
     zeige,
     tastatur: tast,
-    zerstoere() { clearTimeout(warte); el.textContent = ''; },
+    zerstoere() { clearTimeout(warte); halteAn(); document.removeEventListener('visibilitychange', beiSicht); el.textContent = ''; },
   };
 }

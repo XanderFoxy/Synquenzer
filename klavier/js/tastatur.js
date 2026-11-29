@@ -111,6 +111,15 @@ export function tastatur(el, opt = {}) {
   innen.addEventListener('contextmenu', (e) => e.preventDefault());
 
   const an = new Set(), ivAn = new Set();
+  // Tastenlagen und sichtbare Breite merken (ändern sich nur bei neuer Größe) – kein Layout-Zwang beim Mitlaufen
+  let lagen = null;
+  const lage = (m) => {
+    if (!lagen || !lagen.breite) lagen = { breite: el.clientWidth, m: new Map() };
+    let x = lagen.m.get(m);
+    if (!x) { const t = tasten.get(m); if (!t) return null; x = { l: t.offsetLeft, w: t.offsetWidth }; lagen.m.set(m, x); }
+    return x;
+  };
+  try { const ro = new ResizeObserver(() => { lagen = null; }); ro.observe(el); ro.observe(innen); } catch { addEventListener('resize', () => { lagen = null; }); }
   const timer = new Map();
   let band = [];
 
@@ -134,22 +143,24 @@ export function tastatur(el, opt = {}) {
     leuchte(midi, rolle, ms = 320) {
       const t = tasten.get(midi); if (!t) return;
       t.style.setProperty('--kl-lf', farbeAus(rolle || 'septime'));
-      t.classList.remove('kl-leuchtet'); void t.offsetWidth; t.classList.add('kl-leuchtet');
+      // Neu-Aufleuchten nur erzwingen, wenn die Taste schon leuchtet (sonst kein Layout-Zwang je Note beim Abspielen)
+      if (t.classList.contains('kl-leuchtet')) { t.classList.remove('kl-leuchtet'); void t.offsetWidth; }
+      t.classList.add('kl-leuchtet');
       clearTimeout(timer.get(midi));
       if (ms > 0) timer.set(midi, setTimeout(() => t.classList.remove('kl-leuchtet'), ms));
     },
     aus(midi) { const t = tasten.get(midi); if (t) t.classList.remove('kl-leuchtet'); clearTimeout(timer.get(midi)); },
     alleAus() { for (const t of tasten.values()) t.classList.remove('kl-leuchtet'); },
     scrolleZu(midi, sanft = true) {
-      const t = tasten.get(midi); if (!t) return;
-      const links = t.offsetLeft + t.offsetWidth / 2 - el.clientWidth / 2;
+      const t = lage(midi); if (!t) return;
+      const links = t.l + t.w / 2 - lagen.breite / 2;
       el.scrollTo({ left: Math.max(0, links), behavior: sanft && !ruhig() ? 'smooth' : 'auto' });
     },
     /** Bereich mittig zeigen (z. B. tiefster bis höchster Ton eines Akkords) */
     scrolleZuBereich(a, b, sanft = true) {
-      const ta = tasten.get(a), tb = tasten.get(b); if (!ta || !tb) return;
-      const mitte = (ta.offsetLeft + tb.offsetLeft + tb.offsetWidth) / 2;
-      el.scrollTo({ left: Math.max(0, mitte - el.clientWidth / 2), behavior: sanft && !ruhig() ? 'smooth' : 'auto' });
+      const ta = lage(a), tb = lage(b); if (!ta || !tb) return;
+      const mitte = (ta.l + tb.l + tb.w) / 2;
+      el.scrollTo({ left: Math.max(0, mitte - lagen.breite / 2), behavior: sanft && !ruhig() ? 'smooth' : 'auto' });
     },
     /** farbiges Band über den Tasten, z. B. zeigeBereich(43, 57, 'Bassschlüssel') */
     zeigeBereich(a, b, text = '', farbe = '#3b82f6') {
