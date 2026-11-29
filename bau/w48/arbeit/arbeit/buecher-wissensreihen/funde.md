@@ -10,3 +10,11 @@
 8. Wieso? Weshalb? Warum? (Ravensburger): ca. 250 Baende, 3 Altersstufen; Bd. 5 "Pass auf im Strassenverkehr" 1999 (ebay.de/p/4121537); Bd. 19 2002. Start 1998 laut Auftrag, Stiftung-Lesen-PDF unklar.
 9. Macaulay "Das Mammut-Buch der Technik" Tessloff 1991, 384 S., ISBN 3788601337 (ebay.de/p/1805303309); "Das neue Mammut-Buch der Technik" 1999 ISBN 3-7886-0134-5 (webopac.technischesmuseum.at/Details/fullCatalogue/2731). Orig. The Way Things Work 1988.
 10. Wikipedia-Rohtext: wp/de_Was_ist_was.txt, wp/de_Tessloff_Verlag.txt. API gibt 429 -> langsam abrufen.
+# Runde 3
+11. Was ist was (de.wiki Rohtext wp/de_Was_ist_was.txt): 1961 erste 4 Ausgaben als Monatszeitschrift, Kiosk/Zeitschriftenhandel, 24 Ausgaben bis 1963, ab 1963 Hardcover Buchhandel; klassische Reihe 8-12 J., je 48 S., endete 2024 mit Bd. 147; Themen Geschichte, Biologie, Wissenschaft, Technik.
+12. Wieso? Weshalb? Warum?: junior (2-4), Hauptreihe (4-7), ProfiWissen (8-12) (exlibris.ch Inspirationsseite).
+13. "Das grosse Pfadfinderbuch" ISBN 9783897777569, 192 S., DNB-Jugendsachbuch (DDB VQCSGNOOE5N6IFOL56FJQ6NNGFPBZOEA); Praefix 3-89777 = moses Verlag (vgl. Boys' Book 9783897777279) -> Jahr pruefen.
+14. Alexander Lion "Das Pfadfinderbuch" (nach Baden-Powell), Spurbuchverlag, 2. Aufl. 1993, 348 S., ISBN 978-3-88778-164-4 (schweitzer-online).
+15. "Kinderwissen - Wie geht das?" Emilie Beaumont, ISBN 9783741511905 (exlibris) -> Reihe/Jahr pruefen.
+16. Galileo: Aldi "Wissensbuch Galileo" 2026 - zu spaet; "Das Buch der Experimente" Galileo 2016.
+17. Spiegelburg "50 Survival Tricks" 2019 (Wernsing/Bieber) - zu spaet.
