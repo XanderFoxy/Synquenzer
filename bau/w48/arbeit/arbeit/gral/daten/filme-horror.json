@@ -1,0 +1,3230 @@
+{
+ "bereich": "Filme, Serien und Dokus",
+ "stand": "Nov 2026",
+ "erstellt": "2026-11-29",
+ "hinweise": [
+  "Horror ist ein normales Genre in diesem Bereich: Gleicher Bereichsname wie filme-doku.json, deshalb erscheinen die Horror-Kategorien („Horror: …“) dort mit. Alle Einträge hier haben horrorfrei: false.",
+  "Auswahl nach Kritiker-Konsens und Genre-Ranglisten (aus Wissen) und nach dem, was Filmfans immer wieder empfehlen. Oscar- und Festivalangaben laut Wikipedia; Preise: ca., Stand Nov 2026, geschätzt, nicht einzeln geprüft.",
+  "FSK, Länge und Regie stammen aus der Infobox der deutschen Wikipedia (Abruf Nov 2026) und sind vor dem Kauf zu prüfen. Wo „keine Angabe gefunden“ steht, gibt es dort keine FSK-Prüfung (oft Netflix-Eigenproduktionen oder Importe).",
+  "Keine Empfehlung für Fassungen, die in Deutschland beschlagnahmt sind (§ 131 StGB); bei älteren Titeln auf das FSK-Kennzeichen achten.",
+  "Streaming wechselt ständig; sicher sind nur Netflix-Eigenproduktionen im Netflix-Abo. Für alles andere führt der JustWatch-Link zum aktuellen Stand.",
+  "Links: Amazon.de- und JustWatch-Suche ohne Affiliate, Letterboxd- und Wikipedia-Seiten. Keine Bilder – Filmplakate und Standbilder sind urheberrechtlich geschützt."
+ ],
+ "kategorien": [
+  {
+   "id": "horror-klassiker",
+   "name": "Horror: Klassiker",
+   "warum_wichtig": "Fast jeder moderne Horrorfilm zitiert diese Werke. Wer sie kennt, erkennt die Kniffe, die bis heute wirken: Andeuten statt Ausstellen, Ton statt Monster, Geduld statt Dauerschock.",
+   "gral": {
+    "produkt": "Der Exorzist (The Exorcist)",
+    "hersteller": "Regie: William Friedkin (Warner Bros.)",
+    "jahr": "1973",
+    "laenge": "122 Min. (Director’s Cut 132 Min.)",
+    "preis_ca_eur": 10,
+    "preis_hinweis": "Blu-ray/4K ca. 10–25 €, digital leihen ca. 4 € – ca., Stand Nov 2026, geschätzt (nicht einzeln geprüft)",
+    "warum": "Ein zwölfjähriges Mädchen verändert sich auf beängstigende Weise, Ärzte und Psychiater sind ratlos, am Ende bleibt nur der Exorzismus. Friedkin dreht das wie einen nüchternen Ärztefilm – gerade deshalb wirkt der Schrecken so echt. Erster Horrorfilm mit einer Oscar-Nominierung als bester Film; insgesamt zehn Nominierungen und zwei Oscars (Drehbuch nach Vorlage, Ton). Steht seit Jahrzehnten weit oben in Listen der unheimlichsten Filme.",
+    "einzigartig": {
+     "was_nur_er_kann": "Die lange, klinische erste Hälfte mit Untersuchungen und Hirnscans: Der Film nimmt sich Zeit, bis man selbst nicht mehr an eine harmlose Erklärung glaubt – dazu ein Tondesign, das bis heute unter die Haut geht.",
+     "gegenueber": "Die meisten Besessenheitsfilme danach (Conjuring-Reihe, Der letzte Exorzismus) setzen auf schnelle Schreckmomente; Der Exorzist baut fast zwei Stunden lang Unbehagen auf.",
+     "beleg": "Oscar-Nominierungen und -Gewinne: Wikipedia (46. Oscarverleihung); FSK und Länge laut Wikipedia-Infobox."
+    },
+    "horrorfrei": false,
+    "inhalt_hinweis": "Drastische Besessenheitsszenen mit einem Kind, religiöse Schockbilder, Selbstverletzung, sehr realistische medizinische Eingriffe.",
+    "wo_sehen_de": "Digital leihen/kaufen; als Warner-Titel zeitweise im Abo (z. B. HBO Max, seit Jan. 2026 in DE) – JustWatch prüfen (aus Wissen).",
+    "links": [
+     {
+      "shop": "Amazon.de (Suche, ohne Affiliate)",
+      "url": "https://www.amazon.de/s?k=Der+Exorzist+1973+Blu-ray"
+     },
+     {
+      "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+      "url": "https://www.justwatch.com/de/Suche?q=Der%20Exorzist"
+     },
+     {
+      "shop": "Letterboxd (Bewertungen)",
+      "url": "https://letterboxd.com/search/films/The%20Exorcist/"
+     },
+     {
+      "shop": "Wikipedia (Infos)",
+      "url": "https://de.wikipedia.org/wiki/Der_Exorzist"
+     }
+    ],
+    "fsk": "16 (auch Director’s Cut; laut Wikipedia-Infobox, Abruf Nov 2026 – vor dem Kauf prüfen)",
+    "worauf_die_leute_schwoeren": "Sinngemäß: „Wirkt nach 50 Jahren immer noch, weil er sich Zeit lässt“ – Einsteiger sehen ihn besser nicht allein. (sinngemäß aus Wissen)"
+   },
+   "preis_leistung": {
+    "produkt": "Nosferatu – Eine Symphonie des Grauens",
+    "hersteller": "Regie: Friedrich Wilhelm Murnau (Prana-Film, Deutschland)",
+    "jahr": "1922",
+    "laenge": "94 Min. (laut Wikipedia; je nach Fassung und Bildrate verschieden)",
+    "preis_ca_eur": 0,
+    "preis_hinweis": "0 € – die Originalfassung gilt als gemeinfrei und liegt kostenlos z. B. im Internet Archive; restaurierte Blu-ray ca. 15 € – ca., Stand Nov 2026, geschätzt (nicht einzeln geprüft)",
+    "warum": "Der Urvater des Vampirfilms – und ein deutscher Film. Murnau verfilmte Bram Stokers „Dracula“ ohne Erlaubnis, benannte alles um und verlor den Prozess gegen Stokers Witwe; die Kopien sollten vernichtet werden, zum Glück überlebten einige. Max Schreck als Graf Orlok mit Rattenzähnen und Krallenfingern ist bis heute eine der unheimlichsten Gestalten des Kinos. Kostet nichts und dauert nur gut anderthalb Stunden.",
+    "einzigartig": {
+     "was_nur_er_kann": "Echte Drehorte statt Studiokulissen und der Schatten an der Treppe – eine der meistzitierten Einstellungen der Filmgeschichte.",
+     "gegenueber": "Spätere Dracula-Filme machen den Vampir verführerisch; Murnaus Orlok ist eine Seuche auf zwei Beinen. Robert Eggers’ Neuverfilmung von 2024 greift genau das wieder auf.",
+     "beleg": "Wikipedia (Nosferatu – Eine Symphonie des Grauens); gemeinfrei, weil Regisseur (gest. 1931) und Drehbuchautor Henrik Galeen (gest. 1949) länger als 70 Jahre tot sind (aus Wissen). Restaurierte Fassungen mit neuer Musik sind eigens geschützt."
+    },
+    "horrorfrei": false,
+    "inhalt_hinweis": "Stummfilm ohne Blut; eher unheimlich als schockierend – guter, sanfter Einstieg ins Genre.",
+    "wo_sehen_de": "Kostenlos und legal als gemeinfreier Film (z. B. Internet Archive, Wikimedia Commons); restaurierte Fassung als Blu-ray oder zeitweise in Mediatheken – aus Wissen.",
+    "links": [
+     {
+      "shop": "Amazon.de (Suche, ohne Affiliate)",
+      "url": "https://www.amazon.de/s?k=Nosferatu+1922+Murnau+Blu-ray"
+     },
+     {
+      "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+      "url": "https://www.justwatch.com/de/Suche?q=Nosferatu%20Eine%20Symphonie%20des%20Grauens"
+     },
+     {
+      "shop": "Wikipedia (Infos)",
+      "url": "https://de.wikipedia.org/wiki/Nosferatu_%E2%80%93_Eine_Symphonie_des_Grauens"
+     },
+     {
+      "shop": "Internet Archive (kostenlos, gemeinfrei – Suche)",
+      "url": "https://archive.org/search?query=Nosferatu+1922"
+     },
+     {
+      "shop": "Wikimedia Commons (gemeinfreie Filmdateien – Suche)",
+      "url": "https://commons.wikimedia.org/w/index.php?search=Nosferatu+1922&title=Special:MediaSearch&type=video"
+     }
+    ],
+    "fsk": "12 (laut Wikipedia-Infobox, Abruf Nov 2026 – vor dem Kauf prüfen)"
+   },
+   "geheimtipp": {
+    "produkt": "Schloß des Schreckens (The Innocents)",
+    "hersteller": "Regie: Jack Clayton (20th Century Fox, Großbritannien)",
+    "jahr": "1961",
+    "laenge": "100 Min.",
+    "preis_ca_eur": 15,
+    "preis_hinweis": "Blu-ray/DVD ca. 10–20 €, Angebot wechselt – ca., Stand Nov 2026, geschätzt (nicht einzeln geprüft)",
+    "warum": "Eine Gouvernante kommt in ein abgelegenes englisches Landhaus und glaubt, dass die beiden Kinder von den Geistern früherer Angestellter beherrscht werden – oder bildet sie sich alles ein? Nach Henry James’ Novelle „Die Drehung der Schraube“, Drehbuch u. a. von Truman Capote, in edlem Schwarz-Weiß gefilmt, mit Erscheinungen bei hellem Tageslicht. Unter Filmkennern hoch geschätzt (u. a. in Martin Scorseses Liste der unheimlichsten Filme, aus Wissen), sonst kaum bekannt.",
+    "einzigartig": {
+     "was_nur_er_kann": "Bleibt bis zum Schluss doppeldeutig – Spuk oder Wahn – und lässt das Grauen am helllichten Tag geschehen.",
+     "gegenueber": "Spätere Geisterhaus-Filme erklären ihre Geister; dieser vertraut darauf, dass das Ungesagte schlimmer ist. Die Netflix-Serie „Spuk in Bly Manor“ (2020) erzählt dieselbe Vorlage neu.",
+     "beleg": "Wikipedia (Schloß des Schreckens); FSK und Länge laut Infobox."
+    },
+    "horrorfrei": false,
+    "inhalt_hinweis": "Kein Blut; unterschwellig verstörend, Kinder in Gefahr.",
+    "wo_sehen_de": "Digital leihen/kaufen, Blu-ray; zeitweise im Abo – JustWatch prüfen.",
+    "links": [
+     {
+      "shop": "Amazon.de (Suche, ohne Affiliate)",
+      "url": "https://www.amazon.de/s?k=Schloss+des+Schreckens+1961+The+Innocents"
+     },
+     {
+      "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+      "url": "https://www.justwatch.com/de/Suche?q=Schlo%C3%9F%20des%20Schreckens"
+     },
+     {
+      "shop": "Letterboxd (Bewertungen)",
+      "url": "https://letterboxd.com/search/films/The%20Innocents/"
+     },
+     {
+      "shop": "Wikipedia (Infos)",
+      "url": "https://de.wikipedia.org/wiki/Schlo%C3%9F_des_Schreckens"
+     }
+    ],
+    "fsk": "16 (laut Wikipedia-Infobox, Abruf Nov 2026 – vor dem Kauf prüfen)"
+   },
+   "alternativen": [
+    {
+     "produkt": "Psycho (1960)",
+     "hersteller": "Regie: Alfred Hitchcock",
+     "jahr": "1960",
+     "fsk": "FSK 12 (laut Wikipedia)",
+     "wofuer": "der Duschmord, der das Kino veränderte – Spannung pur, kaum Blut – FSK 12 (laut Wikipedia)",
+     "preis_ca_eur": 7,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=Psycho"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=Psycho+1960"
+      }
+     ]
+    },
+    {
+     "produkt": "Alien – Das unheimliche Wesen aus einer fremden Welt (1979)",
+     "hersteller": "Regie: Ridley Scott",
+     "jahr": "1979",
+     "fsk": "FSK 16 (laut Wikipedia)",
+     "wofuer": "Science-Fiction-Horror: ein Raumschiff, ein Wesen, keine Fluchtmöglichkeit – FSK 16 (laut Wikipedia)",
+     "preis_ca_eur": 8,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=Alien%201979"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=Alien+1979+1979"
+      }
+     ]
+    },
+    {
+     "produkt": "Rosemaries Baby (1968)",
+     "hersteller": "Regie: Roman Polański",
+     "jahr": "1968",
+     "fsk": "FSK 16 (laut Wikipedia)",
+     "wofuer": "Schwangerschaft als Albtraum in einem New Yorker Mietshaus – FSK 16 (laut Wikipedia)",
+     "preis_ca_eur": 8,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=Rosemaries%20Baby"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=Rosemaries+Baby+1968"
+      }
+     ]
+    },
+    {
+     "produkt": "Der weiße Hai (1975)",
+     "hersteller": "Regie: Steven Spielberg",
+     "jahr": "1975",
+     "fsk": "FSK 16 (laut Wikipedia)",
+     "wofuer": "Tierhorror und Urvater des Sommer-Blockbusters – der Hai bleibt lange unsichtbar – FSK 16 (laut Wikipedia)",
+     "preis_ca_eur": 8,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=Der%20wei%C3%9Fe%20Hai"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=Der+wei%C3%9Fe+Hai+1975"
+      }
+     ]
+    },
+    {
+     "produkt": "Bis das Blut gefriert (The Haunting) (1963)",
+     "hersteller": "Regie: Robert Wise",
+     "jahr": "1963",
+     "fsk": "FSK 16 (laut Wikipedia)",
+     "wofuer": "Geisterhaus ohne sichtbaren Geist – nur Geräusche und Türen – FSK 16 (laut Wikipedia)",
+     "preis_ca_eur": 10,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=Bis%20das%20Blut%20gefriert"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=Bis+das+Blut+gefriert+1963"
+      }
+     ]
+    },
+    {
+     "produkt": "Carrie – Des Satans jüngste Tochter (1976)",
+     "hersteller": "Regie: Brian De Palma",
+     "jahr": "1976",
+     "fsk": "FSK 16 (laut Wikipedia)",
+     "wofuer": "Stephen Kings erstes Buch als Film: Mobbing und Rache beim Abschlussball – FSK 16 (laut Wikipedia)",
+     "preis_ca_eur": 8,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=Carrie%201976"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=Carrie+1976+1976"
+      }
+     ]
+    },
+    {
+     "produkt": "Frankenstein (1931)",
+     "hersteller": "Regie: James Whale",
+     "jahr": "1931",
+     "fsk": "FSK 16 (laut Wikipedia)",
+     "wofuer": "Boris Karloff als Monster – der Universal-Klassiker, kurz (71 Min.) – FSK 16 (laut Wikipedia)",
+     "preis_ca_eur": 8,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=Frankenstein%201931"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=Frankenstein+1931+1931"
+      }
+     ]
+    },
+    {
+     "produkt": "Das Cabinet des Dr. Caligari (1920)",
+     "hersteller": "Regie: Robert Wiene",
+     "jahr": "1920",
+     "fsk": "FSK 6 (laut Wikipedia)",
+     "wofuer": "deutscher Stummfilm-Expressionismus mit schiefen, gemalten Kulissen – FSK 6 (laut Wikipedia)",
+     "preis_ca_eur": 10,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=Das%20Cabinet%20des%20Dr.%20Caligari"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=Das+Cabinet+des+Dr.+Caligari+1920"
+      }
+     ]
+    }
+   ],
+   "worauf_achten": [
+    "Fassung prüfen: Viele Klassiker gibt es gekürzt, verlängert oder restauriert (Exorzist: Kinofassung oder Director’s Cut).",
+    "Alte Filme brauchen Geduld – das Tempo ist langsamer, die Wirkung kommt über Stimmung.",
+    "Stummfilme mit guter Musikfassung wählen; die Musik entscheidet, wie unheimlich sie wirken."
+   ],
+   "vermeiden": [
+    "Billige DVD-Ausgaben gemeinfreier Klassiker mit schlechtem Bild – dann lieber die kostenlose Archivfassung oder eine Restaurierung.",
+    "Spätere Neuverfilmungen als Ersatz für das Original (z. B. Psycho 1998, The Haunting 1999) – sie gelten als deutlich schwächer (aus Wissen)."
+   ],
+   "quellen": [
+    {
+     "titel": "Wikipedia: Horrorfilm",
+     "url": "https://de.wikipedia.org/wiki/Horrorfilm",
+     "art": "nachschlagewerk"
+    },
+    {
+     "titel": "Wikipedia: Der Exorzist",
+     "url": "https://de.wikipedia.org/wiki/Der_Exorzist",
+     "art": "nachschlagewerk"
+    },
+    {
+     "titel": "Wikipedia: Nosferatu – Eine Symphonie des Grauens",
+     "url": "https://de.wikipedia.org/wiki/Nosferatu_%E2%80%93_Eine_Symphonie_des_Grauens",
+     "art": "nachschlagewerk"
+    },
+    {
+     "titel": "Wikipedia: Schloß des Schreckens",
+     "url": "https://de.wikipedia.org/wiki/Schlo%C3%9F_des_Schreckens",
+     "art": "nachschlagewerk"
+    },
+    {
+     "titel": "Wikipedia (en): 46th Academy Awards",
+     "url": "https://en.wikipedia.org/wiki/46th_Academy_Awards",
+     "art": "nachschlagewerk"
+    }
+   ],
+   "sicherheit": "teilweise",
+   "sicherheit_hinweis": "FSK, Länge und Regie laut deutscher Wikipedia (Infobox, Abruf Nov 2026); Preise geschätzt; Streaming wechselt ständig – JustWatch-Link zeigt den aktuellen Stand.",
+   "neu_pruefen": "2027-06 (Streaming und Preise)"
+  },
+  {
+   "id": "horror-uebernatuerlich",
+   "name": "Horror: Übernatürlich (Geister, Dämonen, Flüche)",
+   "warum_wichtig": "Die größte Horror-Sparte: Spukhäuser, Besessenheit, Flüche. Die Besten erzählen eigentlich von Trauer und Familie – der Geist ist nur die Form, die der Schmerz annimmt.",
+   "gral": {
+    "produkt": "Hereditary – Das Vermächtnis",
+    "hersteller": "Regie: Ari Aster (A24)",
+    "jahr": "2018",
+    "laenge": "128 Min.",
+    "preis_ca_eur": 10,
+    "preis_hinweis": "Blu-ray ca. 10–15 €, digital leihen ca. 4 € – ca., Stand Nov 2026, geschätzt (nicht einzeln geprüft)",
+    "warum": "Nach dem Tod der Großmutter zerbricht eine Familie – erst an Trauer und Schuld, dann an etwas, das viel älter ist. Toni Collette spielt die Mutter mit großer Wucht. Ari Asters Debüt gilt als einer der verstörendsten Horrorfilme der letzten Jahrzehnte, gerade weil es zuerst ein Familiendrama ist.",
+    "einzigartig": {
+     "was_nur_er_kann": "Ein Wendepunkt nach etwa einer halben Stunde, den kaum jemand kommen sieht, und Puppenhaus-Miniaturen, die die Familie wie Spielfiguren zeigen – die Hinweise liegen offen da, man sieht sie erst beim zweiten Mal.",
+     "gegenueber": "Conjuring & Co. arbeiten mit Schreckmomenten nach Rezept; Hereditary verzichtet weitgehend auf billige Jump-Scares und setzt auf Grauen, das nachwirkt.",
+     "beleg": "Wikipedia (Hereditary – Das Vermächtnis); FSK und Länge laut Infobox; Kritikerlob für Collette (aus Wissen)."
+    },
+    "horrorfrei": false,
+    "inhalt_hinweis": "Sehr verstörend: Tod eines Kindes, Trauer, Selbstverletzung, drastische Bilder gegen Ende.",
+    "wo_sehen_de": "Digital leihen/kaufen, Blu-ray; zeitweise im Abo – JustWatch prüfen.",
+    "links": [
+     {
+      "shop": "Amazon.de (Suche, ohne Affiliate)",
+      "url": "https://www.amazon.de/s?k=Hereditary+Das+Verm%C3%A4chtnis+Blu-ray"
+     },
+     {
+      "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+      "url": "https://www.justwatch.com/de/Suche?q=Hereditary"
+     },
+     {
+      "shop": "Letterboxd (Bewertungen)",
+      "url": "https://letterboxd.com/search/films/Hereditary/"
+     },
+     {
+      "shop": "Wikipedia (Infos)",
+      "url": "https://de.wikipedia.org/wiki/Hereditary_%E2%80%93_Das_Verm%C3%A4chtnis"
+     }
+    ],
+    "fsk": "16 (laut Wikipedia-Infobox, Abruf Nov 2026 – vor dem Kauf prüfen)",
+    "worauf_die_leute_schwoeren": "Sinngemäß: „Hat mich tagelang nicht losgelassen“ – aber auch: nichts für einen lockeren Filmabend, eher Trauerdrama mit Horror. (sinngemäß aus Wissen)"
+   },
+   "preis_leistung": {
+    "produkt": "Conjuring – Die Heimsuchung",
+    "hersteller": "Regie: James Wan (New Line Cinema/Warner Bros.)",
+    "jahr": "2013",
+    "laenge": "112 Min.",
+    "preis_ca_eur": 6,
+    "preis_hinweis": "Blu-ray oft unter 10 €, digital leihen ca. 4 € – ca., Stand Nov 2026, geschätzt (nicht einzeln geprüft)",
+    "warum": "Die Dämonologen Ed und Lorraine Warren helfen 1971 einer Familie in einem Bauernhaus, in dem etwas umgeht. James Wan baut Spannung wie ein Uhrmacher: ein Klatschspiel im Dunkeln, ein Schrank, eine Spieluhr. Der Film begründete eine ganze Reihe (Annabelle, The Nun) und ist ein Lehrbuch für Spukhaus-Schrecken – günstig und überall zu haben. Der „wahre Fall“ dahinter ist umstritten.",
+    "einzigartig": {
+     "was_nur_er_kann": "Altmodisches Handwerk: lange Kamerafahrten durch das Haus, man weiß immer, wo man ist – und erschrickt genau deshalb.",
+     "gegenueber": "Die Fortsetzungen und Ableger werden schwächer; der erste Teil gilt als der beste der Reihe (aus Wissen).",
+     "beleg": "Wikipedia (Conjuring – Die Heimsuchung); FSK und Länge laut Infobox."
+    },
+    "horrorfrei": false,
+    "inhalt_hinweis": "Viele Schreckmomente, Besessenheit, Gewalt gegen Familienmitglieder.",
+    "wo_sehen_de": "Als Warner-Titel zeitweise im Abo (z. B. HBO Max), sonst digital leihen – JustWatch prüfen (aus Wissen).",
+    "links": [
+     {
+      "shop": "Amazon.de (Suche, ohne Affiliate)",
+      "url": "https://www.amazon.de/s?k=Conjuring+Die+Heimsuchung+Blu-ray"
+     },
+     {
+      "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+      "url": "https://www.justwatch.com/de/Suche?q=Conjuring%20Die%20Heimsuchung"
+     },
+     {
+      "shop": "Letterboxd (Bewertungen)",
+      "url": "https://letterboxd.com/search/films/The%20Conjuring/"
+     },
+     {
+      "shop": "Wikipedia (Infos)",
+      "url": "https://de.wikipedia.org/wiki/Conjuring_%E2%80%93_Die_Heimsuchung"
+     }
+    ],
+    "fsk": "16 (laut Wikipedia-Infobox, Abruf Nov 2026 – vor dem Kauf prüfen)"
+   },
+   "geheimtipp": {
+    "produkt": "Das Waisenhaus (El orfanato)",
+    "hersteller": "Regie: J. A. Bayona (Spanien, produziert von Guillermo del Toro)",
+    "jahr": "2007",
+    "laenge": "105 Min.",
+    "preis_ca_eur": 7,
+    "preis_hinweis": "Blu-ray/DVD ca. 6–10 € – ca., Stand Nov 2026, geschätzt (nicht einzeln geprüft)",
+    "warum": "Laura kehrt mit Mann und Adoptivsohn in das Waisenhaus zurück, in dem sie aufwuchs – dann verschwindet der Junge. Ein Geisterfilm mit Herz: unheimlich, traurig und am Ende tief bewegend. In Spanien ein großer Erfolg mit mehreren Goya-Preisen (aus Wissen), hierzulande fast vergessen. Mit FSK 12 einer der wenigen wirklich gruseligen Filme, die man auch mit älteren Jugendlichen sehen kann.",
+    "einzigartig": {
+     "was_nur_er_kann": "Verbindet Spukgeschichte und Mutter-Trauerdrama so, dass das Ende rührt statt nur schockt.",
+     "gegenueber": "Hollywood-Spukfilme setzen auf Dämonen und Schocks; Das Waisenhaus auf Atmosphäre und Gefühl – ähnlich wie The Others.",
+     "beleg": "Wikipedia (Das Waisenhaus); FSK und Länge laut Infobox."
+    },
+    "horrorfrei": false,
+    "inhalt_hinweis": "Wenig Blut, eine kurze drastische Unfallszene; Kinder in Gefahr, Verlust.",
+    "wo_sehen_de": "Digital leihen/kaufen, Blu-ray; zeitweise im Abo – JustWatch prüfen.",
+    "links": [
+     {
+      "shop": "Amazon.de (Suche, ohne Affiliate)",
+      "url": "https://www.amazon.de/s?k=Das+Waisenhaus+2007+Bayona"
+     },
+     {
+      "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+      "url": "https://www.justwatch.com/de/Suche?q=Das%20Waisenhaus"
+     },
+     {
+      "shop": "Letterboxd (Bewertungen)",
+      "url": "https://letterboxd.com/search/films/The%20Orphanage/"
+     },
+     {
+      "shop": "Wikipedia (Infos)",
+      "url": "https://de.wikipedia.org/wiki/Das_Waisenhaus"
+     }
+    ],
+    "fsk": "12 (laut Wikipedia-Infobox, Abruf Nov 2026 – vor dem Kauf prüfen)"
+   },
+   "alternativen": [
+    {
+     "produkt": "The Others (2001)",
+     "hersteller": "Regie: Alejandro Amenábar",
+     "jahr": "2001",
+     "fsk": "FSK 12 (laut Wikipedia)",
+     "wofuer": "Nicole Kidman in einem abgedunkelten Landhaus – klassischer Grusel mit berühmter Wendung – FSK 12 (laut Wikipedia)",
+     "preis_ca_eur": 7,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=The%20Others"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=The+Others+2001"
+      }
+     ]
+    },
+    {
+     "produkt": "Ring – Das Original (Ringu) (1998)",
+     "hersteller": "Regie: Hideo Nakata",
+     "jahr": "1998",
+     "fsk": "FSK 16 (laut Wikipedia)",
+     "wofuer": "das verfluchte Videoband – Auslöser der J-Horror-Welle – FSK 16 (laut Wikipedia)",
+     "preis_ca_eur": 8,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=Ring%20Das%20Original"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=Ring+Das+Original+1998"
+      }
+     ]
+    },
+    {
+     "produkt": "Poltergeist (1982)",
+     "hersteller": "Regie: Tobe Hooper (produziert von Steven Spielberg)",
+     "jahr": "1982",
+     "fsk": "FSK 16 (laut Wikipedia)",
+     "wofuer": "Familien-Spuk mit Fernsehrauschen – Blockbuster-Grusel – FSK 16 (laut Wikipedia)",
+     "preis_ca_eur": 7,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=Poltergeist%201982"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=Poltergeist+1982+1982"
+      }
+     ]
+    },
+    {
+     "produkt": "It Follows (2014)",
+     "hersteller": "Regie: David Robert Mitchell",
+     "jahr": "2014",
+     "fsk": "FSK 12 (laut Wikipedia)",
+     "wofuer": "ein Fluch, der langsam, aber unaufhaltsam auf einen zugeht – FSK 12 (laut Wikipedia)",
+     "preis_ca_eur": 7,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=It%20Follows"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=It+Follows+2014"
+      }
+     ]
+    },
+    {
+     "produkt": "Suspiria (1977)",
+     "hersteller": "Regie: Dario Argento",
+     "jahr": "1977",
+     "fsk": "FSK 16 (laut Wikipedia)",
+     "wofuer": "Hexen an einer Freiburger Tanzschule – Farbrausch und laute Musik – FSK 16 (laut Wikipedia)",
+     "preis_ca_eur": 12,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=Suspiria%201977"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=Suspiria+1977+1977"
+      }
+     ]
+    },
+    {
+     "produkt": "Insidious (2010)",
+     "hersteller": "Regie: James Wan",
+     "jahr": "2010",
+     "fsk": "FSK 16 (laut Wikipedia)",
+     "wofuer": "ein Junge im Koma und ein Reich dahinter – sehr viele Schreckmomente – FSK 16 (laut Wikipedia)",
+     "preis_ca_eur": 6,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=Insidious"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=Insidious+2010"
+      }
+     ]
+    },
+    {
+     "produkt": "Sinister (2012)",
+     "hersteller": "Regie: Scott Derrickson",
+     "jahr": "2012",
+     "fsk": "FSK 16 (laut Wikipedia)",
+     "wofuer": "ein Krimiautor findet alte Super-8-Filme auf dem Dachboden – FSK 16 (laut Wikipedia)",
+     "preis_ca_eur": 6,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=Sinister%202012"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=Sinister+2012+2012"
+      }
+     ]
+    },
+    {
+     "produkt": "Talk to Me (2022)",
+     "hersteller": "Regie: Danny und Michael Philippou",
+     "jahr": "2022",
+     "fsk": "FSK 16 (laut Wikipedia)",
+     "wofuer": "Jugendliche spielen mit einer einbalsamierten Hand Geisterbeschwörung – FSK 16 (laut Wikipedia)",
+     "preis_ca_eur": 10,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=Talk%20to%20Me%202022"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=Talk+to+Me+2022+2022"
+      }
+     ]
+    },
+    {
+     "produkt": "The Sixth Sense (1999)",
+     "hersteller": "Regie: M. Night Shyamalan",
+     "jahr": "1999",
+     "fsk": "FSK 16 (laut Wikipedia)",
+     "wofuer": "„Ich sehe tote Menschen“ – eher Gruseldrama, berühmte Auflösung – FSK 16 (laut Wikipedia)",
+     "preis_ca_eur": 6,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=The%20Sixth%20Sense"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=The+Sixth+Sense+1999"
+      }
+     ]
+    }
+   ],
+   "worauf_achten": [
+    "Jump-Scare-Dichte: James-Wan-Filme (Conjuring, Insidious) erschrecken laut und oft, Hereditary oder The Others eher leise und nachhaltig.",
+    "Fortsetzungen und Ableger fallen fast immer ab – mit dem ersten Teil anfangen.",
+    "Bei asiatischem Horror lieber das Original als das US-Remake (Ring 1998 statt Ring 2002)."
+   ],
+   "vermeiden": [
+    "„Nach wahren Begebenheiten“ als Qualitätsmerkmal – das ist fast immer Werbung.",
+    "Billige Spukhaus-Fließbandware mit Dämonen-Logo im Titel; die Kritiken vorher kurz ansehen."
+   ],
+   "quellen": [
+    {
+     "titel": "Wikipedia: Horrorfilm",
+     "url": "https://de.wikipedia.org/wiki/Horrorfilm",
+     "art": "nachschlagewerk"
+    },
+    {
+     "titel": "Wikipedia: Hereditary – Das Vermächtnis",
+     "url": "https://de.wikipedia.org/wiki/Hereditary_%E2%80%93_Das_Verm%C3%A4chtnis",
+     "art": "nachschlagewerk"
+    },
+    {
+     "titel": "Wikipedia: Conjuring – Die Heimsuchung",
+     "url": "https://de.wikipedia.org/wiki/Conjuring_%E2%80%93_Die_Heimsuchung",
+     "art": "nachschlagewerk"
+    },
+    {
+     "titel": "Wikipedia: Das Waisenhaus",
+     "url": "https://de.wikipedia.org/wiki/Das_Waisenhaus",
+     "art": "nachschlagewerk"
+    }
+   ],
+   "sicherheit": "teilweise",
+   "sicherheit_hinweis": "FSK, Länge und Regie laut deutscher Wikipedia (Infobox, Abruf Nov 2026); Preise geschätzt; Streaming wechselt ständig – JustWatch-Link zeigt den aktuellen Stand.",
+   "neu_pruefen": "2027-06 (Streaming und Preise)"
+  },
+  {
+   "id": "horror-psycho",
+   "name": "Horror: Psycho-Horror",
+   "warum_wichtig": "Hier ist der Kopf das Spukhaus: Wahn, Angst und Schuld. Psycho-Horror wirkt oft länger nach als jedes Monster, weil man das Gesehene nicht als „nur Fantasie“ abhaken kann.",
+   "gral": {
+    "produkt": "Shining (The Shining)",
+    "hersteller": "Regie: Stanley Kubrick (Warner Bros.)",
+    "jahr": "1980",
+    "laenge": "119 Min. (EU-Fassung laut Wikipedia; längere US-Fassung ca. 144 Min., aus Wissen)",
+    "preis_ca_eur": 10,
+    "preis_hinweis": "Blu-ray/4K ca. 10–25 €, digital leihen ca. 4 € – ca., Stand Nov 2026, geschätzt (nicht einzeln geprüft)",
+    "warum": "Ein erfolgloser Schriftsteller übernimmt mit Frau und Sohn den Winterdienst in einem eingeschneiten Berghotel – und verliert langsam den Verstand. Kubrick macht aus Stephen Kings Roman eine kalte, präzise Albtraum-Maschine: symmetrische Bilder, endlose Flure, das Dreirad auf dem Teppich. King selbst mochte die Verfilmung nicht; Kritik und Publikum zählen sie trotzdem zu den größten Horrorfilmen.",
+    "einzigartig": {
+     "was_nur_er_kann": "Steadicam-Fahrten (damals neu) hinter dem Dreirad durch die Hotelflure und ein Gebäude, dessen Grundriss nicht aufgeht – das Hotel wirkt falsch, ohne dass man sagen kann, warum.",
+     "gegenueber": "Typische Psychohorror-Filme erklären den Wahn; Shining lässt bewusst offen, was Geist und was Kopf ist.",
+     "beleg": "Wikipedia (Shining (1980)); FSK und EU-Länge laut Infobox; Kings Ablehnung der Verfilmung vielfach belegt (aus Wissen)."
+    },
+    "horrorfrei": false,
+    "inhalt_hinweis": "Häusliche Gewalt, Alkoholismus, ein bedrohtes Kind, verstörende Bilder; mehr Spannung und Wahnsinn als Blut.",
+    "wo_sehen_de": "Digital leihen/kaufen; als Warner-Titel zeitweise im Abo (z. B. HBO Max) – JustWatch prüfen (aus Wissen).",
+    "links": [
+     {
+      "shop": "Amazon.de (Suche, ohne Affiliate)",
+      "url": "https://www.amazon.de/s?k=Shining+Kubrick+4K+Blu-ray"
+     },
+     {
+      "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+      "url": "https://www.justwatch.com/de/Suche?q=Shining"
+     },
+     {
+      "shop": "Letterboxd (Bewertungen)",
+      "url": "https://letterboxd.com/search/films/The%20Shining/"
+     },
+     {
+      "shop": "Wikipedia (Infos)",
+      "url": "https://de.wikipedia.org/wiki/Shining_(1980)"
+     }
+    ],
+    "fsk": "16 (laut Wikipedia-Infobox, Abruf Nov 2026 – vor dem Kauf prüfen)",
+    "worauf_die_leute_schwoeren": "Sinngemäß: „Jedes Mal entdeckt man etwas Neues“ – und: die längere US-Fassung erklärt mehr, die EU-Fassung wirkt straffer. (sinngemäß aus Wissen)"
+   },
+   "preis_leistung": {
+    "produkt": "Das Schweigen der Lämmer",
+    "hersteller": "Regie: Jonathan Demme (Orion Pictures)",
+    "jahr": "1991",
+    "laenge": "118 Min.",
+    "preis_ca_eur": 7,
+    "preis_hinweis": "Blu-ray oft unter 10 €, digital leihen ca. 4 € – ca., Stand Nov 2026, geschätzt (nicht einzeln geprüft)",
+    "warum": "Die junge FBI-Anwärterin Clarice Starling bittet den inhaftierten Psychiater und Kannibalen Hannibal Lecter um Hilfe bei der Jagd auf einen Serienmörder. Gilt als einziger Horrorfilm, der den Oscar als bester Film gewann – zusammen mit den vier anderen Hauptpreisen (Regie, Hauptdarsteller, Hauptdarstellerin, Drehbuch). Anthony Hopkins ist nur rund eine Viertelstunde zu sehen und prägt doch den ganzen Film. Als Blu-ray für wenig Geld zu haben.",
+    "einzigartig": {
+     "was_nur_er_kann": "Die Gespräche durch die Glasscheibe: Demme lässt die Figuren direkt in die Kamera sprechen, sodass man selbst angesehen wird.",
+     "gegenueber": "Spätere Serienmörder-Filme (Hannibal, Roter Drache) setzen auf mehr Blut, erreichen aber nie diese Dichte.",
+     "beleg": "Wikipedia (64. Oscarverleihung: fünf Hauptpreise); FSK und Länge laut Infobox; Bildschirmzeit Hopkins aus Wissen."
+    },
+    "horrorfrei": false,
+    "inhalt_hinweis": "Serienmörder, Leichen, eine sehr brutale Ausbruchsszene; kein übernatürlicher Horror.",
+    "wo_sehen_de": "Digital leihen/kaufen, Blu-ray; zeitweise im Abo – JustWatch prüfen.",
+    "links": [
+     {
+      "shop": "Amazon.de (Suche, ohne Affiliate)",
+      "url": "https://www.amazon.de/s?k=Das+Schweigen+der+L%C3%A4mmer+Blu-ray"
+     },
+     {
+      "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+      "url": "https://www.justwatch.com/de/Suche?q=Das%20Schweigen%20der%20L%C3%A4mmer"
+     },
+     {
+      "shop": "Letterboxd (Bewertungen)",
+      "url": "https://letterboxd.com/search/films/The%20Silence%20of%20the%20Lambs/"
+     },
+     {
+      "shop": "Wikipedia (Infos)",
+      "url": "https://de.wikipedia.org/wiki/Das_Schweigen_der_L%C3%A4mmer_(Film)"
+     }
+    ],
+    "fsk": "16 (laut Wikipedia-Infobox, Abruf Nov 2026 – vor dem Kauf prüfen)"
+   },
+   "geheimtipp": {
+    "produkt": "Ekel (Repulsion)",
+    "hersteller": "Regie: Roman Polański (Großbritannien)",
+    "jahr": "1965",
+    "laenge": "104 Min.",
+    "preis_ca_eur": 10,
+    "preis_hinweis": "Blu-ray/DVD ca. 8–15 € – ca., Stand Nov 2026, geschätzt (nicht einzeln geprüft)",
+    "warum": "Eine junge Maniküristin (Catherine Deneuve) bleibt allein in der Londoner Wohnung ihrer Schwester – und gleitet in einen Albtraum aus Angst, Ekel und Wahn. Polańskis erster englischsprachiger Film zeigt den Zusammenbruch fast nur aus ihrer Sicht: Risse in den Wänden, Hände, die aus Mauern greifen. Auf der Berlinale 1965 ausgezeichnet (aus Wissen) und von Kritikern oft als Vorläufer von Filmen wie Black Swan genannt, vielen Horrorfans aber unbekannt.",
+    "einzigartig": {
+     "was_nur_er_kann": "Eine Wohnung als Spiegel eines zerfallenden Kopfes – mit einfachsten Mitteln: Ton, verfaulendes Essen, sich verformende Räume.",
+     "gegenueber": "Spätere Wahnfilme werden lauter und greller; Ekel bleibt still, schwarz-weiß und beklemmend eng.",
+     "beleg": "Wikipedia (Ekel (1965)); FSK und Länge laut Infobox."
+    },
+    "horrorfrei": false,
+    "inhalt_hinweis": "Sexualisierte Bedrohung und Gewalt, angedeuteter Missbrauch, zwei Tötungen.",
+    "wo_sehen_de": "Digital leihen/kaufen, Blu-ray; zeitweise im Abo – JustWatch prüfen.",
+    "links": [
+     {
+      "shop": "Amazon.de (Suche, ohne Affiliate)",
+      "url": "https://www.amazon.de/s?k=Ekel+Repulsion+Polanski+Blu-ray"
+     },
+     {
+      "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+      "url": "https://www.justwatch.com/de/Suche?q=Ekel%20Polanski"
+     },
+     {
+      "shop": "Letterboxd (Bewertungen)",
+      "url": "https://letterboxd.com/search/films/Repulsion/"
+     },
+     {
+      "shop": "Wikipedia (Infos)",
+      "url": "https://de.wikipedia.org/wiki/Ekel_(1965)"
+     }
+    ],
+    "fsk": "16 (laut Wikipedia-Infobox, Abruf Nov 2026 – vor dem Kauf prüfen)"
+   },
+   "alternativen": [
+    {
+     "produkt": "Der Babadook (2014)",
+     "hersteller": "Regie: Jennifer Kent",
+     "jahr": "2014",
+     "fsk": "FSK 16 (laut Wikipedia)",
+     "wofuer": "eine erschöpfte Mutter, ein Kinderbuch, eine Gestalt – Trauer als Monster – FSK 16 (laut Wikipedia)",
+     "preis_ca_eur": 8,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=Der%20Babadook"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=Der+Babadook+2014"
+      }
+     ]
+    },
+    {
+     "produkt": "Black Swan (2010)",
+     "hersteller": "Regie: Darren Aronofsky",
+     "jahr": "2010",
+     "fsk": "FSK 16 (laut Wikipedia)",
+     "wofuer": "eine Ballerina zerbricht am Perfektionismus – Oscar für Natalie Portman – FSK 16 (laut Wikipedia)",
+     "preis_ca_eur": 6,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=Black%20Swan"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=Black+Swan+2010"
+      }
+     ]
+    },
+    {
+     "produkt": "Sieben (Se7en) (1995)",
+     "hersteller": "Regie: David Fincher",
+     "jahr": "1995",
+     "fsk": "FSK 16 (laut Wikipedia)",
+     "wofuer": "zwei Ermittler und ein Mörder, der die sieben Todsünden inszeniert – FSK 16 (laut Wikipedia)",
+     "preis_ca_eur": 7,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=Sieben%201995"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=Sieben+1995+1995"
+      }
+     ]
+    },
+    {
+     "produkt": "Wenn die Gondeln Trauer tragen (1973)",
+     "hersteller": "Regie: Nicolas Roeg",
+     "jahr": "1973",
+     "fsk": "FSK 16 (laut Wikipedia)",
+     "wofuer": "ein trauerndes Paar in Venedig – Ahnung, Rot und ein Schockende – FSK 16 (laut Wikipedia)",
+     "preis_ca_eur": 12,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=Wenn%20die%20Gondeln%20Trauer%20tragen"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=Wenn+die+Gondeln+Trauer+tragen+1973"
+      }
+     ]
+    },
+    {
+     "produkt": "Misery (1990)",
+     "hersteller": "Regie: Rob Reiner",
+     "jahr": "1990",
+     "fsk": "FSK 16 (laut Wikipedia)",
+     "wofuer": "ein Schriftsteller in der Gewalt seines größten Fans – Oscar für Kathy Bates – FSK 16 (laut Wikipedia)",
+     "preis_ca_eur": 7,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=Misery%201990"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=Misery+1990+1990"
+      }
+     ]
+    },
+    {
+     "produkt": "Saint Maud (2019)",
+     "hersteller": "Regie: Rose Glass",
+     "jahr": "2019",
+     "fsk": "FSK 16 (laut Wikipedia)",
+     "wofuer": "eine fromme Pflegerin will die Seele ihrer Patientin retten – FSK 16 (laut Wikipedia)",
+     "preis_ca_eur": 10,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=Saint%20Maud"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=Saint+Maud+2019"
+      }
+     ]
+    },
+    {
+     "produkt": "Der Leuchtturm (The Lighthouse) (2019)",
+     "hersteller": "Regie: Robert Eggers",
+     "jahr": "2019",
+     "fsk": "FSK 16 (laut Wikipedia)",
+     "wofuer": "zwei Leuchtturmwärter, Sturm, Alkohol und Wahnsinn in Schwarz-Weiß – FSK 16 (laut Wikipedia)",
+     "preis_ca_eur": 10,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=Der%20Leuchtturm"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=Der+Leuchtturm+2019"
+      }
+     ]
+    }
+   ],
+   "worauf_achten": [
+    "Psycho-Horror und Psychothriller gehen ineinander über – wer nur Spannung ohne Grauen sucht, findet sie unter „Thriller (ohne Horror)“.",
+    "Viele dieser Filme handeln von Trauer, Sucht oder psychischer Krankheit – Inhaltshinweise lesen, wenn das Thema gerade nah ist."
+   ],
+   "vermeiden": [
+    "Filme, die psychische Krankheit nur als Schockeffekt benutzen (der „irre Mörder aus der Anstalt“) – sie wirken heute oft billig."
+   ],
+   "quellen": [
+    {
+     "titel": "Wikipedia: Horrorfilm",
+     "url": "https://de.wikipedia.org/wiki/Horrorfilm",
+     "art": "nachschlagewerk"
+    },
+    {
+     "titel": "Wikipedia: Shining (1980)",
+     "url": "https://de.wikipedia.org/wiki/Shining_(1980)",
+     "art": "nachschlagewerk"
+    },
+    {
+     "titel": "Wikipedia: Das Schweigen der Lämmer (Film)",
+     "url": "https://de.wikipedia.org/wiki/Das_Schweigen_der_L%C3%A4mmer_(Film)",
+     "art": "nachschlagewerk"
+    },
+    {
+     "titel": "Wikipedia: Ekel (1965)",
+     "url": "https://de.wikipedia.org/wiki/Ekel_(1965)",
+     "art": "nachschlagewerk"
+    },
+    {
+     "titel": "Wikipedia (en): Psychological horror",
+     "url": "https://en.wikipedia.org/wiki/Psychological_horror",
+     "art": "nachschlagewerk"
+    },
+    {
+     "titel": "Wikipedia (en): 64th Academy Awards",
+     "url": "https://en.wikipedia.org/wiki/64th_Academy_Awards",
+     "art": "nachschlagewerk"
+    }
+   ],
+   "sicherheit": "teilweise",
+   "sicherheit_hinweis": "FSK, Länge und Regie laut deutscher Wikipedia (Infobox, Abruf Nov 2026); Preise geschätzt; Streaming wechselt ständig – JustWatch-Link zeigt den aktuellen Stand.",
+   "neu_pruefen": "2027-06 (Streaming und Preise)"
+  },
+  {
+   "id": "horror-neuere-meisterwerke",
+   "name": "Horror: Neuere Meisterwerke (seit 2010)",
+   "warum_wichtig": "Horror war selten so gut wie heute: Kleine Studios und neue Regisseure machen Filme, die Kritiker feiern und die trotzdem Millionen ins Kino ziehen – bis hin zu Oscar-Rekorden.",
+   "gral": {
+    "produkt": "Get Out",
+    "hersteller": "Regie: Jordan Peele (Blumhouse/Universal)",
+    "jahr": "2017",
+    "laenge": "104 Min.",
+    "preis_ca_eur": 8,
+    "preis_hinweis": "Blu-ray ca. 7–12 €, digital leihen ca. 4 € – ca., Stand Nov 2026, geschätzt (nicht einzeln geprüft)",
+    "warum": "Ein junger Schwarzer Fotograf besucht zum ersten Mal die Familie seiner weißen Freundin – alle sind übertrieben freundlich, und etwas stimmt ganz und gar nicht. Jordan Peele verbindet Gesellschaftssatire, Spannung und echten Horror so geschickt, dass der Film für den Oscar als bester Film nominiert wurde und den Oscar für das beste Originaldrehbuch gewann. Mit kleinem Budget gedreht und weltweit ein großer Kassenerfolg (aus Wissen).",
+    "einzigartig": {
+     "was_nur_er_kann": "Der „Sunken Place“: ein einziges Bild, das Ohnmacht und Rassismus als Albtraum greifbar macht – fast jede Szene bekommt beim zweiten Sehen eine zweite Bedeutung.",
+     "gegenueber": "Viele Horrorfilme nutzen Gesellschaftskritik als Dekoration; bei Get Out ist sie der Motor der Handlung.",
+     "beleg": "Wikipedia (90. Oscarverleihung: bestes Originaldrehbuch); FSK und Länge laut Infobox."
+    },
+    "horrorfrei": false,
+    "inhalt_hinweis": "Rassismus, Hypnose, Entführung; einige blutige Gewaltszenen im Finale.",
+    "wo_sehen_de": "Digital leihen/kaufen; als Universal-Titel zeitweise im Abo – JustWatch prüfen.",
+    "links": [
+     {
+      "shop": "Amazon.de (Suche, ohne Affiliate)",
+      "url": "https://www.amazon.de/s?k=Get+Out+Jordan+Peele+Blu-ray"
+     },
+     {
+      "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+      "url": "https://www.justwatch.com/de/Suche?q=Get%20Out"
+     },
+     {
+      "shop": "Letterboxd (Bewertungen)",
+      "url": "https://letterboxd.com/search/films/Get%20Out/"
+     },
+     {
+      "shop": "Wikipedia (Infos)",
+      "url": "https://de.wikipedia.org/wiki/Get_Out"
+     }
+    ],
+    "fsk": "16 (laut Wikipedia-Infobox, Abruf Nov 2026 – vor dem Kauf prüfen)"
+   },
+   "preis_leistung": {
+    "produkt": "A Quiet Place",
+    "hersteller": "Regie: John Krasinski (Paramount)",
+    "jahr": "2018",
+    "laenge": "90 Min.",
+    "preis_ca_eur": 6,
+    "preis_hinweis": "Blu-ray oft unter 10 €, digital leihen ca. 4 € – ca., Stand Nov 2026, geschätzt (nicht einzeln geprüft)",
+    "warum": "Eine Familie überlebt in einer Welt, in der blinde Kreaturen alles jagen, was ein Geräusch macht – also wird geflüstert, gebärdet, barfuß gegangen. 90 Minuten fast ohne Dialog, bei denen man kaum zu atmen wagt. Kurz, spannend, auch für Einsteiger geeignet und inzwischen sehr günstig.",
+    "einzigartig": {
+     "was_nur_er_kann": "Stille als Spannungsmittel: Die Familie spricht Gebärdensprache, gespielt u. a. von der gehörlosen Darstellerin Millicent Simmonds.",
+     "gegenueber": "Kreaturfilme setzen sonst auf Lärm und Effekte; hier ist jedes Geräusch eine Gefahr – am besten mit guter Tonanlage oder Kopfhörern.",
+     "beleg": "Wikipedia (A Quiet Place (Film)); FSK und Länge laut Infobox."
+    },
+    "horrorfrei": false,
+    "inhalt_hinweis": "Monster-Schreckmomente, Tod eines Kindes am Anfang, eine Geburt in Lebensgefahr.",
+    "wo_sehen_de": "Digital leihen/kaufen; als Paramount-Titel zeitweise im Abo (z. B. Paramount+) – JustWatch prüfen (aus Wissen).",
+    "links": [
+     {
+      "shop": "Amazon.de (Suche, ohne Affiliate)",
+      "url": "https://www.amazon.de/s?k=A+Quiet+Place+2018+Blu-ray"
+     },
+     {
+      "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+      "url": "https://www.justwatch.com/de/Suche?q=A%20Quiet%20Place"
+     },
+     {
+      "shop": "Letterboxd (Bewertungen)",
+      "url": "https://letterboxd.com/search/films/A%20Quiet%20Place/"
+     },
+     {
+      "shop": "Wikipedia (Infos)",
+      "url": "https://de.wikipedia.org/wiki/A_Quiet_Place_(Film)"
+     }
+    ],
+    "fsk": "16 (laut Wikipedia-Infobox, Abruf Nov 2026 – vor dem Kauf prüfen)"
+   },
+   "geheimtipp": {
+    "produkt": "His House",
+    "hersteller": "Regie: Remi Weekes (Netflix, Großbritannien)",
+    "jahr": "2020",
+    "laenge": "93 Min.",
+    "preis_ca_eur": 0,
+    "preis_hinweis": "0 € im Netflix-Abo – ca., Stand Nov 2026, geschätzt (nicht einzeln geprüft)",
+    "warum": "Ein Flüchtlingspaar aus dem Südsudan bekommt in England ein heruntergekommenes Haus zugewiesen – und hat etwas aus der Vergangenheit mitgebracht. Remi Weekes’ Debüt ist Spukhausfilm und Flüchtlingsdrama zugleich: Die Geister sind Schuld, Trauer und die Angst, abgeschoben zu werden. Von Kritikern sehr gelobt, im großen Netflix-Katalog aber leicht zu übersehen.",
+    "einzigartig": {
+     "was_nur_er_kann": "Das Haus als Bild für das Ankommen in der Fremde: Wände, aus denen die Vergangenheit kriecht, und eine Behörde, die fast so bedrohlich wirkt wie der Geist.",
+     "gegenueber": "In klassischen Spukhausfilmen kauft eine Familie ein Haus und kann wegziehen; hier dürfen die Bewohner nicht einmal ausziehen.",
+     "beleg": "Wikipedia (His House); Netflix-Eigenproduktion."
+    },
+    "horrorfrei": false,
+    "inhalt_hinweis": "Ertrinken auf der Flucht, Tod eines Kindes, Fluchttrauma, viele Schreckmomente.",
+    "wo_sehen_de": "Netflix (Eigenproduktion, im Abo ohne Aufpreis – aus Wissen, Stand Nov 2026).",
+    "links": [
+     {
+      "shop": "Amazon.de (Suche, ohne Affiliate)",
+      "url": "https://www.amazon.de/s?k=His+House+2020"
+     },
+     {
+      "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+      "url": "https://www.justwatch.com/de/Suche?q=His%20House"
+     },
+     {
+      "shop": "Letterboxd (Bewertungen)",
+      "url": "https://letterboxd.com/search/films/His%20House/"
+     },
+     {
+      "shop": "Wikipedia (Infos)",
+      "url": "https://de.wikipedia.org/wiki/His_House"
+     }
+    ],
+    "fsk": "keine FSK-Angabe gefunden (Netflix-Eigenproduktion; Netflix nennt eine eigene Altersstufe)"
+   },
+   "alternativen": [
+    {
+     "produkt": "Blood & Sinners (Sinners) (2025)",
+     "hersteller": "Regie: Ryan Coogler",
+     "jahr": "2025",
+     "fsk": "FSK 16 (laut Wikipedia)",
+     "wofuer": "Zwillingsbrüder, ein Musiklokal und Vampire im Mississippi-Delta 1932 – Rekord von 16 Oscar-Nominierungen, 4 Oscars – FSK 16 (laut Wikipedia)",
+     "preis_ca_eur": 15,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=Blood%20%26%20Sinners"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=Blood+%26+Sinners+2025"
+      }
+     ]
+    },
+    {
+     "produkt": "Weapons – Die Stunde des Verschwindens (2025)",
+     "hersteller": "Regie: Zach Cregger",
+     "jahr": "2025",
+     "fsk": "FSK 16 (laut Wikipedia)",
+     "wofuer": "17 Kinder einer Schulklasse verschwinden in derselben Nacht – Oscar für Amy Madigan – FSK 16 (laut Wikipedia)",
+     "preis_ca_eur": 15,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=Weapons%20Die%20Stunde%20des%20Verschwindens"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=Weapons+Die+Stunde+des+Verschwindens+2025"
+      }
+     ]
+    },
+    {
+     "produkt": "Barbarian (2022)",
+     "hersteller": "Regie: Zach Cregger",
+     "jahr": "2022",
+     "fsk": "FSK 16 (laut Wikipedia)",
+     "wofuer": "eine doppelt vermietete Ferienwohnung mit Keller – man sollte vorher nichts wissen – FSK 16 (laut Wikipedia)",
+     "preis_ca_eur": 10,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=Barbarian%202022"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=Barbarian+2022+2022"
+      }
+     ]
+    },
+    {
+     "produkt": "Nosferatu – Der Untote (2024)",
+     "hersteller": "Regie: Robert Eggers",
+     "jahr": "2024",
+     "fsk": "FSK 16 (laut Wikipedia)",
+     "wofuer": "prächtige Neuverfilmung des Murnau-Klassikers – FSK 16 (laut Wikipedia)",
+     "preis_ca_eur": 15,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=Nosferatu%20%E2%80%93%20Der%20Untote"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=Nosferatu+%E2%80%93+Der+Untote+2024"
+      }
+     ]
+    },
+    {
+     "produkt": "Longlegs (2024)",
+     "hersteller": "Regie: Oz Perkins",
+     "jahr": "2024",
+     "fsk": "FSK 16 (laut Wikipedia)",
+     "wofuer": "FBI-Agentin jagt einen Serienmörder mit okkulten Botschaften – Nicolas Cage – FSK 16 (laut Wikipedia)",
+     "preis_ca_eur": 12,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=Longlegs"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=Longlegs+2024"
+      }
+     ]
+    },
+    {
+     "produkt": "Nope (2022)",
+     "hersteller": "Regie: Jordan Peele",
+     "jahr": "2022",
+     "fsk": "FSK 12 (laut Wikipedia)",
+     "wofuer": "Pferde-Ranch, Wolken, etwas am Himmel – Spektakel-Horror – FSK 12 (laut Wikipedia)",
+     "preis_ca_eur": 8,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=Nope"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=Nope+2022"
+      }
+     ]
+    },
+    {
+     "produkt": "Bring Her Back (2025)",
+     "hersteller": "Regie: Danny und Michael Philippou",
+     "jahr": "2025",
+     "fsk": "FSK 18 (laut Wikipedia)",
+     "wofuer": "zwei Geschwister bei einer Pflegemutter mit Geheimnis – sehr hart – FSK 18 (laut Wikipedia)",
+     "preis_ca_eur": 15,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=Bring%20Her%20Back"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=Bring+Her+Back+2025"
+      }
+     ]
+    },
+    {
+     "produkt": "Smile – Siehst du es auch? (2022)",
+     "hersteller": "Regie: Parker Finn",
+     "jahr": "2022",
+     "fsk": "FSK 16 (laut Wikipedia)",
+     "wofuer": "ein Fluch, der sich über ein Lächeln weitergibt – FSK 16 (laut Wikipedia)",
+     "preis_ca_eur": 8,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=Smile%202022"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=Smile+2022+2022"
+      }
+     ]
+    },
+    {
+     "produkt": "Under the Shadow (2016)",
+     "hersteller": "Regie: Babak Anvari",
+     "jahr": "2016",
+     "fsk": "keine FSK-Angabe gefunden",
+     "wofuer": "Teheran 1988: Bombenalarm, eine Mutter, ihre Tochter und ein Dschinn – keine FSK-Angabe gefunden",
+     "preis_ca_eur": 10,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=Under%20the%20Shadow"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=Under+the+Shadow+2016"
+      }
+     ]
+    }
+   ],
+   "worauf_achten": [
+    "„Elevated Horror“ (A24, Neon & Co.) ist oft langsamer und mehrdeutiger als Mainstream-Horror – wer Tempo will, nimmt eher A Quiet Place oder Smile.",
+    "Bei neuen Filmen stehen die günstigen Preise erst ein bis zwei Jahre nach Kinostart an; bis dahin leihen statt kaufen."
+   ],
+   "vermeiden": [
+    "Trailer zu Barbarian, Weapons und Get Out – sie verraten zu viel."
+   ],
+   "quellen": [
+    {
+     "titel": "Wikipedia: Get Out",
+     "url": "https://de.wikipedia.org/wiki/Get_Out",
+     "art": "nachschlagewerk"
+    },
+    {
+     "titel": "Wikipedia: A Quiet Place (Film)",
+     "url": "https://de.wikipedia.org/wiki/A_Quiet_Place_(Film)",
+     "art": "nachschlagewerk"
+    },
+    {
+     "titel": "Wikipedia: His House",
+     "url": "https://de.wikipedia.org/wiki/His_House",
+     "art": "nachschlagewerk"
+    },
+    {
+     "titel": "Wikipedia: Blood & Sinners",
+     "url": "https://de.wikipedia.org/wiki/Blood_%26_Sinners",
+     "art": "nachschlagewerk"
+    },
+    {
+     "titel": "Wikipedia (en): 90th Academy Awards",
+     "url": "https://en.wikipedia.org/wiki/90th_Academy_Awards",
+     "art": "nachschlagewerk"
+    },
+    {
+     "titel": "Wikipedia (en): 98th Academy Awards (Sinners: 16 Nominierungen, 4 Oscars)",
+     "url": "https://en.wikipedia.org/wiki/98th_Academy_Awards",
+     "art": "nachschlagewerk"
+    },
+    {
+     "titel": "Wikipedia (en): Weapons (2025 film)",
+     "url": "https://en.wikipedia.org/wiki/Weapons_(2025_film)",
+     "art": "nachschlagewerk"
+    }
+   ],
+   "sicherheit": "teilweise",
+   "sicherheit_hinweis": "FSK, Länge und Regie laut deutscher Wikipedia (Infobox, Abruf Nov 2026); Preise geschätzt; Streaming wechselt ständig – JustWatch-Link zeigt den aktuellen Stand.",
+   "neu_pruefen": "2027-03 (Horrorfilme des Jahres 2026 ergänzen)"
+  },
+  {
+   "id": "horror-slasher",
+   "name": "Horror: Slasher",
+   "warum_wichtig": "Ein Täter, meist maskiert, eine Gruppe, die nacheinander verschwindet: Der Slasher ist die einfachste Horrorformel – und gerade deshalb sieht man an ihm am deutlichsten, wer Spannung kann und wer nur Blut zeigt.",
+   "gral": {
+    "produkt": "Halloween – Die Nacht des Grauens",
+    "hersteller": "Regie: John Carpenter (Compass International)",
+    "jahr": "1978",
+    "laenge": "91 Min. (deutsche Kinofassung laut Wikipedia)",
+    "preis_ca_eur": 10,
+    "preis_hinweis": "Blu-ray/4K ca. 10–20 €, digital leihen ca. 4 € – ca., Stand Nov 2026, geschätzt (nicht einzeln geprüft)",
+    "warum": "Halloween in einer amerikanischen Kleinstadt: Michael Myers, seit seiner Kindheit in der Psychiatrie, bricht aus und kehrt nach Hause zurück. Mit sehr kleinem Budget gedreht, mit Carpenters eigener, simpler Klaviermelodie vertont – und Vorbild für jeden maskierten Killer danach. Erstaunlich wenig Blut: Die Angst entsteht durch Kamera, Musik und Geduld.",
+    "einzigartig": {
+     "was_nur_er_kann": "Die Kamera als Täterblick – die Eröffnung in einer langen subjektiven Einstellung – und eine Melodie, die man nie wieder loswird.",
+     "gegenueber": "Die vielen Fortsetzungen und Nachahmer setzen auf Blut und hohe Opferzahlen; das Original auf Spannung.",
+     "beleg": "Wikipedia (Halloween – Die Nacht des Grauens); FSK und Länge laut Infobox."
+    },
+    "horrorfrei": false,
+    "inhalt_hinweis": "Messermorde, Verfolgung und Bedrohung von Jugendlichen; wenig Blut im Vergleich zu späteren Slashern.",
+    "wo_sehen_de": "Digital leihen/kaufen, Blu-ray; zeitweise im Abo – JustWatch prüfen.",
+    "links": [
+     {
+      "shop": "Amazon.de (Suche, ohne Affiliate)",
+      "url": "https://www.amazon.de/s?k=Halloween+1978+Carpenter+Blu-ray"
+     },
+     {
+      "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+      "url": "https://www.justwatch.com/de/Suche?q=Halloween%20Die%20Nacht%20des%20Grauens"
+     },
+     {
+      "shop": "Letterboxd (Bewertungen)",
+      "url": "https://letterboxd.com/search/films/Halloween%201978/"
+     },
+     {
+      "shop": "Wikipedia (Infos)",
+      "url": "https://de.wikipedia.org/wiki/Halloween_%E2%80%93_Die_Nacht_des_Grauens"
+     }
+    ],
+    "fsk": "16 (laut Wikipedia-Infobox, Abruf Nov 2026 – vor dem Kauf prüfen)"
+   },
+   "preis_leistung": {
+    "produkt": "Scream – Schrei!",
+    "hersteller": "Regie: Wes Craven (Dimension Films)",
+    "jahr": "1996",
+    "laenge": "111 Min.",
+    "preis_ca_eur": 6,
+    "preis_hinweis": "Blu-ray oft unter 10 €, digital leihen ca. 4 € – ca., Stand Nov 2026, geschätzt (nicht einzeln geprüft)",
+    "warum": "Ein maskierter Anrufer terrorisiert eine Kleinstadt, und die Jugendlichen kennen alle Horrorfilm-Regeln – was ihnen trotzdem wenig hilft. Wes Craven und Drehbuchautor Kevin Williamson retteten das Genre, indem sie es zugleich auf die Schippe und ernst nahmen. Die Eröffnungsszene mit Drew Barrymore gilt als eine der besten des Genres. Günstig und der ideale Einstieg.",
+    "einzigartig": {
+     "was_nur_er_kann": "Horror, der seine eigenen Klischees kommentiert und trotzdem spannend bleibt – dazu ein echtes Krimirätsel: Wer steckt hinter der Maske?",
+     "gegenueber": "Ernsthafte Slasher wiederholen die Regeln; Scream spielt mit ihnen, ohne zur reinen Parodie wie Scary Movie zu werden.",
+     "beleg": "Wikipedia (Scream – Schrei!); FSK und Länge laut Infobox."
+    },
+    "horrorfrei": false,
+    "inhalt_hinweis": "Blutige Messermorde, Telefonterror – aber auch viel Witz.",
+    "wo_sehen_de": "Digital leihen/kaufen, Blu-ray; zeitweise im Abo – JustWatch prüfen.",
+    "links": [
+     {
+      "shop": "Amazon.de (Suche, ohne Affiliate)",
+      "url": "https://www.amazon.de/s?k=Scream+1996+Wes+Craven+Blu-ray"
+     },
+     {
+      "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+      "url": "https://www.justwatch.com/de/Suche?q=Scream%20Schrei"
+     },
+     {
+      "shop": "Letterboxd (Bewertungen)",
+      "url": "https://letterboxd.com/search/films/Scream%201996/"
+     },
+     {
+      "shop": "Wikipedia (Infos)",
+      "url": "https://de.wikipedia.org/wiki/Scream_%E2%80%93_Schrei%21"
+     }
+    ],
+    "fsk": "16 (laut Wikipedia-Infobox, Abruf Nov 2026 – vor dem Kauf prüfen)"
+   },
+   "geheimtipp": {
+    "produkt": "Jessy – Die Treppe in den Tod (Black Christmas)",
+    "hersteller": "Regie: Bob Clark (Kanada)",
+    "jahr": "1974",
+    "laenge": "98 Min.",
+    "preis_ca_eur": 12,
+    "preis_hinweis": "Blu-ray/DVD ca. 10–15 €, Angebot wechselt – ca., Stand Nov 2026, geschätzt (nicht einzeln geprüft)",
+    "warum": "Weihnachtsferien in einem Studentinnenwohnheim: obszöne Anrufe, dann verschwinden die Bewohnerinnen eine nach der anderen. Vier Jahre vor Halloween nahm dieser kanadische Film vieles vorweg, was später als Slasher-Regel galt – den Täterblick, die Anrufe aus dem eigenen Haus. Regisseur Bob Clark drehte später die Weihnachtskomödie „A Christmas Story“. Unter dem deutschen Titel kennt ihn kaum jemand.",
+    "einzigartig": {
+     "was_nur_er_kann": "Der Täter bleibt bis zum Schluss ohne Gesicht und Motiv – das macht ihn unheimlicher als jede Maske.",
+     "gegenueber": "Spätere Slasher erklären ihre Mörder; die beiden Remakes (2006, 2019) gelten als deutlich schwächer (aus Wissen).",
+     "beleg": "Wikipedia (Jessy – Die Treppe in den Tod); FSK und Länge laut Infobox."
+    },
+    "horrorfrei": false,
+    "inhalt_hinweis": "Morde, obszöne Telefonanrufe; Schwangerschaftsabbruch als Thema.",
+    "wo_sehen_de": "Digital leihen/kaufen, Blu-ray; zeitweise im Abo – JustWatch prüfen.",
+    "links": [
+     {
+      "shop": "Amazon.de (Suche, ohne Affiliate)",
+      "url": "https://www.amazon.de/s?k=Jessy+Die+Treppe+in+den+Tod+Black+Christmas+1974"
+     },
+     {
+      "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+      "url": "https://www.justwatch.com/de/Suche?q=Jessy%20Die%20Treppe%20in%20den%20Tod"
+     },
+     {
+      "shop": "Letterboxd (Bewertungen)",
+      "url": "https://letterboxd.com/search/films/Black%20Christmas%201974/"
+     },
+     {
+      "shop": "Wikipedia (Infos)",
+      "url": "https://de.wikipedia.org/wiki/Jessy_%E2%80%93_Die_Treppe_in_den_Tod"
+     }
+    ],
+    "fsk": "16 (laut Wikipedia-Infobox, Abruf Nov 2026 – vor dem Kauf prüfen)"
+   },
+   "alternativen": [
+    {
+     "produkt": "Blutgericht in Texas (The Texas Chain Saw Massacre) (1974)",
+     "hersteller": "Regie: Tobe Hooper",
+     "jahr": "1974",
+     "fsk": "FSK 18 (laut Wikipedia)",
+     "wofuer": "Leatherface und eine Familie von Kannibalen – roh wie eine Dokumentation – FSK 18 (laut Wikipedia)",
+     "preis_ca_eur": 12,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=Blutgericht%20in%20Texas"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=Blutgericht+in+Texas+1974"
+      }
+     ]
+    },
+    {
+     "produkt": "Nightmare – Mörderische Träume (1984)",
+     "hersteller": "Regie: Wes Craven",
+     "jahr": "1984",
+     "fsk": "FSK 16 (laut Wikipedia)",
+     "wofuer": "Freddy Krueger tötet im Traum – also bloß nicht einschlafen – FSK 16 (laut Wikipedia)",
+     "preis_ca_eur": 8,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=Nightmare%20M%C3%B6rderische%20Tr%C3%A4ume"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=Nightmare+M%C3%B6rderische+Tr%C3%A4ume+1984"
+      }
+     ]
+    },
+    {
+     "produkt": "Freitag der 13. (1980)",
+     "hersteller": "Regie: Sean S. Cunningham",
+     "jahr": "1980",
+     "fsk": "FSK 18 (laut Wikipedia)",
+     "wofuer": "Ferienlager, Jugendliche, ein Mörder – Startpunkt der langen Reihe – FSK 18 (laut Wikipedia)",
+     "preis_ca_eur": 8,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=Freitag%20der%2013.%201980"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=Freitag+der+13.+1980+1980"
+      }
+     ]
+    },
+    {
+     "produkt": "Candyman’s Fluch (1992)",
+     "hersteller": "Regie: Bernard Rose",
+     "jahr": "1992",
+     "fsk": "FSK 18 (laut Wikipedia)",
+     "wofuer": "eine urbane Legende in Chicago – Musik von Philip Glass – FSK 18 (laut Wikipedia)",
+     "preis_ca_eur": 10,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=Candyman%201992"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=Candyman+1992+1992"
+      }
+     ]
+    },
+    {
+     "produkt": "X (2022)",
+     "hersteller": "Regie: Ti West",
+     "jahr": "2022",
+     "fsk": "FSK 16 (laut Wikipedia)",
+     "wofuer": "eine Filmcrew im Texas der 1970er auf einer abgelegenen Farm – FSK 16 (laut Wikipedia)",
+     "preis_ca_eur": 10,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=X%20Ti%20West"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=X+Ti+West+2022"
+      }
+     ]
+    },
+    {
+     "produkt": "Pearl (2022)",
+     "hersteller": "Regie: Ti West",
+     "jahr": "2022",
+     "fsk": "FSK 18 (laut Wikipedia)",
+     "wofuer": "Vorgeschichte zu X: eine junge Farmerin will zum Film – FSK 18 (laut Wikipedia)",
+     "preis_ca_eur": 10,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=Pearl%20Ti%20West"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=Pearl+Ti+West+2022"
+      }
+     ]
+    },
+    {
+     "produkt": "Happy Deathday (2017)",
+     "hersteller": "Regie: Christopher Landon",
+     "jahr": "2017",
+     "fsk": "FSK 12 (laut Wikipedia)",
+     "wofuer": "Und täglich grüßt das Murmeltier als Slasher – eher Spaß als Schrecken – FSK 12 (laut Wikipedia)",
+     "preis_ca_eur": 6,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=Happy%20Deathday"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=Happy+Deathday+2017"
+      }
+     ]
+    },
+    {
+     "produkt": "Final Destination (2000)",
+     "hersteller": "Regie: James Wong",
+     "jahr": "2000",
+     "fsk": "FSK 16 (laut Wikipedia)",
+     "wofuer": "kein Mörder, sondern der Tod selbst holt sich die Überlebenden – FSK 16 (laut Wikipedia)",
+     "preis_ca_eur": 6,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=Final%20Destination"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=Final+Destination+2000"
+      }
+     ]
+    }
+   ],
+   "worauf_achten": [
+    "FSK 18 und „uncut“ heißen oft nur: mehr Blut, nicht mehr Spannung.",
+    "Reihen nicht stur nach Nummer schauen – bei Halloween und Scream lohnen vor allem die ersten Teile."
+   ],
+   "vermeiden": [
+    "Indizierte oder beschlagnahmte Fassungen aus dem Ausland bestellen: Beschlagnahmte Filme dürfen in Deutschland nicht verbreitet werden (§ 131 StGB); auf FSK-Kennzeichen achten.",
+    "Torture-Porn-Reihen (Saw-Fortsetzungen, Hostel) als Einstieg – sehr drastisch, wenig Spannung."
+   ],
+   "quellen": [
+    {
+     "titel": "Wikipedia: Slasher-Film",
+     "url": "https://de.wikipedia.org/wiki/Slasher-Film",
+     "art": "nachschlagewerk"
+    },
+    {
+     "titel": "Wikipedia: Halloween – Die Nacht des Grauens",
+     "url": "https://de.wikipedia.org/wiki/Halloween_%E2%80%93_Die_Nacht_des_Grauens",
+     "art": "nachschlagewerk"
+    },
+    {
+     "titel": "Wikipedia: Scream – Schrei!",
+     "url": "https://de.wikipedia.org/wiki/Scream_%E2%80%93_Schrei%21",
+     "art": "nachschlagewerk"
+    },
+    {
+     "titel": "Wikipedia: Jessy – Die Treppe in den Tod",
+     "url": "https://de.wikipedia.org/wiki/Jessy_%E2%80%93_Die_Treppe_in_den_Tod",
+     "art": "nachschlagewerk"
+    }
+   ],
+   "sicherheit": "teilweise",
+   "sicherheit_hinweis": "FSK, Länge und Regie laut deutscher Wikipedia (Infobox, Abruf Nov 2026); Preise geschätzt; Streaming wechselt ständig – JustWatch-Link zeigt den aktuellen Stand.",
+   "neu_pruefen": "2027-06 (Streaming und Preise)"
+  },
+  {
+   "id": "horror-zombies",
+   "name": "Horror: Zombies und Infizierte",
+   "warum_wichtig": "Zombiefilme erzählen vom Zusammenbruch der Ordnung – und davon, wie Menschen sich verhalten, wenn alle Regeln wegfallen. Die besten sind deshalb eher Gesellschaftsdrama als Monsterfilm.",
+   "gral": {
+    "produkt": "28 Days Later",
+    "hersteller": "Regie: Danny Boyle, Drehbuch: Alex Garland (Großbritannien)",
+    "jahr": "2002",
+    "laenge": "113 Min.",
+    "preis_ca_eur": 8,
+    "preis_hinweis": "Blu-ray ca. 7–12 €, digital leihen ca. 4 € – ca., Stand Nov 2026, geschätzt (nicht einzeln geprüft)",
+    "warum": "Ein Fahrradkurier erwacht im Krankenhaus – und London ist menschenleer. Ein „Wutvirus“ hat die Bevölkerung in rasende Infizierte verwandelt. Boyle drehte weitgehend mit einfachen Digitalkameras, was den Bildern eine rohe, fast dokumentarische Härte gibt. Der Film machte schnelle Infizierte statt schlurfender Toter populär und hat das Genre geprägt (aus Wissen). 2025 folgte mit 28 Years Later die erfolgreichste Fortsetzung der Reihe.",
+    "einzigartig": {
+     "was_nur_er_kann": "Die Bilder vom leeren London und die bittere Erkenntnis im letzten Drittel, dass Menschen gefährlicher sind als Infizierte.",
+     "gegenueber": "Romeros Zombies sind langsam und gesellschaftskritisch; 28 Days Later ist schnell, panisch und modern – Train to Busan und World War Z bauen darauf auf.",
+     "beleg": "Wikipedia (28 Days Later, 28 Years Later); FSK und Länge laut Infobox."
+    },
+    "horrorfrei": false,
+    "inhalt_hinweis": "Sehr brutal, Massenpanik, sexuelle Bedrohung im letzten Drittel.",
+    "wo_sehen_de": "Digital leihen/kaufen, Blu-ray; zeitweise im Abo – JustWatch prüfen.",
+    "links": [
+     {
+      "shop": "Amazon.de (Suche, ohne Affiliate)",
+      "url": "https://www.amazon.de/s?k=28+Days+Later+Blu-ray"
+     },
+     {
+      "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+      "url": "https://www.justwatch.com/de/Suche?q=28%20Days%20Later"
+     },
+     {
+      "shop": "Letterboxd (Bewertungen)",
+      "url": "https://letterboxd.com/search/films/28%20Days%20Later/"
+     },
+     {
+      "shop": "Wikipedia (Infos)",
+      "url": "https://de.wikipedia.org/wiki/28_Days_Later"
+     }
+    ],
+    "fsk": "18 (laut Wikipedia-Infobox, Abruf Nov 2026 – vor dem Kauf prüfen)"
+   },
+   "preis_leistung": {
+    "produkt": "Die Nacht der lebenden Toten",
+    "hersteller": "Regie: George A. Romero (USA)",
+    "jahr": "1968",
+    "laenge": "96 Min.",
+    "preis_ca_eur": 6,
+    "preis_hinweis": "Blu-ray/DVD ca. 5–10 € – ca., Stand Nov 2026, geschätzt (nicht einzeln geprüft)",
+    "warum": "Sieben Menschen verbarrikadieren sich in einem Farmhaus, draußen kommen die Toten zurück. Mit winzigem Budget in Schwarz-Weiß gedreht, erfand Romero damit den modernen Zombie – und besetzte die Hauptrolle 1968 mit dem Schwarzen Schauspieler Duane Jones, was das bittere Ende noch politischer macht. In den USA ist der Film gemeinfrei, weil der Copyright-Vermerk fehlte; ob das auch in Deutschland gilt, ist wegen eines deutsch-amerikanischen Urheberrechtsabkommens von 1892 rechtlich nicht eindeutig – deshalb hier als sehr günstige Blu-ray statt Gratis-Link.",
+    "einzigartig": {
+     "was_nur_er_kann": "Die Regeln des Zombiefilms an einem Abend erfunden: Tote kehren zurück, ein Biss steckt an, nur ein Kopftreffer hilft – und die größte Gefahr ist der Streit unter den Überlebenden.",
+     "gegenueber": "Die Fortsetzungen Zombie – Dawn of the Dead (1978) und Day of the Dead (1985) sind größer und blutiger; das Original ist der Ursprung.",
+     "beleg": "Wikipedia (Die Nacht der lebenden Toten); FSK und Länge laut Infobox; Gemeinfreiheit in den USA und Rechtslage in DE aus Wissen."
+    },
+    "horrorfrei": false,
+    "inhalt_hinweis": "Schwarz-Weiß; Kannibalismus angedeutet, Tod eines Kindes, ein bitteres Ende.",
+    "wo_sehen_de": "Günstige Blu-ray/DVD, digital – JustWatch prüfen.",
+    "links": [
+     {
+      "shop": "Amazon.de (Suche, ohne Affiliate)",
+      "url": "https://www.amazon.de/s?k=Die+Nacht+der+lebenden+Toten+1968+Blu-ray"
+     },
+     {
+      "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+      "url": "https://www.justwatch.com/de/Suche?q=Die%20Nacht%20der%20lebenden%20Toten"
+     },
+     {
+      "shop": "Letterboxd (Bewertungen)",
+      "url": "https://letterboxd.com/search/films/Night%20of%20the%20Living%20Dead/"
+     },
+     {
+      "shop": "Wikipedia (Infos)",
+      "url": "https://de.wikipedia.org/wiki/Die_Nacht_der_lebenden_Toten"
+     }
+    ],
+    "fsk": "16 (laut Wikipedia-Infobox, Abruf Nov 2026 – vor dem Kauf prüfen)"
+   },
+   "geheimtipp": {
+    "produkt": "Rammbock",
+    "hersteller": "Regie: Marvin Kren, Drehbuch: Benjamin Hessler (Deutschland)",
+    "jahr": "2010",
+    "laenge": "63 Min.",
+    "preis_ca_eur": 8,
+    "preis_hinweis": "DVD/Blu-ray ca. 5–10 € – ca., Stand Nov 2026, geschätzt (nicht einzeln geprüft)",
+    "warum": "Ein Wiener will in Berlin seine Ex-Freundin zurückgewinnen – ausgerechnet an dem Tag, an dem ein Wutvirus ausbricht. Er sitzt mit einem jungen Handwerkslehrling in einem Berliner Hinterhaus fest. Nur gut eine Stunde lang, deutsch, mit wenig Geld und viel Einfallsreichtum gedreht: ein Zombiefilm über Einsamkeit und Nachbarschaft, den kaum jemand kennt.",
+    "einzigartig": {
+     "was_nur_er_kann": "Der Hinterhof als ganze Welt: Die Nachbarn verständigen sich über Fenster und Balkone – Zombiefilm als Berliner Kammerspiel.",
+     "gegenueber": "Hollywood-Zombiefilme zeigen Großstadt-Chaos; Rammbock bleibt im Haus und wird dadurch persönlich.",
+     "beleg": "Wikipedia (Rammbock (Film)); FSK und Länge laut Infobox."
+    },
+    "horrorfrei": false,
+    "inhalt_hinweis": "Blutige Angriffe, aber kürzer und weniger drastisch als die großen Genrefilme.",
+    "wo_sehen_de": "Digital leihen/kaufen, Blu-ray; zeitweise im Abo – JustWatch prüfen.",
+    "links": [
+     {
+      "shop": "Amazon.de (Suche, ohne Affiliate)",
+      "url": "https://www.amazon.de/s?k=Rammbock+Marvin+Kren"
+     },
+     {
+      "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+      "url": "https://www.justwatch.com/de/Suche?q=Rammbock"
+     },
+     {
+      "shop": "Letterboxd (Bewertungen)",
+      "url": "https://letterboxd.com/search/films/Rammbock/"
+     },
+     {
+      "shop": "Wikipedia (Infos)",
+      "url": "https://de.wikipedia.org/wiki/Rammbock_(Film)"
+     }
+    ],
+    "fsk": "16 (laut Wikipedia-Infobox, Abruf Nov 2026 – vor dem Kauf prüfen)"
+   },
+   "alternativen": [
+    {
+     "produkt": "Train to Busan (2016)",
+     "hersteller": "Regie: Yeon Sang-ho",
+     "jahr": "2016",
+     "fsk": "FSK 16 (laut Wikipedia)",
+     "wofuer": "Zombies im Schnellzug nach Busan – Action, Tempo und viel Gefühl – FSK 16 (laut Wikipedia)",
+     "preis_ca_eur": 8,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=Train%20to%20Busan"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=Train+to+Busan+2016"
+      }
+     ]
+    },
+    {
+     "produkt": "28 Years Later (2025)",
+     "hersteller": "Regie: Danny Boyle",
+     "jahr": "2025",
+     "fsk": "FSK 18 (laut Wikipedia)",
+     "wofuer": "Fortsetzung: ein Junge und seine kranke Mutter auf einer Insel nach der Seuche – FSK 18 (laut Wikipedia)",
+     "preis_ca_eur": 15,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=28%20Years%20Later"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=28+Years+Later+2025"
+      }
+     ]
+    },
+    {
+     "produkt": "Zombie – Dawn of the Dead (1978)",
+     "hersteller": "Regie: George A. Romero",
+     "jahr": "1978",
+     "fsk": "FSK 18 (laut Wikipedia)",
+     "wofuer": "Überlebende verschanzen sich im Einkaufszentrum – Konsumkritik; mehrere deutsche Schnittfassungen, auf FSK-18-Kennzeichen achten – FSK 18 (laut Wikipedia)",
+     "preis_ca_eur": 15,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=Zombie%20Dawn%20of%20the%20Dead%201978"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=Zombie+Dawn+of+the+Dead+1978+1978"
+      }
+     ]
+    },
+    {
+     "produkt": "The Girl with All the Gifts (2016)",
+     "hersteller": "Regie: Colm McCarthy",
+     "jahr": "2016",
+     "fsk": "FSK 16 (laut Wikipedia)",
+     "wofuer": "ein infiziertes Mädchen, das denken kann – Zombiefilm mit Herz – FSK 16 (laut Wikipedia)",
+     "preis_ca_eur": 8,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=The%20Girl%20with%20All%20the%20Gifts"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=The+Girl+with+All+the+Gifts+2016"
+      }
+     ]
+    },
+    {
+     "produkt": "Dawn of the Dead (2004)",
+     "hersteller": "Regie: Zack Snyder",
+     "jahr": "2004",
+     "fsk": "FSK 18 (laut Wikipedia)",
+     "wofuer": "temporeiches Remake mit sehr starker Eröffnung – FSK 18 (laut Wikipedia)",
+     "preis_ca_eur": 7,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=Dawn%20of%20the%20Dead%202004"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=Dawn+of+the+Dead+2004+2004"
+      }
+     ]
+    },
+    {
+     "produkt": "World War Z (2013)",
+     "hersteller": "Regie: Marc Forster",
+     "jahr": "2013",
+     "fsk": "FSK 16 (laut Wikipedia)",
+     "wofuer": "Zombie-Blockbuster als weltweiter Seuchen-Thriller, wenig Blut – FSK 16 (laut Wikipedia)",
+     "preis_ca_eur": 6,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=World%20War%20Z"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=World+War+Z+2013"
+      }
+     ]
+    }
+   ],
+   "worauf_achten": [
+    "Bei älteren Zombiefilmen gibt es in Deutschland oft mehrere Schnittfassungen – auf das FSK-Zeichen und die Laufzeit achten.",
+    "Wer Tempo will: 28 Days Later oder Train to Busan; wer Gesellschaftskritik will: Romero."
+   ],
+   "vermeiden": [
+    "Billige Zombie-Fließbandfilme mit „of the Dead“ im Titel ohne bekannten Regisseur – fast immer enttäuschend.",
+    "Importe beschlagnahmter Fassungen (§ 131 StGB) – die Verbreitung ist in Deutschland strafbar."
+   ],
+   "quellen": [
+    {
+     "titel": "Wikipedia: Zombiefilm",
+     "url": "https://de.wikipedia.org/wiki/Zombiefilm",
+     "art": "nachschlagewerk"
+    },
+    {
+     "titel": "Wikipedia: 28 Days Later",
+     "url": "https://de.wikipedia.org/wiki/28_Days_Later",
+     "art": "nachschlagewerk"
+    },
+    {
+     "titel": "Wikipedia: Die Nacht der lebenden Toten",
+     "url": "https://de.wikipedia.org/wiki/Die_Nacht_der_lebenden_Toten",
+     "art": "nachschlagewerk"
+    },
+    {
+     "titel": "Wikipedia: Rammbock (Film)",
+     "url": "https://de.wikipedia.org/wiki/Rammbock_(Film)",
+     "art": "nachschlagewerk"
+    },
+    {
+     "titel": "Wikipedia (en): 28 Years Later",
+     "url": "https://en.wikipedia.org/wiki/28_Years_Later",
+     "art": "nachschlagewerk"
+    }
+   ],
+   "sicherheit": "teilweise",
+   "sicherheit_hinweis": "FSK, Länge und Regie laut deutscher Wikipedia (Infobox, Abruf Nov 2026); Preise geschätzt; Streaming wechselt ständig – JustWatch-Link zeigt den aktuellen Stand.",
+   "neu_pruefen": "2027-06 (Streaming und Preise)"
+  },
+  {
+   "id": "horror-found-footage",
+   "name": "Horror: Found Footage",
+   "warum_wichtig": "Angeblich „gefundenes“ Videomaterial: Weil alles aus der Kamera der Figuren kommt, fühlt sich der Horror wie echt an. Billig herzustellen – deshalb gibt es viel Schrott, aber auch einige der unheimlichsten Filme überhaupt.",
+   "gral": {
+    "produkt": "REC ([REC])",
+    "hersteller": "Regie: Jaume Balagueró & Paco Plaza (Spanien)",
+    "jahr": "2007",
+    "laenge": "78 Min.",
+    "preis_ca_eur": 8,
+    "preis_hinweis": "Blu-ray/DVD ca. 6–12 € – ca., Stand Nov 2026, geschätzt (nicht einzeln geprüft)",
+    "warum": "Eine Fernsehreporterin begleitet nachts die Feuerwehr in Barcelona zu einem Einsatz in einem Mietshaus – dann wird das Haus von außen abgeriegelt, und drinnen breitet sich etwas aus. Fast in Echtzeit und komplett aus der Fernsehkamera erzählt, nur 78 Minuten und ohne Leerlauf. Bekam ein US-Remake (Quarantine, 2008) und gilt bei Fans als Maßstab des Genres (aus Wissen).",
+    "einzigartig": {
+     "was_nur_er_kann": "Echtzeit-Gefühl in einem abgeschlossenen Treppenhaus: Die Kamera ist zugleich Lichtquelle, Zeuge und einziger Halt – bis zur berühmten Nachtsicht-Schlussszene.",
+     "gegenueber": "Blair Witch zeigt fast nichts, Paranormal Activity wartet lange; REC ist von Anfang an Panik.",
+     "beleg": "Wikipedia (REC (Film)); FSK und Länge laut Infobox."
+    },
+    "horrorfrei": false,
+    "inhalt_hinweis": "Sehr intensiv, wackelige Handkamera, blutige Angriffe, verstörendes Finale.",
+    "wo_sehen_de": "Digital leihen/kaufen, Blu-ray; zeitweise im Abo – JustWatch prüfen.",
+    "links": [
+     {
+      "shop": "Amazon.de (Suche, ohne Affiliate)",
+      "url": "https://www.amazon.de/s?k=REC+2007+Balaguero+Plaza+Blu-ray"
+     },
+     {
+      "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+      "url": "https://www.justwatch.com/de/Suche?q=REC"
+     },
+     {
+      "shop": "Letterboxd (Bewertungen)",
+      "url": "https://letterboxd.com/search/films/REC%202007/"
+     },
+     {
+      "shop": "Wikipedia (Infos)",
+      "url": "https://de.wikipedia.org/wiki/REC_(Film)"
+     }
+    ],
+    "fsk": "18 (laut Wikipedia-Infobox, Abruf Nov 2026 – vor dem Kauf prüfen)"
+   },
+   "preis_leistung": {
+    "produkt": "Blair Witch Project",
+    "hersteller": "Regie: Daniel Myrick & Eduardo Sánchez (Haxan Films)",
+    "jahr": "1999",
+    "laenge": "78 Min. (laut Wikipedia)",
+    "preis_ca_eur": 5,
+    "preis_hinweis": "Blu-ray/DVD oft unter 8 €, digital leihen ca. 3–4 € – ca., Stand Nov 2026, geschätzt (nicht einzeln geprüft)",
+    "warum": "Drei Filmstudenten ziehen in die Wälder von Maryland, um eine Doku über eine Hexenlegende zu drehen – zurück bleibt nur ihr Filmmaterial. Mit sehr kleinem Budget gedreht und mit einer frühen Internet-Kampagne vermarktet, die viele glauben ließ, alles sei echt; gemessen am Budget einer der erfolgreichsten Filme überhaupt (aus Wissen). Zeigt fast nichts – und genau das macht ihn unheimlich. Mit FSK 12 und kleinem Preis der Einstieg ins Genre.",
+    "einzigartig": {
+     "was_nur_er_kann": "Die Darsteller improvisierten weitgehend und wurden vom Team nachts mit Geräuschen verunsichert (aus Wissen) – die Angst wirkt deshalb echt.",
+     "gegenueber": "Spätere Found-Footage-Filme zeigen ihre Monster; Blair Witch überlässt alles der Fantasie. Wem Wackelbilder übel machen, der sollte vorsichtig sein.",
+     "beleg": "Wikipedia (Blair Witch Project); FSK und Länge laut Infobox."
+    },
+    "horrorfrei": false,
+    "inhalt_hinweis": "Kein Blut; Wackelkamera (kann übel machen), Panik, Streit, offenes Ende.",
+    "wo_sehen_de": "Digital leihen/kaufen, Blu-ray; zeitweise im Abo – JustWatch prüfen.",
+    "links": [
+     {
+      "shop": "Amazon.de (Suche, ohne Affiliate)",
+      "url": "https://www.amazon.de/s?k=Blair+Witch+Project+1999"
+     },
+     {
+      "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+      "url": "https://www.justwatch.com/de/Suche?q=Blair%20Witch%20Project"
+     },
+     {
+      "shop": "Letterboxd (Bewertungen)",
+      "url": "https://letterboxd.com/search/films/The%20Blair%20Witch%20Project/"
+     },
+     {
+      "shop": "Wikipedia (Infos)",
+      "url": "https://de.wikipedia.org/wiki/Blair_Witch_Project"
+     }
+    ],
+    "fsk": "12 (laut Wikipedia-Infobox, Abruf Nov 2026 – vor dem Kauf prüfen)"
+   },
+   "geheimtipp": {
+    "produkt": "Lake Mungo",
+    "hersteller": "Regie: Joel Anderson (Australien)",
+    "jahr": "2008",
+    "laenge": "ca. 90 Min. (aus Wissen)",
+    "preis_ca_eur": 15,
+    "preis_hinweis": "Import-Blu-ray/DVD (englisch) ca. 10–20 € oder digital, Angebot wechselt – ca., Stand Nov 2026, geschätzt (nicht einzeln geprüft)",
+    "warum": "Eine australische Familie verliert ihre 16-jährige Tochter bei einem Badeunfall – danach tauchen auf Fotos und Videos seltsame Dinge auf. Erzählt als ruhige Fernsehdokumentation mit Interviews und Archivbildern, ganz ohne Schockeffekte. Unter Genrefans gilt er als einer der unheimlichsten Filme überhaupt, außerhalb der Szene ist er fast unbekannt (aus Wissen).",
+    "einzigartig": {
+     "was_nur_er_kann": "Ein Trauer-Dokudrama, das sich langsam als Geistergeschichte entpuppt – das Grauen steckt in wenigen Bildern, die man nicht vergisst.",
+     "gegenueber": "Fast alle Found-Footage-Filme sind laut und hektisch; Lake Mungo ist leise und traurig.",
+     "beleg": "Aus Wissen (Kritiken, Fan-Ranglisten); eine deutsche Veröffentlichung oder FSK-Prüfung wurde nicht gefunden."
+    },
+    "horrorfrei": false,
+    "inhalt_hinweis": "Tod einer Jugendlichen, Trauer; keine Gewalt, aber einige sehr verstörende Momente.",
+    "wo_sehen_de": "In Deutschland nicht regulär erschienen (soweit gefunden) – englische Import-Ausgabe oder digital; JustWatch prüfen.",
+    "links": [
+     {
+      "shop": "Amazon.de (Suche, ohne Affiliate)",
+      "url": "https://www.amazon.de/s?k=Lake+Mungo+2008+Blu-ray"
+     },
+     {
+      "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+      "url": "https://www.justwatch.com/de/Suche?q=Lake%20Mungo"
+     },
+     {
+      "shop": "Letterboxd (Bewertungen)",
+      "url": "https://letterboxd.com/search/films/Lake%20Mungo/"
+     }
+    ],
+    "fsk": "keine deutsche Freigabe gefunden (Import)"
+   },
+   "alternativen": [
+    {
+     "produkt": "Paranormal Activity (2007)",
+     "hersteller": "Regie: Oren Peli",
+     "jahr": "2007",
+     "fsk": "FSK 16 (laut Wikipedia)",
+     "wofuer": "Überwachungskamera im Schlafzimmer – mit winzigem Budget ein Welterfolg – FSK 16 (laut Wikipedia)",
+     "preis_ca_eur": 6,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=Paranormal%20Activity"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=Paranormal+Activity+2007"
+      }
+     ]
+    },
+    {
+     "produkt": "Cloverfield (2008)",
+     "hersteller": "Regie: Matt Reeves",
+     "jahr": "2008",
+     "fsk": "FSK 12 (laut Wikipedia)",
+     "wofuer": "Monsterangriff auf New York, gefilmt mit der Kamera einer Abschiedsparty – FSK 12 (laut Wikipedia)",
+     "preis_ca_eur": 6,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=Cloverfield"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=Cloverfield+2008"
+      }
+     ]
+    },
+    {
+     "produkt": "Unknown User (Unfriended) (2014)",
+     "hersteller": "Regie: Levan Gabriadze",
+     "jahr": "2014",
+     "fsk": "FSK 16 (laut Wikipedia)",
+     "wofuer": "spielt komplett auf einem Laptop-Bildschirm während eines Videochats – FSK 16 (laut Wikipedia)",
+     "preis_ca_eur": 6,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=Unknown%20User"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=Unknown+User+2014"
+      }
+     ]
+    },
+    {
+     "produkt": "Host (2020)",
+     "hersteller": "Regie: Rob Savage",
+     "jahr": "2020",
+     "fsk": "keine FSK-Angabe gefunden",
+     "wofuer": "eine Online-Séance im Lockdown, knapp eine Stunde lang – keine FSK-Angabe gefunden",
+     "preis_ca_eur": 5,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=Host%202020"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=Host+2020+2020"
+      }
+     ]
+    },
+    {
+     "produkt": "Creep (2014)",
+     "hersteller": "Regie: Patrick Brice",
+     "jahr": "2014",
+     "fsk": "keine FSK-Angabe gefunden",
+     "wofuer": "ein Videograf nimmt einen seltsamen Auftrag an – zwei Personen, viel Unbehagen – keine FSK-Angabe gefunden",
+     "preis_ca_eur": 5,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=Creep%202014"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=Creep+2014+2014"
+      }
+     ]
+    },
+    {
+     "produkt": "Marble Hornets (2009–2014)",
+     "hersteller": "Macher: Troy Wagner & Joseph DeLage (Webserie)",
+     "jahr": "2009–2014",
+     "fsk": "keine FSK (Webserie)",
+     "wofuer": "kostenlos vom Macher-Kanal auf YouTube; Ursprung der Slender-Man-Welle – keine FSK (Webserie)",
+     "preis_ca_eur": 0,
+     "links": [
+      {
+       "shop": "YouTube (kostenlos vom Macher-Kanal – Suche)",
+       "url": "https://www.youtube.com/results?search_query=Marble+Hornets+Entry+1"
+      },
+      {
+       "shop": "Wikipedia (Infos)",
+       "url": "https://de.wikipedia.org/wiki/Marble_Hornets"
+      }
+     ]
+    },
+    {
+     "produkt": "Noroi – The Curse (2005)",
+     "hersteller": "Regie: Kōji Shiraishi (Japan)",
+     "jahr": "2005",
+     "fsk": "keine FSK-Angabe gefunden",
+     "wofuer": "ein Paranormal-Reporter folgt einem Fluch – Kult unter Kennern – keine FSK-Angabe gefunden",
+     "preis_ca_eur": 15,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=Noroi%20The%20Curse"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=Noroi+The+Curse+2005"
+      }
+     ]
+    },
+    {
+     "produkt": "Ghostwatch (1992)",
+     "hersteller": "BBC-Fernsehfilm (Regie: Lesley Manning)",
+     "jahr": "1992",
+     "fsk": "keine FSK-Angabe gefunden",
+     "wofuer": "als Live-Sendung getarnter Spukbericht, der in Großbritannien Panik auslöste (aus Wissen) – keine FSK-Angabe gefunden",
+     "preis_ca_eur": 15,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=Ghostwatch"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=Ghostwatch+1992"
+      }
+     ]
+    }
+   ],
+   "worauf_achten": [
+    "Wackelkamera kann Übelkeit auslösen – auf kleinem Bildschirm oder mit Abstand schauen.",
+    "Kurz ist hier gut: Die besten Found-Footage-Filme dauern 60–90 Minuten."
+   ],
+   "vermeiden": [
+    "Die vielen Fortsetzungen von Paranormal Activity und Blair Witch – das Prinzip nutzt sich schnell ab."
+   ],
+   "quellen": [
+    {
+     "titel": "Wikipedia: Found Footage",
+     "url": "https://de.wikipedia.org/wiki/Found_Footage",
+     "art": "nachschlagewerk"
+    },
+    {
+     "titel": "Wikipedia: Mockumentary",
+     "url": "https://de.wikipedia.org/wiki/Mockumentary",
+     "art": "nachschlagewerk"
+    },
+    {
+     "titel": "Wikipedia: REC (Film)",
+     "url": "https://de.wikipedia.org/wiki/REC_(Film)",
+     "art": "nachschlagewerk"
+    },
+    {
+     "titel": "Wikipedia: Blair Witch Project",
+     "url": "https://de.wikipedia.org/wiki/Blair_Witch_Project",
+     "art": "nachschlagewerk"
+    },
+    {
+     "titel": "Wikipedia (en): Found footage film",
+     "url": "https://en.wikipedia.org/wiki/Found_footage_film",
+     "art": "nachschlagewerk"
+    }
+   ],
+   "sicherheit": "teilweise",
+   "sicherheit_hinweis": "FSK, Länge und Regie laut deutscher Wikipedia (Infobox, Abruf Nov 2026); Preise geschätzt; Streaming wechselt ständig – JustWatch-Link zeigt den aktuellen Stand.",
+   "neu_pruefen": "2027-06 (Streaming und Preise; deutsche Ausgabe von Lake Mungo)"
+  },
+  {
+   "id": "horror-komoedie",
+   "name": "Horror: Horror-Komödie",
+   "warum_wichtig": "Lachen und Gruseln liegen nah beieinander: Gute Horror-Komödien sind beides zugleich – und der beste Weg, Menschen ans Genre heranzuführen, die sich sonst nicht trauen.",
+   "gral": {
+    "produkt": "Shaun of the Dead",
+    "hersteller": "Regie: Edgar Wright (Working Title, Großbritannien)",
+    "jahr": "2004",
+    "laenge": "95 Min.",
+    "preis_ca_eur": 7,
+    "preis_hinweis": "Blu-ray ca. 6–10 €, digital leihen ca. 4 € – ca., Stand Nov 2026, geschätzt (nicht einzeln geprüft)",
+    "warum": "Shaun, Elektromarkt-Verkäufer ohne Plan, bemerkt die Zombie-Apokalypse erst, als sie schon im Garten steht. Sein Plan: Mama holen, Freundin zurückgewinnen, im Stammpub abwarten. Edgar Wright und Simon Pegg treffen genau die Mitte: wirklich witzig, wirklich spannend und am Ende sogar traurig. Erster Teil der „Cornetto-Trilogie“ (mit Hot Fuzz und The World’s End).",
+    "einzigartig": {
+     "was_nur_er_kann": "Jede Pointe wird vorbereitet und später wieder aufgegriffen – der Alltag vor und nach den Zombies sieht fast gleich aus.",
+     "gegenueber": "Parodien wie Scary Movie machen sich über Horror lustig; Shaun of the Dead liebt das Genre (eine Verbeugung vor Romero) und nimmt seine Figuren ernst.",
+     "beleg": "Wikipedia (Shaun of the Dead); FSK und Länge laut Infobox."
+    },
+    "horrorfrei": false,
+    "inhalt_hinweis": "Zombies, blutige Bisse und eine sehr drastische Szene gegen Ende; viel Humor.",
+    "wo_sehen_de": "Digital leihen/kaufen, Blu-ray; zeitweise im Abo – JustWatch prüfen.",
+    "links": [
+     {
+      "shop": "Amazon.de (Suche, ohne Affiliate)",
+      "url": "https://www.amazon.de/s?k=Shaun+of+the+Dead+Blu-ray"
+     },
+     {
+      "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+      "url": "https://www.justwatch.com/de/Suche?q=Shaun%20of%20the%20Dead"
+     },
+     {
+      "shop": "Letterboxd (Bewertungen)",
+      "url": "https://letterboxd.com/search/films/Shaun%20of%20the%20Dead/"
+     },
+     {
+      "shop": "Wikipedia (Infos)",
+      "url": "https://de.wikipedia.org/wiki/Shaun_of_the_Dead"
+     }
+    ],
+    "fsk": "16 (laut Wikipedia-Infobox, Abruf Nov 2026 – vor dem Kauf prüfen)"
+   },
+   "preis_leistung": {
+    "produkt": "5 Zimmer Küche Sarg (What We Do in the Shadows)",
+    "hersteller": "Regie: Jemaine Clement & Taika Waititi (Neuseeland)",
+    "jahr": "2014",
+    "laenge": "86 Min.",
+    "preis_ca_eur": 6,
+    "preis_hinweis": "DVD/Blu-ray ca. 5–10 € – ca., Stand Nov 2026, geschätzt (nicht einzeln geprüft)",
+    "warum": "Vier Vampire teilen sich in Wellington eine WG und streiten über den Abwasch – ein Filmteam begleitet sie. Die Mockumentary ist mehr Komödie als Horror, hat aber genug Blut und Vampirregeln für Genrefans. Daraus wurde die gleichnamige US-Serie (aus Wissen). Mit FSK 12, kurz und günstig ideal für gemischte Runden.",
+    "einzigartig": {
+     "was_nur_er_kann": "Uralte Monster mit Alltagsproblemen: Wie kommt man in einen Club, wenn man erst hereingebeten werden muss?",
+     "gegenueber": "Vampir-Komödien sind oft albern; hier ist der Witz trocken und wirkt improvisiert.",
+     "beleg": "Wikipedia (5 Zimmer Küche Sarg); FSK und Länge laut Infobox."
+    },
+    "horrorfrei": false,
+    "inhalt_hinweis": "Etwas Blut, harmlose Schreckmomente; sehr witzig.",
+    "wo_sehen_de": "Digital leihen/kaufen, Blu-ray; zeitweise im Abo – JustWatch prüfen.",
+    "links": [
+     {
+      "shop": "Amazon.de (Suche, ohne Affiliate)",
+      "url": "https://www.amazon.de/s?k=5+Zimmer+K%C3%BCche+Sarg"
+     },
+     {
+      "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+      "url": "https://www.justwatch.com/de/Suche?q=5%20Zimmer%20K%C3%BCche%20Sarg"
+     },
+     {
+      "shop": "Letterboxd (Bewertungen)",
+      "url": "https://letterboxd.com/search/films/What%20We%20Do%20in%20the%20Shadows/"
+     },
+     {
+      "shop": "Wikipedia (Infos)",
+      "url": "https://de.wikipedia.org/wiki/5_Zimmer_K%C3%BCche_Sarg"
+     }
+    ],
+    "fsk": "12 (laut Wikipedia-Infobox, Abruf Nov 2026 – vor dem Kauf prüfen)"
+   },
+   "geheimtipp": {
+    "produkt": "Tucker and Dale vs Evil",
+    "hersteller": "Regie: Eli Craig (Kanada/USA)",
+    "jahr": "2010",
+    "laenge": "89 Min.",
+    "preis_ca_eur": 7,
+    "preis_hinweis": "Blu-ray/DVD ca. 5–10 € – ca., Stand Nov 2026, geschätzt (nicht einzeln geprüft)",
+    "warum": "Zwei gutmütige Hinterwäldler wollen in ihrer neuen Waldhütte Urlaub machen – eine Gruppe Studenten hält sie für Axtmörder, und dann geht alles schief. Eine Umkehrung des Hinterwäldler-Horrors, bei der die vermeintlichen Monster die Nettesten sind. Bei Fans sehr beliebt, im Mainstream kaum bekannt.",
+    "einzigartig": {
+     "was_nur_er_kann": "Eine einzige Idee – ein großes Missverständnis – trägt den ganzen Film, und jeder Unfall wird absurder als der letzte.",
+     "gegenueber": "The Cabin in the Woods spielt mit den Regeln des ganzen Genres; Tucker and Dale nimmt sich ein einziges Klischee vor und dreht es um.",
+     "beleg": "Wikipedia (Tucker and Dale vs Evil); FSK und Länge laut Infobox."
+    },
+    "horrorfrei": false,
+    "inhalt_hinweis": "Viele blutige Unfälle im Slapstick-Stil.",
+    "wo_sehen_de": "Digital leihen/kaufen, Blu-ray; zeitweise im Abo – JustWatch prüfen.",
+    "links": [
+     {
+      "shop": "Amazon.de (Suche, ohne Affiliate)",
+      "url": "https://www.amazon.de/s?k=Tucker+and+Dale+vs+Evil"
+     },
+     {
+      "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+      "url": "https://www.justwatch.com/de/Suche?q=Tucker%20and%20Dale%20vs%20Evil"
+     },
+     {
+      "shop": "Letterboxd (Bewertungen)",
+      "url": "https://letterboxd.com/search/films/Tucker%20and%20Dale%20vs%20Evil/"
+     },
+     {
+      "shop": "Wikipedia (Infos)",
+      "url": "https://de.wikipedia.org/wiki/Tucker_and_Dale_vs_Evil"
+     }
+    ],
+    "fsk": "16 (laut Wikipedia-Infobox, Abruf Nov 2026 – vor dem Kauf prüfen)"
+   },
+   "alternativen": [
+    {
+     "produkt": "Tanz der Teufel II (1987)",
+     "hersteller": "Regie: Sam Raimi",
+     "jahr": "1987",
+     "fsk": "FSK 16 (laut Wikipedia)",
+     "wofuer": "eine Hütte, ein Buch, eine Kettensäge – Splatter-Slapstick – FSK 16 (laut Wikipedia)",
+     "preis_ca_eur": 10,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=Tanz%20der%20Teufel%202"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=Tanz+der+Teufel+2+1987"
+      }
+     ]
+    },
+    {
+     "produkt": "American Werewolf (1981)",
+     "hersteller": "Regie: John Landis",
+     "jahr": "1981",
+     "fsk": "FSK 16 (laut Wikipedia)",
+     "wofuer": "Werwolf in London – die Verwandlung brachte Rick Baker den ersten Oscar für Maske – FSK 16 (laut Wikipedia)",
+     "preis_ca_eur": 8,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=American%20Werewolf%201981"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=American+Werewolf+1981+1981"
+      }
+     ]
+    },
+    {
+     "produkt": "The Cabin in the Woods (2012)",
+     "hersteller": "Regie: Drew Goddard",
+     "jahr": "2012",
+     "fsk": "FSK 16 (laut Wikipedia)",
+     "wofuer": "fünf Freunde, eine Hütte – und ein Plan dahinter; am besten ohne Vorwissen – FSK 16 (laut Wikipedia)",
+     "preis_ca_eur": 6,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=The%20Cabin%20in%20the%20Woods"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=The+Cabin+in+the+Woods+2012"
+      }
+     ]
+    },
+    {
+     "produkt": "Zombieland (2009)",
+     "hersteller": "Regie: Ruben Fleischer",
+     "jahr": "2009",
+     "fsk": "FSK 16 (laut Wikipedia)",
+     "wofuer": "Roadmovie durch das Zombie-Amerika mit Überlebensregeln – FSK 16 (laut Wikipedia)",
+     "preis_ca_eur": 6,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=Zombieland"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=Zombieland+2009"
+      }
+     ]
+    },
+    {
+     "produkt": "Ready or Not – Auf die Plätze, fertig, tot (2019)",
+     "hersteller": "Regie: Matt Bettinelli-Olpin & Tyler Gillett",
+     "jahr": "2019",
+     "fsk": "FSK 16 (laut Wikipedia)",
+     "wofuer": "Hochzeitsnacht mit tödlichem Versteckspiel der reichen Schwiegerfamilie – FSK 16 (laut Wikipedia)",
+     "preis_ca_eur": 7,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=Ready%20or%20Not%202019"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=Ready+or+Not+2019+2019"
+      }
+     ]
+    },
+    {
+     "produkt": "Gremlins – Kleine Monster (1984)",
+     "hersteller": "Regie: Joe Dante",
+     "jahr": "1984",
+     "fsk": "FSK 16 (laut Wikipedia)",
+     "wofuer": "süße Mogwais, drei Regeln – Weihnachts-Chaos – FSK 16 (laut Wikipedia)",
+     "preis_ca_eur": 6,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=Gremlins"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=Gremlins+1984"
+      }
+     ]
+    },
+    {
+     "produkt": "One Cut of the Dead (2017)",
+     "hersteller": "Regie: Shin’ichirō Ueda (Japan)",
+     "jahr": "2017",
+     "fsk": "FSK 16 (laut Wikipedia)",
+     "wofuer": "mit sehr wenig Geld gedreht; nach dem ersten Drittel wird alles anders – unbedingt durchhalten – FSK 16 (laut Wikipedia)",
+     "preis_ca_eur": 10,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=One%20Cut%20of%20the%20Dead"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=One+Cut+of+the+Dead+2017"
+      }
+     ]
+    }
+   ],
+   "worauf_achten": [
+    "Der Witz-Anteil schwankt stark: 5 Zimmer Küche Sarg ist fast reine Komödie, Tanz der Teufel II sehr blutig.",
+    "Für gemischte Runden auf FSK 12 achten (5 Zimmer Küche Sarg, Happy Deathday)."
+   ],
+   "vermeiden": [
+    "Reine Parodien (Scary-Movie-Reihe) als Horror-Komödie – meist weder witzig noch gruselig.",
+    "Braindead (1992): Die ungekürzte Fassung ist laut Wikipedia in Deutschland nach § 131 StGB beschlagnahmt – Verbreitung ist strafbar, daher hier keine Empfehlung."
+   ],
+   "quellen": [
+    {
+     "titel": "Wikipedia: Horrorkomödie",
+     "url": "https://de.wikipedia.org/wiki/Horrorkom%C3%B6die",
+     "art": "nachschlagewerk"
+    },
+    {
+     "titel": "Wikipedia: Shaun of the Dead",
+     "url": "https://de.wikipedia.org/wiki/Shaun_of_the_Dead",
+     "art": "nachschlagewerk"
+    },
+    {
+     "titel": "Wikipedia: 5 Zimmer Küche Sarg",
+     "url": "https://de.wikipedia.org/wiki/5_Zimmer_K%C3%BCche_Sarg",
+     "art": "nachschlagewerk"
+    },
+    {
+     "titel": "Wikipedia: Tucker and Dale vs Evil",
+     "url": "https://de.wikipedia.org/wiki/Tucker_and_Dale_vs_Evil",
+     "art": "nachschlagewerk"
+    },
+    {
+     "titel": "Wikipedia: Braindead",
+     "url": "https://de.wikipedia.org/wiki/Braindead",
+     "art": "nachschlagewerk"
+    }
+   ],
+   "sicherheit": "teilweise",
+   "sicherheit_hinweis": "FSK, Länge und Regie laut deutscher Wikipedia (Infobox, Abruf Nov 2026); Preise geschätzt; Streaming wechselt ständig – JustWatch-Link zeigt den aktuellen Stand.",
+   "neu_pruefen": "2027-06 (Streaming und Preise)"
+  },
+  {
+   "id": "horror-folk",
+   "name": "Horror: Folk-Horror",
+   "warum_wichtig": "Abgelegene Dörfer, alte Bräuche, eine Gemeinschaft, die etwas weiß, was der Fremde nicht weiß. Folk-Horror spielt oft bei Tageslicht – und ist gerade deshalb so unheimlich.",
+   "gral": {
+    "produkt": "The Wicker Man",
+    "hersteller": "Regie: Robin Hardy (British Lion, Großbritannien)",
+    "jahr": "1973",
+    "laenge": "84 Min. (Kinofassung; Director’s Cut 99, Final Cut 92 Min. – laut Wikipedia)",
+    "preis_ca_eur": 12,
+    "preis_hinweis": "Blu-ray ca. 10–20 €, je nach Fassung – ca., Stand Nov 2026, geschätzt (nicht einzeln geprüft)",
+    "warum": "Ein streng christlicher Polizist reist auf eine abgelegene schottische Insel, um ein verschwundenes Mädchen zu suchen – und trifft auf eine fröhliche, heidnische Gemeinschaft mit ganz eigenen Plänen. Christopher Lee als Lord Summerisle, Volkslieder statt Schockmusik und ein Ende, das in die Filmgeschichte einging. Gilt zusammen mit Der Hexenjäger und The Blood on Satan’s Claw als Grundstein des britischen Folk-Horrors.",
+    "einzigartig": {
+     "was_nur_er_kann": "Horror bei Sonnenschein und mit Gesang – die Bedrohung kommt nicht aus dem Dunkel, sondern aus einer Gemeinschaft, die sich völlig im Recht fühlt.",
+     "gegenueber": "Midsommar (2019) greift das Muster auf; das Remake von 2006 gilt als unfreiwillig komisch (aus Wissen) – unbedingt das Original nehmen.",
+     "beleg": "Wikipedia (The Wicker Man (1973), Folk-Horror); FSK und Fassungen laut Infobox."
+    },
+    "horrorfrei": false,
+    "inhalt_hinweis": "Wenig Blut, Nacktheit, religiöser Fanatismus, ein verstörendes Ende.",
+    "wo_sehen_de": "Digital leihen/kaufen, Blu-ray; zeitweise im Abo – JustWatch prüfen.",
+    "links": [
+     {
+      "shop": "Amazon.de (Suche, ohne Affiliate)",
+      "url": "https://www.amazon.de/s?k=The+Wicker+Man+1973+Blu-ray"
+     },
+     {
+      "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+      "url": "https://www.justwatch.com/de/Suche?q=The%20Wicker%20Man%201973"
+     },
+     {
+      "shop": "Letterboxd (Bewertungen)",
+      "url": "https://letterboxd.com/search/films/The%20Wicker%20Man%201973/"
+     },
+     {
+      "shop": "Wikipedia (Infos)",
+      "url": "https://de.wikipedia.org/wiki/The_Wicker_Man_(1973)"
+     }
+    ],
+    "fsk": "16 (laut Wikipedia-Infobox, Abruf Nov 2026 – vor dem Kauf prüfen)"
+   },
+   "preis_leistung": {
+    "produkt": "The Witch",
+    "hersteller": "Regie: Robert Eggers (A24)",
+    "jahr": "2015",
+    "laenge": "92 Min.",
+    "preis_ca_eur": 7,
+    "preis_hinweis": "Blu-ray ca. 6–10 €, digital leihen ca. 4 € – ca., Stand Nov 2026, geschätzt (nicht einzeln geprüft)",
+    "warum": "Neuengland um 1630: Eine puritanische Siedlerfamilie wird aus der Gemeinde verbannt und lebt am Waldrand – dann verschwindet das Baby. Robert Eggers’ Debüt (und der Durchbruch von Anya Taylor-Joy) spricht in altertümlichem Englisch, ist mit natürlichem Licht gefilmt und wirkt wie ein Albtraum aus der Zeit; am besten im Original mit Untertiteln. Beim Sundance-Festival 2015 für die Regie ausgezeichnet (aus Wissen), inzwischen günstig.",
+    "einzigartig": {
+     "was_nur_er_kann": "Akribisch nachgestellte Kolonialzeit – Kleidung, Sprache, Glaube –, bis man selbst glaubt, dass im Wald eine Hexe lebt.",
+     "gegenueber": "Moderne Hexenfilme setzen auf Effekte; The Witch auf Glaube, Hunger und Familienzerfall.",
+     "beleg": "Wikipedia (The Witch (Film)); FSK und Länge laut Infobox."
+    },
+    "horrorfrei": false,
+    "inhalt_hinweis": "Tod eines Babys (angedeutet), religiöser Wahn, wenige, aber drastische Bilder.",
+    "wo_sehen_de": "Digital leihen/kaufen, Blu-ray; zeitweise im Abo – JustWatch prüfen.",
+    "links": [
+     {
+      "shop": "Amazon.de (Suche, ohne Affiliate)",
+      "url": "https://www.amazon.de/s?k=The+Witch+Robert+Eggers+Blu-ray"
+     },
+     {
+      "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+      "url": "https://www.justwatch.com/de/Suche?q=The%20Witch"
+     },
+     {
+      "shop": "Letterboxd (Bewertungen)",
+      "url": "https://letterboxd.com/search/films/The%20Witch%202015/"
+     },
+     {
+      "shop": "Wikipedia (Infos)",
+      "url": "https://de.wikipedia.org/wiki/The_Witch_(Film)"
+     }
+    ],
+    "fsk": "16 (laut Wikipedia-Infobox, Abruf Nov 2026 – vor dem Kauf prüfen)"
+   },
+   "geheimtipp": {
+    "produkt": "Hagazussa – Der Hexenfluch",
+    "hersteller": "Regie: Lukas Feigelfeld (Deutschland/Österreich)",
+    "jahr": "2017",
+    "laenge": "102 Min.",
+    "preis_ca_eur": 10,
+    "preis_hinweis": "Blu-ray/DVD ca. 8–15 € – ca., Stand Nov 2026, geschätzt (nicht einzeln geprüft)",
+    "warum": "Eine Ziegenhirtin lebt im 15. Jahrhundert mit ihrer kleinen Tochter allein in den Alpen; die Dorfbewohner halten sie für eine Hexe. Fast ohne Dialog, mit gewaltigen Bergbildern und dröhnender Musik: deutschsprachiger Folk-Horror, der mehr Albtraum als Erzählung ist. Lukas Feigelfelds Spielfilmdebüt lief international auf Festivals und ist hierzulande kaum bekannt.",
+    "einzigartig": {
+     "was_nur_er_kann": "Horror als Bild- und Klangrausch in der Alpenlandschaft – eher Kunstfilm als Gruselfilm.",
+     "gegenueber": "The Witch erzählt eine klare Geschichte; Hagazussa lässt sich treiben und verlangt Geduld.",
+     "beleg": "Wikipedia (Hagazussa – Der Hexenfluch; en: Fantastic Fest 2017, Kinostart DE Mai 2018); FSK und Länge laut Infobox."
+    },
+    "horrorfrei": false,
+    "inhalt_hinweis": "Sehr langsam; einzelne sehr verstörende Gewaltszenen – Inhaltshinweise vorher lesen.",
+    "wo_sehen_de": "Digital leihen/kaufen, Blu-ray; zeitweise im Abo – JustWatch prüfen.",
+    "links": [
+     {
+      "shop": "Amazon.de (Suche, ohne Affiliate)",
+      "url": "https://www.amazon.de/s?k=Hagazussa+Der+Hexenfluch"
+     },
+     {
+      "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+      "url": "https://www.justwatch.com/de/Suche?q=Hagazussa"
+     },
+     {
+      "shop": "Letterboxd (Bewertungen)",
+      "url": "https://letterboxd.com/search/films/Hagazussa/"
+     },
+     {
+      "shop": "Wikipedia (Infos)",
+      "url": "https://de.wikipedia.org/wiki/Hagazussa_%E2%80%93_Der_Hexenfluch"
+     }
+    ],
+    "fsk": "16 (laut Wikipedia-Infobox, Abruf Nov 2026 – vor dem Kauf prüfen)"
+   },
+   "alternativen": [
+    {
+     "produkt": "Midsommar (2019)",
+     "hersteller": "Regie: Ari Aster",
+     "jahr": "2019",
+     "fsk": "FSK 16 (laut Wikipedia)",
+     "wofuer": "ein Mittsommerfest in Schweden bei Dauersonne – Trennungsdrama als Albtraum (Kinofassung 148, Director’s Cut 171 Min.) – FSK 16 (laut Wikipedia)",
+     "preis_ca_eur": 10,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=Midsommar"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=Midsommar+2019"
+      }
+     ]
+    },
+    {
+     "produkt": "Der Hexenjäger (Witchfinder General) (1968)",
+     "hersteller": "Regie: Michael Reeves",
+     "jahr": "1968",
+     "fsk": "FSK 16 (laut Wikipedia)",
+     "wofuer": "Hexenverfolgung im englischen Bürgerkrieg, Vincent Price – FSK 16 (laut Wikipedia)",
+     "preis_ca_eur": 12,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=Der%20Hexenj%C3%A4ger%201968"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=Der+Hexenj%C3%A4ger+1968+1968"
+      }
+     ]
+    },
+    {
+     "produkt": "The Blood on Satan’s Claw (1971)",
+     "hersteller": "Regie: Piers Haggard",
+     "jahr": "1971",
+     "fsk": "keine FSK-Angabe gefunden",
+     "wofuer": "Dorfjugend verfällt einem Kult – Teil der britischen „Dreifaltigkeit“ – keine FSK-Angabe gefunden",
+     "preis_ca_eur": 15,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=The%20Blood%20on%20Satans%20Claw"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=The+Blood+on+Satans+Claw+1971"
+      }
+     ]
+    },
+    {
+     "produkt": "Kill List (2011)",
+     "hersteller": "Regie: Ben Wheatley",
+     "jahr": "2011",
+     "fsk": "FSK 18 (laut Wikipedia)",
+     "wofuer": "zwei Auftragskiller geraten an einen Kult – sehr hart – FSK 18 (laut Wikipedia)",
+     "preis_ca_eur": 8,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=Kill%20List"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=Kill+List+2011"
+      }
+     ]
+    },
+    {
+     "produkt": "Apostle (2018)",
+     "hersteller": "Regie: Gareth Evans (Netflix)",
+     "jahr": "2018",
+     "fsk": "keine FSK-Angabe gefunden",
+     "wofuer": "Insel-Sekte im Jahr 1905 – Netflix-Eigenproduktion, im Abo – keine FSK-Angabe gefunden",
+     "preis_ca_eur": 0,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=Apostle"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=Apostle+2018"
+      }
+     ]
+    },
+    {
+     "produkt": "Lamb (2021)",
+     "hersteller": "Regie: Valdimar Jóhannsson (Island)",
+     "jahr": "2021",
+     "fsk": "FSK 16 (laut Wikipedia)",
+     "wofuer": "ein Schäferpaar zieht ein seltsames Lamm auf – leise und seltsam – FSK 16 (laut Wikipedia)",
+     "preis_ca_eur": 10,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=Lamb%202021"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=Lamb+2021+2021"
+      }
+     ]
+    },
+    {
+     "produkt": "Des Teufels Bad (2024)",
+     "hersteller": "Regie: Veronika Franz & Severin Fiala (Österreich)",
+     "jahr": "2024",
+     "fsk": "FSK 16 (laut Wikipedia)",
+     "wofuer": "Oberösterreich 1750: eine junge Ehefrau zerbricht an Schwermut und Glauben – auf der Berlinale ausgezeichnet (aus Wissen) – FSK 16 (laut Wikipedia)",
+     "preis_ca_eur": 15,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=Des%20Teufels%20Bad"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=Des+Teufels+Bad+2024"
+      }
+     ]
+    }
+   ],
+   "worauf_achten": [
+    "Folk-Horror ist meist langsam und stimmungsvoll – kein Film für schnelle Schocks.",
+    "Fassungen von The Wicker Man unterscheiden sich deutlich; der Final Cut gilt als guter Mittelweg (aus Wissen)."
+   ],
+   "vermeiden": [
+    "The Wicker Man (2006) mit Nicolas Cage statt des Originals."
+   ],
+   "quellen": [
+    {
+     "titel": "Wikipedia: Folk-Horror",
+     "url": "https://de.wikipedia.org/wiki/Folk-Horror",
+     "art": "nachschlagewerk"
+    },
+    {
+     "titel": "Wikipedia: The Wicker Man (1973)",
+     "url": "https://de.wikipedia.org/wiki/The_Wicker_Man_(1973)",
+     "art": "nachschlagewerk"
+    },
+    {
+     "titel": "Wikipedia: The Witch (Film)",
+     "url": "https://de.wikipedia.org/wiki/The_Witch_(Film)",
+     "art": "nachschlagewerk"
+    },
+    {
+     "titel": "Wikipedia: Hagazussa – Der Hexenfluch",
+     "url": "https://de.wikipedia.org/wiki/Hagazussa_%E2%80%93_Der_Hexenfluch",
+     "art": "nachschlagewerk"
+    },
+    {
+     "titel": "Wikipedia (en): Folk horror",
+     "url": "https://en.wikipedia.org/wiki/Folk_horror",
+     "art": "nachschlagewerk"
+    },
+    {
+     "titel": "Wikipedia (en): Hagazussa",
+     "url": "https://en.wikipedia.org/wiki/Hagazussa",
+     "art": "nachschlagewerk"
+    }
+   ],
+   "sicherheit": "teilweise",
+   "sicherheit_hinweis": "FSK, Länge und Regie laut deutscher Wikipedia (Infobox, Abruf Nov 2026); Preise geschätzt; Streaming wechselt ständig – JustWatch-Link zeigt den aktuellen Stand.",
+   "neu_pruefen": "2027-06 (Streaming und Preise)"
+  },
+  {
+   "id": "horror-body",
+   "name": "Horror: Body-Horror",
+   "warum_wichtig": "Der eigene Körper als Schauplatz des Grauens: Verwandlung, Verfall, Fremdes im Inneren. Body-Horror erzählt so von Krankheit, Alter und Identität – und braucht starke Nerven.",
+   "gral": {
+    "produkt": "Das Ding aus einer anderen Welt (The Thing)",
+    "hersteller": "Regie: John Carpenter (Universal)",
+    "jahr": "1982",
+    "laenge": "109 Min.",
+    "preis_ca_eur": 10,
+    "preis_hinweis": "Blu-ray/4K ca. 10–25 €, digital leihen ca. 4 € – ca., Stand Nov 2026, geschätzt (nicht einzeln geprüft)",
+    "warum": "Eine Forschungsstation in der Antarktis: Ein außerirdisches Wesen kann jeden Menschen und jedes Tier perfekt nachahmen – und niemand weiß mehr, wer noch er selbst ist. Rob Bottins handgemachte Verwandlungseffekte gelten bis heute als unerreicht, Ennio Morricone schrieb die Musik. Beim Kinostart ein Misserfolg, heute einer der meistbewunderten Horrorfilme (aus Wissen).",
+    "einzigartig": {
+     "was_nur_er_kann": "Handgemachte Effekte, die auch nach über 40 Jahren schockieren, und ein Misstrauen, das sich auf den Zuschauer überträgt – die Bluttest-Szene ist eine der spannendsten des Genres.",
+     "gegenueber": "Das Prequel von 2011 ersetzte viele handgemachte Effekte durch Computerbilder und gilt als deutlich schwächer (aus Wissen).",
+     "beleg": "Wikipedia (Das Ding aus einer anderen Welt (1982)); FSK und Länge laut Infobox."
+    },
+    "horrorfrei": false,
+    "inhalt_hinweis": "Extrem drastische Verwandlungen (auch von Hunden, als Effekt), Paranoia, Feuer.",
+    "wo_sehen_de": "Digital leihen/kaufen, Blu-ray; zeitweise im Abo – JustWatch prüfen.",
+    "links": [
+     {
+      "shop": "Amazon.de (Suche, ohne Affiliate)",
+      "url": "https://www.amazon.de/s?k=Das+Ding+aus+einer+anderen+Welt+1982+Blu-ray"
+     },
+     {
+      "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+      "url": "https://www.justwatch.com/de/Suche?q=Das%20Ding%20aus%20einer%20anderen%20Welt%201982"
+     },
+     {
+      "shop": "Letterboxd (Bewertungen)",
+      "url": "https://letterboxd.com/search/films/The%20Thing%201982/"
+     },
+     {
+      "shop": "Wikipedia (Infos)",
+      "url": "https://de.wikipedia.org/wiki/Das_Ding_aus_einer_anderen_Welt_(1982)"
+     }
+    ],
+    "fsk": "16 (laut Wikipedia-Infobox, Abruf Nov 2026 – vor dem Kauf prüfen)"
+   },
+   "preis_leistung": {
+    "produkt": "Die Fliege (The Fly)",
+    "hersteller": "Regie: David Cronenberg (Brooksfilms/20th Century Fox)",
+    "jahr": "1986",
+    "laenge": "96 Min.",
+    "preis_ca_eur": 8,
+    "preis_hinweis": "Blu-ray ca. 6–12 € – ca., Stand Nov 2026, geschätzt (nicht einzeln geprüft)",
+    "warum": "Ein Wissenschaftler (Jeff Goldblum) testet seine Teleportationsmaschine an sich selbst – ohne zu bemerken, dass eine Fliege mit in der Kapsel war. Was folgt, ist eine langsame, tragische Verwandlung und zugleich eine Liebesgeschichte. Oscar für das beste Make-up; für viele Cronenbergs bester Film. Inzwischen günstig.",
+    "einzigartig": {
+     "was_nur_er_kann": "Body-Horror mit Herz: Der Verfall des Körpers steht für Krankheit und Altern, und man leidet mit der Figur mit.",
+     "gegenueber": "Viele Monsterfilme zeigen Verwandlung als Spektakel; Die Fliege erzählt sie als Drama in Etappen.",
+     "beleg": "Wikipedia (Die Fliege (1986); 59. Oscarverleihung: bestes Make-up); FSK und Länge laut Infobox."
+    },
+    "horrorfrei": false,
+    "inhalt_hinweis": "Sehr eklige Verwandlungsbilder, Gewalt, eine Albtraum-Geburtsszene.",
+    "wo_sehen_de": "Digital leihen/kaufen, Blu-ray; zeitweise im Abo – JustWatch prüfen.",
+    "links": [
+     {
+      "shop": "Amazon.de (Suche, ohne Affiliate)",
+      "url": "https://www.amazon.de/s?k=Die+Fliege+1986+Cronenberg+Blu-ray"
+     },
+     {
+      "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+      "url": "https://www.justwatch.com/de/Suche?q=Die%20Fliege%201986"
+     },
+     {
+      "shop": "Letterboxd (Bewertungen)",
+      "url": "https://letterboxd.com/search/films/The%20Fly%201986/"
+     },
+     {
+      "shop": "Wikipedia (Infos)",
+      "url": "https://de.wikipedia.org/wiki/Die_Fliege_(1986)"
+     }
+    ],
+    "fsk": "18 (laut Wikipedia-Infobox, Abruf Nov 2026 – vor dem Kauf prüfen)"
+   },
+   "geheimtipp": {
+    "produkt": "Raw (Grave)",
+    "hersteller": "Regie: Julia Ducournau (Frankreich/Belgien)",
+    "jahr": "2016",
+    "laenge": "99 Min.",
+    "preis_ca_eur": 8,
+    "preis_hinweis": "Blu-ray/DVD ca. 6–12 € – ca., Stand Nov 2026, geschätzt (nicht einzeln geprüft)",
+    "warum": "Justine, streng vegetarisch erzogen, beginnt ihr Studium an einer Tierarzthochschule – nach einem Aufnahmeritual mit rohem Fleisch entdeckt sie einen Hunger, der ihr Angst macht. Erwachsenwerden als Körper-Albtraum, zugleich schwarzhumorig und zärtlich. Das Debüt von Julia Ducournau, die danach mit Titane die Goldene Palme in Cannes gewann.",
+    "einzigartig": {
+     "was_nur_er_kann": "Verwandelt das Gefühl, im eigenen Körper fremd zu sein, in echten Horror – ohne Monster, nur mit einer Studentin und ihrer Schwester.",
+     "gegenueber": "Titane ist radikaler und schwerer zugänglich; Raw ist der bessere Einstieg in Ducournaus Kino.",
+     "beleg": "Wikipedia (Raw (2016); en: 2021 Cannes Film Festival – Goldene Palme für Titane); FSK und Länge laut Infobox."
+    },
+    "horrorfrei": false,
+    "inhalt_hinweis": "Kannibalismus, Selbstverletzung, Aufnahmerituale; einige sehr eklige Szenen.",
+    "wo_sehen_de": "Digital leihen/kaufen, Blu-ray; zeitweise im Abo – JustWatch prüfen.",
+    "links": [
+     {
+      "shop": "Amazon.de (Suche, ohne Affiliate)",
+      "url": "https://www.amazon.de/s?k=Raw+Grave+Ducournau"
+     },
+     {
+      "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+      "url": "https://www.justwatch.com/de/Suche?q=Raw%202016"
+     },
+     {
+      "shop": "Letterboxd (Bewertungen)",
+      "url": "https://letterboxd.com/search/films/Raw%202016/"
+     },
+     {
+      "shop": "Wikipedia (Infos)",
+      "url": "https://de.wikipedia.org/wiki/Raw_(2016)"
+     }
+    ],
+    "fsk": "16 (laut Wikipedia-Infobox, Abruf Nov 2026 – vor dem Kauf prüfen)"
+   },
+   "alternativen": [
+    {
+     "produkt": "The Substance (2024)",
+     "hersteller": "Regie: Coralie Fargeat",
+     "jahr": "2024",
+     "fsk": "FSK 16 (laut Wikipedia)",
+     "wofuer": "ein Mittel, das eine jüngere Version von einem selbst erschafft – Drehbuchpreis Cannes 2024, Oscar für Make-up und Frisuren – FSK 16 (laut Wikipedia)",
+     "preis_ca_eur": 12,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=The%20Substance"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=The+Substance+2024"
+      }
+     ]
+    },
+    {
+     "produkt": "Videodrome (1983)",
+     "hersteller": "Regie: David Cronenberg",
+     "jahr": "1983",
+     "fsk": "FSK 16 (laut Wikipedia)",
+     "wofuer": "ein Fernsehsender, der den Körper verändert – Medien-Albtraum – FSK 16 (laut Wikipedia)",
+     "preis_ca_eur": 12,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=Videodrome"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=Videodrome+1983"
+      }
+     ]
+    },
+    {
+     "produkt": "Titane (2021)",
+     "hersteller": "Regie: Julia Ducournau",
+     "jahr": "2021",
+     "fsk": "FSK 16 (laut Wikipedia)",
+     "wofuer": "Goldene Palme 2021 – radikal, verstörend, nichts für Einsteiger – FSK 16 (laut Wikipedia)",
+     "preis_ca_eur": 10,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=Titane"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=Titane+2021"
+      }
+     ]
+    },
+    {
+     "produkt": "Tetsuo: The Iron Man (1989)",
+     "hersteller": "Regie: Shin’ya Tsukamoto (Japan)",
+     "jahr": "1989",
+     "fsk": "FSK 16 (laut Wikipedia)",
+     "wofuer": "ein Mann verwandelt sich in Metall – 67 Minuten Schwarz-Weiß-Rausch – FSK 16 (laut Wikipedia)",
+     "preis_ca_eur": 12,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=Tetsuo%20The%20Iron%20Man"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=Tetsuo+The+Iron+Man+1989"
+      }
+     ]
+    },
+    {
+     "produkt": "Possessor (2020)",
+     "hersteller": "Regie: Brandon Cronenberg",
+     "jahr": "2020",
+     "fsk": "FSK 18 (laut Wikipedia)",
+     "wofuer": "eine Agentin übernimmt fremde Körper für Auftragsmorde – sehr hart – FSK 18 (laut Wikipedia)",
+     "preis_ca_eur": 10,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=Possessor%202020"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=Possessor+2020+2020"
+      }
+     ]
+    },
+    {
+     "produkt": "Hellraiser – Das Tor zur Hölle (1987)",
+     "hersteller": "Regie: Clive Barker",
+     "jahr": "1987",
+     "fsk": "FSK 16 (laut Wikipedia)",
+     "wofuer": "ein Rätselwürfel öffnet das Tor zu den Zenobiten – FSK 16 (laut Wikipedia)",
+     "preis_ca_eur": 8,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=Hellraiser%201987"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=Hellraiser+1987+1987"
+      }
+     ]
+    },
+    {
+     "produkt": "Crimes of the Future (2022)",
+     "hersteller": "Regie: David Cronenberg",
+     "jahr": "2022",
+     "fsk": "FSK 16 (laut Wikipedia)",
+     "wofuer": "Performance-Künstler lassen sich neue Organe entfernen – Alterswerk – FSK 16 (laut Wikipedia)",
+     "preis_ca_eur": 10,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=Crimes%20of%20the%20Future%202022"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=Crimes+of+the+Future+2022+2022"
+      }
+     ]
+    }
+   ],
+   "worauf_achten": [
+    "Body-Horror ist die drastischste Sparte – Ekelgrenze ehrlich einschätzen, lieber mit Die Fliege oder The Thing anfangen.",
+    "Handgemachte Effekte (1980er) wirken oft stärker als Computerbilder – bei Remakes und Prequels vorher Kritiken lesen."
+   ],
+   "vermeiden": [
+    "Torture-Porn (Hostel, The Human Centipede) mit Body-Horror verwechseln – dort geht es um Quälerei, nicht um Verwandlung."
+   ],
+   "quellen": [
+    {
+     "titel": "Wikipedia: Body-Horror",
+     "url": "https://de.wikipedia.org/wiki/Body-Horror",
+     "art": "nachschlagewerk"
+    },
+    {
+     "titel": "Wikipedia: Das Ding aus einer anderen Welt (1982)",
+     "url": "https://de.wikipedia.org/wiki/Das_Ding_aus_einer_anderen_Welt_(1982)",
+     "art": "nachschlagewerk"
+    },
+    {
+     "titel": "Wikipedia: Die Fliege (1986)",
+     "url": "https://de.wikipedia.org/wiki/Die_Fliege_(1986)",
+     "art": "nachschlagewerk"
+    },
+    {
+     "titel": "Wikipedia: Raw (2016)",
+     "url": "https://de.wikipedia.org/wiki/Raw_(2016)",
+     "art": "nachschlagewerk"
+    },
+    {
+     "titel": "Wikipedia (en): 59th Academy Awards",
+     "url": "https://en.wikipedia.org/wiki/59th_Academy_Awards",
+     "art": "nachschlagewerk"
+    },
+    {
+     "titel": "Wikipedia (en): 97th Academy Awards",
+     "url": "https://en.wikipedia.org/wiki/97th_Academy_Awards",
+     "art": "nachschlagewerk"
+    },
+    {
+     "titel": "Wikipedia (en): 2021 Cannes Film Festival",
+     "url": "https://en.wikipedia.org/wiki/2021_Cannes_Film_Festival",
+     "art": "nachschlagewerk"
+    }
+   ],
+   "sicherheit": "teilweise",
+   "sicherheit_hinweis": "FSK, Länge und Regie laut deutscher Wikipedia (Infobox, Abruf Nov 2026); Preise geschätzt; Streaming wechselt ständig – JustWatch-Link zeigt den aktuellen Stand.",
+   "neu_pruefen": "2027-06 (Streaming und Preise)"
+  },
+  {
+   "id": "horror-serien",
+   "name": "Horror: Serien",
+   "warum_wichtig": "Serien haben Zeit, die ein Film nicht hat: Figuren, die man liebt, bevor ihnen etwas zustößt. Die besten Horrorserien sind deshalb zuerst Familien- oder Gesellschaftsdramen.",
+   "gral": {
+    "produkt": "Spuk in Hill House (The Haunting of Hill House)",
+    "hersteller": "Schöpfer: Mike Flanagan (Netflix)",
+    "jahr": "2018",
+    "laenge": "1 Staffel, 10 Folgen (je 43–71 Min.)",
+    "preis_ca_eur": 0,
+    "preis_hinweis": "0 € im Netflix-Abo – ca., Stand Nov 2026, geschätzt (nicht einzeln geprüft)",
+    "warum": "Die Geschwister Crain wuchsen in einem Spukhaus auf; Jahre später holt sie ein Familienunglück zurück. Mike Flanagan erzählt frei nach Shirley Jacksons Roman ein Familiendrama auf zwei Zeitebenen, in dem jede Folge einer Figur gehört – und in dessen Bildhintergründen Geister versteckt sind, die man oft erst beim zweiten Sehen entdeckt. Netflix-Eigenproduktion, also im Abo ohne Aufpreis; abgeschlossen.",
+    "einzigartig": {
+     "was_nur_er_kann": "Folge 6 („Two Storms“) besteht aus wenigen, minutenlangen Plansequenzen, die zwischen Gegenwart und Vergangenheit wechseln – Fernsehen auf Kinoniveau (aus Wissen).",
+     "gegenueber": "Viele Horrorserien strecken eine Idee über Staffeln; Hill House ist abgeschlossen und erzählt eine ganze Familiengeschichte.",
+     "beleg": "Wikipedia (Spuk in Hill House); Netflix-Eigenproduktion."
+    },
+    "horrorfrei": false,
+    "inhalt_hinweis": "Suizid, Sucht, Tod von Familienmitgliedern, viele Schreckmomente.",
+    "wo_sehen_de": "Netflix (Eigenproduktion, im Abo ohne Aufpreis – aus Wissen, Stand Nov 2026).",
+    "links": [
+     {
+      "shop": "Amazon.de (Suche, ohne Affiliate)",
+      "url": "https://www.amazon.de/s?k=Spuk+in+Hill+House"
+     },
+     {
+      "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+      "url": "https://www.justwatch.com/de/Suche?q=Spuk%20in%20Hill%20House"
+     },
+     {
+      "shop": "Wikipedia (Infos)",
+      "url": "https://de.wikipedia.org/wiki/Spuk_in_Hill_House"
+     }
+    ],
+    "fsk": "keine FSK-Angabe gefunden (Netflix-Eigenproduktion; Netflix-Altersstufe beachten)"
+   },
+   "preis_leistung": {
+    "produkt": "Midnight Mass",
+    "hersteller": "Schöpfer: Mike Flanagan (Netflix)",
+    "jahr": "2021",
+    "laenge": "1 Staffel, 7 Folgen (je 60–70 Min.)",
+    "preis_ca_eur": 0,
+    "preis_hinweis": "0 € im Netflix-Abo – ca., Stand Nov 2026, geschätzt (nicht einzeln geprüft)",
+    "warum": "Auf eine verarmte Fischerinsel kommt ein charismatischer junger Priester – und plötzlich geschehen Wunder. Sieben Folgen über Glaube, Schuld, Sucht und Vergebung, die sich langsam in Horror verwandeln. Mehr Drama als Grusel, mit langen Monologen, die man mögen muss. Im Netflix-Abo ohne Aufpreis und an einem Wochenende geschaut.",
+    "einzigartig": {
+     "was_nur_er_kann": "Eine Horrorserie, die religiösen Glauben ernst nimmt, statt ihn nur als Kulisse zu benutzen.",
+     "gegenueber": "Hill House ist gruseliger; Midnight Mass ruhiger und nachdenklicher.",
+     "beleg": "Wikipedia (Midnight Mass); Netflix-Eigenproduktion."
+    },
+    "horrorfrei": false,
+    "inhalt_hinweis": "Blut, religiöser Fanatismus, Alkoholismus, ein Unfalltod in Rückblenden.",
+    "wo_sehen_de": "Netflix (Eigenproduktion, im Abo ohne Aufpreis – aus Wissen, Stand Nov 2026).",
+    "links": [
+     {
+      "shop": "Amazon.de (Suche, ohne Affiliate)",
+      "url": "https://www.amazon.de/s?k=Midnight+Mass+Serie"
+     },
+     {
+      "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+      "url": "https://www.justwatch.com/de/Suche?q=Midnight%20Mass"
+     },
+     {
+      "shop": "Wikipedia (Infos)",
+      "url": "https://de.wikipedia.org/wiki/Midnight_Mass"
+     }
+    ],
+    "fsk": "keine FSK-Angabe gefunden (Netflix-Eigenproduktion; Netflix-Altersstufe beachten)"
+   },
+   "geheimtipp": {
+    "produkt": "Kingdom",
+    "hersteller": "Drehbuch: Kim Eun-hee, Regie Staffel 1: Kim Seong-hun (Netflix, Südkorea)",
+    "jahr": "2019–2020",
+    "laenge": "2 Staffeln, 12 Folgen (je 36–57 Min.) + Spielfilm-Special „Ashin of the North“",
+    "preis_ca_eur": 0,
+    "preis_hinweis": "0 € im Netflix-Abo – ca., Stand Nov 2026, geschätzt (nicht einzeln geprüft)",
+    "warum": "Korea zur Joseon-Zeit: Der Kronprinz kommt einer Verschwörung auf die Spur, während sich eine Seuche ausbreitet, die Tote wieder aufstehen lässt. Hofintrige, Hunger und Zombie-Horror in prächtigen historischen Kostümen. Eine der ersten großen koreanischen Netflix-Serien, lange vor Squid Game (aus Wissen) – bis heute ein Geheimtipp.",
+    "einzigartig": {
+     "was_nur_er_kann": "Zombies als Bild für ein Volk, das von seinen Herrschern ausgehungert wird – dazu Schwertkämpfe und Palastpolitik wie in einem Historienepos.",
+     "gegenueber": "The Walking Dead streckt die Idee über elf Staffeln; Kingdom erzählt dicht in zwölf Folgen.",
+     "beleg": "Wikipedia (Kingdom (südkoreanische Fernsehserie)); Netflix-Eigenproduktion."
+    },
+    "horrorfrei": false,
+    "inhalt_hinweis": "Sehr blutig, Massensterben, Hunger.",
+    "wo_sehen_de": "Netflix (Eigenproduktion, im Abo ohne Aufpreis – aus Wissen, Stand Nov 2026).",
+    "links": [
+     {
+      "shop": "Amazon.de (Suche, ohne Affiliate)",
+      "url": "https://www.amazon.de/s?k=Kingdom+Netflix+Serie"
+     },
+     {
+      "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+      "url": "https://www.justwatch.com/de/Suche?q=Kingdom"
+     },
+     {
+      "shop": "Wikipedia (Infos)",
+      "url": "https://de.wikipedia.org/wiki/Kingdom_(s%C3%BCdkoreanische_Fernsehserie)"
+     }
+    ],
+    "fsk": "keine FSK-Angabe gefunden (Netflix-Eigenproduktion; Netflix-Altersstufe beachten)"
+   },
+   "alternativen": [
+    {
+     "produkt": "Hannibal (2013–2015)",
+     "hersteller": "Schöpfer: Bryan Fuller",
+     "jahr": "2013–2015",
+     "fsk": "nicht geprüft",
+     "wofuer": "3 Staffeln: Hannibal Lecter als Kochkunst-Albtraum – sehr stilvoll, sehr blutig – nicht geprüft",
+     "preis_ca_eur": 30,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=Hannibal%20Serie"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=Hannibal+Serie+2013%E2%80%932015"
+      }
+     ]
+    },
+    {
+     "produkt": "The Terror (ab 2018)",
+     "hersteller": "AMC (Staffel 1 nach Dan Simmons)",
+     "jahr": "ab 2018",
+     "fsk": "nicht geprüft",
+     "wofuer": "Staffel 1: die verschollene Franklin-Expedition im arktischen Eis – jede Staffel eigenständig – nicht geprüft",
+     "preis_ca_eur": 25,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=The%20Terror%20Serie"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=The+Terror+Serie+ab+2018"
+      }
+     ]
+    },
+    {
+     "produkt": "Twin Peaks (1990–1991, 2017)",
+     "hersteller": "Schöpfer: David Lynch & Mark Frost",
+     "jahr": "1990–1991, 2017",
+     "fsk": "nicht geprüft",
+     "wofuer": "Mordfall in einer Kleinstadt, der ins Unheimliche kippt – Kult – nicht geprüft",
+     "preis_ca_eur": 40,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=Twin%20Peaks"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=Twin+Peaks+1990%E2%80%931991%2C+2017"
+      }
+     ]
+    },
+    {
+     "produkt": "Stranger Things (2016–2025)",
+     "hersteller": "Schöpfer: Matt und Ross Duffer (Netflix)",
+     "jahr": "2016–2025",
+     "fsk": "nicht geprüft",
+     "wofuer": "80er-Jahre-Abenteuer mit Monstern – Horror für Einsteiger, 5 Staffeln, im Netflix-Abo – nicht geprüft",
+     "preis_ca_eur": 0,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=Stranger%20Things"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=Stranger+Things+2016%E2%80%932025"
+      }
+     ]
+    },
+    {
+     "produkt": "The Walking Dead (2010–2022)",
+     "hersteller": "AMC, nach dem Comic von Robert Kirkman",
+     "jahr": "2010–2022",
+     "fsk": "nicht geprüft",
+     "wofuer": "11 Staffeln Zombie-Apokalypse – die frühen Staffeln gelten als die stärksten (aus Wissen) – nicht geprüft",
+     "preis_ca_eur": 40,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=The%20Walking%20Dead"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=The+Walking+Dead+2010%E2%80%932022"
+      }
+     ]
+    },
+    {
+     "produkt": "Penny Dreadful (2014–2016)",
+     "hersteller": "Schöpfer: John Logan",
+     "jahr": "2014–2016",
+     "fsk": "nicht geprüft",
+     "wofuer": "Frankenstein, Dorian Gray und Vampire im viktorianischen London, 3 Staffeln – nicht geprüft",
+     "preis_ca_eur": 25,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=Penny%20Dreadful"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=Penny+Dreadful+2014%E2%80%932016"
+      }
+     ]
+    },
+    {
+     "produkt": "Der Untergang des Hauses Usher (2023)",
+     "hersteller": "Schöpfer: Mike Flanagan (Netflix)",
+     "jahr": "2023",
+     "fsk": "nicht geprüft",
+     "wofuer": "Edgar Allan Poe als Pharma-Familiendrama, 8 Folgen, im Netflix-Abo – nicht geprüft",
+     "preis_ca_eur": 0,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=Der%20Untergang%20des%20Hauses%20Usher"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=Der+Untergang+des+Hauses+Usher+2023"
+      }
+     ]
+    },
+    {
+     "produkt": "Marianne (2019)",
+     "hersteller": "Schöpfer: Samuel Bodin (Netflix, Frankreich)",
+     "jahr": "2019",
+     "fsk": "nicht geprüft",
+     "wofuer": "eine Horrorautorin und ihre Romanfigur – sehr gruselig, nach 1 Staffel abgesetzt – nicht geprüft",
+     "preis_ca_eur": 0,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=Marianne%20Netflix"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=Marianne+Netflix+2019"
+      }
+     ]
+    },
+    {
+     "produkt": "Evil (2019–2024)",
+     "hersteller": "Schöpfer: Robert & Michelle King",
+     "jahr": "2019–2024",
+     "fsk": "nicht geprüft",
+     "wofuer": "eine Psychologin, ein Priester und ein Techniker prüfen Besessenheitsfälle – mit Humor – nicht geprüft",
+     "preis_ca_eur": 30,
+     "links": [
+      {
+       "shop": "JustWatch DE (wo streamen, leihen, kaufen)",
+       "url": "https://www.justwatch.com/de/Suche?q=Evil%20Serie"
+      },
+      {
+       "shop": "Amazon.de (Suche, ohne Affiliate)",
+       "url": "https://www.amazon.de/s?k=Evil+Serie+2019%E2%80%932024"
+      }
+     ]
+    }
+   ],
+   "worauf_achten": [
+    "Abgeschlossen oder offen? Hill House, Midnight Mass und Usher sind in sich abgeschlossen; Marianne wurde ohne Auflösung abgesetzt.",
+    "Netflix-Eigenproduktionen bleiben in der Regel im Netflix-Abo; andere Serien wandern zwischen Anbietern – JustWatch prüfen."
+   ],
+   "vermeiden": [
+    "American Horror Story am Stück als Einstieg – die Staffeln schwanken stark in der Qualität (aus Wissen)."
+   ],
+   "quellen": [
+    {
+     "titel": "Wikipedia: Spuk in Hill House",
+     "url": "https://de.wikipedia.org/wiki/Spuk_in_Hill_House",
+     "art": "nachschlagewerk"
+    },
+    {
+     "titel": "Wikipedia: Midnight Mass",
+     "url": "https://de.wikipedia.org/wiki/Midnight_Mass",
+     "art": "nachschlagewerk"
+    },
+    {
+     "titel": "Wikipedia: Kingdom (südkoreanische Fernsehserie)",
+     "url": "https://de.wikipedia.org/wiki/Kingdom_(s%C3%BCdkoreanische_Fernsehserie)",
+     "art": "nachschlagewerk"
+    },
+    {
+     "titel": "Wikipedia: Horrorfilm",
+     "url": "https://de.wikipedia.org/wiki/Horrorfilm",
+     "art": "nachschlagewerk"
+    }
+   ],
+   "sicherheit": "teilweise",
+   "sicherheit_hinweis": "FSK, Länge und Regie laut deutscher Wikipedia (Infobox, Abruf Nov 2026); Preise geschätzt; Streaming wechselt ständig – JustWatch-Link zeigt den aktuellen Stand.",
+   "neu_pruefen": "2027-06 (Streaming und Preise)"
+  }
+ ]
+}

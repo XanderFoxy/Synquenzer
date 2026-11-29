@@ -33,3 +33,9 @@
 ## Anker SOLIX C300 DC (A17260Z1): 288 Wh, 300 W, 600 W Spitze, 2× USB-C 140 W bidirektional, USB-A, Kfz-Buchse 12 V (10 A noch unbelegt), 2,8 kg, ~25 dB (Herstellerangabe Bundle), US 249,99 $.
   https://www.anker.com/eu-en/products/a17260z1 ; https://service.ankersolix.com/product-description/a08J1000000Y7GcIAK ; the-gadgeteer review
 ## TalentCell 12-V-Akkupacks: Daten nicht belegt (nur eBay) -> nur als Bauart nennen, Etikett prüfen.
+- EcoFlow RAPID Pro: Port-Aufteilung (RAPID Pro X Händlerseite) 1×140 W + 2×65 W USB-C; Dauer-140 W im dt. Test (techtest) gehalten. Tischlader 320 W. PDO weiter unbelegt.
+  https://techtest.org/ecoflow-rapid-pro-powerbank-im-test-27650-mah-und-300-w-im-duell-mit-der-anker-prime-27-650mah/ ; https://www.handyhase.de/magazin/ecoflow-rapid-pro-test/
+- Anker SOLIX C300 DC: Kfz-Buchse 12 V/10 A (120 W max) belegt (Handbuch + Gadgeteer).
+  https://the-gadgeteer.com/2024/11/26/anker-solix-c300-dc-portable-power-station-review/ ; https://service.ankersolix.com/product-description/a08J1000000Y7GcIAK
+## EcoFlow RIVER 3: 245 Wh (gemessen ~210 Wh), AC 300 W (X-Boost 600), Kfz 12,6 V/10 A 126 W, USB-C 1× 5/9/12/15 V 3 A + 20 V 5 A (100 W), 2× USB-A 12 W, 3,55 kg.
+  https://www.storagereview.com/review/ecoflow-river-3-review ; https://www.bhphotovideo.com/c/product/1857994-REG/ecoflow_efriver3_us_river_3_portable_power.html

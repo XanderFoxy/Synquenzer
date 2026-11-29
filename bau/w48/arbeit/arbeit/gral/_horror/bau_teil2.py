@@ -317,6 +317,13 @@ K.append({
     'sicherheit': 'teilweise', 'sicherheit_hinweis': DATENLAGE, 'neu_pruefen': '2027-06 (Streaming und Preise)',
 })
 
+# Marble Hornets: Webserie, kostenlos auf YouTube statt Amazon-Suche
+for _k in K:
+    for _a in _k.get('alternativen', []):
+        if _a['produkt'].startswith('Marble Hornets'):
+            _a['links'] = [{'shop': 'YouTube (kostenlos vom Macher-Kanal – Suche)', 'url': 'https://www.youtube.com/results?search_query=Marble+Hornets+Entry+1'},
+                           {'shop': 'Wikipedia (Infos)', 'url': 'https://de.wikipedia.org/wiki/Marble_Hornets'}]
+
 HORROR = {
     'bereich': 'Filme, Serien und Dokus',
     'stand': 'Nov 2026',
@@ -324,8 +331,8 @@ HORROR = {
     'hinweise': [
         'Horror ist ein normales Genre in diesem Bereich: Gleicher Bereichsname wie filme-doku.json, deshalb erscheinen die Horror-Kategorien '
         '(„Horror: …“) dort mit. Alle Einträge hier haben horrorfrei: false.',
-        'Auswahl nach Kritiker-Konsens und Genre-Ranglisten (aus Wissen) und nach dem, was Filmfans immer wieder empfehlen; Preise und '
-        'Oscar-Angaben laut Wikipedia.',
+        'Auswahl nach Kritiker-Konsens und Genre-Ranglisten (aus Wissen) und nach dem, was Filmfans immer wieder empfehlen. Oscar- und '
+        'Festivalangaben laut Wikipedia; Preise: ca., Stand Nov 2026, geschätzt, nicht einzeln geprüft.',
         'FSK, Länge und Regie stammen aus der Infobox der deutschen Wikipedia (Abruf Nov 2026) und sind vor dem Kauf zu prüfen. Wo „keine '
         'Angabe gefunden“ steht, gibt es dort keine FSK-Prüfung (oft Netflix-Eigenproduktionen oder Importe).',
         'Keine Empfehlung für Fassungen, die in Deutschland beschlagnahmt sind (§ 131 StGB); bei älteren Titeln auf das FSK-Kennzeichen achten.',

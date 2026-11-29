@@ -1,0 +1,88 @@
+{
+"land": "Tunesien", "iso2": "TN",
+"referenz": {
+ "name_des_gerichts": "Kosksi (tunesisches Couscous)",
+ "schon_vorhanden": false,
+ "warum": "Couscous, in Tunesien Kosksi genannt, gilt als das beliebteste Nationalgericht des Landes und wird für alle Anlässe gekocht, von Hochzeiten bis zu Trauerfeiern; seit 2020 ist es gemeinsam mit Algerien, Marokko und Mauretanien UNESCO-Kulturerbe. In der Sammlung fehlte es bei Tunesien (vorhanden sind Shakshuka und Brik), darum wird die tunesische Fassung ergänzt: feiner Grieß und eine rote, mit Harissa gewürzte Soße. Ehrlich zum Streit: Als zweites Nationalgericht wird Brik genannt.",
+ "quelle": ["Tunisian cuisine – Wikipedia (englisch): Kosksi als Nationalgericht|https://en.wikipedia.org/wiki/Tunisian_cuisine", "National dish – Wikipedia (englisch), Eintrag Tunisia: couscous, brik|https://en.wikipedia.org/wiki/National_dish"]
+},
+"korrekturen": [
+ {"gericht": "Shakshuka (Eier in Tomaten-Paprika-Sauce)", "feld": "kurz", "alt": "(kein Hinweis auf Schreibweisen)", "neu": "Satz ergänzen: „In Tunesien „Chakchouka“, international meist „Shakshuka“ oder „Shakshouka“.“", "grund": "Namens-Beinote: Das Feld original nennt Chakchouka; im Text sollte stehen, dass beide Namen dasselbe Gericht meinen.", "quelle": "https://en.wikipedia.org/wiki/Shakshouka"},
+ {"gericht": "Brik mit Ei", "feld": "kurz", "alt": "(kein Hinweis auf den französischen Namen)", "neu": "Satz ergänzen: „In Frankreich als „Brick à l’œuf“ bekannt.“", "grund": "Namens-Beinote: Unter diesem Namen steht das Gericht in Frankreich auf vielen Speisekarten.", "quelle": "https://en.wikipedia.org/wiki/Brik"}
+],
+"neue_gerichte": [
+ {
+  "name": "Kosksi (tunesisches Couscous mit Lamm und roter Soße)",
+  "original": "Kosksi (كسكسي)",
+  "kurz": "Feiner, über der Brühe gedämpfter Grieß mit Lamm, Kichererbsen, Kartoffeln, Karotten und Kürbis in einer kräftig roten Soße mit Tomatenmark und Harissa – schärfer als in Marokko. An der Küste oft mit Fisch.",
+  "herkunft": "Couscous ist das beliebteste Nationalgericht Tunesiens und wird zu allen Anlässen gekocht, zu Hochzeiten ebenso wie zu Trauerfeiern, meist in einer großen gemeinsamen Schüssel. Gedämpft wird es im zweiteiligen Kiskas über dem Eintopf, oft mit Lorbeerblättern im Aufsatz. Anders als in Marokko ist die tunesische Soße meist rot und scharf, gewürzt mit Tomatenmark und Harissa; in Küstenstädten wie Sfax oder auf Djerba wird es häufig mit Fisch zubereitet.",
+  "urrezept": "Lamm wird mit Zwiebeln, Tomatenmark, Harissa, Paprika, Kurkuma und Gewürzen angebraten und mit Wasser, Kichererbsen und Gemüse zu einer Soße gekocht; darüber dämpft der feine Grieß im Aufsatz, mehrfach aufgelockert. Zum Servieren wird der Grieß mit Soße getränkt und mit Fleisch und Gemüse belegt.",
+  "heute": "Statt Lamm wird oft Huhn oder Fisch verwendet; viele nehmen Instant-Couscous.",
+  "echt_tipps": ["Feinen Couscous verwenden, wie in Tunesien üblich", "Tomatenmark und Harissa im Öl anrösten – das gibt die tiefrote Farbe", "Ein paar Lorbeerblätter in den Dämpfaufsatz legen", "Den Grieß vor dem Servieren mit Soße tränken, nicht trocken auftragen"],
+  "beruehmte_versionen": [],
+  "zutaten": ["800|g|Lammschulter mit Knochen, in Stücken", "5|EL|Olivenöl", "1|Stück|Zwiebel, gehackt", "3|EL|Tomatenmark", "1|EL|Harissa", "1|TL|Paprikapulver", "0.5|TL|Kurkuma", "1|TL|Tabil oder gemahlener Koriander", "1.8|l|Wasser", "1|Dose|Kichererbsen (400 g), abgetropft", "3|Stück|Karotten, längs halbiert", "3|Stück|Kartoffeln, halbiert", "400|g|Kürbis, in Stücken", "2|Stück|grüne Chilis", "3|Stück|Lorbeerblätter", "500|g|feiner Couscous", "30|g|Butter", "3|TL|Salz"],
+  "portionen": 6,
+  "schritte": [
+   "Öl im unteren Topf erhitzen, Lamm und Zwiebel 8 Minuten anbraten. Tomatenmark, Harissa und Gewürze 2 Minuten mitrösten.",
+   "Wasser und Salz zugeben, aufkochen und 45 Minuten köcheln.",
+   "Grieß mit 150 ml Salzwasser und 1 EL Öl befeuchten, mit den Händen auflockern, mit den Lorbeerblättern in den Dämpfaufsatz geben und 15 Minuten über der Brühe dämpfen.",
+   "Karotten, Kartoffeln und Kichererbsen in die Soße geben. Grieß auflockern, erneut befeuchten und 15 Minuten dämpfen.",
+   "Kürbis und Chilis zugeben und 15 Minuten garen. Grieß mit der Butter vermengen und ein letztes Mal 10 Minuten dämpfen.",
+   "Grieß in eine große Schüssel geben, mit reichlich roter Soße tränken, Fleisch und Gemüse darauf anrichten und servieren."
+  ],
+  "zeit_min": 110, "schwierigkeit": "mittel",
+  "quellen": ["Tunisian cuisine – Wikipedia (englisch), Abschnitt Couscous|https://en.wikipedia.org/wiki/Tunisian_cuisine", "Couscous – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Couscous"],
+  "weltberuehmt": true,
+  "weltberuehmt_grund": "Couscous ist auf allen Kontinenten bekannt und weltweit im Handel; die tunesische Fassung gehört zu dieser weltweit bekannten Gerichtsfamilie."
+ },
+ {
+  "name": "Lablabi (Kichererbsensuppe über Brot)",
+  "original": "Lablābī (لبلابي)",
+  "kurz": "Eine dünne, knoblauchige Kichererbsenbrühe mit Kreuzkümmel, über altbackenes Brot gegossen und am Tisch mit Harissa, Ei, Thunfisch, Kapern und Olivenöl gekrönt – Tunesiens Lieblingsimbiss.",
+  "herkunft": "Lablabi ist ein Grundnahrungsmittel der tunesischen Alltagsküche. Der Name kommt vermutlich vom türkischen „leblebi“, geröstete Kichererbsen. Ursprünglich war es ein Winterfrühstück für Arbeiter, heute wird es zu jeder Tageszeit und das ganze Jahr in einfachen Lokalen gegessen, besonders von jungen Leuten. In Bizerte gibt es eine Sandwich-Variante im Baguette, und mit Kuhfüßen heißt es Hergma.",
+  "urrezept": "Kichererbsen werden in Wasser mit Knoblauch, Kreuzkümmel und Salz weich gekocht. Stücke von altbackenem Brot kommen in eine Schale, darüber Kichererbsen und Brühe; am Tisch würzt man mit Harissa, Kreuzkümmel, Olivenöl, Zitrone und gibt ein rohes oder pochiertes Ei, Thunfisch und Kapern dazu.",
+  "heute": "Viele nehmen Kichererbsen aus der Dose; jedes Lokal hat eigene Beläge.",
+  "echt_tipps": ["Brot vom Vortag verwenden, es saugt die Brühe auf, ohne zu zerfallen", "Das Ei roh in die heiße Suppe geben und verrühren – es gart darin", "Harissa und Kreuzkümmel großzügig", "Mit gutem Olivenöl und Zitrone abschmecken"],
+  "beruehmte_versionen": [],
+  "zutaten": ["300|g|getrocknete Kichererbsen, über Nacht eingeweicht (oder 2 Dosen à 400 g)", "1.5|l|Wasser", "6|Zehen|Knoblauch, zerdrückt", "2|TL|Kreuzkümmel, gemahlen", "2|TL|Salz", "300|g|altbackenes Weißbrot, in Stücken", "4|Stück|Eier", "2|EL|Harissa", "1|Dose|Thunfisch in Öl (160 g)", "2|EL|Kapern", "6|EL|Olivenöl", "1|Stück|Zitrone"],
+  "portionen": 4,
+  "schritte": [
+   "Kichererbsen mit Wasser, der Hälfte des Knoblauchs und Salz 60–90 Minuten weich kochen (Dosenware 15 Minuten in Wasser köcheln).",
+   "Restlichen Knoblauch und die Hälfte des Kreuzkümmels einrühren und 5 Minuten weiterköcheln.",
+   "Brot auf Schalen verteilen und mit Kichererbsen und reichlich heißer Brühe übergießen.",
+   "In jede Schale ein Ei schlagen und sofort unterrühren, damit es in der heißen Suppe gart (oder vorher pochieren).",
+   "Mit Harissa, Thunfisch, Kapern, restlichem Kreuzkümmel, Olivenöl und Zitronensaft servieren."
+  ],
+  "zeit_min": 100, "schwierigkeit": "leicht",
+  "quellen": ["Lablabi – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Lablabi", "Tunisian cuisine – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Tunisian_cuisine"],
+  "weltberuehmt": false,
+  "weltberuehmt_grund": "Außerhalb Tunesiens und Frankreichs kaum bekannt."
+ },
+ {
+  "name": "Harissa (scharfe Chilipaste)",
+  "original": "Harīsa (هريسة)",
+  "kurz": "Eine kräftige Paste aus getrockneten, gerösteten roten Chilis, Knoblauch, Koriander, Kümmel und Olivenöl – Tunesiens Würze für fast alles und seit 2022 UNESCO-Kulturerbe.",
+  "herkunft": "Harissa ist die Würzpaste Tunesiens. Ihr Name kommt von einer arabischen Wurzel für Zerstoßen, denn die Chilis wurden traditionell im Mörser gestampft. Chilischoten kamen erst durch den Austausch mit Amerika nach Tunesien, vermutlich während der spanischen Besetzung im 16. Jahrhundert (1535–1574); zuerst wurden sie auf der Halbinsel Cap Bon angebaut, und die Stadt Nabeul ist bis heute das Zentrum der Herstellung. Tunesien ist der größte Exporteur von Harissa, und die UNESCO nahm Harissa 2022 als Wissen, Fertigkeiten und kulinarische Praxis in Tunesien in die Liste des immateriellen Kulturerbes auf.",
+  "urrezept": "Rote Chilis werden in der Sonne getrocknet, entkernt, eingeweicht und mit Knoblauch, Salz, Koriander- und Kümmelsamen im Mörser oder in der Mühle zu einer Paste verarbeitet, die mit Olivenöl bedeckt in Gläsern aufbewahrt wird.",
+  "heute": "Industriell hergestellte Harissa in Dosen und Tuben wird weltweit verkauft; zu Hause machen viele Familien im Spätsommer einen Jahresvorrat.",
+  "echt_tipps": ["Getrocknete Chilis (in Tunesien Baklouti) mit milden und scharfen Sorten mischen", "Gewürzsamen vorher trocken rösten", "Mit einer Schicht Olivenöl bedeckt im Kühlschrank lagern – so hält sie Wochen", "Als Würze in Eintöpfe, Couscous, Lablabi oder mit Olivenöl als Dip"],
+  "beruehmte_versionen": [],
+  "zutaten": ["100|g|getrocknete rote Chilis (gemischt mild und scharf)", "6|Zehen|Knoblauch", "1|TL|Koriandersamen", "1|TL|Kümmelsamen (Karwe)", "0.5|TL|Kreuzkümmelsamen", "1|TL|Salz", "1|EL|Zitronensaft", "6|EL|Olivenöl (plus etwas zum Bedecken)"],
+  "portionen": 8,
+  "schritte": [
+   "Chilis entstielen und entkernen, mit heißem Wasser übergießen und 30 Minuten einweichen.",
+   "Koriander, Kümmel und Kreuzkümmel in einer trockenen Pfanne 1 Minute rösten und im Mörser mahlen.",
+   "Chilis gut abtropfen lassen und mit Knoblauch, Gewürzen und Salz im Mörser oder Mixer zu einer Paste verarbeiten.",
+   "Zitronensaft und Olivenöl unterrühren, bis die Paste glänzt.",
+   "In ein sauberes Glas füllen, mit Olivenöl bedecken und im Kühlschrank aufbewahren."
+  ],
+  "zeit_min": 45, "schwierigkeit": "leicht",
+  "quellen": ["Harissa – Wikipedia (englisch)|https://en.wikipedia.org/wiki/Harissa", "UNESCO: Harissa, knowledge, skills and culinary and social practices|https://ich.unesco.org/en/RL/harissa-knowledge-skills-and-culinary-and-social-practices-01719"],
+  "weltberuehmt": true,
+  "weltberuehmt_grund": "Als Würzpaste in Supermärkten Europas, Amerikas, Australiens und Asiens erhältlich und unter ihrem Namen in vielen Küchen bekannt."
+ }
+],
+"weltberuehmt_vorhandene": [
+ {"gericht": "Shakshuka (Eier in Tomaten-Paprika-Sauce)", "grund": "Als Frühstücks- und Brunchgericht in Cafés auf allen Kontinenten verbreitet und unter dem Namen Shakshuka allgemein bekannt."}
+]
+}
