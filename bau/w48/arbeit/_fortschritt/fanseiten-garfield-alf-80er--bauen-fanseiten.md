@@ -17,3 +17,6 @@ Datenstruktur analysieren
 - [x] adapter_alf.py, adapter_achtziger.py fertig (FEHLT 0). normiert/*.json werden von normalisiere.py erzeugt.
 - Plan Kern: index.html mit Start-JSON inline; daten/<bereich>.json lazy; Hash-Routen #/start #/b/<id>[/<anker>][?g=&v=&h=] #/suche #/merken
 - nächster: kern/kern.css, kern/kern.js, kern/sw-vorlage.js, themen/*.json, bau-werkzeug/baue.py
+- [x] kern/kern.css, kern/kern.js, kern/sw-vorlage.js; themen/*.json + themen/zeichne.py (-> *-buehne.svg, *-icon.svg); bau-werkzeug/icons.js, baue.py
+- [x] Erster Bau ok: python3 -I bau-werkzeug/baue.py <F>  -> garfield/ alf/ achtziger/
+- nächster: Playwright-Prüfung (bau-werkzeug/pruefe.js), Feinschliff
