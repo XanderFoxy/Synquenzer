@@ -30,3 +30,5 @@ Start: 2026-11-29
 ## Stand 4 (entdecken.js-Teile)
 - hits-bau/teile/: e1-basis.js (Helfer, Laden), e2-kalender.js (Kalender komplett), e3-jahrbuch.js (Übersicht + Jahr), e4-kuenstler.js (A–Z + Steckbrief) GESCHRIEBEN
 - OFFEN: e5-stile.js (Stammbaum-SVG + Stil-Seite mit Mini-Baum), e6-geschichte.js, e9-ende.js (zeige/gleicheBasis, window.HA_EXT, })();), dann: cat teile/e*.js > hits/entdecken.js; Icons kalender/buch/baum/person/zufall/ort in index.html; CSS; sw.js
+- Stand 4b: e5-stile.js, e6-geschichte.js, e9-ende.js geschrieben; hits/entdecken.js = cat teile/e1..e9 (node --check ok)
+- NÄCHSTER: Icons in index.html, CSS anhängen, sw.js hit-archiv-3, dann Playwright
