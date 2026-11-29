@@ -1,0 +1,11 @@
+const {open,sleep,chromium}=require('./lib.cjs');
+(async()=>{const b=await chromium.launch();const {ctx,p,errs}=await open(b,'neu',428,926);
+await p.evaluate(()=>SYNQUENZER.newProject({init:true}));await sleep(1000);
+await p.evaluate(()=>{const i=S.tracks.findIndex(t=>t.kind==='synth');selectTrack(i);setEngine(i,'mk');ED.tab='orig';openEditor();});await sleep(1500);
+const st=()=>p.evaluate(()=>{const I=MKUI.panelInfo();const kb=EL.kbArea.getBoundingClientRect(),bd=document.querySelector('.mko');const r=bd?bd.getBoundingClientRect():null;return{mode:I&&I.orig&&I.orig.mode,s:I&&I.orig&&+I.orig.s.toFixed(3),mkqkb:EL.app.classList.contains('mkqkb'),kbTop:Math.round(kb.top),kbH:Math.round(kb.height),bodyBottom:r?Math.round(r.bottom):null,n:document.querySelectorAll('.mko').length};});
+console.log('hoch',await st());
+await p.evaluate(()=>MKUI.orig.set({wahl:1,pos:6,shift:2}));
+await p.setViewportSize({width:926,height:428});await sleep(1500);console.log('quer',await st(),await p.evaluate(()=>{const I=MKUI.panelInfo();return[I.sel,I.shift];}));
+await p.setViewportSize({width:428,height:926});await sleep(1500);console.log('hoch',await st());
+await p.evaluate(()=>closeEditor());await sleep(500);console.log('zu',await p.evaluate(()=>({mkqkb:EL.app.classList.contains('mkqkb'),mko:document.querySelectorAll('.mko').length})));
+console.log(errs);await ctx.close();await b.close();})();

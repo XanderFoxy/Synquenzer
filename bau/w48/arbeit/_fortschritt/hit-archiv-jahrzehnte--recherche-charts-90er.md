@@ -9,3 +9,4 @@ Vorlage: Skripte aus arbeit/musik/charts80-bau kopiert (hole_seite.py, suche.py,
 
 ## Nächster Schritt
 - listen/de_nr1_1990..1999.json von de.wikipedia holen
+- jahr_11_20.txt: 1990 drin (WebSearch extended). nr1: parse_nr1.py -> nr1_alle.json (93 Zeilen)

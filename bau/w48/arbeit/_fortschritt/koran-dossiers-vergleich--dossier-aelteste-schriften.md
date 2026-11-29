@@ -14,3 +14,5 @@ siehe arbeit_aelteste/plan.md
 - Gliederung (19 Abschnitte, 7 Tabellen, 4 Thesen, 8 Korrekturen) steht im Kopf -> jetzt Bauskript in Teilen schreiben: arbeit_aelteste/teil_a.py, teil_b.py, teil_c.py, bau.py
 - Baustein common.py + teil_a.py (Abschnitte 1–7) geschrieben und lauffähig.
 - Nächster: teil_b.py (8 Rigveda, 9 Avesta, 10 Tanach, 11 Qumran, 12 NT, 13 Buddhismus, 14 Gita+Daodejing)
+- teil_b.py (Abschnitte 8–14) geschrieben, lauffähig (14 Abschnitte gesamt).
+- Nächster: teil_c.py (15 Koran, 16 Tahrif, 17 Himmlische Urschrift, 18 Letzte Offenbarung, 19 Bilanz + 7 Tabellen + Thesen + Korrekturen), dann bau.py, URL-Prüfung (nur wikipedia erreichbar)
