@@ -185,6 +185,11 @@ for l in L:
     if m_mt: autor = f'{m_mt.group(1)} (Musik), {m_mt.group(2)} (Text)'
     autor = re.sub(r'^(Musik|Text):\s*', '', autor)
     if autor.lower().startswith('traditional'): autor = ''
+    # englische Reste aus der en-Infobox eindeutschen
+    autor = autor.lstrip('* ').strip()
+    for a, b in [('(English lyrics)', '(englischer Text)'), ('(music)', '(Musik)'), ('(lyrics)', '(Text)'), ('(words)', '(Text)'), ('(arrangement)', '(Bearbeitung)'), ('(as ', '(als ')]:
+        autor = autor.replace(a, b)
+    autor = re.sub(r'\s+and\s+', ' und ', autor)
     if autor and len(autor) < 110 and len(satz) < 3 and not vorl:
         satz.append(f'Geschrieben von {autor}.')
     if h.get('hintergrund'): satz = [h['hintergrund']]

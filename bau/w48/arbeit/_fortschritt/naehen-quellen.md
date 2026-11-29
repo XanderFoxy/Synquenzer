@@ -42,3 +42,12 @@
 - galaxus nasse Hosensäume: https://www.galaxus.at/de/page/nie-wieder-nasse-hosensaeume-3-einfache-tricks-die-funktionieren-41632 (Sicherheitsnadel hinten, Fashion-Tape temporär)
 - outdoor-magazin Löcher: https://www.outdoor-magazin.com/wandertipps/so-reparieren-sie-reissverschluesse-und-loecher/
 - Utopia Gummizug: https://utopia.de/ratgeber/gummizug-kaputt-so-reparierst-du-ihn-im-handumdrehen_875668/
+## Nachtrag Runde 2 (Bügelflicken, Blindstich, Rückstich)
+- fuersie Jeans flicken: https://www.fuersie.de/diy/jeans-flicken-15801.html
+- iFixit Jeans-Flicken unauffälliger: https://de.ifixit.com/Anleitung/How+to+Make+a+Jeans+Patch+Less+Noticeable/172752?lang=en
+- hobbyschneiderin Lexikon Blindstich (Hand: Hexenstich empfohlen): https://hobbyschneiderin.de/lexicon/entry-pdf-export/38-blindstich
+- Wikipedia Blind stitch: https://en.wikipedia.org/wiki/Blind_stitch
+- sewguide blind hem stitch: https://sewguide.com/blind-hem-stitch/
+- Utopia Naht reparieren ohne Maschine: https://utopia.de/ratgeber/naht-reparieren-ohne-naehmaschine-so-geht-s_888796/
+- iFixit Backstitch on a loose hem: https://nl.ifixit.com/Guide/Backstitch+on+a+Loose+Hem/185388?lang=en
+- GU Kreativratgeber Grundtechniken Nähen PDF: https://www.gu.de/wp-content/uploads/2019/07/kreativratgeber_grundtechniken_naehen_download_low-res.pdf

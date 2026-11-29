@@ -94,3 +94,14 @@
 - Selbst ist der Mann (Zeitschrift): 1990–2009 Inhalte in Buchform bei Moewig (de.wikipedia)
 - Reader's Digest Complete Do-it-yourself Manual (1973): aus Wissen, nicht belegt
 - Repair-Cafés: ca. 1.750 auf reparatur-initiativen.de (Geschwister-Notiz, Verbraucherzentrale)
+## Garten
+- Marie-Luise Kreuter (1937–2009): "eine der erfolgreichsten Gartenbuchautoren Deutschlands, Pionierin des ökologischen Gärtnerns"; Der biologische Garten (Heyne 1977, wochenlang Spiegel-Bestseller); "Der Biogarten" (BLV 1981) = "Standardwerk für naturgemäßes Gärtnern", in 28 Jahren >1,5 Mio verkauft, übersetzt; 27. Aufl. BLV 2016 ISBN 978-3835414853 (de.wikipedia)
+- Gertrud Franck (1905–1996): Reihenmischkultur mit Fruchtfolge, Gründüngung, Flächenkompostierung; "Gesundheit durch Mischkultur" 1965; "Gesunder Garten durch Mischkultur" Südwest 1980 ISBN 3-517-00720-X; Broschüre 9 Aufl./55.000 Ex.; Werk 8 Aufl. (de.wikipedia)
+- Fukuoka, The One-Straw Revolution 1975 (engl. 1978); Ramon-Magsaysay-Preis 1988 (en.wikipedia). dt. "Der Große Weg hat kein Tor" aus Wissen
+- Eliot Coleman, The New Organic Grower 1989, 2. Aufl. 1995; Ganzjahresanbau in Maine (en.wikipedia)
+## Erziehung
+- Remo H. Largo (1943–2020), Kinderarzt Zürich: Babyjahre (Carlsen 1993; Neuausgabe Piper 2017 "Entwicklung und Erziehung in den ersten vier Jahren", ISBN 978-3-492-30684-3), Kinderjahre (Piper 1999, Neuausg. 2019) -> "Longseller", viele Sprachen, >1 Mio verkauft (de.wikipedia)
+- Jesper Juul (1948–2019): Dein kompetentes Kind (dän. Dit kompetente barn 1996, dt. EA Rowohlt 1997; Neuübersetzung Rowohlt 2009 ISBN 978-3-499-62533-6), "Gleichwürdigkeit"; familylab (de.wikipedia)
+- Herbert Renz-Polster: Kinder verstehen. Born to be wild (Kösel 2009, ISBN 978-3-466-30824-8), Bestseller (de.wikipedia)
+- Adele Faber (1928–2024, Schülerin von Haim Ginott): How to Talk So Kids Will Listen & Listen So Kids Will Talk (mit Elaine Mazlish), Siblings Without Rivalry (en.wikipedia)
+- Spock, The Common Sense Book of Baby and Child Care 1946: 500.000 in 6 Monaten, 50 Mio bis 1998, 39 Sprachen (2011), 25 Cent (en.wikipedia)

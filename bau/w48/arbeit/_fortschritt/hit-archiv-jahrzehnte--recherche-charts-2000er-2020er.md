@@ -18,3 +18,7 @@ Bereich: je Jahr 2000–2026 Nr.-1-Singles DE + Jahres-Top-10 DE
 - notizen/hg_a.txt (1-129, Format nr<TAB>text), notizen/hg_b.txt (130-262, Format nr<TAB>titelanfang<TAB>text) fertig
 - de_art.json: ~260/355 geholt (429-Drosselung, läuft weiter)
 - Nächster Schritt: notizen/hg_c.txt (263-400), hg_d.txt (401-510); dann en-Artikel via langlinks
+
+## Stand 05:12 (nach Neustart geprüft)
+- de_art.json vollständig (355 Einträge), notizen hg_a..hg_d fertig (510 Zeilen = alle Lieder)
+- Nächster Schritt: langlinks/en-Artikel holen, dann resolve (Album/Single/Label aus Infoboxen), baue_json

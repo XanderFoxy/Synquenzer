@@ -5,3 +5,4 @@
 - Schritt 1 erledigt: Format angesehen. Nächster: Recherche (WebSearch) -> funde.md
 - Hinweis: WebSearch-Budget der Runde war beim Start schon aufgebraucht -> nur vorhandene Funde im Scratchpad + wenige direkte Abrufe bekannter Seiten (WebFetch), sonst 'aus_wissen'
 - Schritt 2 (Recherche) läuft: funde.md hat Kochen, Backen, Musik, Foto/Design/Zeichnen, freie Links, Bilder. Offen: Fitness, Ernährung, Geld, Gewohnheiten, Erste Hilfe/Survival, Heimwerken, Garten, Erziehung. Werkzeuge: holen.sh (Wikipedia raw), kurz.py (Zusammenfassung)
+- Recherche fast fertig (funde.md: alle Gebiete). Nächster: hilfe.py + teil1.py (kochen-de, kochen-international, kochwissenschaft, backen)
