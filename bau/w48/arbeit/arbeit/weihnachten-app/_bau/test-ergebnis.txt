@@ -1,8 +1,5 @@
-OK 84 FEHLER 4
-428x926: keine Konsolenfehler Failed to load resource: the server responded with a status of 404 (Not Found) | Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED | Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED
-926x428: keine Konsolenfehler Failed to load resource: the server responded with a status of 404 (Not Found) | Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED | Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED | Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED | Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED | Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED
-760x1000: keine Konsolenfehler Failed to load resource: the server responded with a status of 404 (Not Found) | Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED | Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED | Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED | Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED | Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED
-keine Konsolenfehler (29.11./02.12.) Failed to load resource: the server responded with a status of 404 (Not Found) | Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED | Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED
+OK 89 FEHLER 0
+
 ---
 2026-11-28T12:00:00+01:00: 0 brennende Kerzen (soll 0)
 2026-11-28T12:00:00+01:00: Titel „Bald ist Advent“ (soll „Bald ist Advent“) · 26 Tage bis Heiligabendnoch 26-mal schlafen
@@ -57,6 +54,7 @@ keine Konsolenfehler (29.11./02.12.) Failed to load resource: the server respond
 428x926: lieder-Detail „Stille Nacht, heilige Nacht“
 428x926: rezepte-Detail „Vanillekipferl“
 428x926: gedichte-Detail „Knecht Ruprecht“
+428x926: keine Konsolenfehler 
 926x428: kein seitliches Scrollen (0)
 926x428: brennende Kerze glimmt beim Antippen
 926x428: aus-Kerze sagt Datum: Die 3. Kerze wird am 3. Advent angezündet – Sonntag, 13. Dezember (in 12 Tagen).
@@ -71,6 +69,7 @@ keine Konsolenfehler (29.11./02.12.) Failed to load resource: the server respond
 926x428: lieder-Detail „Stille Nacht, heilige Nacht“
 926x428: rezepte-Detail „Vanillekipferl“
 926x428: gedichte-Detail „Knecht Ruprecht“
+926x428: keine Konsolenfehler 
 760x1000: kein seitliches Scrollen (0)
 760x1000: brennende Kerze glimmt beim Antippen
 760x1000: aus-Kerze sagt Datum: Die 3. Kerze wird am 3. Advent angezündet – Sonntag, 13. Dezember (in 12 Tagen).
@@ -85,6 +84,9 @@ keine Konsolenfehler (29.11./02.12.) Failed to load resource: the server respond
 760x1000: lieder-Detail „Stille Nacht, heilige Nacht“
 760x1000: rezepte-Detail „Vanillekipferl“
 760x1000: gedichte-Detail „Knecht Ruprecht“
+760x1000: keine Konsolenfehler 
 29.11.: Türchen 1 noch zu · Noch ein bisschen Geduld! Türchen 1 öffnet sich am Dienstag, 1. Dezember – also übermorgen.
 02.12.: Verweis „Gedicht: Advent (Rainer Maria Rilke)“ führt zum Gedicht
 Spieluhr: Liedtext „Stille Nacht, heilige Nacht! Alles schlä…“
+keine Konsolenfehler (29.11./02.12.) 
+Offline: Start + Kalender laden ohne Netz (SW aktiv: true)

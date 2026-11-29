@@ -80,6 +80,18 @@ def haupt(t):
     return re.sub(r'\s*\(.*?\)\s*', ' ', t).replace('…', ' ').strip()
 
 
+en_all = json.load(open('en_art.json'))
+enT = {v['titel']: v for v in en_all.values() if v.get('wikitext')}
+
+
+def en_peak(r):
+    v = enT.get(r['en_titel'])
+    if not v:
+        return None
+    m = re.findall(r'\{\{\s*single ?chart\s*\|\s*(?:West )?Germany\d?\s*\|\s*(\d+)', v['wikitext'], re.I)
+    return int(m[0]) if m else None
+
+
 lieder = []
 for r in tab:
     n = r['nr']; m = rec[n]
@@ -96,6 +108,8 @@ for r in tab:
         dc = r['de_charts'] if (r['de_charts'] and n not in CHARTS_UNSICHER) else None
         chart = dict(land='DE', platz=1 if r['nr1_ab'] else (dc['platz'] if dc else None),
                      wochen=dc['wochen'] if dc else None)
+        if chart['platz'] is None and n not in CHARTS_UNSICHER and n not in EN_FALSCH:
+            chart['platz'] = en_peak(r)
         if r['nr1_ab']:
             chart['wochen_platz1'] = r['wochen_nr1']
             chart['nr1_ab'] = r['nr1_ab']
@@ -115,25 +129,26 @@ for r in tab:
             album['hinweis'] = 'Erscheinungsjahr des Albums nicht geprüft'
     # Kaufen
     ip = r['interpret']
+    ips = haupt(ip)
     kaufen = []
     if m['art'] == 'S':
-        kaufen.append(dict(shop='iTunes/Apple Music', art='original', link=such(f"{ip} {haupt(r['titel'])}"),
+        kaufen.append(dict(shop='iTunes/Apple Music', art='original', link=such(f"{ips} {haupt(r['titel'])}"),
                            hinweis=f"Erstveröffentlichung: Single „{m['erst_titel']}“ ({m['erst_jahr']}). Im Shop die Single- bzw. Original-Fassung wählen, keine Neuaufnahme, kein Remix."))
         if album:
-            kaufen.append(dict(shop='iTunes/Apple Music', art='original', link=such(f"{ip} {haupt(album['titel'])}"),
+            kaufen.append(dict(shop='iTunes/Apple Music', art='original', link=such(f"{ips} {haupt(album['titel'])}"),
                                hinweis=f"Ursprüngliches Album „{album['titel']}“" + (f" ({album['jahr']})" if album['jahr'] else '') + '. Die Ausgabe aus dem Erscheinungsjahr wählen, nicht Best-of oder Sampler.'))
     else:
-        kaufen.append(dict(shop='iTunes/Apple Music', art='original', link=such(f"{ip} {haupt(m['erst_titel'])}"),
+        kaufen.append(dict(shop='iTunes/Apple Music', art='original', link=such(f"{ips} {haupt(m['erst_titel'])}"),
                            hinweis=f"Erstveröffentlichung: {ART[m['art']]} „{m['erst_titel']}“ ({m['erst_jahr']}). Die Ausgabe aus dem Erscheinungsjahr wählen, nicht Best-of oder Sampler."))
     if not album:
-        kaufen.append(dict(shop='iTunes/Apple Music', art='naechstes_original', link=such(f"{ip} {haupt(r['titel'])}"),
+        kaufen.append(dict(shop='iTunes/Apple Music', art='naechstes_original', link=such(f"{ips} {haupt(r['titel'])}"),
                            hinweis='Fehlt die Original-Single digital: das früheste reguläre Album oder die erste Best-of des Interpreten mit derselben Aufnahme nehmen.'))
-        kaufen.append(dict(shop='iTunes/Apple Music', art='compilation', link=such(f"{haupt(r['titel'])} {ip}"),
+        kaufen.append(dict(shop='iTunes/Apple Music', art='compilation', link=such(f"{haupt(r['titel'])} {ips}"),
                            hinweis='Nur als letzter Ausweg: Sampler oder Compilation. Dann auf die Original-Aufnahme achten (keine Neuaufnahme, kein Remix).'))
     if m['kaufhinweis']:
         kaufen[0]['hinweis'] += ' ' + m['kaufhinweis']
     kaufen[0]['hinweis'] += ' Ob der Titel digital erhältlich ist, konnte von hier aus nicht geprüft werden (Shop nicht erreichbar) – deshalb Suchlinks.'
-    video = dict(suchlink=yt(f"{ip} {haupt(r['titel'])} official video"),
+    video = dict(suchlink=yt(f"{ips} {haupt(r['titel'])} official video"),
                  hinweis='Suchlink. Ein offizielles Video konnte von hier aus nicht geprüft werden; auf den offiziellen Kanal des Interpreten oder Labels achten.')
     # Quellen
     q = []

@@ -16,5 +16,7 @@ Arbeitsordner: scratchpad/arbeit/weihnachten-app/
 - [x] sw.js (VERSION wz-1), manifest.webmanifest, icon.svg; node --check ok
 - [x] icon-180/192/512.png (_bau/icons.js)
 - [x] _bau/test.js Lauf 1: alle Prüfungen grün (Kerzen 13 Datumsfälle, 3 Geräte, Türchen 1 auf/2 zu, Bereiche) -> _bau/test-ergebnis.txt, Bilder _bau/bilder/
+- [x] Patch 1 (_bau/patch1.py): Kranz-Mitte weicher, innere Zweige, Türtexte Silbentrennung, Tabs quer als Zeile, Bild-Ersatz offline; daten/lieder.json = leerer Platzhalter (kein 404)
+- [x] Test Lauf 2: OK 89 / FEHLER 0 inkl. Offline (SW) -> _bau/test-ergebnis.txt
 ## Nächster Schritt
-- Prüfbilder ansehen, Optik nachschärfen, SW-Offline kurz prüfen, Bericht
+- Prüfbilder ansehen (_bau/fotos.js), ggf. Feinschliff, Bericht

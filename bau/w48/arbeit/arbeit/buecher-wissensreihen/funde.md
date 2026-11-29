@@ -3,3 +3,10 @@
 2. "Wer? Wie? Was?" = Schulbuchreihe VUB-Gilde Bonn 1991-94 (Seeger/Vieth), ISBN 978-3-86035-010-2 (Bd.1) - KEIN Treffer fuer Xander (Schulbuch). Tessloff hat "Wer?, Was?, Wann?, Wie?, Wo?" (DDB).
 3. Frag doch mal ... die Maus! (Carlsen) - Sachbuchreihe, Erste-Hilfe-Band nicht gefunden.
 4. Pixi Wissen (Carlsen, ab 6 J.) - Erste-Hilfe-Band nicht gefunden; Bd. 80 "Sicher im Strassenverkehr" (digitec Hoerspiel).
+# Runde 2
+5. Benny Blu: >130 Titel, >7 Mio verkauft (openpr Pressemitteilung, Eigenangabe), DIN A6, 32 S., geheftet, farbig; Preis ca. CHF 2 (exlibris). Kiosk/Supermarkt NICHT belegt.
+6. Tessloff "Wer?, Was?, Wann?, Wie?, Wo? - interessante Fragen, spannende Antworten", Sonderausgabe 190 S., ISBN 9783788603823, ca. 1995, mit Grafiken (DDB IRXPDCCUGMAVBEJ6UBKUTYEMCKWLDKSA); verwandt "Unglaublich - aber wahr", "Jetzt weiss ich warum!", "Wie ist das moeglich?".
+7. Usborne Detective's Handbook (Heather Amery, Ill. Colin King) - nur englisch belegt.
+8. Wieso? Weshalb? Warum? (Ravensburger): ca. 250 Baende, 3 Altersstufen; Bd. 5 "Pass auf im Strassenverkehr" 1999 (ebay.de/p/4121537); Bd. 19 2002. Start 1998 laut Auftrag, Stiftung-Lesen-PDF unklar.
+9. Macaulay "Das Mammut-Buch der Technik" Tessloff 1991, 384 S., ISBN 3788601337 (ebay.de/p/1805303309); "Das neue Mammut-Buch der Technik" 1999 ISBN 3-7886-0134-5 (webopac.technischesmuseum.at/Details/fullCatalogue/2731). Orig. The Way Things Work 1988.
+10. Wikipedia-Rohtext: wp/de_Was_ist_was.txt, wp/de_Tessloff_Verlag.txt. API gibt 429 -> langsam abrufen.
