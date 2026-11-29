@@ -52,3 +52,8 @@ klassik: Kleist Michael Kohlhaas | romantik: Chamisso Schlemihl | maerchen: Hauf
 - Der Vorleser 1995 Diogenes: erstes deutsches Buch auf Platz 1 NYT-Liste, Oprah's Book Club 26.2.1999, 39 Sprachen https://www.oprah.com/oprahsbookclub/The-Reader-by-Bernhard-Schlink_1/1
 - Rilke Briefe an einen jungen Dichter: NICHT auf Gutenberg-DE gefunden -> keine URL
 - Kohlhaas: https://projekt-gutenberg.org/authors/heinrich-von-kleist/books/heinrich-von-kleist-michael-kohlhaas/
+- Horváth Wiener Wald (UA 1931): https://projekt-gutenberg.org/authors/oedoen-von-horvth/books/geschichten-aus-dem-wiener-wald-volksstueck-in-drei-teilen/
+- Rilke Briefe an einen jungen Dichter: 10 Briefe 1902–1908, hg. Kappus, Insel 1929; kein freier Volltext belegt
+- Der ewige Brunnen Neuausgabe 2023: 28,00 € gebunden, ISBN 9783406676420, 1167 S.; E-Book 21,99 €
+## Bilder (Commons, per Suche geprüft)
+- Goethe: File:Goethe_(Stieler_1828).jpg – PD (Joseph Karl Stieler †1858), https://commons.wikimedia.org/wiki/File:Goethe_(Stieler_1828).jpg ; Bild-URL über Special:FilePath

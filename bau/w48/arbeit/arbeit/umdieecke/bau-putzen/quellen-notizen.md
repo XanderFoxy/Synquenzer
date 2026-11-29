@@ -46,3 +46,20 @@
   https://www.oekotest.de/essen-trinken/Diese-8-Lebensmittel-gehoeren-nicht-in-die-Mikrowelle_12093_1.html
   https://testundtipps.de/kueche-lifestyle/kuechengeraete/mikrowelle/mikrowelle-reinigen
   https://www.chemie.de/lexikon/Siedeverzug.html
+## Eingebrannter Topf
+- Natron/Backpulver + Wasser kurz aufkochen, ca. 1 h einwirken, dann schrubben; Alu empfindlicher (Essig+Salz-Lösung empfohlen); Guss/Antihaft: nur Wasser+Spülmittel aufkochen
+  https://www.dm.de/tipps-und-trends/haushaltstipps/putztipps/angebrannten-topf-reinigen-2063286
+  https://utopia.de/ratgeber/angebrannte-toepfe-und-pfannen-reinigen-das-sind-die-besten-hausmittel/
+  https://www.oekotest.de/bauen-wohnen/Natron-im-Haushalt-10-anwendungsmoeglichkeiten-fuer-das-umweltfreundliche-Hausmittel_15070_1.html
+  https://www.blick.ch/life/toepfe-reinigen-mit-hausmitteln-so-entfernst-du-angebranntes-id15964554.html
+## Backblech Spülmaschinentab
+- Tab zerbröseln, kochendes Wasser drüber (Blech auf Holzbrett), mind. 1 h besser über Nacht, abspülen; Öko-Test: Tab erst wenn Natron/Essig nicht reichen
+  https://www.oekotest.de/essen-trinken/backblech-reinigen-diese-hausmittel-konnen-bei-verkrustungen-helfen_13073_1.html
+  https://www.dm.de/tipps-und-trends/haushaltstipps/putztipps/backblech-reinigen-2612434
+  https://www.fuersie.de/lifestyle/haushalt-so-reinigt-sich-ihr-backblech-ueber-nacht-von-selbst-11584.html
+## Silber Alufolie
+- Elektrochemisch: Ag2S -> Ag, Alu unedler; Salz = Elektrolyt; Mengen schwanken (1–2 TL/l bis 5 EL/l), heiß; nicht für Schmuck mit Steinen, Vergoldung; (eigene Ergänzung: gewollte Schwärzung/Patina geht mit weg)
+  https://www.oekotest.de/freizeit-technik/Silber-reinigen-So-wird-Besteck-und-Schmuck-mit-Hausmitteln-sauber_10715_1.html
+  https://utopia.de/ratgeber/silber-reinigen-besteck-und-schmuck-mit-hausmitteln-putzen
+  https://cms.sachsen.schule/fileadmin/_special/gruppen/807/Silber-Reinigung.pdf
+  https://www.zdfheute.de/ratgeber/silber-silberschmuck-reinigen-hausmittel-glanz-100.html

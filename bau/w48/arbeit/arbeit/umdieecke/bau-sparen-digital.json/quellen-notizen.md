@@ -25,3 +25,9 @@
   https://www.verbraucherzentrale.de/wissen/digitale-welt/mobilfunk-und-festnetz/sozialtarif-der-telekom-wer-kann-sparen-10377 ; https://www.telekom.de/hilfe/vertrag-rechnung/vorteile/sozialtarif
 ## Onleihe: Ausweisgebühr je Bibliothek (PCWelt: meist 20–40 €/Jahr? – eher 10–30, prüfen); E-Books, Hörbücher, Zeitungen (PressReader), Karlsruhe max 20 Medien, E-Book 21 Tage
   https://www.pcwelt.de/?p=1203949 ; https://www.berlin.de/stadtbibliothek-pankow/angebote/bibliothek-digital/ ; https://stadtbibliothek.karlsruhe.de/fileadmin/user_upload/07_Mandantenseiten/Stadtbibliothek/Stadtbibliothek_pdf/SB_Flyer_Online-Medien_03-2025_WEB.pdf ; https://www.onleihe.de/
+## Bibliotheksgebühren: Berlin VÖBB 10 €/Jahr (ermäßigt 5), Bürgergeld/Sozialhilfe/Grundsicherung frei; Köln 30 €/Jahr (Köln-Pass ermäßigt); Heidelberg ab 1.7.2026 24 € (vorher 20); Hamburg Kinder mit Leistungen frei
+  https://www.berlin.de/bibliotheken-mh/service/artikel.106384.php ; https://www.berlin.de/stadtbibliothek-lichtenberg/service/anmelden-ausleihen/ ; https://www.stadt-koeln.de/artikel/05051/index.html ; https://www.heidelberg.de/HD/Presse/12_06_2026+stadtbuecherei_+gebuehren+steigen+leicht+an.html
+## filmfriend: Streaming der Bibliotheken, kostenlos mit Ausweis teilnehmender Bibliotheken, werbefrei, Arthouse/Doku/Kinder/Serien, „mehrere tausend" Titel
+  https://www.filmfriend.de/about-us ; https://www.ifun.de/filmfriend-video-streamingportal-der-bibliotheken-111737/ ; https://www.berlin.de/stadtbibliothek-treptow-koepenick/angebote/digitale-medien/
+## Presse: PressReader (90-Tage-Archiv), Genios (~400 Zeitungen/Zeitschriften), Munzinger – Heilbronn „mit gültigem Ausweis kostenlos"; Münster PressReader überall nutzbar
+  https://stadtbibliothek.heilbronn.de/fileadmin/daten/stadtbibliothek/PDF/Digitale_Medien_2026.pdf ; https://www.stadt-muenster.de/buecherei/angebote/online/ebooks-und-emedien/so-nutzen-sie-pressreader

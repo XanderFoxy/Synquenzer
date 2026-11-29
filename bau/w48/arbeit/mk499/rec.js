@@ -35,6 +35,11 @@ const j=bi-lo,y0=j>0?v[j-1]:b,y2=j<v.length-1?v[j+1]:b,dn=y0-2*b+y2;
 o.L=bi+(dn<0?Math.max(-.5,Math.min(.5,.5*(y0-y2)/dn)):0);o.c=b;
 }
 function ph1(x,a,N,f,sr){let re=0,im=0;const om=2*Math.PI*f/sr;for(let n=0;n<N;n++){const v=x[a+n]*(.5-.5*Math.cos(2*Math.PI*(n+.5)/N));re+=v*Math.cos(om*n);im-=v*Math.sin(om*n);}return[Math.atan2(im,re),Math.hypot(re,im)];}
+function refF(x,a,N,ft,sr,h){const B=Math.max(16,Math.round(3*sr/ft)),nb=Math.floor(N/B);if(nb<3)return ft;const om=2*Math.PI*h*ft/sr,T=[],Ph=[];let pv=null,acc=0;
+for(let b=0;b<nb;b++){let re=0,im=0;const s0=b*B;for(let n=0;n<B;n++){const v=x[a+s0+n]*(.5-.5*Math.cos(2*Math.PI*(n+.5)/B)),q=om*(s0+n);re+=v*Math.cos(q);im-=v*Math.sin(q);}
+const p=Math.atan2(im,re);if(pv!=null){let d=p-pv;d-=2*Math.PI*Math.round(d/(2*Math.PI));acc+=d;}pv=p;T.push((s0+B/2)/sr);Ph.push(acc);}
+let mt=0,mp=0;for(let i=0;i<nb;i++){mt+=T[i];mp+=Ph[i];}mt/=nb;mp/=nb;let sxy=0,sxx=0;for(let i=0;i<nb;i++){sxy+=(T[i]-mt)*(Ph[i]-mp);sxx+=(T[i]-mt)*(T[i]-mt);}
+return sxx>0?ft+sxy/sxx/(2*Math.PI*h):ft;}
 function*hdftG(x,a,N,ft,sr,K,o){
 const y=new Float64Array(N);let sw=0,sw2=0,et=0,mu=0;for(let n=0;n<N;n++)mu+=x[a+n];mu/=N;
 for(let n=0;n<N;n++){const w=.5-.5*Math.cos(2*Math.PI*(n+.5)/N),v=(x[a+n]-mu)*w;sw+=w;sw2+=w*w;y[n]=v;et+=v*v;}
@@ -53,13 +58,12 @@ let s=0;for(let n=a;n<a+N;n++)s+=x[n]*x[n];o.rms=db20(Math.sqrt(s/N));
 const M=Math.min(Math.round(.2*sr),N-Math.ceil(2.1*T0)-2);if(M<Math.round(.04*sr)){o.err='kurz';return;}
 o.C=[];for(const r of rs){const c={r};yield*scanG(x,a,M,r*T0,c);o.C.push(c);}
 }
-function pickR(T){const v=new Map();for(const t of T){if(!t.C)continue;const cm=Math.max(...t.C.map(z=>z.c)),p=t.C.find(z=>z.c>=Math.max(.97,cm-.01))||t.C.reduce((u,w)=>w.c>u.c?w:u);v.set(p.r,(v.get(p.r)||0)+1);}
+function pickR(T){const v=new Map();for(const t of T){if(!t.C||t.m>60)continue;const cm=Math.max(...t.C.map(z=>z.c)),p=t.C.find(z=>z.c>=Math.max(.97,cm-.01))||t.C.reduce((u,w)=>w.c>u.c?w:u);v.set(p.r,(v.get(p.r)||0)+1);}
 let b=1,bn=-1;for(const[r,n]of v)if(n>bn){bn=n;b=r;}return b;}
 function*finG(x,sr,t,r){
 const c=t.C.find(z=>z.r===r)||t.C[0];t.c=c.c;let ft=sr/c.L;
-const H=Math.max(1,Math.min(4,Math.floor(.4*sr/ft)));let h=1,ha=-1;for(let k=1;k<=H;k++){const q=ph1(x,t.a,t.N,k*ft,sr)[1];if(q>ha){ha=q;h=k;}}yield;
-const N2=t.N>>1,p1=ph1(x,t.a,N2,h*ft,sr)[0],p2=ph1(x,t.a+N2,N2,h*ft,sr)[0];
-let d=p2-p1-2*Math.PI*h*ft*N2/sr;d-=2*Math.PI*Math.round(d/(2*Math.PI));ft+=d*sr/(2*Math.PI*h*N2);
+const H=Math.max(1,Math.min(3,Math.floor(.4*sr/ft)));let h=1,ha=-1;for(let k=1;k<=H;k++){const q=ph1(x,t.a,t.N,k*ft,sr)[1];if(q>ha){ha=q;h=k;}}yield;
+ft=refF(x,t.a,t.N,ft,sr,h);yield;ft=refF(x,t.a,t.N,ft,sr,h);yield;
 t.ft=ft;t.f0=ft*r;t.ct=1200*Math.log2(t.f0/(440*Math.pow(2,(t.m-69)/12)));
 const K=Math.max(1,Math.min(Math.floor(64*r),Math.floor(.47*sr/ft)));yield*hdftG(x,t.a,t.N,ft,sr,K,t);
 }
@@ -87,7 +91,7 @@ if(PK<-30){o.st='err';o.why.push('zu leise ('+fx(PK)+' dBFS)');}
 const r=pickR(tones);for(const t of tones)yield*finG(x,sr,t,r);
 const bad=tones.filter(t=>Math.abs(t.ct)>45);if(bad.length){o.st='err';o.why.push('Tonhöhe passt nicht: '+bad.map(t=>CN[(t.m-24)/12]+' '+(t.ct>0?'+':'')+Math.round(t.ct)+' ct').join(', ')+' (OCTAVE SHIFT prüfen)');}
 if(o.st!=='err'){
-if(tones.some(t=>t.c<.97)){o.st='warn';o.why.push('keine klare Wiederholung (gemittelt über die Notenperiode)');}
+if(tones.some(t=>t.m<=60&&t.c<.97||t.res>-30)){o.st='warn';o.why.push('keine klare Wiederholung (gemittelt über die Notenperiode)');}
 if(kd==='welle'){const r0=MKTAB.r(k-2);if(Math.abs(r0-r)>.01){o.st='warn';o.why.push('Wiederholung nach '+fx(r,2)+' Perioden (bisher '+fx(r0,2)+')');}}
 }
 o.res={r,tones:tones.map(t=>({m:t.m,ft:t.ft,f0:t.f0,ct:t.ct,c:t.c,pk:t.pk,rms:t.rms,res:t.res,on:t.on/sr,off:t.off/sr,A:t.A,P:t.P}))};
