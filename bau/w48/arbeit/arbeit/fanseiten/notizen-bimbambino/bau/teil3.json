@@ -1,0 +1,158 @@
+{
+  "programmplan": {
+    "ehrlich_gesagt": "Ein täglicher Folgenplan (welche Folge an welchem Tag um wie viel Uhr) ließ sich für Bim Bam Bino nicht belegen. fernsehserien.de hat zwar eine Sendetermin-Chronik für Tele 5, die war aus dieser Arbeitsumgebung aber nicht lesbar. Belegt sind: das Tagesraster 1989, die Starttermine vieler Serien und einige Zeiträume. Mehr steht in den Links unter 'weiter_suchen'.",
+    "tagesraster": [
+      { "zeitraum": "1988", "plan": [ { "uhrzeit": "unbekannt", "was": "Bim Bam Bino, ca. 1 Stunde (Basteln, Kochtipps, Bino-Szenen, erste Zeichentrickserien)" } ], "quelle": ["wp_bbb", "fs_bbb"], "vertrauen": "hoch" },
+      { "zeitraum": "1989 bis So 15.10.1989", "plan": [ { "uhrzeit": "14:00–14:55", "was": "Bim Bam Bino, Montag bis Sonntag (z. B. ab 20.07.1989 mit Saber Rider)" }, { "uhrzeit": "20:00", "was": "eigener 'Cartoons'-Block" } ], "quelle": ["yuma_ea", "yuma_rek"], "vertrauen": "fan" },
+      { "zeitraum": "ab Mo 16.10.1989", "plan": [ { "uhrzeit": "7:00", "was": "Wiederholung von Bim Bam Bino" }, { "uhrzeit": "16:30–18:30", "was": "Bim Bam Bino (erst ab 16:30, bald auf zwei Stunden verlängert); Saber Rider lief Ende 1989 gegen 17:50/18:00" } ], "quelle": ["yuma_rek"], "vertrauen": "fan" },
+      { "zeitraum": "1990–1992", "plan": [ { "uhrzeit": "vormittags und nachmittags", "was": "insgesamt ca. 4–5 Stunden; zuletzt etwa 9 Uhr bis 18/19 Uhr (mit anderen Sendungen dazwischen)" } ], "quelle": ["fs_bbb", "enwp_tele5"], "vertrauen": "mittel" },
+      { "zeitraum": "1993–1998 (Kabelkanal/Kabel 1)", "plan": [ { "uhrzeit": "unbekannt", "was": "Bino-Block mit Zeichentrick; Beispiel: 'Volldampf voraus!' 1996 Sa/So vormittags, 1998 samstags 12:30" } ], "quelle": ["fs_volldampf"], "vertrauen": "mittel" }
+    ],
+    "serienstarts_chronologisch": [
+      { "datum": "1988-01-16", "serie": "Bim Bam Bino startet", "sender": "Tele 5", "quelle": ["wp_bbb"] },
+      { "datum": "1988-01-25", "serie": "He-Man (bis 29.11.1992)", "sender": "Tele 5", "quelle": ["wp_heman"] },
+      { "datum": "1988", "serie": "Mein kleines Pony; Die kleinen Strolche; Alvin und die Chipmunks; Adolar/Archibald (laut Sendeliste)", "sender": "Tele 5", "quelle": ["wp_tele5_liste"], "vertrauen": "mittel" },
+      { "datum": "1988-11", "serie": "Chuck, der schlaue Biber (erster Anime bei Tele 5)", "sender": "Tele 5", "quelle": ["tsubassa", "wp_tele5_liste"], "vertrauen": "fan" },
+      { "datum": "1989-03-17", "serie": "Inhumanoids", "sender": "Tele 5", "quelle": ["wp_inhumanoids"] },
+      { "datum": "1989-04-30", "serie": "Ghostbusters (Filmation)", "sender": "Tele 5", "quelle": ["wp_ghostbusters"] },
+      { "datum": "1989-05-14", "serie": "Bravestarr", "sender": "Tele 5", "quelle": ["wp_bravestarr"] },
+      { "datum": "1989-07-20", "serie": "Saber Rider und die Starsheriffs", "sender": "Tele 5", "quelle": ["yuma_ea", "wp_saber"] },
+      { "datum": "1989-08-27", "serie": "Die Bluffers", "sender": "Tele 5", "quelle": ["wp_bluffers"] },
+      { "datum": "1989", "serie": "Um die Welt mit Willy Fog", "sender": "Tele 5", "quelle": ["wp_willyfog"] },
+      { "datum": "1989-10-01", "serie": "Die Schlümpfe (neue Tele-5-Synchronfassung; Datum laut Fan-Kommentar)", "sender": "Tele 5", "quelle": ["fs_bbb_community", "wp_tele5_liste"], "vertrauen": "fan" },
+      { "datum": "1990", "serie": "Die Bobobobs (Fan-Erinnerung: 1990 bis Ende 1992)", "sender": "Tele 5", "quelle": ["fs_bobobobs", "enwp_tele5"], "vertrauen": "fan" },
+      { "datum": "1990", "serie": "Miyuki (1990–1991)", "sender": "Tele 5", "quelle": ["wp_miyuki"] },
+      { "datum": "1990-04-17", "serie": "Galaxy Rangers", "sender": "Tele 5", "quelle": ["wp_galaxy"] },
+      { "datum": "1990-09-19", "serie": "Defenders – Die Retter der Erde", "sender": "Tele 5", "quelle": ["wp_defenders"] },
+      { "datum": "1991-03-15", "serie": "Die Königin der tausend Jahre (vielleicht schon Sommer 1990)", "sender": "Tele 5", "quelle": ["wp_koenigin"], "vertrauen": "unsicher" },
+      { "datum": "1991-03-28", "serie": "Familie Robinson", "sender": "Tele 5", "quelle": ["wp_robinson"] },
+      { "datum": "1991-06", "serie": "Lucy in Australien", "sender": "Tele 5", "quelle": ["wp_lucy"] },
+      { "datum": "1991", "serie": "Die Abenteuer des Teddy Ruxpin", "sender": "Tele 5", "quelle": ["wp_teddy"] },
+      { "datum": "1992-03-22", "serie": "Grimms Märchen", "sender": "Tele 5", "quelle": ["wp_grimm"] },
+      { "datum": "1992-05-05", "serie": "Kickers", "sender": "Tele 5", "quelle": ["wp_kickers"] },
+      { "datum": "1992", "serie": "Fantastic Max", "sender": "Tele 5", "quelle": ["wp_fantasticmax"] },
+      { "datum": "1993-01-16", "serie": "Bim Bam Bino im Kabelkanal", "sender": "Kabelkanal", "quelle": ["wp_bbb"] },
+      { "datum": "1993-01-21", "serie": "Captain Future (bis 30.09.1993)", "sender": "Kabelkanal", "quelle": ["ws_kabel1_1993"], "vertrauen": "mittel" },
+      { "datum": "1993", "serie": "Mr. Ed (Sitcom mit sprechendem Pferd) im Bino-Block", "sender": "Kabelkanal", "quelle": ["wp_bbb"] },
+      { "datum": "1996-02-03", "serie": "Volldampf voraus!", "sender": "Kabel 1", "quelle": ["fs_volldampf"], "vertrauen": "mittel" },
+      { "datum": "1998-03-29", "serie": "letzte Sendung", "sender": "Kabel 1", "quelle": ["wp_bbb"] }
+    ],
+    "weiter_suchen": [
+      { "was": "Tele-5-Sendetermine von Bim Bam Bino (archivierte Fassung 2013)", "url": "https://web.archive.org/web/20131111173344/http://www.fernsehserien.de/bim-bam-bino/sendetermine/tele5/-1" },
+      { "was": "fernsehserien.de: alle Tele-5-Sendetermine", "url": "https://www.fernsehserien.de/bim-bam-bino/im-tv/tele5" },
+      { "was": "fernsehserien.de: Serien bei Tele 5 im Jahr 1988 (andere Jahre über die Adresse)", "url": "https://www.fernsehserien.de/serien-nach-sendern/tele5/1988" },
+      { "was": "wunschliste.de: Was lief 1993 beim Kabelkanal", "url": "https://www.wunschliste.de/wannliefwas/sender/kabel-eins/jahr/1993" },
+      { "was": "Rekonstruktion des Tele-5-Programms 1989 (Saber-Rider-Fanseite)", "url": "https://www.yuma-city.de/saber-rider-and-the-star-sheriffs/deutsche-fassung/rekonstruktion-fernsehprogramm/" }
+    ]
+  },
+
+  "erinnerungs_hilfe": [
+    {
+      "frage": "Bei Bim Bam Bino gab es ein Schiff mit einer Glaskuppel – welche Serie war das?",
+      "antwort": "Sehr wahrscheinlich 'Die Bobobobs'. Die winzigen Bobobobs reisen im Raumschiff 'Bobular Quest' durchs All – einem hölzernen Segelschiff (einer Galeone), das unter einer großen, schützenden Glaskuppel fliegt. Die Serie lief bei Tele 5 innerhalb von Bim Bam Bino (die englische Wikipedia nennt sie ausdrücklich als Bino-Serie; Zuschauer erinnern sich an 1990 bis Ende 1992). Die Bobobobs sind klein und wirken wie Zwerge – daher passt auch die Erinnerung an 'fliegende Kabautermänner'.",
+      "vertrauen": "hoch (Schiff mit Kuppel und Bino-Zugehörigkeit doppelt belegt; der Zeitraum nur von Fans)",
+      "quelle": ["enwp_bobobobs", "tvtropes_bobobobs", "enwp_tele5", "wp_bbb", "fs_bobobobs"]
+    },
+    {
+      "frage": "Oder war es 'David, der Kabauter'?",
+      "antwort": "Eher nicht. David ist ein Waldzwerg und Tierarzt; er ist mit seiner Frau Lisa und dem Fuchs Swift im Wald unterwegs – ein Schiff mit Glaskuppel kommt in den Beschreibungen nicht vor. Außerdem lief David nicht bei Bim Bam Bino, sondern zuerst bei RTLplus im 'Li-La-Launebär' (1988/89) und später beim RTL-II-Block 'Vampy' (1993), den das frühere Bino-Team machte. Gut möglich, dass sich beide Erinnerungen mischen: Vampy hatte ja fast dieselben Macher und dieselbe Bino-Stimme.",
+      "vertrauen": "hoch",
+      "quelle": ["wp_david", "ws_david", "wp_bbb", "fs_vampy"]
+    },
+    {
+      "frage": "Gab es eine Serie namens 'Die fliegenden Kabautermänner'?",
+      "antwort": "Unter diesem Namen wurde keine Serie gefunden. 'Kabauter' (ohne L) ist das Wort aus der David-Serie; es erinnert an das niederländische 'kabouter' – so heißen die Wichtel in der niederländischen Buchvorlage ('Leven en werken van de kabouter'). Der 'Klabautermann' gehört dagegen zur See. Die Bobobobs-Figuren stammen ebenfalls aus Büchern, die zuerst in Belgien erschienen. Die Erinnerung 'fliegende kleine Wesen auf einem Schiff' passt am besten zu den Bobobobs.",
+      "vertrauen": "mittel (Fehlen eines Titels lässt sich nie ganz beweisen)",
+      "quelle": ["wp_david", "enwp_bobobobs"]
+    },
+    {
+      "frage": "Welche anderen Schiffe und Flugschiffe gab es im Bino-Programm?",
+      "antwort": "Teddy Ruxpin reist im Luftschiff eines Professor-Freundes (Tele 5 ab 1991); Odysseus 31 fliegt mit seinem Raumschiff durchs All; Adolar/Archibald hat ein aufblasbares Raumschiff aus dem Geigenkasten; Saber Riders Raumschiff Ramrod wird zum Cowboy-Roboter; bei Kabel 1 lief ab 1996 'Volldampf voraus!' mit einer echten Schiffsmannschaft. Eine Glaskuppel ist bei keiner davon beschrieben.",
+      "vertrauen": "mittel",
+      "quelle": ["wp_teddy", "wp_odysseus", "wp_adolar", "wp_saber", "fs_volldampf"]
+    },
+    {
+      "frage": "Woher hat die Katze Lucy ihren Namen?",
+      "antwort": "Aus einer Zuschauerumfrage – der Vorschlag 'Lucy' kam von der Anime-Serie 'Lucy in Australien', die damals bei Bim Bam Bino lief.",
+      "quelle": ["wp_bbb"]
+    },
+    {
+      "frage": "Wer war Bino?",
+      "antwort": "Eine Klappmaulpuppe. Bis 1993 spielte und sprach sie der Münchner Puppenspieler Siegfried Böhmke, danach Albert Frische. Fans erinnern sich in Foren an die hörbar andere Stimme ab 1993.",
+      "quelle": ["wp_bbb", "fs_bbb_cast", "df_forum"]
+    },
+    {
+      "frage": "Warum war Bino plötzlich nicht mehr bei Tele 5?",
+      "antwort": "Tele 5 gab es Ende 1992 nicht mehr: Leo Kirch hatte den Sender gekauft, ab 01.01.1993 wurde daraus der Sportsender DSF. Bim Bam Bino zog zum Kabelkanal (später Kabel 1) um und lief dort ab 16.01.1993 weiter – bis März 1998.",
+      "quelle": ["wp_tele5", "enwp_tele5", "wp_bbb"]
+    },
+    {
+      "frage": "Wie hieß das Lied am Ende der Raccoons?",
+      "antwort": "'Run With Us', gesungen von Lisa Lougheed; in Kanada war es einige Wochen in den Charts.",
+      "quelle": ["wp_raccoons"]
+    }
+  ],
+
+  "stil": {
+    "farben": {
+      "original": "Die Farben von Logo und Studio sind in keiner zugänglichen Quelle beschrieben (Bilder und Videos waren nicht abrufbar). Bitte nicht als 'Original' ausgeben.",
+      "vorschlag_eigen": {
+        "hinweis": "eigener Vorschlag im Geist bunter Kinder-TV-Grafik um 1990 – kein Originalbeleg",
+        "token": { "sonne": "#FFC83D", "himmel": "#3DA5FF", "kirsche": "#E8414A", "wiese": "#3FB96B", "nacht": "#1D2747", "creme": "#FFF6E3", "maus_grau": "#9AA0AC" }
+      }
+    },
+    "schrift_logo": {
+      "original": "nicht belegt (keine Quelle nennt die Logoschrift)",
+      "freie_vorschlaege": [
+        { "name": "Fredoka", "art": "runde, freundliche Überschrift", "quelle": "https://fonts.google.com/specimen/Fredoka" },
+        { "name": "Chewy", "art": "verspielte Comic-Lettern", "quelle": "https://fonts.google.com/specimen/Chewy" },
+        { "name": "Luckiest Guy", "art": "dicke Cartoon-Buchstaben für den Titel", "quelle": "https://fonts.google.com/specimen/Luckiest+Guy" },
+        { "name": "Nunito", "art": "gut lesbare runde Grundschrift für Text", "quelle": "https://fonts.google.com/specimen/Nunito" }
+      ]
+    },
+    "typische_elemente": [
+      { "element": "Puppen-Moderation: freche Maus Bino, ruhigere Katze Lucy, dazu ein menschlicher Partner", "quelle": ["wp_bbb", "fs_bbb"] },
+      { "element": "Ansagen zwischen den Serien – Bino als 'Ansager' eines langen Zeichentrick-Tages", "quelle": ["enwp_tele5", "fs_special_tele5"] },
+      { "element": "Kinder als Studiogäste, Basteln, Kochtipps, Themensendungen, Sommerfeste", "quelle": ["wp_bbb"] },
+      { "element": "ab August 1993 neue Studiokulisse (beschrieben als 'eine Art Keller' bzw. 'Café')", "quelle": ["wp_bbb", "df_forum", "ws_bbb"], "vertrauen": "unsicher" },
+      { "element": "Das alte Tele 5 gehörte zu einer Senderfamilie mit der Zahl 5 und einer stilisierten Blume im Logo (Markenzeichen – nicht nachbauen, nur als Stimmung)", "quelle": ["enwp_tele5"] }
+    ],
+    "gestaltungs_ideen_eigen": "Vorschlag ohne Originalbezug: Röhrenfernseher-Rahmen (4:3, abgerundete Ecken) als Bühne, eine selbst gezeichnete SVG-Maus (keine Nachbildung der Puppe), Sendeuhr-Ziffern im 80er-Stil, Programmzeitschrift-Raster für den Programmplan."
+  },
+
+  "kurioses": [
+    { "text": "Die Katze Lucy wurde nach einer Anime-Serie benannt, die gleichzeitig in der Sendung lief – die Zuschauer hatten abgestimmt.", "quelle": ["wp_bbb"] },
+    { "text": "Benjamin Blümchen war zu Gast: In der Hörspielfolge 72 (1992) tritt der Elefant in der Sendung auf und wird Binos Freund.", "quelle": ["wp_bbb"] },
+    { "text": "2009 tauchte ein offizielles Bino-Video auf YouTube auf. Viele hofften auf ein Comeback – es war aber nur eine Einladung zu einem Wiedersehen früherer Mitarbeiter.", "quelle": ["wp_bbb", "ws_comeback"] },
+    { "text": "Noch 2006 lief Bino – in Amerika, bei einem deutschsprachigen Bezahlsender, den man in Deutschland gar nicht empfangen konnte.", "quelle": ["wp_bbb"] },
+    { "text": "Binos erster Puppenspieler lernte bei Jim Henson in London und spielte bei den deutschen Fraggles die Figuren Gobo und Onkel Matt. Heute leitet er das Münchner Marionettentheater und bekam die Medaille 'München leuchtet' in Silber.", "quelle": ["wp_boehmke"] },
+    { "text": "Das Kinderprogramm von Tele 5 war so erfolgreich, dass es den Sendern von Leo Kirch Zuschauer abnahm – Kirch kaufte Tele 5 1992 und machte daraus einen Sportsender.", "quelle": ["enwp_tele5", "wp_tele5"] },
+    { "text": "1993 gehörte sogar die alte US-Sitcom 'Mr. Ed' über ein sprechendes Pferd zum Bino-Block im Kabelkanal.", "quelle": ["wp_bbb"] },
+    { "text": "Bei Bim Bam Bino lief auch 'Bony und Anja' – eine Mischung aus Computeranimation und echtem Film, die Kindern Medien erklären sollte.", "quelle": ["wp_bbb"] },
+    { "text": "Der deutsche Start von Saber Rider war für Sonntag, 09.07.1989, 14 Uhr angekündigt – lief aber aus ungeklärten Gründen nicht. Die erste Folge kam erst am 20.07.1989.", "quelle": ["yuma_ea"], "vertrauen": "fan" },
+    { "text": "Kabauter ist nicht Klabautermann: Der Kabauter wohnt im Wald, der Klabautermann auf See – das erklärt David in einer Folge selbst.", "quelle": ["wp_david"] },
+    { "text": "Mehrere spätere Fernsehgesichter begannen bei Bino: Für Sonja Zietlow war es eine ihrer ersten Sendungen; Alexa Hennig von Lange moderierte ab 1995, bevor sie als Autorin bekannt wurde.", "quelle": ["wp_zietlow", "wp_hennig"] },
+    { "text": "Bei Bim Bam Bino auf Tele 5 lief auch eine kleine Sendung namens '…-Gummy-Zirkus' – der Titel enthält einen Markennamen, deshalb auf der Seite besser umschreiben.", "quelle": ["wp_bbb"] }
+  ],
+
+  "bilder": [
+    { "was": "Gundis Zámbó (2008)", "datei": "Gundis Zambo Diva 2008.JPG", "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Gundis_Zambo_Diva_2008.JPG", "seite": "https://commons.wikimedia.org/wiki/File:Gundis_Zambo_Diva_2008.JPG", "urheber": "Klaus Mueller", "lizenz": "CC BY 3.0", "lizenz_url": "https://creativecommons.org/licenses/by/3.0" },
+    { "was": "Wolfgang Binder (2016)", "datei": "Wolfgang Binder 6142.jpg", "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Wolfgang_Binder_6142.jpg", "seite": "https://commons.wikimedia.org/wiki/File:Wolfgang_Binder_6142.jpg", "urheber": "Harald Bischoff", "lizenz": "CC BY-SA 3.0", "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0" },
+    { "was": "Alexa Hennig von Lange (Buchmesse 2026)", "datei": "Alexa Hennig von Lange auf der Frankfurter Buchmesse 2026 Ausschnitt 1.jpg", "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Alexa_Hennig_von_Lange_auf_der_Frankfurter_Buchmesse_2026_Ausschnitt_1.jpg", "seite": "https://commons.wikimedia.org/wiki/File:Alexa_Hennig_von_Lange_auf_der_Frankfurter_Buchmesse_2026_Ausschnitt_1.jpg", "urheber": "Elena Ternovaja", "lizenz": "CC BY-SA 3.0", "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0" },
+    { "was": "letztes Logo des alten Tele 5 (ab Sommer 1992)", "datei": "Tele 5 Logo 1992.svg", "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Tele_5_Logo_1992.svg", "seite": "https://commons.wikimedia.org/wiki/File:Tele_5_Logo_1992.svg", "urheber": "unbekannt", "lizenz": "gemeinfrei (laut Wikimedia Commons)", "hinweis": "urheberrechtlich frei, aber ein Markenzeichen – nach der Grundregel nicht in der Oberfläche verwenden" }
+  ],
+  "bilder_hinweis": "Von der Bino-Puppe, Lucy und dem Studio wurde kein frei lizenziertes Bild gefunden. Die Personenfotos zeigen die Moderatoren Jahre später, nicht in der Sendung. Bei CC BY-SA muss ein bearbeitetes Bild unter derselben Lizenz stehen.",
+
+  "videos": [
+    { "titel": "Bino is back 2009", "url": "https://www.youtube.com/watch?v=EQ2I5fp24Yw", "kanal": "unbekannt (laut Wikipedia offizieller Upload)", "hinweis": "die Einladung zum Mitarbeitertreffen 2009; von der deutschen Wikipedia als Beleg verlinkt" },
+    { "titel": "Bim Bam Bino Intro / Vorspann / Trailer / Opener (TELE 5, 1990)", "url": "https://www.youtube.com/watch?v=4j4zkkFO7fk", "kanal": "nicht geprüft", "hinweis": "Fan-Upload eines Vorspanns von 1990; nur verlinken, nicht einbetten" },
+    { "titel": "Bim Bam Bino Intro Tele 5", "url": "https://www.youtube.com/watch?v=TM6bvRbK0JQ", "kanal": "nicht geprüft", "hinweis": "kurzer Vorspann; Fan-Upload" },
+    { "titel": "Bim Bam Bino // Tele 5 & Kabel 1", "url": "https://www.youtube.com/watch?v=6W_CW_u7s3A", "kanal": "nicht geprüft", "hinweis": "Zusammenschnitt beider Sender-Zeiten (laut Titel)" },
+    { "titel": "Bim Bam Bino – Unser Geheimnis – Tele 5", "url": "https://www.youtube.com/watch?v=-RJmMKUAfL8", "kanal": "nicht geprüft", "hinweis": "Ausschnitt aus der Tele-5-Zeit (laut Titel)" },
+    { "titel": "25 Jahre Bim Bam Bino", "url": "https://www.youtube.com/watch?v=XlORXfzElwU", "kanal": "nicht geprüft", "hinweis": "Erinnerungsvideo zum Jubiläum" },
+    { "titel": "Kanal 'Bim Bam Bino' (Archiv-Uploads)", "url": "https://www.youtube.com/@BimBamBinoTELE5Maus", "kanal": "Bim Bam Bino", "hinweis": "ob offiziell, ist nicht geklärt" },
+    { "titel": "Der Kabelkanal wird zu Kabel 1 (Trailer von 1994)", "url": "https://www.youtube.com/watch?v=Kv3FVlxXyWg", "kanal": "nicht geprüft", "hinweis": "Senderwechsel Ende 1994; von der Wikipedia als Beleg verlinkt" },
+    { "titel": "Offizieller Kanal des Bobobobs-Studios (Folgen englisch/spanisch)", "url": "https://www.youtube.com/user/BRBInternacional", "kanal": "BRB Internacional (offiziell)", "hinweis": "laut englischer Wikipedia offizielle Folgen; deutsche Folgen dort nicht belegt" }
+  ],
+  "videos_hinweis": "YouTube war aus der Arbeitsumgebung nicht erreichbar – Titel stammen aus Suchergebnissen bzw. Wikipedia-Belegen. Vor dem Einbau einmal anklicken, ob die Videos noch online sind. Nur verlinken, nichts herunterladen oder einbetten."
+}

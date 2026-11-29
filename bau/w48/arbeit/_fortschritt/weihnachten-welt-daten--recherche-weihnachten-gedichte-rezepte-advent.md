@@ -29,3 +29,4 @@ Rezepte schreiben (rezepte_bau.py -> rezepte.json), eigene Worte.
 - Rezepte-Baustein: bau/rezepte_bau.py -> rezepte.json (22 Stueck geplant inkl. Butterplaetzchen)
 - Rezepte Teil 1 (9 Gebaeck) fertig: bau/rezepte_teil1.json. Naechst: rezepte_teil2.py (Getraenke, Essen, international)
 - Rezepte Teil 2 (14) fertig: bau/rezepte_teil2.json. Naechst: advent.py (24 Tuerchen)
+- Adventssonntage 2026 per python geprueft: 29.11., 6.12., 13.12., 20.12. (6.12. Nikolaus und 13.12. Lucia fallen auf Sonntage). Advent-Baustein: bau/advent.py

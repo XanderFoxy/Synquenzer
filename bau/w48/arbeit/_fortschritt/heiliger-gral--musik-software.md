@@ -12,3 +12,15 @@ Ziel: arbeit/gral/daten/musik-software.json (>=8 Kategorien)
 - Pitch: Melodyne=Offline-Edit, Auto-Tune/Waves Tune RT=Echtzeit, Flex Pitch=gratis in Logic
 - Notensatz: Dorico=Stich, Sibelius 2026.2, MuseScore gratis
 - Plan Kategorien (11): DAW Desktop, DAW iPad, Beat/Sampler mobil, Mastering, Mixing-EQ, Synth-Plugin, Synth iOS, Stems, Gesang/Pitch, Notensatz, Lern-Apps Instrument, Gehör/Theorie
+- Logic Pro 12 (Jan 2026: Synth Player, Chord ID), 12.3 Alchemy granular; Logic Pro 13 am 05.11.2026: Stem Splitter teilt Drums in 6 (Kick/Snare/HiHat/Toms/Becken/Rest), Unified Browser + Splice, KI-Assistent nur im Creator-Studio-Abo (macOS 27). Mac einmalig 199,99 $; Creator Studio 12,99 $/Monat oder 129 $/Jahr (Familie bis 6, Studenten 2,99/Monat). iPad Logic NUR im Creator-Studio-Abo, braucht iPadOS 26 + A17 Pro oder neuer (App Store).
+- Ableton Live 12: Intro 79 / Standard 279 / Suite 599 EUR; Stem-Trennung nur Suite (12.3); Live 13 angekündigt 10.11.2026 (Step Sequencer, ARA 2, Drum Synth), Erscheinen Anfang 2027; Kauf Live 12 jetzt inkl. Gratis-Upgrade auf 13, -20% bis Release; Live-13-Liste: 99/349/749 $
+- Bitwig 6: Essentials 99 / Producer 199 / Studio 399 EUR (MusicRadar-Test: Modulation/Automation)
+- FL Studio 2026: ab 99 $, lebenslang kostenlose Updates
+- Reaper 7: 60 $ (privat/<20k $), 225 $ kommerziell, Updates bis 8.99, 60 Tage Test, DRM-frei; wenig Instrumente
+- Cubase 16 (04.11.2026): Pro 599 / Artist 299 / Elements 99,99 EUR; Instrument Stacks, Spectral AudioWarp, Stems (Pro)
+- iPad: Forum-Konsens Logic wenn Abo ok; Cubasis 3 bester Einmalkauf; NanoStudio 2 ohne Audiospuren; Loopy Pro/Drambo kein klassischer DAW
+- Koala Sampler: ~5,99 EUR + IAP Samurai 5,99$, Mixer 7,99$, AUv3 2,99$ ; "besseres SP-404", kein Undo im Sequencer
+- Serum 2 (März 2025): 249 $, gratis für Serum-1-Besitzer, Splice Rent-to-own 9,99 $/Monat x25; Bonedo 5/5 (Granular), MusicRadar "klügste Investition"; Nachteil CPU
+- Pigments 6 (Jan 2025): 199 EUR (oft 99 im Angebot), 2 Engines je aus Wavetable/VA/Granular/Sample/Harmonic/Modal + Vocoder; MusicRadar "Vielseitigkeit über jedem anderen Synth"; evtl. Pigments 7 -> prüfen
+- Frei: Vital (Basic gratis, Pro ~80$) vs Surge XT (GPL3, kein Bezahl-Tier) – BPB 2026 Surge XT beste freie; Dubspot Okt 2026 Vital
+- Melodyne 5: essential 99 $, assistant ?, editor 499 $, studio 849 $ (Celemony-Shop); alle gleiche Algorithmen; Melodyne 6 unbekannt

@@ -141,13 +141,34 @@ async function lauf(browser, name, vp) {
   await page.waitForSelector('.antwort');
   const k4 = await klein('.antwort');
   ok(k4.length === 0, 'Tippflächen Quiz ≥ 44 px');
+  // Automatisch weiter: gerade Fragen per Knopf, ungerade von selbst (richtig 1,2 s / falsch 2,5 s); Frage 3: Tippen hält an
+  const nr = async () => +(await page.locator('.quiz-kopf span').first().textContent()).match(/\d+/)[0];
+  let autoOk = 0, haltOk = false, doppelOk = true;
   for (let i = 0; i < 10; i++) {
+    await page.waitForTimeout(480);   // Sperre gegen Doppeltipp nach neuer Frage
     await page.locator('.antwort').nth(i % 4).tap();
+    await page.locator('.antwort').nth((i + 1) % 4).tap();   // zweiter Tipp direkt danach darf nichts ändern
     await page.waitForSelector('.erklaerung');
     if (i === 0) { await page.waitForTimeout(300); await page.screenshot({ path: path.join(BILDER, `${name}-6-quiz.png`) }); }
-    await page.locator('[data-q="weiter"]').tap();
-    await page.waitForTimeout(60);
+    const gew = await page.locator('.antwort.gewaehlt').count();
+    if (gew !== 1) doppelOk = false;
+    if (i === 2) {
+      await page.waitForTimeout(500);
+      await page.locator('.erklaerung p').tap();
+      await page.waitForTimeout(2800);
+      haltOk = (await nr()) === 3 && (await page.locator('.auto-leiste.angehalten').count()) === 1;
+      await page.locator('[data-q="weiter"]').tap();
+    } else if (i % 2 === 1 && i < 9) {
+      const t0 = Date.now();
+      await page.waitForFunction((n) => { const s = document.querySelector('.quiz-kopf span'); return s && +s.textContent.match(/\d+/)[0] === n; }, i + 2, { timeout: 4000 });
+      if (Date.now() - t0 < 3200) autoOk++;
+    } else {
+      await page.locator('[data-q="weiter"]').tap();
+    }
   }
+  ok(autoOk === 4, `Quiz: automatisch weiter (${autoOk}/4)`);
+  ok(haltOk, 'Quiz: Tippen auf die Erklärung hält den Countdown an');
+  ok(doppelOk, 'Quiz: Doppeltipp wählt nur eine Antwort');
   await page.waitForSelector('.ergebnis');
   ok(await page.locator('.ergebnis .punktzahl').count() === 1, 'Quiz bis zum Ergebnis: ' + (await page.locator('.ergebnis .punktzahl').textContent()));
 
@@ -178,7 +199,8 @@ async function lauf(browser, name, vp) {
   ok(await page.locator('#kkarte.offen').count() === 1, 'Karteikarte umgedreht');
   await page.waitForTimeout(300); await page.screenshot({ path: path.join(BILDER, `${name}-8-karteikarte.png`) });
   await page.locator('[data-kk="gewusst"]').tap();
-  await page.waitForTimeout(100);
+  await page.locator('[data-kk="gewusst"]').tap({ force: true }).catch(() => {});   // Doppeltipp zählt nur einmal
+  await page.waitForTimeout(350);
   ok((await page.locator('.kk-zaehler').textContent()).includes('1 / 25'), 'Karteikarten: Gewusst gezählt');
 
   // Orte
