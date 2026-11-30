@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-30T08:14:43.572Z",
+ "stand": "2026-11-30T11:49:45.855Z",
  "quellen": {
   "ticketmaster": {
    "ok": true,
@@ -13,7 +13,7 @@
    "treffer": 16,
    "fehler": [],
    "uebersprungen": null,
-   "ms": 12219
+   "ms": 12263
   },
   "seiten": {
    "ok": false,
@@ -22,30 +22,42 @@
     "Gothic meets Klassik: fetch failed"
    ],
    "uebersprungen": null,
-   "ms": 13423,
+   "ms": 11930,
    "geprueft": 3,
    "gesamt": 4
   },
   "musicbrainz": {
-   "ok": true,
-   "treffer": 8,
-   "fehler": [],
+   "ok": false,
+   "treffer": 1,
+   "fehler": [
+    "New Order: This operation was aborted",
+    "Depeche Mode: This operation was aborted",
+    "Elegant Machinery: This operation was aborted",
+    "Roxette: This operation was aborted",
+    "Plastic Autumn: This operation was aborted"
+   ],
    "uebersprungen": null,
-   "ms": 76005
+   "ms": 413397
   },
   "mbevents": {
-   "ok": true,
+   "ok": false,
    "treffer": 0,
-   "fehler": [],
+   "fehler": [
+    "Alphaville: This operation was aborted",
+    "Orchestral Manoeuvres in the Dark: This operation was aborted",
+    "New Order: This operation was aborted",
+    "The Frozen Autumn: This operation was aborted",
+    "Elegant Machinery: This operation was aborted"
+   ],
    "uebersprungen": null,
-   "ms": 51331
+   "ms": 419438
   },
   "deezer": {
    "ok": true,
-   "treffer": 1,
+   "treffer": 7,
    "fehler": [],
    "uebersprungen": null,
-   "ms": 2436
+   "ms": 3557
   }
  },
  "pushes": 0,
