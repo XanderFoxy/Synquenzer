@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-01T19:39:32.637Z",
+ "stand": "2026-12-02T00:14:45.886Z",
  "quellen": {
   "ticketmaster": {
    "ok": true,
@@ -13,7 +13,7 @@
    "treffer": 17,
    "fehler": [],
    "uebersprungen": null,
-   "ms": 12409
+   "ms": 12304
   },
   "seiten": {
    "ok": false,
@@ -22,7 +22,7 @@
     "Gothic meets Klassik: fetch failed"
    ],
    "uebersprungen": null,
-   "ms": 11137,
+   "ms": 12235,
    "geprueft": 3,
    "gesamt": 4
   },
@@ -31,23 +31,21 @@
    "treffer": 8,
    "fehler": [],
    "uebersprungen": null,
-   "ms": 63330
+   "ms": 39336
   },
   "mbevents": {
-   "ok": false,
+   "ok": true,
    "treffer": 0,
-   "fehler": [
-    "Orchestral Manoeuvres in the Dark: HTTP 503 musicbrainz.org"
-   ],
+   "fehler": [],
    "uebersprungen": null,
-   "ms": 40532
+   "ms": 42642
   },
   "deezer": {
    "ok": true,
    "treffer": 1,
    "fehler": [],
    "uebersprungen": null,
-   "ms": 2415
+   "ms": 2986
   }
  },
  "pushes": 0,
