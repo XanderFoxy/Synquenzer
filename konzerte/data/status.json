@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-14T02:15:01.215Z",
+ "stand": "2026-12-14T07:49:21.998Z",
  "quellen": {
   "ticketmaster": {
    "ok": true,
@@ -13,7 +13,7 @@
    "treffer": 17,
    "fehler": [],
    "uebersprungen": null,
-   "ms": 12249
+   "ms": 12203
   },
   "seiten": {
    "ok": false,
@@ -22,33 +22,30 @@
     "Gothic meets Klassik: fetch failed"
    ],
    "uebersprungen": null,
-   "ms": 12010,
+   "ms": 13762,
    "geprueft": 3,
    "gesamt": 4
   },
   "musicbrainz": {
-   "ok": false,
+   "ok": true,
    "treffer": 7,
-   "fehler": [
-    "Orchestral Manoeuvres in the Dark: HTTP 503 musicbrainz.org",
-    "Plastic Autumn: HTTP 503 musicbrainz.org"
-   ],
+   "fehler": [],
    "uebersprungen": null,
-   "ms": 106814
+   "ms": 41443
   },
   "mbevents": {
    "ok": true,
    "treffer": 0,
    "fehler": [],
    "uebersprungen": null,
-   "ms": 71856
+   "ms": 22036
   },
   "deezer": {
    "ok": true,
    "treffer": 0,
    "fehler": [],
    "uebersprungen": null,
-   "ms": 2834
+   "ms": 2971
   }
  },
  "pushes": 0,
