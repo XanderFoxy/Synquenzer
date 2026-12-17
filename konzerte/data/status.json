@@ -1,19 +1,19 @@
 {
- "stand": "2026-12-17T19:44:13.726Z",
+ "stand": "2026-12-17T23:01:29.337Z",
  "quellen": {
   "ticketmaster": {
    "ok": true,
    "treffer": 0,
    "fehler": [],
    "uebersprungen": "kein TM_KEY gesetzt",
-   "ms": 1
+   "ms": 0
   },
   "eventim": {
    "ok": true,
    "treffer": 17,
    "fehler": [],
    "uebersprungen": null,
-   "ms": 12271
+   "ms": 13760
   },
   "seiten": {
    "ok": false,
@@ -22,36 +22,35 @@
     "Gothic meets Klassik: fetch failed"
    ],
    "uebersprungen": null,
-   "ms": 11817,
+   "ms": 12065,
    "geprueft": 3,
    "gesamt": 4
   },
   "musicbrainz": {
    "ok": false,
-   "treffer": 7,
+   "treffer": 6,
    "fehler": [
-    "Orchestral Manoeuvres in the Dark: HTTP 503 musicbrainz.org",
-    "The Frozen Autumn: HTTP 503 musicbrainz.org"
+    "Alphaville: HTTP 503 musicbrainz.org",
+    "Roxette: HTTP 503 musicbrainz.org"
    ],
    "uebersprungen": null,
-   "ms": 74520
+   "ms": 135593
   },
   "mbevents": {
    "ok": false,
    "treffer": 0,
    "fehler": [
-    "The Human League: HTTP 503 musicbrainz.org",
-    "The Frozen Autumn: HTTP 503 musicbrainz.org"
+    "Elegant Machinery: HTTP 503 musicbrainz.org"
    ],
    "uebersprungen": null,
-   "ms": 70827
+   "ms": 72744
   },
   "deezer": {
    "ok": true,
-   "treffer": 2,
+   "treffer": 4,
    "fehler": [],
    "uebersprungen": null,
-   "ms": 2543
+   "ms": 2533
   }
  },
  "pushes": 0,
