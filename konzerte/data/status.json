@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-17T03:34:14.200Z",
+ "stand": "2026-12-17T05:48:09.188Z",
  "quellen": {
   "ticketmaster": {
    "ok": true,
@@ -13,7 +13,7 @@
    "treffer": 17,
    "fehler": [],
    "uebersprungen": null,
-   "ms": 12281
+   "ms": 12211
   },
   "seiten": {
    "ok": false,
@@ -22,7 +22,7 @@
     "Gothic meets Klassik: fetch failed"
    ],
    "uebersprungen": null,
-   "ms": 11796,
+   "ms": 11668,
    "geprueft": 3,
    "gesamt": 4
   },
@@ -31,31 +31,21 @@
    "treffer": 7,
    "fehler": [],
    "uebersprungen": null,
-   "ms": 77815
+   "ms": 54401
   },
   "mbevents": {
    "ok": true,
    "treffer": 0,
    "fehler": [],
    "uebersprungen": null,
-   "ms": 63967
+   "ms": 61044
   },
   "deezer": {
-   "ok": false,
-   "treffer": 0,
-   "fehler": [
-    "The Human League: HTTP 403 api.deezer.com",
-    "Alphaville: HTTP 403 api.deezer.com",
-    "Orchestral Manoeuvres in the Dark: HTTP 403 api.deezer.com",
-    "New Order: HTTP 403 api.deezer.com",
-    "Depeche Mode: HTTP 403 api.deezer.com",
-    "The Frozen Autumn: HTTP 403 api.deezer.com",
-    "Elegant Machinery: HTTP 403 api.deezer.com",
-    "Roxette: HTTP 403 api.deezer.com",
-    "Plastic Autumn: HTTP 403 api.deezer.com"
-   ],
+   "ok": true,
+   "treffer": 2,
+   "fehler": [],
    "uebersprungen": null,
-   "ms": 1173
+   "ms": 2837
   }
  },
  "pushes": 0,
