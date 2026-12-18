@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-18T17:42:15.263Z",
+ "stand": "2026-12-18T21:50:32.025Z",
  "quellen": {
   "ticketmaster": {
    "ok": true,
@@ -13,7 +13,7 @@
    "treffer": 17,
    "fehler": [],
    "uebersprungen": null,
-   "ms": 12248
+   "ms": 12232
   },
   "seiten": {
    "ok": false,
@@ -22,7 +22,7 @@
     "Gothic meets Klassik: fetch failed"
    ],
    "uebersprungen": null,
-   "ms": 11410,
+   "ms": 11117,
    "geprueft": 3,
    "gesamt": 4
   },
@@ -34,24 +34,24 @@
     "Roxette: HTTP 503 musicbrainz.org"
    ],
    "uebersprungen": null,
-   "ms": 78415
+   "ms": 73298
   },
   "mbevents": {
    "ok": false,
    "treffer": 0,
    "fehler": [
     "New Order: HTTP 503 musicbrainz.org",
-    "Elegant Machinery: HTTP 503 musicbrainz.org"
+    "Plastic Autumn: HTTP 503 musicbrainz.org"
    ],
    "uebersprungen": null,
-   "ms": 79265
+   "ms": 75145
   },
   "deezer": {
    "ok": true,
    "treffer": 7,
    "fehler": [],
    "uebersprungen": null,
-   "ms": 2834
+   "ms": 2418
   }
  },
  "pushes": 0,
