@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-18T05:00:43.360Z",
+ "stand": "2026-12-18T09:30:58.762Z",
  "quellen": {
   "ticketmaster": {
    "ok": true,
@@ -13,18 +13,17 @@
    "treffer": 17,
    "fehler": [],
    "uebersprungen": null,
-   "ms": 12182
+   "ms": 12174
   },
   "seiten": {
    "ok": false,
    "treffer": 0,
    "fehler": [
-    "NCN – Nocturnal Culture Night: fetch failed",
     "Gothic meets Klassik: fetch failed"
    ],
    "uebersprungen": null,
-   "ms": 15494,
-   "geprueft": 2,
+   "ms": 11874,
+   "geprueft": 3,
    "gesamt": 4
   },
   "musicbrainz": {
@@ -35,7 +34,7 @@
     "Roxette: HTTP 503 musicbrainz.org"
    ],
    "uebersprungen": null,
-   "ms": 80554
+   "ms": 75824
   },
   "mbevents": {
    "ok": false,
@@ -45,14 +44,14 @@
     "Plastic Autumn: HTTP 503 musicbrainz.org"
    ],
    "uebersprungen": null,
-   "ms": 72845
+   "ms": 72616
   },
   "deezer": {
    "ok": true,
    "treffer": 7,
    "fehler": [],
    "uebersprungen": null,
-   "ms": 2488
+   "ms": 2949
   }
  },
  "pushes": 0,
