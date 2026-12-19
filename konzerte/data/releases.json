@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-19T21:14:18.252Z",
+ "stand": "2026-12-19T23:52:15.022Z",
  "releases": [
   {
    "quelle": "deezer",
@@ -34,42 +34,6 @@
    ],
    "links": {
     "deezer": "https://www.deezer.com/album/1161558461"
-   },
-   "neu": false
-  },
-  {
-   "quelle": "deezer",
-   "band": "Plastic Autumn",
-   "titel": "Dystopia",
-   "typ": "Album",
-   "datum": "2026-12-16",
-   "angekuendigt": false,
-   "link": "https://www.deezer.com/album/1160404581",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/1045aef659d2064f82875ae21112abf3/250x250-000000-80-0-0.jpg",
-   "key": "r|plastic autumn|dystopia",
-   "quellen": [
-    "deezer"
-   ],
-   "links": {
-    "deezer": "https://www.deezer.com/album/1160404581"
-   },
-   "neu": false
-  },
-  {
-   "quelle": "deezer",
-   "band": "Plastic Autumn",
-   "titel": "Mortality",
-   "typ": "Album",
-   "datum": "2026-12-16",
-   "angekuendigt": false,
-   "link": "https://www.deezer.com/album/1160523591",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/38aefba367c5919c984f865a3db317ea/250x250-000000-80-0-0.jpg",
-   "key": "r|plastic autumn|mortality",
-   "quellen": [
-    "deezer"
-   ],
-   "links": {
-    "deezer": "https://www.deezer.com/album/1160523591"
    },
    "neu": false
   },
@@ -159,38 +123,19 @@
    "neu": false
   },
   {
-   "quelle": "deezer",
+   "quelle": "musicbrainz",
    "band": "Roxette",
    "titel": "Spending My Time (Live Johannesburg 1995)",
-   "typ": "Single",
+   "typ": "Single (Live)",
    "datum": "2026-05-08",
    "angekuendigt": false,
-   "link": "https://www.deezer.com/album/962810051",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/b5cfc8bd45fbd5e49398c2ba84adc42b/250x250-000000-80-0-0.jpg",
+   "link": "https://musicbrainz.org/release-group/e8cb4163-ae5a-41b3-a761-80fdc8d88463",
    "key": "r|roxette|spending my time",
    "quellen": [
-    "deezer"
+    "musicbrainz"
    ],
    "links": {
-    "deezer": "https://www.deezer.com/album/962810051"
-   },
-   "neu": false
-  },
-  {
-   "quelle": "deezer",
-   "band": "Roxette",
-   "titel": "Have A Nice Day (Extended Version)",
-   "typ": "Album",
-   "datum": "2026-04-24",
-   "angekuendigt": false,
-   "link": "https://www.deezer.com/album/993075461",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/d2121b77124b77961343f741be649aa0/250x250-000000-80-0-0.jpg",
-   "key": "r|roxette|have a nice day",
-   "quellen": [
-    "deezer"
-   ],
-   "links": {
-    "deezer": "https://www.deezer.com/album/993075461"
+    "musicbrainz": "https://musicbrainz.org/release-group/e8cb4163-ae5a-41b3-a761-80fdc8d88463"
    },
    "neu": false
   },
