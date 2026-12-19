@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-19T01:16:44.627Z",
+ "stand": "2026-12-19T05:06:05.521Z",
  "quellen": {
   "ticketmaster": {
    "ok": true,
@@ -13,7 +13,7 @@
    "treffer": 17,
    "fehler": [],
    "uebersprungen": null,
-   "ms": 12259
+   "ms": 12258
   },
   "seiten": {
    "ok": false,
@@ -22,33 +22,33 @@
     "Gothic meets Klassik: fetch failed"
    ],
    "uebersprungen": null,
-   "ms": 11254,
+   "ms": 13056,
    "geprueft": 3,
    "gesamt": 4
   },
   "musicbrainz": {
    "ok": false,
-   "treffer": 4,
+   "treffer": 5,
    "fehler": [
-    "Depeche Mode: HTTP 503 musicbrainz.org",
-    "Plastic Autumn: HTTP 500 musicbrainz.org"
+    "The Human League: HTTP 500 musicbrainz.org",
+    "Roxette: HTTP 500 musicbrainz.org"
    ],
    "uebersprungen": null,
-   "ms": 87367
+   "ms": 117463
   },
   "mbevents": {
    "ok": true,
    "treffer": 0,
    "fehler": [],
    "uebersprungen": null,
-   "ms": 54967
+   "ms": 35343
   },
   "deezer": {
    "ok": true,
-   "treffer": 6,
+   "treffer": 4,
    "fehler": [],
    "uebersprungen": null,
-   "ms": 2539
+   "ms": 3004
   }
  },
  "pushes": 0,
