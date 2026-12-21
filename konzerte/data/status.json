@@ -1,19 +1,19 @@
 {
- "stand": "2026-12-20T21:35:57.016Z",
+ "stand": "2026-12-21T01:10:04.700Z",
  "quellen": {
   "ticketmaster": {
    "ok": true,
    "treffer": 0,
    "fehler": [],
    "uebersprungen": "kein TM_KEY gesetzt",
-   "ms": 0
+   "ms": 1
   },
   "eventim": {
    "ok": true,
    "treffer": 17,
    "fehler": [],
    "uebersprungen": null,
-   "ms": 12222
+   "ms": 12254
   },
   "seiten": {
    "ok": false,
@@ -22,7 +22,7 @@
     "Gothic meets Klassik: fetch failed"
    ],
    "uebersprungen": null,
-   "ms": 10382,
+   "ms": 11306,
    "geprueft": 3,
    "gesamt": 4
   },
@@ -30,31 +30,29 @@
    "ok": false,
    "treffer": 4,
    "fehler": [
-    "Alphaville: HTTP 503 musicbrainz.org",
-    "New Order: HTTP 503 musicbrainz.org",
-    "The Frozen Autumn: HTTP 503 musicbrainz.org",
-    "Roxette: HTTP 503 musicbrainz.org"
+    "Orchestral Manoeuvres in the Dark: HTTP 503 musicbrainz.org",
+    "Depeche Mode: HTTP 503 musicbrainz.org",
+    "The Frozen Autumn: HTTP 503 musicbrainz.org"
    ],
    "uebersprungen": null,
-   "ms": 179718
+   "ms": 170048
   },
   "mbevents": {
    "ok": false,
    "treffer": 0,
    "fehler": [
-    "Alphaville: HTTP 503 musicbrainz.org",
-    "Depeche Mode: HTTP 503 musicbrainz.org",
-    "Roxette: HTTP 503 musicbrainz.org"
+    "Orchestral Manoeuvres in the Dark: HTTP 503 musicbrainz.org",
+    "Elegant Machinery: HTTP 503 musicbrainz.org"
    ],
    "uebersprungen": null,
-   "ms": 157186
+   "ms": 132782
   },
   "deezer": {
    "ok": true,
-   "treffer": 7,
+   "treffer": 4,
    "fehler": [],
    "uebersprungen": null,
-   "ms": 2603
+   "ms": 2778
   }
  },
  "pushes": 0,
