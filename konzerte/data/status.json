@@ -1,19 +1,19 @@
 {
- "stand": "2026-12-22T15:52:59.135Z",
+ "stand": "2026-12-22T16:43:20.950Z",
  "quellen": {
   "ticketmaster": {
    "ok": true,
    "treffer": 0,
    "fehler": [],
    "uebersprungen": "kein TM_KEY gesetzt",
-   "ms": 1
+   "ms": 0
   },
   "eventim": {
    "ok": true,
    "treffer": 17,
    "fehler": [],
    "uebersprungen": null,
-   "ms": 12381
+   "ms": 12258
   },
   "seiten": {
    "ok": false,
@@ -22,30 +22,35 @@
     "Gothic meets Klassik: fetch failed"
    ],
    "uebersprungen": null,
-   "ms": 11288,
+   "ms": 10544,
    "geprueft": 3,
    "gesamt": 4
   },
   "musicbrainz": {
-   "ok": true,
+   "ok": false,
    "treffer": 7,
-   "fehler": [],
+   "fehler": [
+    "Elegant Machinery: HTTP 503 musicbrainz.org",
+    "Plastic Autumn: HTTP 503 musicbrainz.org"
+   ],
    "uebersprungen": null,
-   "ms": 35173
+   "ms": 138048
   },
   "mbevents": {
-   "ok": true,
+   "ok": false,
    "treffer": 0,
-   "fehler": [],
+   "fehler": [
+    "Plastic Autumn: HTTP 503 musicbrainz.org"
+   ],
    "uebersprungen": null,
-   "ms": 58145
+   "ms": 122380
   },
   "deezer": {
    "ok": true,
-   "treffer": 2,
+   "treffer": 4,
    "fehler": [],
    "uebersprungen": null,
-   "ms": 4114
+   "ms": 3171
   }
  },
  "pushes": 0,
