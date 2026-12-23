@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-23T05:57:12.697Z",
+ "stand": "2026-12-23T09:51:40.316Z",
  "quellen": {
   "ticketmaster": {
    "ok": true,
@@ -13,7 +13,7 @@
    "treffer": 17,
    "fehler": [],
    "uebersprungen": null,
-   "ms": 12424
+   "ms": 12293
   },
   "seiten": {
    "ok": false,
@@ -22,36 +22,33 @@
     "Gothic meets Klassik: fetch failed"
    ],
    "uebersprungen": null,
-   "ms": 12323,
+   "ms": 12190,
    "geprueft": 3,
    "gesamt": 4
   },
   "musicbrainz": {
-   "ok": false,
-   "treffer": 4,
-   "fehler": [
-    "Depeche Mode: HTTP 503 musicbrainz.org"
-   ],
+   "ok": true,
+   "treffer": 7,
+   "fehler": [],
    "uebersprungen": null,
-   "ms": 110870
+   "ms": 68646
   },
   "mbevents": {
    "ok": false,
    "treffer": 0,
    "fehler": [
-    "Orchestral Manoeuvres in the Dark: HTTP 503 musicbrainz.org",
-    "New Order: HTTP 503 musicbrainz.org",
-    "Elegant Machinery: HTTP 503 musicbrainz.org"
+    "New Order: HTTP 504 musicbrainz.org",
+    "Roxette: fetch failed"
    ],
    "uebersprungen": null,
-   "ms": 106054
+   "ms": 70520
   },
   "deezer": {
    "ok": true,
-   "treffer": 4,
+   "treffer": 2,
    "fehler": [],
    "uebersprungen": null,
-   "ms": 2703
+   "ms": 3493
   }
  },
  "pushes": 0,
