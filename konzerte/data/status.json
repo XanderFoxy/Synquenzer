@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-24T10:16:35.933Z",
+ "stand": "2026-12-24T15:49:33.760Z",
  "quellen": {
   "ticketmaster": {
    "ok": true,
@@ -13,7 +13,7 @@
    "treffer": 17,
    "fehler": [],
    "uebersprungen": null,
-   "ms": 12178
+   "ms": 12187
   },
   "seiten": {
    "ok": false,
@@ -22,32 +22,33 @@
     "Gothic meets Klassik: fetch failed"
    ],
    "uebersprungen": null,
-   "ms": 11230,
+   "ms": 10492,
    "geprueft": 3,
    "gesamt": 4
   },
   "musicbrainz": {
    "ok": false,
-   "treffer": 5,
+   "treffer": 6,
    "fehler": [
-    "New Order: HTTP 503 musicbrainz.org"
+    "The Human League: fetch failed",
+    "Alphaville: fetch failed"
    ],
    "uebersprungen": null,
-   "ms": 62835
+   "ms": 57946
   },
   "mbevents": {
    "ok": true,
    "treffer": 0,
    "fehler": [],
    "uebersprungen": null,
-   "ms": 58176
+   "ms": 31131
   },
   "deezer": {
    "ok": true,
-   "treffer": 5,
+   "treffer": 2,
    "fehler": [],
    "uebersprungen": null,
-   "ms": 2701
+   "ms": 3197
   }
  },
  "pushes": 0,
