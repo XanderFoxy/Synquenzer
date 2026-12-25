@@ -1,19 +1,19 @@
 {
- "stand": "2026-12-25T17:57:11.359Z",
+ "stand": "2026-12-25T18:42:15.306Z",
  "quellen": {
   "ticketmaster": {
    "ok": true,
    "treffer": 0,
    "fehler": [],
    "uebersprungen": "kein TM_KEY gesetzt",
-   "ms": 0
+   "ms": 1
   },
   "eventim": {
    "ok": true,
    "treffer": 17,
    "fehler": [],
    "uebersprungen": null,
-   "ms": 12282
+   "ms": 12265
   },
   "seiten": {
    "ok": false,
@@ -22,30 +22,38 @@
     "Gothic meets Klassik: fetch failed"
    ],
    "uebersprungen": null,
-   "ms": 12009,
+   "ms": 12049,
    "geprueft": 3,
    "gesamt": 4
   },
   "musicbrainz": {
+   "ok": false,
+   "treffer": 4,
+   "fehler": [
+    "New Order: HTTP 503 musicbrainz.org",
+    "The Frozen Autumn: HTTP 503 musicbrainz.org",
+    "Roxette: HTTP 503 musicbrainz.org"
+   ],
+   "uebersprungen": null,
+   "ms": 110617
+  },
+  "mbevents": {
+   "ok": false,
+   "treffer": 0,
+   "fehler": [
+    "Alphaville: HTTP 503 musicbrainz.org",
+    "Depeche Mode: HTTP 503 musicbrainz.org",
+    "Roxette: HTTP 503 musicbrainz.org"
+   ],
+   "uebersprungen": null,
+   "ms": 104120
+  },
+  "deezer": {
    "ok": true,
    "treffer": 7,
    "fehler": [],
    "uebersprungen": null,
-   "ms": 129641
-  },
-  "mbevents": {
-   "ok": true,
-   "treffer": 0,
-   "fehler": [],
-   "uebersprungen": null,
-   "ms": 206251
-  },
-  "deezer": {
-   "ok": true,
-   "treffer": 2,
-   "fehler": [],
-   "uebersprungen": null,
-   "ms": 2581
+   "ms": 2835
   }
  },
  "pushes": 0,
