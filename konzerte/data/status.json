@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-28T22:24:21.716Z",
+ "stand": "2026-12-29T02:00:04.194Z",
  "quellen": {
   "ticketmaster": {
    "ok": true,
@@ -13,7 +13,7 @@
    "treffer": 17,
    "fehler": [],
    "uebersprungen": null,
-   "ms": 12188
+   "ms": 12515
   },
   "seiten": {
    "ok": false,
@@ -22,7 +22,7 @@
     "Gothic meets Klassik: fetch failed"
    ],
    "uebersprungen": null,
-   "ms": 11430,
+   "ms": 10989,
    "geprueft": 3,
    "gesamt": 4
   },
@@ -35,7 +35,7 @@
     "Roxette: HTTP 503 musicbrainz.org"
    ],
    "uebersprungen": null,
-   "ms": 144567
+   "ms": 117308
   },
   "mbevents": {
    "ok": false,
@@ -46,14 +46,14 @@
     "Roxette: HTTP 503 musicbrainz.org"
    ],
    "uebersprungen": null,
-   "ms": 115987
+   "ms": 116066
   },
   "deezer": {
    "ok": true,
    "treffer": 6,
    "fehler": [],
    "uebersprungen": null,
-   "ms": 2928
+   "ms": 2374
   }
  },
  "pushes": 0,
