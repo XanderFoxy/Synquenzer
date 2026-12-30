@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-30T17:51:47.490Z",
+ "stand": "2026-12-30T21:19:49.888Z",
  "quellen": {
   "ticketmaster": {
    "ok": true,
@@ -13,7 +13,7 @@
    "treffer": 17,
    "fehler": [],
    "uebersprungen": null,
-   "ms": 12313
+   "ms": 12207
   },
   "seiten": {
    "ok": false,
@@ -22,51 +22,39 @@
     "Gothic meets Klassik: fetch failed"
    ],
    "uebersprungen": null,
-   "ms": 12382,
+   "ms": 11649,
    "geprueft": 3,
    "gesamt": 4
   },
   "musicbrainz": {
    "ok": false,
-   "treffer": 3,
+   "treffer": 4,
    "fehler": [
-    "The Human League: HTTP 503 musicbrainz.org",
     "Alphaville: HTTP 503 musicbrainz.org",
-    "Orchestral Manoeuvres in the Dark: HTTP 503 musicbrainz.org",
-    "Depeche Mode: HTTP 503 musicbrainz.org",
+    "New Order: HTTP 503 musicbrainz.org",
     "The Frozen Autumn: HTTP 503 musicbrainz.org",
-    "Elegant Machinery: HTTP 503 musicbrainz.org"
+    "Roxette: HTTP 503 musicbrainz.org"
    ],
    "uebersprungen": null,
-   "ms": 259671
+   "ms": 165759
   },
   "mbevents": {
    "ok": false,
    "treffer": 0,
    "fehler": [
     "Alphaville: HTTP 503 musicbrainz.org",
-    "Orchestral Manoeuvres in the Dark: HTTP 503 musicbrainz.org",
+    "Depeche Mode: HTTP 503 musicbrainz.org",
     "Roxette: HTTP 503 musicbrainz.org"
    ],
    "uebersprungen": null,
-   "ms": 226116
+   "ms": 120043
   },
   "deezer": {
-   "ok": false,
-   "treffer": 0,
-   "fehler": [
-    "The Human League: HTTP 403 api.deezer.com",
-    "Alphaville: HTTP 403 api.deezer.com",
-    "Orchestral Manoeuvres in the Dark: HTTP 403 api.deezer.com",
-    "New Order: HTTP 403 api.deezer.com",
-    "Depeche Mode: HTTP 403 api.deezer.com",
-    "The Frozen Autumn: HTTP 403 api.deezer.com",
-    "Elegant Machinery: HTTP 403 api.deezer.com",
-    "Roxette: HTTP 403 api.deezer.com",
-    "Plastic Autumn: HTTP 403 api.deezer.com"
-   ],
+   "ok": true,
+   "treffer": 7,
+   "fehler": [],
    "uebersprungen": null,
-   "ms": 1232
+   "ms": 2069
   }
  },
  "pushes": 0,
