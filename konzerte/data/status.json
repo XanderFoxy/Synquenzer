@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-31T18:35:34.944Z",
+ "stand": "2026-12-31T21:22:36.706Z",
  "quellen": {
   "ticketmaster": {
    "ok": true,
@@ -13,7 +13,7 @@
    "treffer": 17,
    "fehler": [],
    "uebersprungen": null,
-   "ms": 12245
+   "ms": 12235
   },
   "seiten": {
    "ok": false,
@@ -22,20 +22,21 @@
     "Gothic meets Klassik: fetch failed"
    ],
    "uebersprungen": null,
-   "ms": 12621,
+   "ms": 12091,
    "geprueft": 3,
    "gesamt": 4
   },
   "musicbrainz": {
    "ok": false,
-   "treffer": 3,
+   "treffer": 4,
    "fehler": [
-    "Orchestral Manoeuvres in the Dark: HTTP 503 musicbrainz.org",
-    "Depeche Mode: HTTP 503 musicbrainz.org",
+    "Alphaville: HTTP 503 musicbrainz.org",
+    "New Order: HTTP 503 musicbrainz.org",
+    "The Frozen Autumn: HTTP 503 musicbrainz.org",
     "Roxette: HTTP 503 musicbrainz.org"
    ],
    "uebersprungen": null,
-   "ms": 113602
+   "ms": 172298
   },
   "mbevents": {
    "ok": false,
@@ -46,14 +47,14 @@
     "Roxette: HTTP 503 musicbrainz.org"
    ],
    "uebersprungen": null,
-   "ms": 110075
+   "ms": 106030
   },
   "deezer": {
    "ok": true,
-   "treffer": 6,
+   "treffer": 7,
    "fehler": [],
    "uebersprungen": null,
-   "ms": 3484
+   "ms": 2647
   }
  },
  "pushes": 0,
