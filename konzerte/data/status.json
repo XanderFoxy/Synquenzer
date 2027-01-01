@@ -1,5 +1,5 @@
 {
- "stand": "2027-01-01T17:21:31.270Z",
+ "stand": "2027-01-01T22:41:29.599Z",
  "quellen": {
   "ticketmaster": {
    "ok": true,
@@ -13,7 +13,7 @@
    "treffer": 17,
    "fehler": [],
    "uebersprungen": null,
-   "ms": 12302
+   "ms": 12249
   },
   "seiten": {
    "ok": false,
@@ -22,7 +22,7 @@
     "Gothic meets Klassik: fetch failed"
    ],
    "uebersprungen": null,
-   "ms": 10515,
+   "ms": 12072,
    "geprueft": 3,
    "gesamt": 4
   },
@@ -36,7 +36,7 @@
     "Roxette: HTTP 503 musicbrainz.org"
    ],
    "uebersprungen": null,
-   "ms": 171627
+   "ms": 147728
   },
   "mbevents": {
    "ok": false,
@@ -47,14 +47,14 @@
     "Roxette: HTTP 503 musicbrainz.org"
    ],
    "uebersprungen": null,
-   "ms": 126217
+   "ms": 106084
   },
   "deezer": {
    "ok": true,
    "treffer": 8,
    "fehler": [],
    "uebersprungen": null,
-   "ms": 2774
+   "ms": 3160
   }
  },
  "pushes": 0,
